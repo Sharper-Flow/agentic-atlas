@@ -30,6 +30,23 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - First-hand cases: [overlapping recovery tools](../experiences/advance-recovery-tools.md), [refusals that blocked recovery](../experiences/concord-refusal-replay.md), [post-commit checkpoint](../experiences/concord-durable-acknowledgement.md).
 - Lesson: [recover after refusal](../lessons/recover-after-refusal.md).
 
+## What keeps parallel agent work correct when it is merged?
+
+Start with the [synthesis](../syntheses/what-keeps-parallel-agent-work-correct-when-merged.md)
+and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
+
+- [Passes Alone, Fails Together](../library/xia-2026-passes-alone-fails-together.md): constructed interface changes failed together after clean merges in 105 of 108 runs; reviewed history showed almost none.
+- [MergeGym lineage](../library/subramanian-2026-mergegym-lineage.md): nearly half of sampled textual conflicts came from pull requests with disjoint authored files.
+- [NP-Bench](../library/muku-2026-np-bench-coordination-planner.md): exact contract changes given up front recovered a breaking change; disjoint scopes removed conflicts in simulation.
+- [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md): separate worktrees beat a shared workspace, at higher cost than one agent.
+
+## How should work pass from one session to the next?
+
+Read with [Restart with a fresh context](#restart-with-a-fresh-context), which covers when to reset and what is kept.
+
+- [Agents Cannot Hand Over What They Have Not Yet Understood](../library/liu-2026-agents-cannot-hand-over.md): in synthetic worlds, notes written from notes lost most of what was learned; a writer given the full record regained most of it.
+- [Effective harnesses for long-running agents](../library/young-2025-anthropic-long-running-agent-harnesses.md): one lab's practice of resuming from git history, a progress file and a feature list, without measurements.
+
 ## Advance v2 (December 2026)
 
 Start the batch at [Advance v2 intake](../inbox/advance-v2.md).

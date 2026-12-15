@@ -43,6 +43,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [Where do boundaries against untrusted content hold?](where-do-boundaries-against-untrusted-content-hold.md) —
   [security and trust](../TOPICS.md#security-and-trust) and [verification](../TOPICS.md#verification);
   plan-first designs are untested against adaptive attacks.
+- [What keeps parallel agent work correct when it is merged?](what-keeps-parallel-agent-work-correct-when-merged.md) —
+  [state, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery);
+  how often interference happens before review is unknown.
 
 ## Compact template
 
