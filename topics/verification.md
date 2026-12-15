@@ -38,10 +38,12 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 ## Interpret checks and their limits
 
 - Synthesis: [did the tool run?](../syntheses/did-the-tool-run.md) distinguishes turn exit, action and check timing.
+- Synthesis: [rule text and enforcement](../syntheses/rule-text-and-enforcement.md) distinguishes test passes under guidance from prevention at tool calls; the [comparison remains open](../questions/questions.md#when-does-enforcing-a-rule-prevent-more-violations-than-stating-it).
 - Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
 - Anti-pattern: [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md).
 - [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) measures repository-rule effects in one agent setup, not enforcement.
+- A stale test command in an instruction file failed silently, and task success did not show the cost ([stale instruction files](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#the-stale-test-command-failed-silently-and-task-success-did-not-show-the-cost)). Scripts written to measure instruction compliance were permissive by default, and about seven in ten were faithful ([context-file adherence](../library/decision-governance/voria-2026-context-file-adherence.md#the-measuring-scripts-were-permissive-by-default-and-about-seven-in-ten-were-faithful)). One LLM audit found about half the known rule drift in one harness ([lessons outliving failures](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md#a-single-llm-audit-found-about-half-the-known-drift-structural-drift-was-easier-than-semantic)). Checking learned rules at run time cut violations more than selecting them, in simulated-user benchmarks ([TellOnce](../library/decision-governance/zhou-2026-tellonce.md#checking-selected-rules-at-run-time-cut-violations-more-than-selecting-them)).
 - [Agent tooling: selection and feedback](../library/charcoal/10-agent-tooling.md)
 - [Multi-agent failures: handoffs, stopping and verification](../library/charcoal/18-multi-agent-failures.md)
 - [Passes Alone, Fails Together](../library/xia-2026-passes-alone-fails-together.md): a clean textual merge of patches that each pass does not show the combined result passes.

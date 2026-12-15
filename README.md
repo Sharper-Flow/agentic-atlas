@@ -2,117 +2,129 @@
 
 # Research on agentic software engineering
 
-## What this is
+Agentic Atlas studies how software teams can work effectively with AI agents.
+It brings together research on agentic development and accounts of how teams
+use agents in practice. A central question is how to design the systems that
+run agents, known as *harnesses*, to provide context, coordinate tasks, and
+check results.
 
-Research on how AI agents can do professional software engineering well, and on the harnesses and workflows that direct, inform, coordinate and check them. It spans the theory of agentic development, how agentic work is organized in practice, and how the systems that run agents should be designed. It treats engineering as continuous discovery of both the problem and the solution, and tries to avoid converting uncertainty into false certainty.
+As engineers build software, their understanding of both the problem and the
+solution evolves. Atlas distinguishes what the evidence supports from what
+remains uncertain.
 
-Choosing a design for agents, skills, CLI or MCP tools? Start with
-[capability design](patterns/capability-design.md). For troubleshooting, see
-[pitfalls and proposed checks](patterns/agent-pitfalls.md).
+If you're designing an agent, a skill, a command-line interface, or an MCP
+tool, start with [capability design](patterns/capability-design.md). If you're
+troubleshooting, see [common pitfalls and proposed checks](patterns/agent-pitfalls.md).
 
-## Purposes
+## Goals
 
-- Learn before building. Find what research, practice and existing tools already show, so nothing is reinvented without reason.
-- Grade the evidence. Separate what is well supported from what is only claimed, and say how strong each source is. Much of this field is new and not yet independently reproduced.
-- Keep evidence and decisions apart. Principles guide inquiry; hypotheses are testable expectations; findings are scoped interpretations of evidence; proposals suggest action; decisions require evidence and domain owner approval.
-- Reason through designs before committing to them. Use [worked scenarios](docs/evidence.md#reasoned-design-cases) to find weak points and remove machinery that does not earn its place. Test uncertainties that could change the decision.
-- Make agentic work trustworthy, affordable and repeatable. Judge cost and quality by the accepted result, not by the attempt.
-- Serve people and agents alike. Written for human judgment, and organized by meaning so an agent can find the right thing quickly.
+- **Learn before building.** Check what research, practical experience, and
+  existing tools can teach you before starting from scratch.
+- **Assess the evidence.** Explain how strongly each source supports its
+  claims. Many results in this field still lack independent confirmation.
+- **Distinguish evidence from decisions.** Principles guide inquiry. Hypotheses
+  make testable predictions. Findings interpret evidence within a specific
+  scope. Proposals suggest actions. Decisions require evidence and approval
+  from the domain owner.
+- **Test designs before committing to them.** Use [worked scenarios](docs/evidence.md#reasoned-design-cases)
+  to spot weaknesses and unnecessary complexity. Test the assumptions that
+  could change your decision.
+- **Make agentic work trustworthy, affordable, and repeatable.** Judge cost
+  and quality by the accepted result, not by a single attempt.
+- **Write for people and agents.** Explain the evidence so people can judge
+  it for themselves. Organize it by subject so agents can find it quickly.
 
 ## Topics
 
-Browse the [subject map](TOPICS.md) for related topics and fast paths.
+Choose a question below or browse the [subject map](TOPICS.md) for related topics.
 
-- [Context](topics/context.md): what an agent should know, when, and how much, and what makes context correct rather than merely small.
-- [Intent](topics/intent.md): drawing out what a person wants early, finding the gaps, and keeping goals and constraints intact as work changes hands.
-- [Decision governance](topics/decision-governance.md): who decides what, how rules carry strength and are enforced, and how knowledge is promoted, revised or rolled back.
-- [Orchestration](topics/orchestration.md): how work is split, delegated, coordinated and adapted, including coordination written as code rather than fixed sequences.
-- [Human supervision](topics/human-supervision.md): supervisory capacity, attention, interruptions, trust calibration, decision fatigue and situational awareness.
-- [Verification](topics/verification.md): how results are checked independently of the agent that produced them, and when to escalate.
-- [Information organization](topics/information-organization.md): naming, grouping and hierarchy that make code and records easy for agents to navigate.
-- [State, concurrency and recovery](topics/state-concurrency-and-recovery.md): memory that outlasts a run, parallel agents and merging, and resuming after failure.
-- [Cost and models](topics/cost-and-models.md): budgets, stopping, model choice, and how the model and the system around it interact.
-- [Security and trust](topics/security-and-trust.md): boundaries that hold whether or not a model complies, and outside content treated as data rather than instructions.
-- [Adoption](topics/adoption.md): working on a fresh project versus an existing codebase with its own conventions.
-- [The landscape](topics/the-landscape.md): existing harnesses, methods and tools, studied as sources of ideas and evidence.
+- [Context](topics/context.md): What information does an agent need at each step? How do you tell whether its context is accurate and complete, not just brief?
+- [Intent](topics/intent.md): How do you clarify what someone wants, spot gaps early, and preserve goals and constraints across handoffs?
+- [Decision governance](topics/decision-governance.md): Who owns each decision? How do teams turn findings into guidance, decide how binding it is, and enforce or revise it?
+- [Orchestration](topics/orchestration.md): How do you divide, delegate, and coordinate work? When should code adapt the plan rather than follow a fixed sequence?
+- [Human supervision](topics/human-supervision.md): How much work can one person oversee? How do interruptions, trust, and decision fatigue affect what they notice?
+- [Verification](topics/verification.md): How can you check a result independently of the agent that produced it? When should you escalate a problem?
+- [Information organization](topics/information-organization.md): How do names, groupings, and hierarchies help agents navigate code and records?
+- [State, concurrency, and recovery](topics/state-concurrency-and-recovery.md): How do you preserve state between runs, merge work from parallel agents, and recover from failures?
+- [Cost and models](topics/cost-and-models.md): How do the model and its harness interact? How do you choose a model, set a budget, and decide when to stop?
+- [Security and trust](topics/security-and-trust.md): Which safeguards hold even if a model ignores instructions? How do you keep agents from treating outside content as commands?
+- [Adoption](topics/adoption.md): How does introducing agents into an established codebase differ from starting a new project with them?
+- [The landscape](topics/the-landscape.md): What can we learn from existing harnesses, methods, and tools?
 
-## What the collection holds
+## Collection at a glance
 
-Counts from the [15 December 2026 snapshot](https://github.com/Sharper-Flow/agentic-atlas/tree/d4a6f6df4665fb81593dea6656501c0c612b9e0b).
-They describe the collection's size, not the strength of its evidence.
+These counts show the size of the collection in the
+[15 December 2026 snapshot](https://github.com/Sharper-Flow/agentic-atlas/tree/d4a6f6df4665fb81593dea6656501c0c612b9e0b),
+not the strength of the evidence.
 
-| What | Count | Index |
+| Category | Count | Index |
 | --- | --- | --- |
-| Research topics | 12 | One reading guide each; [subject map](TOPICS.md) |
+| Research topics | 12 | The [subject map](TOPICS.md) links to a reading guide for each topic. |
 | Source records | 127 | Curated notes in the [library](library/) |
-| Claims with their own heading | 355 | **Evidence** sections in the [library](library/) |
+| Claims with individual headings | 355 | **Evidence** sections in the [library](library/) |
 | Syntheses comparing sources | 7 | [Synthesis index](syntheses/syntheses.md) |
 | Research questions | 6 | [Question register](questions/questions.md) |
 | Glossary terms | 9 | [Glossary](concepts/glossary.md) |
 | Working hypotheses | 4 | [Listed below](#working-hypotheses) |
 | First-hand experience records | 39 | 48 documented examples; [experience index](experiences/experiences.md) |
-| Lessons from experience cases | 12 | [Lesson index](lessons/lessons.md) |
+| Lessons from experience | 12 | [Lesson index](lessons/lessons.md) |
 | Anti-patterns | 1 | [Anti-pattern index](anti-patterns/anti-patterns.md) |
 | Pattern proposals | 3 | [Pattern index](patterns/patterns.md) |
 | Intake notes | 9 | [Inbox](inbox/) |
 
-Source records are not independent studies. For example, when one source
-summarizes a study that Atlas also records from the original, the two records
-describe the same study, not independent confirmations.
+Source counts can exceed study counts. A paper and a review that summarizes
+it count as two sources, not two independent studies.
 
-## North stars
+## Guiding principles
 
 - The agent works on the problem; the harness manages what the agent needs to know.
-- Deliver the work "with an absolute minimum context load needed." This means what a model must see at once, not the total tokens used.
+- Deliver the work "with an absolute minimum context load needed." Context load refers to how much the model needs to see at once, not how many tokens it uses in total.
 - Agents experiment within constraints and escalate material changes.
 - Organize structure and output "semantically so they are optimally organized for fast agentic retrieval." "Naming schemas, grouping, and hierarchy is EVERYTHING."
 - "Whether I decide or the agent decides something depends on who has ownership of that domain."
-- Independent verification, not agent self-attestation.
+- Verify results independently rather than relying on the agent's own assessment.
 - "Simple and fast is best."
 - "Challenge your assumptions and preferences."
 
-Research should actively seek evidence that would change our conclusions, not merely evidence that reinforces them.
+Look for evidence that could change your conclusions, not just evidence that supports them.
 
 ## Working hypotheses
 
-These are predictions to test, not findings. Each names the evidence that would
-count against it:
+These are predictions to test, not findings.
 
-- Agents act more safely and accountably when the system owns control and
-  permissions and the model only proposes. A model-controlled permission
-  system that is as safe and accountable under the same tests would count
-  against this prediction.
-- Structured records preserve and retrieve relevant evidence more accurately
-  than free-text summaries. Summaries that do so at least as accurately at
-  comparable cost would count against this prediction.
-- Whether delegation, more agents or extra context reduce cost per accepted
-  result depends on the task. Consistent savings across task types at equal
-  quality would count against this prediction. The [human supervision comparison](syntheses/human-supervision.md)
-  qualifies this hypothesis: measured throughput and perceived workload do not
-  establish human time per independently accepted change at equal quality.
-- Rules enforced by the environment hold more reliably than rules stated only
-  in prompts. A reproducible adversarial evaluation in which prompt-only rules
-  hold as reliably under comparable conditions would count against this
-  prediction.
+| Hypothesis | What would count against it? |
+| --- | --- |
+| Agents act more safely and accountably when the model proposes actions and the system controls permissions and execution. | A model that controls its own permissions performs just as well on the same safety and accountability tests. |
+| Structured records preserve and retrieve relevant evidence more accurately than free-text summaries. | Free-text summaries preserve and retrieve the evidence at least as accurately at a comparable cost. |
+| Whether delegating work, adding agents, or providing more context lowers the cost per accepted result depends on the task. | These changes consistently lower costs across task types at the same level of quality. |
+| Rules enforced by the environment hold more reliably than rules stated only in prompts. | A reproducible adversarial test shows that prompt-only rules hold just as reliably under comparable conditions. |
 
-## What you will not find
+The [research on human supervision](syntheses/human-supervision.md) qualifies
+the delegation hypothesis. Higher throughput and lower
+reported workload alone don't show that people spend less time per
+independently accepted change at the same level of quality.
 
-A finished framework, a product recommendation or settled answers. Atlas
-collects evidence for product decisions. Keep product notes, plans, architecture
-specifications, decisions and progress reports in the product's own repository
-and cite Atlas from there.
+## Research and product decisions
+
+Atlas provides evidence to help you make product decisions. It doesn't
+offer a finished framework, recommend a product, or claim to have settled
+the questions it studies.
+
+Keep product notes, plans, architecture specifications, decisions, and
+progress reports in the product's own repository. Cite the relevant Atlas
+research there.
 
 ## Browse and contribute
 
 [Why we replaced our harnesses](syntheses/why-we-replaced-our-harnesses.md)
-traces what went wrong in Goost, Advance and Concord, what we tried to fix
-in place and what we redesigned.
+traces what went wrong in Goost, Advance, and Concord. It explains what we
+tried to fix in place and what we redesigned.
 
 - **What did the source say?** The [library](library/) holds one curated
-  note per public source, whether it’s a paper, a specification or someone
-  else’s review. Start new sources in the [inbox](inbox/intake.md), then use
+  note per public source, whether it's a paper, a specification, or a review.
+  Add new sources to the [inbox](inbox/intake.md), then use
   the [source record template](library/record-template.md).
-- **What does the evidence add up to?** Atlas [syntheses](syntheses/syntheses.md)
+- **What does the evidence show?** The [syntheses](syntheses/syntheses.md)
   compare sources. [Open questions](questions/questions.md) identify missing
   evidence. The [glossary](concepts/glossary.md) defines shared terms.
 - **What happened in our own work?** Use the [retrospective method](docs/retrospectives.md)
@@ -120,18 +132,20 @@ in place and what we redesigned.
   [lessons](lessons/lessons.md) and [anti-patterns](anti-patterns/anti-patterns.md).
   [Patterns](patterns/patterns.md) propose approaches to try.
 
-See [Organizing records](docs/organization.md), the [evidence rubric](docs/evidence.md)
-and the [retrieval guide](docs/retrieval.md). Cite and assess evidence. For
-decisions in prior work, name the owner who approved them. Do not put secrets
-or private material in this public repository, or publish third-party full
-texts without the necessary rights.
+Before contributing, read [Organizing records](docs/organization.md), the
+[evidence rubric](docs/evidence.md), and the [retrieval guide](docs/retrieval.md).
+Cite and assess the evidence. When describing a past decision, name the
+owner who approved it.
+
+This repository is public. Never include secrets or private material.
+Publish the full text of a third-party work only if you have the necessary rights.
 
 ## Navigate with Graphify
 
-[Graphify](https://github.com/Graphify-Labs/graphify) is the first tool to try
-for navigating the collection's links. It is optional; Markdown remains the
-source of truth. Version 0.9.130 can build a local graph from repository
-documents:
+To explore connections between documents, try
+[Graphify](https://github.com/Graphify-Labs/graphify) first. It's optional;
+the Markdown files remain the source of truth. To build and explore a local
+graph with version 0.9.130, run these commands from the repository root:
 
 ```sh
 uv tool install 'graphifyy==0.9.130'
@@ -141,24 +155,26 @@ graphify explain 'README.md'
 graphify path 'README.md' 'organization.md'
 ```
 
-Run these from the repository root. The update writes the Git-ignored
-`graphify-out/graph.json`; the graph contains document heading nodes and
-Markdown reference edges, not inferred semantic links. `explain` describes one
-node's links and `path` traces a route between two nodes. Return to the source
-notes to assess evidence. Rerun the update whenever notes change so the graph
-matches them.
+The `update` command writes the graph to `graphify-out/graph.json`, which
+Git ignores. The graph uses headings as nodes and Markdown links as edges.
+It doesn't infer connections from the meaning of the text.
+
+Use `explain` to inspect a node's links and `path` to trace a route between
+two nodes. Return to the source notes to assess the evidence. Rerun `update`
+whenever the notes change.
 
 Do not enable automatic external or paid extraction. Before sending content to
-any service, identify and pin the backend and obtain operator approval.
-Embeddings may be useful as rebuildable aids through existing tooling when
-appropriate; this collection does not depend on them or assume Graphify
+any service, identify the backend, pin it, and obtain operator approval.
+If your existing tools support embeddings, treat them as a search index
+you can rebuild. Atlas doesn't require embeddings or assume that Graphify
 provides them.
 
 ## Validate contributions
 
 Use the [writing guide](docs/writing.md) when writing or reviewing records.
-Manually check record metadata, duplicate IDs and citations, related targets,
-links and the underlying claims as described in
+Manually review the metadata and underlying claims, check for duplicate IDs
+and citations, and verify links and references to related records. Follow
+the checklist in
 [Organizing records](docs/organization.md#check-the-collection). Agents should
 also follow [AGENTS.md](AGENTS.md).
 

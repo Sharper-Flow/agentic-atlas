@@ -41,6 +41,38 @@ recovery path where capabilities overlap, but retain escalation for ambiguous
 or destructive actions. A rarely used control may be essential for a rare,
 high-impact event; keeping it has maintenance and cognitive costs.
 
+### Test what the second check adds
+
+Suppose a host silently runs the reviewer on a model other than the one
+requested, and that model still differs from the implementer's. In a replay of
+the [routing example](../experiences/concord-coordination-scope.md#example-host-routing-replaces-named-providers),
+the check that the two models differ passes. Comparing the requested model
+with the one that ran would catch the substitution. [Concord's PR 348](https://github.com/Sharper-Flow/concord/pull/348)
+explains why it dropped that comparison: once the host chose the model,
+Concord no longer specified a model to compare against. The requirement
+changed; the two checks were not duplicates.
+
+Using a different model does not establish independent verification.
+In the one direct study, a verifier from
+another provider, used in place of the same-model one, found fewer seeded
+faults; provider was confounded with capability
+([independent verification](../syntheses/independent-verification.md#agreement-and-conflict)).
+
+For a proposed retirement, compare both checks with the survivor alone on
+matched, isolated cases. [Check the grader](check-the-grader.md#grade-the-outcome-and-each-requirement-separately)
+against known violations and legitimate exceptions. Count failures only the
+second check catches, compliant actions it blocks and failures both miss.
+Zero unique catches in a sample that omits the rare failure tells little about
+coverage.
+
+Hold acceptance criteria fixed. Compare
+[cost per accepted result](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts)
+including failed attempts, rework, maintenance and human review. If none
+qualify, report total cost and zero accepted results. This is a proposed
+test for [independent checks](../questions/questions.md#how-are-results-independently-checked-and-escalated),
+not a measured saving. No Atlas record establishes how few unique catches, or
+how much cost, justifies removing a check.
+
 ## Evidence and confidence
 
 These project-authored cases show local reports and changes, not independently
