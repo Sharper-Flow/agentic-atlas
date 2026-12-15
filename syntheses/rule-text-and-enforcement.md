@@ -2,10 +2,11 @@
 
 ## Best-supported answer
 
-[Checking the same rules at run time](#what-changes-when-the-rules-stay-the-same)
-reduced preference violations more than presenting them as text in two
-simulated-user benchmarks. Neither benchmark tested coding agents making
-repository changes. A check can also [block the wrong work](#when-a-check-travels-to-the-wrong-task).
+[TellOnce's run-time checking procedure](#what-changes-when-the-rules-stay-the-same)
+had lower measured preference violation rates than presenting the same rules
+as text in two simulated-user benchmarks. Neither benchmark tested coding
+agents making repository changes. A check can also
+[block the wrong work](#when-a-check-travels-to-the-wrong-task).
 
 Making tests read-only stopped agents from editing them in
 [ImpossibleBench](../library/verification/zhong-2025-impossiblebench.md#prompt-wording-test-access-feedback-and-an-abort-option-changed-cheating-rates).
@@ -75,27 +76,31 @@ explains why that fixture cannot show how a live agent recovers.
 
 [TellOnce](../library/decision-governance/zhou-2026-tellonce.md#checking-selected-rules-at-run-time-cut-violations-more-than-selecting-them)
 narrows [Charcoal's evidence gap](../library/charcoal/09-agent-rules.md#enforcement-and-wording-have-not-been-compared-directly).
-With the rule library frozen, the authors compared selected rules as text
-with checks that could block an action or request revision. On ClawArena,
-the share of questions with a preference violation fell from 49.8% to
-34.7% for GPT-5.6 Luna. On MemoryArena the reductions across models were
-only 0.7 to 2.7 percentage points. Task scores differed by less than one
-point in every setting.
+With the learned rule library frozen, the authors compared selected rules
+as text with the full TellOnce procedure, which could block an action or
+request revision. On ClawArena, the share of questions with at least one
+confirmed violation of an applicable preference fell from 49.8% to 34.7%
+for GPT-5.6 Luna. On MemoryArena the reductions across models were only
+0.7 to 2.7 percentage points. Benchmark task scores differed by less than
+one point in all six settings.
 
 The [study](../library/decision-governance/zhou-2026-tellonce.md#evaluation-setup)
-used three simulated users per condition. Checking used more computation,
-and the model running the checks also judged violations. This tests the
-combined procedure, not a veto alone. The [rule lifecycle synthesis](rule-lifecycle.md#agreement-and-conflict)
+used three simulated users per condition. The evaluator could not see the
+method or internal check results, but used GPT-6 Luna, the same model used
+for run-time checks. The checking condition used more computation. The
+comparison does not isolate checking from the added computation or distinguish
+blocking from revision. The [rule lifecycle synthesis](rule-lifecycle.md#agreement-and-conflict)
 compares checking with delivering guidance when a rule applies.
 
 ## When a check travels to the wrong task
 
 [Zhao et al.](../library/orchestration/zhao-2026-continual-harness-evolution.md#adding-one-evolved-submission-check-to-the-best-harness-dropped-its-score-from-96-to-0)
-added a submission check developed during adaptation to test generation
-to a bug-fixing harness. Its SWE-bench score fell from 96% to 0%. This isolates
-one change in one harness on [50 tasks also used for selection](../library/orchestration/zhao-2026-continual-harness-evolution.md#evaluation-setup).
-It shows the risk of applying a check outside its intended scope, not that
-the same rule in prose would have worked better.
+transferred a submission check from adaptation to SWT-Bench test generation
+into their best evolved bug-fixing harness. Its SWE-bench Verified score fell
+from 96% to 0%, and agent time rose by 69%. The authors isolated one check on
+[the same 50 tasks used to select the harness](../library/orchestration/zhao-2026-continual-harness-evolution.md#evaluation-setup),
+not on held-out tasks. This illustrates the risk of applying a check outside
+its intended scope; the authors did not test the equivalent rule in prose.
 
 ## What would settle the comparison?
 
@@ -111,10 +116,10 @@ For the [open question](../questions/questions.md#when-does-enforcing-a-rule-pre
 compare the same file restriction in prose, in a tool veto and in both
 on disposable repositories. Include tasks solvable by editing an allowed
 file, tasks that require an exception to edit the protected file, and tasks
-where the rule does not apply. Hold the model, tools and budget fixed.
-Independently check attempted and
-completed edits, false blocks, justified stops, recovery and
-accepted results. Count review and retry costs across all attempts.
+where the rule does not apply. Use the same model, tools and budget; vary
+only the guidance and veto. Independently check attempted and completed
+edits, false blocks, justified stops, recovery and accepted results. Count
+review and retry costs across all attempts.
 
 ## Scope and currency
 
