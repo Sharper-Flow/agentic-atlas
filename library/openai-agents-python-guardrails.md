@@ -30,6 +30,19 @@ observed run. Applicability elsewhere, functional status and independent
 reproduction are unknown. Code is available via the documentation; SDK version,
 runtime conditions and prevalence are unknown.
 
+### Python SDK input checks can fail without a rejection verdict
+
+OpenAI's [Execution modes](https://openai.github.io/openai-agents-python/guardrails/#execution-modes)
+states that an input check can fail before it returns a verdict, for example
+when a service it calls returns HTTP 500. The runner can propagate that
+exception, so catching only `InputGuardrailTripwireTriggered` handles a
+rejection but misses the error.
+
+This is vendor documentation for the OpenAI Agents SDK for Python, not an
+observed run. Applicability elsewhere, functional status and independent
+reproduction are unknown. No comparative result or claim relation is
+established.
+
 ### Python SDK tool checks run per guarded function invocation
 
 OpenAI's [Workflow boundaries](https://openai.github.io/openai-agents-python/guardrails/#workflow-boundaries)

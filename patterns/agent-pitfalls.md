@@ -9,7 +9,8 @@ following symptom-first probes when building, using or refining agents, skills,
 command-line tools and Model Context Protocol (MCP) tools. These are proposed
 checks, not reports of experiments or claims about frequency. The linked
 contracts describe specific systems; verify the actual version and authority
-before applying them elsewhere.
+before applying them elsewhere. The four symptoms below are a starting set,
+not a complete catalog of agent or tool pitfalls.
 
 - [Agent: rejected request, tool call](#agent-a-rejected-request-still-caused-a-tool-call)
 - [Skill: instruction not loaded](#skill-the-relevant-instruction-is-never-loaded)
@@ -30,8 +31,9 @@ Use only an authorized recovery; escalate if the effect cannot be established.
 **When building.** For this SDK, set `run_in_parallel=False` on the initial
 input check when the agent must not start before the check passes, and use
 pre-execution checks for each covered function tool. For excluded tools,
-enforce permissions outside this pipeline. Account for check errors as well
-as rejections.
+enforce permissions outside this pipeline. Handle a
+[check error](../library/openai-agents-python-guardrails.md#python-sdk-input-checks-can-fail-without-a-rejection-verdict)
+as well as a rejection.
 
 **Check.** In a controlled fixture, hold the initial check open and direct the
 agent to make a fake write. In default parallel mode, wait with a bounded
@@ -102,7 +104,8 @@ any retry; if the effect cannot be established, stop and report uncertainty.
 
 **When building.** Surface both error channels, preserve actionable details,
 and document effect state, safe reconciliation and idempotency for writes.
-Validate structured results when the tool provides a schema.
+Validate structured results when the tool provides an
+[output schema](../library/mcp-tools-2025-11-25.md#mcp-clients-should-validate-structured-results-against-an-output-schema).
 
 **Check.** Feed a client a protocol error and an `isError: true` result; accept
 distinct error handling, not success. Simulate a write that commits before its
@@ -116,22 +119,39 @@ does not establish whether this failed write took effect. I will inspect the
 authoritative state before any authorized retry. Until that check succeeds, the
 write's effect remains unknown.”
 
-## Refinement and limits
+## Evidence and counterevidence
 
-Compare the current approach with the proposed change on the same representative
-tasks, versions, permissions and budget. Define acceptance before running:
-include valid cases, near misses, failures and held-out cases, not only the
-triggering example. Record attempts, failures, human effort and total cost.
-Report cost per accepted result only if at least one result was accepted.
-Use the [evidence rubric](../docs/evidence.md#claim-rubric) and
-[evaluation guidance](../docs/evidence.md#evaluations); neither acceptance nor
-cost is known for this proposal. Revisit when contracts or client behavior change
-or comparable evidence shows a different result.
+Each section links source records for documented contracts of specific systems.
+The sources provide contracts, not observed runs, prevalence or comparative
+counterevidence; independent reproduction and contrary runtime evidence remain
+unknown.
+
+## Alternatives
+
+Alternatives include a host-enforced authorization boundary, explicit skill
+selection, or a tool-specific adapter. Compare them under the same acceptance
+conditions rather than stacking them without evidence.
+
+## Trade-offs and cost per accepted result
 
 Blocking checks can add latency; per-call checks add execution and maintenance
-cost. Alternatives include a host-enforced authorization boundary, explicit
-skill selection, or a tool-specific adapter; compare them under the same
-acceptance conditions rather than stacking them without evidence. These probes
-do not prove general safety, discovery reliability or cross-tool portability.
-The sources provide contracts, not prevalence or comparative counterevidence;
-independent reproduction and contrary runtime evidence remain unknown.
+cost. To refine an agent, skill or tool, compare the current approach with the
+proposed change on the same representative tasks, versions, permissions and
+budget. Define acceptance before running: include valid cases, near misses,
+failures and held-out cases, not only the triggering example. Record attempts,
+failures, human effort and total cost. Report cost per accepted result only if
+at least one result was accepted. Use the
+[evidence rubric](../docs/evidence.md#claim-rubric) and
+[evaluation guidance](../docs/evidence.md#evaluations). Neither acceptance nor
+cost is known for this proposal.
+
+## Failure modes and boundaries
+
+These probes do not prove general safety, discovery reliability or cross-tool
+portability. A probe that passes in one client, SDK version or command does not
+establish the same behavior in another.
+
+## Revisit triggers
+
+Revisit when a linked contract or client behavior changes, or comparable
+evidence shows a different result.
