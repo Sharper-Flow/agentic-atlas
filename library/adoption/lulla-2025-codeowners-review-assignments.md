@@ -83,8 +83,8 @@ Shared by the claims below (sections II and III).
   low-coverage repositories, adherence was 41.98% and 38.27% of
   repositories. Across all pull requests in the full dataset, the strict
   adherence rate was 19.07%, and 20.31% when owner authorship also counts
-  (section IV-B1). The text does not say whether the full-dataset rate is
-  limited to pull requests that touch an owned file.
+  (section IV-B1). Unlike the sampled rates, these are computed "over all
+  PRs in all analyzed repositories" (section IV-B1).
 - Evidence and conditions: once a pull request touched an owned file,
   owner involvement was similar across coverage levels (Cohen's h at most
   0.13; section IV-B1, appendix C). Of 120 repositories with at least ten

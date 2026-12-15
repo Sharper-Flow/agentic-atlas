@@ -33,8 +33,9 @@ Shared by the claims below (sections 3 and 4).
   case, and the share of reference use cases left unmatched ("omission
   rate").
 - Scoring: automated, staged matching by path, then name, then actor;
-  paths by directory overlap (Jaccard), names and actors by embedding
-  similarity (sections 4.2.2 and 4.3).
+  paths by directory overlap (Jaccard), names by embedding similarity,
+  actors mostly by role category with some embedding similarity
+  (sections 4.2.2 and 4.3).
 - Unknown: attempts per project, cost, annotator count and agreement.
 - Source quality: limited. Methods are described, but no artifact link was
   found in the text; the projects were selected for good documentation and
