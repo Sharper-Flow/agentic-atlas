@@ -77,7 +77,7 @@
   checking in [decision governance](../topics/decision-governance.md); what
   reaches an agent and how context is loaded in [context](../topics/context.md);
   [verification](../topics/verification.md#interpret-checks-and-their-limits);
-  constraints over sessions in [intent](../topics/intent.md#do-constraints-survive-compaction-and-handoff);
+  corrections over later tasks in [intent](../topics/intent.md#how-do-goals-hold-over-a-long-task);
   rule tokens in [cost and models](../topics/cost-and-models.md#context-tools-and-task-setup);
   and memory oversight in [human supervision](../topics/human-supervision.md#what-does-human-judgment-add-or-lose).
 - Glossary: no change needed.

@@ -34,7 +34,6 @@ Start with the [human-supervision comparison](../syntheses/human-supervision.md)
 - [Jagged frontier](../library/human-supervision/dellacqua-jagged-frontier.md) reports improved assisted performance on one preselected task and lower correctness despite more persuasive output on another.
 - [Who Verifies the Builder?](../library/verification/sion-2026-who-verifies-the-builder.md#proposals) proposes per-requirement assurance reports with release left to a human; its small study measures verifier separation, not human review.
 - [Oh My Pi](../library/oh-my-pi.md) documents model-curated memory; the cited pipeline describes no human approval step.
-- [MemoSync](../library/decision-governance/zhang-2026-memosync.md#ten-times-more-memory-oversight-actions-came-with-no-detected-increase-in-workload): developers who approved and scoped an agent's memory took about ten times more monitoring actions with no detected increase in workload, in one short study (equivalence shown within a medium effect).
 
 ## What does delegation cost?
 
