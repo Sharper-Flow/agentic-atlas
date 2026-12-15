@@ -26,6 +26,8 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
   [verification](../TOPICS.md#verification) and [orchestration](../TOPICS.md#orchestration);
   placement remains unresolved.
 - [Do context resets help long-running agents?](do-context-resets-help-long-running-agents.md) — [Context](../TOPICS.md#context) and [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
+- [Where do boundaries against untrusted content hold?](where-do-boundaries-against-untrusted-content-hold.md) —
+  [Security and trust](../TOPICS.md#security-and-trust); plan-first designs are untested against adaptive attacks.
 
 ## Compact template
 

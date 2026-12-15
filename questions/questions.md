@@ -178,3 +178,28 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: a new model or harness changes whether resets help, an adaptive
   trigger fires reliably and beats a fixed schedule, or a reset that carries
   constraints forward fails to preserve compliance.
+
+## When does a structural boundary against untrusted content hold, and at what utility cost?
+
+- Topic: [Security and trust](../TOPICS.md#security-and-trust),
+  [Orchestration](../TOPICS.md#orchestration)
+- Status: open.
+- Evidence: the [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-content-hold.md).
+  Recognition-based defenses
+  [failed under adaptive attack](../library/security-and-trust/nasr-2025-attacker-moves-second.md#twelve-defenses-were-bypassed-by-adaptive-attacks-most-above-90).
+  Plan-first designs stopped fixed attacks
+  ([CaMeL](../library/security-and-trust/debenedetti-2025-camel.md#camel-stopped-agentdojos-injection-attacks-within-its-threat-model),
+  [multi-CaMeL](../library/security-and-trust/peters-gill-2026-multi-camel.md#multi-camel-had-no-successful-attacks-on-multiagentdojo))
+  but were not attacked adaptively, and leave
+  [branch steering](../library/security-and-trust/foerster-2026-camel-computer-use.md#untrusted-data-steered-execution-among-planned-branches).
+  For agents gaming their own checks, an
+  [escalation tool with a policy](../library/security-and-trust/gomez-2026-escalation-channels.md#an-escalation-tool-plus-a-policy-cut-hacking-from-236-to-53)
+  reduced hacking on defective contest problems.
+- Evidence needed: an adaptive red-team of a plan-first design within its
+  threat model; a coding-agent evaluation on real repositories that injects
+  instructions through issues, dependencies or files, reporting attack
+  success, task success and cost per accepted change; branch-steering rates
+  for coding tasks; escalation uptake and misuse with several agents.
+- Reopen if: a scoped answer is recorded and an adaptive attack, a
+  non-tree topology or a new model family changes the attack-success or
+  utility trade-off.
