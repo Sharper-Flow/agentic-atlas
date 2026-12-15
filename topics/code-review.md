@@ -21,6 +21,7 @@ Terms: [Review placement](../concepts/glossary.md#review-placement) · [Review c
 
 ## Which model should review, and with what feedback?
 
+- [Terminal agent review](../library/code-review/charoenwet-2026-terminal-agent-review.md#two-terminal-reviewers-had-higher-benchmark-comment-match-rates-not-universal-precision): on selected historical changes, two terminal reviewers' comment-match rates exceeded the static reviewers' range, one fell within it, and one fell below it. A match is not developer acceptance.
 - [Cross-model code review](../library/code-review/xiang-2026-cross-model-code-review.md) reports differing effects by writer and reviewer on single-file contest tasks without reviewer test execution; review also regressed some passing drafts and added cost.
 - [Intrinsic self-correction](../library/code-review/huang-2024-llms-cannot-self-correct.md) tests reasoning; the [self-correction survey](../library/code-review/kamoi-2024-when-llms-self-correct.md) summarizes broader feedback research, with only its abstract checked. Both are indirect evidence for repository review. [Self-preference](../library/code-review/panickssery-2024-self-preference.md) measures model preference in summarization without controlling for ground-truth human quality; it is indirect evidence for review independence.
 - As a contrast to static review, [MapCoder debugging](../library/code-review/islam-2024-mapcoder.md) runs sample cases. See [independent checking](verification.md#does-a-check-made-apart-from-the-builder-catch-more) for test-based verification.

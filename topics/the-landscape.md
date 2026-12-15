@@ -8,6 +8,7 @@ Terms: [Harness](../concepts/glossary.md#harness) · [Host](../concepts/glossary
 
 ## Choose and examine tooling
 
+- [Public repository survey](../inbox/2026-12-public-repository-landscape.md) separates peer research indexes from workflow tools and benchmark evidence.
 - [Agent tooling: selection, feedback and exposure cost](../library/charcoal/10-agent-tooling.md)
 - [Charcoal’s tool surface: server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)
@@ -24,6 +25,9 @@ Terms: [Harness](../concepts/glossary.md#harness) · [Host](../concepts/glossary
 - A [Pi package audit](../library/advance/harness/package-audit.md) probes extension loading in omp, not task value. The vendor cost and retrieval claims it relays were not independently verified.
 - Concord report: [Mechanism hardening](../library/concord/mechanism-hardening.md) compares documented durable-execution and state mechanisms without treating product adoption as proof.
 - Concord report: [Code Mode discovery benchmark](../library/concord/code-mode-benchmark.md) measures one host's request bytes for direct and scripted tool calls.
+- Specification workflows: [Asana's reported handoffs](../library/li-batra-2026-asana-spec-driven.md#asana-used-persistent-state-and-scripts-for-handoffs) and [one team's retirement of its pipeline](../library/ocallaghan-2026-retiring-spec-pipelines.md#retiring-the-pipeline-retained-intent-and-evidence) are practitioner accounts, not controlled comparisons.
+- [OpenSpec's archive incident](../library/openspec-2025-archive-overwrite.md#archiving-concurrent-changes-replaced-earlier-scenarios) reports lost scenarios in a historical commit; current behavior is not established.
+- [Vals AI's harness benchmark](../library/vals-2026-harness-benchmark.md#stock-harness-scores-and-costs-vary-by-model) compares pinned stock harnesses on selected tasks; the proprietary report does not establish general engineering outcomes.
 
 ## What does a harness add to a request?
 
