@@ -6,7 +6,7 @@ private material in either directory. Link to originals and preserve their
 provenance; do not publish third-party full texts without the necessary rights.
 Nothing in `inbox/` is a curated record.
 
-Separate research from [product records](../README.md#what-you-will-not-find)
+Separate research from [product records](../README.md#research-and-product-decisions)
 before writing even an inbox note. For example, if a team compares two retrieval
 methods and picks one for a release, record the comparison, conditions and limits
 here. Leave the release plan, architecture spec and progress reports in the
