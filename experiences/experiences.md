@@ -26,6 +26,10 @@ Add each note under a heading named for its subject map heading.
 - [A stale permission in the instruction mirror](advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror).
 - [A code-map pilot designed, not run](advance-retrieval-organization-and-code-map.md#example-a-pilot-design-not-a-pilot-result).
 - [Intent contract elicitation](advance-intent-contract-elicitation.md).
+- [Agreements: context cost and elicitation](advance-agreements.md#example-context-cost-and-elicitation).
+- [Architecture context budget](advance-architecture-design.md#context-budget-and-the-cost-of-correctness).
+- [Hypotheses and disconfirmers](advance-hypotheses.md#hypotheses-and-disconfirmers).
+- [Foundational questions](advance-questions.md#foundational-questions-crosswalk).
 
 ### Intent
 
@@ -35,18 +39,26 @@ Add each note under a heading named for its subject map heading.
 - [Ownership and silence](advance-intent-ownership-and-silence.md).
 - [Question flow and later qualification](advance-intent-question-flow.md#reports-and-later-qualification).
 - [Foundational questions and changing design](advance-questions.md).
+- [Foundation and stale instruction mirror](advance-foundation.md).
+- [Architecture as a map, not a decision](advance-architecture-design.md#reading-the-architecture-as-a-map-not-a-decision).
 
 ### Decision governance
 
 - [Governance design: authority and an inconsistent schema](advance-governance-design.md).
 - [Agreements on bounded authority and promotion](advance-agreements.md#example-bounded-authority-and-promotion).
 - [Ownership and silence](advance-intent-ownership-and-silence.md).
+- [Decision rounds and status](advance-questions.md#decision-rounds-and-status).
+- [Foundation and stale instruction mirror](advance-foundation.md).
+- [Architecture contradictions and stale views](advance-architecture-design.md#contradictions-and-stale-views).
 
 ### Orchestration
 
 - [Execution design: routes, integration and recovery](advance-execution-design.md).
 - [Question flow](advance-intent-question-flow.md).
 - [Hypotheses and disconfirmers](advance-hypotheses.md#hypotheses-and-disconfirmers).
+- [Agreement and orchestration design](advance-agreements.md).
+- [Decision rounds and status](advance-questions.md#decision-rounds-and-status).
+- [Architecture enforcement and parallel integration](advance-architecture-design.md#enforcement-and-parallel-integration).
 
 ### Verification
 
@@ -54,29 +66,44 @@ Add each note under a heading named for its subject map heading.
 - [Fourteen walkthrough cases](advance-checks-walkthrough-cases.md).
 - [Gap finding](advance-intent-gap-finding.md).
 - [Execution design](advance-execution-design.md).
+- [Governance joins remained proposals](advance-governance-design.md#example-joins-and-invalidation-remained-proposals).
+- [Hypotheses and disconfirmers](advance-hypotheses.md#hypotheses-and-disconfirmers).
+- [Agreements](advance-agreements.md).
+- [Questions and design decisions](advance-questions.md).
+- [Architecture joins exposed by composition](advance-architecture-design.md#joins-exposed-by-composition).
 
 ### Information organization
 
 - [Code-map selection and unrun pilot](advance-retrieval-organization-and-code-map.md).
 - [Foundation and stale instruction mirror](advance-foundation.md).
+- [Hypotheses and disconfirmers](advance-hypotheses.md#hypotheses-and-disconfirmers).
+- [Governance schema inconsistency](advance-governance-design.md#example-a-schema-developed-an-internal-inconsistency).
+- [Architecture components and stores](advance-architecture-design.md#components-stores-and-boundaries).
 
 ### State, concurrency and recovery
 
 - [Execution design: uncertain effects](advance-execution-design.md#recovery-and-effect-uncertainty).
 - [Crash and resume walkthrough](advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment).
 - [Design composition conflicts](advance-checks-design-walks.md).
+- [Agreements](advance-agreements.md).
+- [Questions and design decisions](advance-questions.md).
+- [Architecture enforcement and parallel integration](advance-architecture-design.md#enforcement-and-parallel-integration).
 
 ### Cost and models
 
 - [Restricting the omp tool set](advance-harness-baseline.md#example-restricting-the-omp-tool-set).
 - [Budget exhaustion walkthrough](advance-checks-walkthrough-cases.md#8-search-investigation-exhausts-its-budget).
 - [Architecture context budget and cost of correctness](advance-architecture-design.md#context-budget-and-the-cost-of-correctness).
+- [Execution design](advance-execution-design.md).
+- [Design walks](advance-checks-design-walks.md).
 
 ### Security and trust
 
 - [A local gate changes the trust boundary](advance-checks-design-walks.md#example-a-local-gate-changes-the-trust-boundary).
 - [Check integrity walkthrough](advance-checks-walkthrough-cases.md#6-rejected-rate-limiter-and-check-integrity).
 - [Brownfield start](advance-intent-brownfield-start.md).
+- [Hypotheses and disconfirmers](advance-hypotheses.md#hypotheses-and-disconfirmers).
+- [Architecture contradictions and stale views](advance-architecture-design.md#contradictions-and-stale-views).
 
 ### Adoption
 

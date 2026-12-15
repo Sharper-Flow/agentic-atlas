@@ -17,19 +17,23 @@ Research: [context-file cost and correctness](library/advance/briefs/context-fil
 [proposed constraint evaluation](library/advance/briefs/seeded-constraint-evaluation.md);
 [schema precedents](library/advance/governance/schema-precedents.md);
 [transfer limits](library/advance/governance/transfer-screen.md);
-[delivery versus obedience](library/advance/governance/constraint-delivery.md).
+[delivery versus obedience](library/advance/governance/constraint-delivery.md);
+[requirements questions](library/advance/intent/advance-intent-charcoal.md).
 
 Retrieval research: [code-map limits](library/advance/retrieval/code-map-measurement.md);
 [context fitness](library/advance/retrieval/cafes-review.md);
 [context reset hypothesis](library/advance/retrieval/context-inertia.md);
 [static navigation](library/advance/retrieval/static-organization.md);
 [sufficient and faithful context](library/advance/retrieval/context-quality.md);
-[retrieval failure modes](library/advance/retrieval/graph-retrieval.md);
-[requirements questions](library/advance/intent/advance-intent-charcoal.md).
+[retrieval failure modes](library/advance/retrieval/graph-retrieval.md).
 
 First-hand: [stale permission mirror](experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror);
 [code-map pilot design](experiences/advance-retrieval-organization-and-code-map.md);
-[contract elicitation](experiences/advance-intent-contract-elicitation.md).
+[contract elicitation](experiences/advance-intent-contract-elicitation.md);
+[context cost and elicitation](experiences/advance-agreements.md#example-context-cost-and-elicitation);
+[architecture context budget](experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness);
+[selection hypotheses](experiences/advance-hypotheses.md#hypotheses-and-disconfirmers);
+[foundational questions](experiences/advance-questions.md#foundational-questions-crosswalk).
 See the glossary's [context](concepts/glossary.md#context) and [peak request context](concepts/glossary.md#peak-request-context).
 
 ## Intent
@@ -46,7 +50,9 @@ First-hand: [contract elicitation](experiences/advance-intent-contract-elicitati
 [brownfield start](experiences/advance-intent-brownfield-start.md);
 [ownership and silence](experiences/advance-intent-ownership-and-silence.md);
 [question flow](experiences/advance-intent-question-flow.md);
-[foundation and stale mirror](experiences/advance-foundation.md).
+[foundation and stale mirror](experiences/advance-foundation.md);
+[foundational questions](experiences/advance-questions.md#foundational-questions-crosswalk);
+[architecture as a map](experiences/advance-architecture-design.md#reading-the-architecture-as-a-map-not-a-decision).
 
 ## Decision governance
 
@@ -60,7 +66,9 @@ Research: [Concord review records and independence](library/advance/harness/conc
 First-hand: [authority and schema inconsistency](experiences/advance-governance-design.md);
 [agreements and bounded authority](experiences/advance-agreements.md);
 [ownership and silence](experiences/advance-intent-ownership-and-silence.md);
-[decision questions and status](experiences/advance-questions.md).
+[decision questions and status](experiences/advance-questions.md);
+[foundation and stale mirror](experiences/advance-foundation.md);
+[architecture contradictions and stale views](experiences/advance-architecture-design.md#contradictions-and-stale-views).
 
 ## Orchestration
 
@@ -83,7 +91,10 @@ Further research: [controller cost](library/advance/briefs/controller-cost.md);
 
 First-hand: [execution design](experiences/advance-execution-design.md);
 [question flow](experiences/advance-intent-question-flow.md);
-[hypotheses and disconfirmers](experiences/advance-hypotheses.md).
+[hypotheses and disconfirmers](experiences/advance-hypotheses.md);
+[agreement and orchestration design](experiences/advance-agreements.md);
+[decision rounds](experiences/advance-questions.md#decision-rounds-and-status);
+[architecture enforcement and integration](experiences/advance-architecture-design.md#enforcement-and-parallel-integration).
 The [delegation and verification synthesis](syntheses/advance-delegation-and-verification.md) separates findings from open questions.
 
 ## Verification
@@ -113,7 +124,12 @@ Further research: [decision-ready evidence](library/advance/briefs/decision-read
 
 First-hand: [design walks and trust boundary](experiences/advance-checks-design-walks.md);
 [walkthrough cases](experiences/advance-checks-walkthrough-cases.md);
-[execution design](experiences/advance-execution-design.md).
+[execution design](experiences/advance-execution-design.md);
+[governance joins remained proposals](experiences/advance-governance-design.md#example-joins-and-invalidation-remained-proposals);
+[hypotheses and disconfirmers](experiences/advance-hypotheses.md#hypotheses-and-disconfirmers);
+[agreements](experiences/advance-agreements.md);
+[questions and design decisions](experiences/advance-questions.md);
+[architecture joins exposed by composition](experiences/advance-architecture-design.md#joins-exposed-by-composition).
 See the [open verification question](questions/questions.md#how-are-results-independently-checked-and-escalated), [independent verification](concepts/glossary.md#independent-verification), the [delegation synthesis](syntheses/advance-delegation-and-verification.md), and the [scope-change lesson](lessons/advance-scope-changes.md).
 
 ## Information organization
@@ -134,7 +150,9 @@ Research: [retrieval errors](library/advance/briefs/retrieval-errors.md);
 
 First-hand: [code-map selection and unrun pilot](experiences/advance-retrieval-organization-and-code-map.md);
 [foundation](experiences/advance-foundation.md);
-[hypotheses](experiences/advance-hypotheses.md).
+[hypotheses](experiences/advance-hypotheses.md);
+[governance schema inconsistency](experiences/advance-governance-design.md#example-a-schema-developed-an-internal-inconsistency);
+[architecture components and stores](experiences/advance-architecture-design.md#components-stores-and-boundaries).
 
 ## State, concurrency and recovery
 
@@ -149,7 +167,10 @@ Research: [parallel merging](library/advance/execution/parallel-merging.md);
 
 First-hand: [recovery and uncertain effects](experiences/advance-execution-design.md#recovery-and-effect-uncertainty);
 [crash and resume walkthrough](experiences/advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment);
-[design composition conflicts](experiences/advance-checks-design-walks.md).
+[design composition conflicts](experiences/advance-checks-design-walks.md);
+[agreements](experiences/advance-agreements.md);
+[questions and design decisions](experiences/advance-questions.md);
+[architecture enforcement and parallel integration](experiences/advance-architecture-design.md#enforcement-and-parallel-integration).
 The [scope-change lesson](lessons/advance-scope-changes.md) connects the cases without treating proposals as proven systems.
 
 ## Cost and models
@@ -157,7 +178,8 @@ The [scope-change lesson](lessons/advance-scope-changes.md) connects the cases w
 `cost-and-models` — How do budgets, model choice and system design interact?
 
 Research: [package audit](library/advance/harness/package-audit.md);
-[first-request baseline](library/advance/harness/baseline.md);
+[restricted-tool baseline](library/advance/harness/baseline.md);
+[stub-captured first requests, not actual model use](library/advance/harness/first-requests.md);
 [model slots](library/advance/execution/model-slots.md);
 [dynamic orchestration](library/advance/execution/dynamic-orchestration.md);
 [controller cost without a pass-rate gain](library/advance/briefs/controller-cost.md);
@@ -171,7 +193,9 @@ Research: [package audit](library/advance/harness/package-audit.md);
 
 First-hand: [omp tool-set baseline](experiences/advance-harness-baseline.md);
 [execution design](experiences/advance-execution-design.md);
-[walkthrough budget exhaustion](experiences/advance-checks-walkthrough-cases.md#8-search-investigation-exhausts-its-budget).
+[walkthrough budget exhaustion](experiences/advance-checks-walkthrough-cases.md#8-search-investigation-exhausts-its-budget);
+[design walks](experiences/advance-checks-design-walks.md);
+[architecture context budget](experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness).
 See the [cost question](questions/questions.md#when-does-delegation-or-reduced-peak-context-reduce-cost-per-accepted-change), [accepted result](concepts/glossary.md#accepted-result), [delegation synthesis](syntheses/advance-delegation-and-verification.md), and [scope-change lesson](lessons/advance-scope-changes.md).
 
 ## Security and trust
@@ -187,7 +211,9 @@ Research: [hooks are not process isolation](library/advance/harness/comparison.m
 
 First-hand: [local gate trust boundary](experiences/advance-checks-design-walks.md#example-a-local-gate-changes-the-trust-boundary);
 [check integrity walkthrough](experiences/advance-checks-walkthrough-cases.md#6-rejected-rate-limiter-and-check-integrity);
-[brownfield start](experiences/advance-intent-brownfield-start.md).
+[brownfield start](experiences/advance-intent-brownfield-start.md);
+[hypotheses and disconfirmers](experiences/advance-hypotheses.md#hypotheses-and-disconfirmers);
+[architecture contradictions and stale views](experiences/advance-architecture-design.md#contradictions-and-stale-views).
 
 ## Adoption
 
@@ -205,6 +231,7 @@ Research: [OpenCode and omp comparison](library/advance/harness/comparison.md);
 [Concord static review](library/advance/harness/concord-review.md);
 [omp hooks](library/advance/harness/hooks.md);
 [package audit](library/advance/harness/package-audit.md);
-[omp baseline](library/advance/harness/baseline.md).
+[omp restricted-tool baseline](library/advance/harness/baseline.md);
+[first-request captures across harnesses](library/advance/harness/first-requests.md).
 First-hand: [baseline measurement](experiences/advance-harness-baseline.md).
 See the glossary's [agent](concepts/glossary.md#agent), [harness](concepts/glossary.md#harness), and [evidence](concepts/glossary.md#evidence).
