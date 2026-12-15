@@ -46,7 +46,7 @@ Shared by the claims below (sections 3 and 4).
 
 ## Evidence
 
-### The pipeline recovered 1,612 rules from 14 services with per-rule provenance
+### The pipeline extracted 1,612 unverified rules from 14 services
 
 - Author's claim, source and locator: across 14 traced services the
   pipeline "discovered 280 business journeys, extracted 1,612 business
@@ -91,10 +91,13 @@ Shared by the claims below (sections 3 and 4).
   cost by more than 98% and generation time by 99.4% relative to the manual
   baseline" (section 4.2, RQ2).
 - Evidence and conditions: the manual baseline of 34,981 hours is modeled
-  from repository metrics with IFPUG weights, an assumed 100 lines per hour
-  and a $58 hourly rate, not observed; the agentic side counts $1.18 of
-  Claude Haiku list-price inference and about 18 review hours, and leaves
-  out a roughly three-month setup and tool licences (table 5). The authors
+  from repository metrics of 19 of the 39 repositories, projected to the
+  programme, with IFPUG weights, an assumed 100 lines per hour and a $58
+  hourly rate, not observed (tables 3 and 5). The agentic side counts
+  $1.18 of inference, computed from traced token counts at Claude Haiku
+  benchmark prices, and about 18 review hours. It puts no cost on the
+  one-time setup, given as about three months in table 5 and three weeks
+  in the cost model, and excludes tool licences. The authors
   call the result "indicative of order of magnitude rather than ... a
   controlled measurement" and note the two sides are "not accounted
   symmetrically" (section 4.2).
@@ -108,9 +111,9 @@ Shared by the claims below (sections 3 and 4).
 
 ## Findings
 
-- At one enterprise, a static-analysis-first pipeline produced hundreds of
-  candidate rules per programme with source locations, and some of them
-  matched rules engineers cited when triaging defects.
+- At one enterprise, a static-analysis-first pipeline extracted 1,612
+  candidate rules across 14 services, each with source locations, and 115
+  of them matched rules engineers cited when triaging defects.
 - Completeness, precision and real cost were not measured.
 
 ## Hypotheses

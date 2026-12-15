@@ -186,7 +186,7 @@ Copy this form into the register; replace prompts with supported details.
 - Status: open.
 - Evidence: the [adoption synthesis](../syntheses/what-can-be-recovered-when-agents-join-an-existing-project.md).
   Recovery from code is incomplete
-  ([UCRBench](../library/adoption/xiao-2025-ucrbench-use-case-recovery.md#models-missed-about-half-or-more-of-user-goal-use-cases));
+  ([UCRBench](../library/adoption/xiao-2025-ucrbench-use-case-recovery.md#models-left-44-to-65-of-user-goal-use-cases-unmatched));
   owner files are rare and weakly followed
   ([CODEOWNERS](../library/adoption/lulla-2025-codeowners-review-assignments.md#designated-owners-took-part-in-a-minority-of-pull-requests));
   Google's static analysis

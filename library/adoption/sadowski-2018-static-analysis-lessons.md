@@ -5,7 +5,7 @@ source = "Sadowski, C., Aftandilian, E., Eagle, A., Miller-Cushon, L., Jaspan, C
 kind = "magazine article"
 date = "2018-04-01"
 topics = ["adoption"]
-related = ["advance-intent-brownfield-research", "vijayvergiya-2024-autocommenter"]
+related = ["advance-intent-brownfield-research", "charcoal-static-checks", "vijayvergiya-2024-autocommenter"]
 +++
 
 # Lessons from Building Static Analysis Tools at Google
@@ -96,6 +96,12 @@ related = ["advance-intent-brownfield-research", "vijayvergiya-2024-autocommente
     [existing checks can guide incremental adoption](../advance/intent/advance-intent-brownfield-research.md#existing-checks-can-guide-incremental-adoption)
     — this primary read confirms the changed-code and cleanup-first practice
     that Advance cites from its review; same report, not independent evidence.
+  - extends
+    [filtering unchanged lines suppressed most greedy-decoding comments](../code-review/vijayvergiya-2024-autocommenter.md#filtering-unchanged-lines-suppressed-most-greedy-decoding-comments)
+    — the same changed-code-only rule, applied earlier to Google's static
+    analyzers; AutoCommenter measures how many learned-model comments it
+    removes, which this report does not. Same organization and review
+    workflow, not independent evidence.
 
 ## Findings
 

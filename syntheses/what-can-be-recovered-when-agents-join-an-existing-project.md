@@ -11,15 +11,19 @@ Little can be taken from an existing repository as settled. Most
 established open-source projects in one February 2026 sample carried no
 agent configuration, and those that did mostly had a single context file
 ([Galster et al.](../library/adoption/galster-2026-harness-engineering-configuration.md#about-9-of-sampled-engineered-repositories-had-any-agent-configuration)).
-Models recovering user-goal use cases from code missed 49% to 64% of them on
-well-documented Java projects
-([UCRBench](../library/adoption/xiao-2025-ucrbench-use-case-recovery.md#models-missed-about-half-or-more-of-user-goal-use-cases)),
-and an enterprise pipeline that recovered hundreds of business rules
-reported no precision or recall
+Models recovering user-goal use cases from code left 44% to 65% of them
+unmatched on average per model, on well-documented Java projects
+([UCRBench](../library/adoption/xiao-2025-ucrbench-use-case-recovery.md#models-left-44-to-65-of-user-goal-use-cases-unmatched)),
+and an enterprise pipeline that extracted 1,612 business rules reported no
+precision or recall
 ([Agrawal et al.](../library/adoption/agrawal-2026-business-rules-reverse-engineering.md#115-extracted-rules-matched-rules-cited-in-production-defect-triage)).
-Declared owner files existed in 6.75% of popular repositories, and named
-owners took part in about one in five pull requests
-([Lulla et al.](../library/adoption/lulla-2025-codeowners-review-assignments.md#designated-owners-took-part-in-a-minority-of-pull-requests)).
+Declared owner files existed in 6.75% of popular repositories. On a
+sampled pull request touching an owned file, a designated owner reviewed,
+approved or merged it in 38% to 42% of repositories
+([Lulla et al.](../library/adoption/lulla-2025-codeowners-review-assignments.md#designated-owners-took-part-in-a-minority-of-pull-requests)),
+although owners did more review and decision work per pull request after
+adoption than before
+([Lulla et al.](../library/adoption/lulla-2025-codeowners-review-assignments.md#designated-owners-did-more-review-and-decision-work-after-adoption)).
 The one large-scale practice report adopts checks per change, not by
 inventory
 ([Sadowski et al.](../library/adoption/sadowski-2018-static-analysis-lessons.md#google-shows-findings-only-on-code-being-changed-and-enforces-a-check-only-after-cleanup)).
@@ -30,7 +34,7 @@ for agents.
 
 - Last checked: 2026-12-15.
 - Version and scope: public GitHub repositories (two samples, Feb 2026 and
-  Oct 2024 cutoffs); nine Java projects with GPT-5 and DeepSeek-V3.2; one
+  Oct 2024 cutoffs); nine Java projects with GPT-5, GPT-5 mini and DeepSeek-V3.2; one
   anonymized enterprise Java programme; Google's internal static analysis
   up to 2018.
 - Revisit triggers: a study of agent adoption on existing repositories that
@@ -58,8 +62,11 @@ for agents.
   incomplete, in different units (use cases against a hand-built reference;
   rules corroborated by defect triage) and settings; they are not directly
   comparable. Agrawal et al. report no omission rate at all.
-- Ownership: CODEOWNERS presence, coverage and participation all point to a
-  weak signal of decision rights; no source contradicts this.
+- Ownership: CODEOWNERS presence, coverage and participation point to a
+  weak signal of decision rights. The same study qualifies this: after
+  adoption, designated owners did more decision work per pull request, a
+  descriptive ratio without a comparison group. No other source covers
+  declared owners.
 - Adoption order: Google's per-change practice is a report, not a
   controlled comparison, and predates coding agents.
 
@@ -67,7 +74,7 @@ for agents.
 
 - Inference: recovered requirements, conventions and owners are drafts for
   an owner to correct, not inventories to confirm item by item; at 10 to 187
-  rules per service and half of use cases missing, item-by-item
+  rules per service and about half of user-goal use cases missing, item-by-item
   confirmation would cost owner time without covering the gaps.
 - Inference: the reported practice that worked at scale shows findings on
   changed code and enforces only after cleanup, which favors adopting per

@@ -78,19 +78,47 @@ Shared by the claims below (sections II and III).
 
 ### Designated owners took part in a minority of pull requests
 
-- Author's claim, source and locator: across all pull requests, the strict
+- Author's claim, source and locator: on the most recent merged pull
+  request that touched an owned file, sampled in 81 high-coverage and 81
+  low-coverage repositories, adherence was 41.98% and 38.27% of
+  repositories. Across all pull requests in the full dataset, the strict
   adherence rate was 19.07%, and 20.31% when owner authorship also counts
-  (section IV-B1).
-- Evidence and conditions: in one sampled pull request per repository,
-  adherence was 41.98% for high-coverage and 38.27% for low-coverage
-  repositories. Once a pull request touched an owned file, owner
-  involvement was similar across coverage levels (Cohen's h at most 0.13;
-  section IV-B1, appendix C).
+  (section IV-B1). The text does not say whether the full-dataset rate is
+  limited to pull requests that touch an owned file.
+- Evidence and conditions: once a pull request touched an owned file,
+  owner involvement was similar across coverage levels (Cohen's h at most
+  0.13; section IV-B1, appendix C). Of 120 repositories with at least ten
+  eligible pull requests naming an individual owner, the median showed an
+  owner's approval on 41% of them, and 15 on at least 90% (section VI).
 - Source quality and rationale: see [study setup](#study-setup).
 - Independent reproduction: unknown.
 - Applicability: popular public GitHub repositories with a CODEOWNERS file; see [study setup](#study-setup).
 - Limitations and unknowns: rates understate participation through hidden
-  team membership (section VI).
+  team membership (section VI). Participation is observed, not required:
+  branch-protection history is not public.
+- Relations: none.
+
+### Designated owners did more review and decision work after adoption
+
+- Author's claim, source and locator: at adoption, designated owners'
+  review, decision (approval and merge) and authoring activity jumped
+  (p = 0.017, 0.001 and 0.011); over the following year they did 26% more
+  review work and 36% more decision work per pull request than before,
+  while contribution-based owners did 20% less review work per pull
+  request (section IV-B4, table VIII).
+- Evidence and conditions: [study setup](#study-setup); pooled activity
+  of designated owners in the 139 of 222 sampled repositories that name
+  individual owners, 12 months either side of adoption.
+- Source quality and rationale: see [study setup](#study-setup); a
+  regression discontinuity design without a comparison group of
+  non-adopting repositories.
+- Independent reproduction: unknown.
+- Applicability: popular public GitHub repositories that adopted
+  CODEOWNERS; see [study setup](#study-setup).
+- Limitations and unknowns: no pre- or post-adoption slope was
+  significant; the per-pull-request ratios are descriptive and weight
+  active repositories more; the authors cannot separate review routing
+  from other activity that accompanied adoption (section VI).
 - Relations: none.
 
 ## Findings
@@ -98,10 +126,12 @@ Shared by the claims below (sections II and III).
 - A declared owner file, where it existed, named governance roles more than
   core contributors, and those owners took part in a minority of the
   changes they were named for.
+- After adoption, designated owners did more review and decision work per
+  pull request than before.
 
 ## Hypotheses
 
 - Interpretation: an ownership file is a signal of who maintains or
-  reviews, not a reliable record of who decides. A study showing high
-  owner participation where branch protection requires it would narrow
-  this.
+  reviews, not a reliable record of who decides. The post-adoption rise in
+  owners' decision work is counterevidence; a study showing high owner
+  participation where branch protection requires it would narrow this.

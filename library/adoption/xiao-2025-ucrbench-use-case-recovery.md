@@ -32,8 +32,9 @@ Shared by the claims below (sections 3 and 4).
 - Target: the model's recovery of actor, name and code path for each use
   case, and the share of reference use cases left unmatched ("omission
   rate").
-- Scoring: automated, staged matching by path, then name, then actor, using
-  embedding similarity (section 4.3).
+- Scoring: automated, staged matching by path, then name, then actor;
+  paths by directory overlap (Jaccard), names and actors by embedding
+  similarity (sections 4.2.2 and 4.3).
 - Unknown: attempts per project, cost, annotator count and agreement.
 - Source quality: limited. Methods are described, but no artifact link was
   found in the text; the projects were selected for good documentation and
@@ -44,15 +45,19 @@ Shared by the claims below (sections 3 and 4).
 
 ## Evidence
 
-### Models missed about half or more of user-goal use cases
+### Models left 44% to 65% of user-goal use cases unmatched
 
 - Author's claim, source and locator: "The omission rate is notably high,
   with average values ranging from 49% to 64%" for user-goal use cases
-  (section 4.4.2).
+  (section 4.4.2). The per-model averages in table 3 differ from that
+  text: 65% (GPT-5), 63% (GPT-5 mini), 44% (DeepSeek-V3.2 chat) and 53%
+  (DeepSeek-V3.2 reasoning), each over 232 reference use cases in nine
+  projects.
 - Evidence and conditions: [evaluation setup](#evaluation-setup). On one
   project, Ruoyi, DeepSeek-V3.2 reasoning omitted only 9%, while GPT-5
   merged 19 subfunction use cases into one (section 4.4.2).
-  Subfunction omission averaged about 34% (section 4.4.1).
+  Subfunction omission averaged 26% to 43% per model (table 2); the text
+  gives family averages of 34% and 34.5% (section 4.4.1).
 - Source quality and rationale: see [evaluation setup](#evaluation-setup);
   matching thresholds affect what counts as an omission.
 - Independent reproduction: unknown.
@@ -62,7 +67,12 @@ Shared by the claims below (sections 3 and 4).
 - Relations: supports
   [repository evidence needs evaluation before becoming intent](../advance/intent/advance-intent-brownfield-research.md#repository-evidence-needs-evaluation-before-becoming-intent)
   — this primary read confirms the 49–64% omission range that Advance
-  reports from a summary; it is the same study, not independent evidence.
+  reports from a summary, and adds that table 3 gives 44–65%; it is the
+  same study, not independent evidence. Also qualifies
+  [115 extracted rules matched rules cited in production defect triage](agrawal-2026-business-rules-reverse-engineering.md#115-extracted-rules-matched-rules-cited-in-production-defect-triage)
+  — corroborated rules show that some recovered behavior is real; this
+  benchmark measures how much reference behavior goes unrecovered, which
+  that report does not. Units (use cases, rules) and settings differ.
 
 ### Models produced the wrong granularity and confused actors
 
@@ -81,9 +91,10 @@ Shared by the claims below (sections 3 and 4).
 
 ## Findings
 
-- Recovering what a system does for its users from code alone left a third
-  to two thirds of reference use cases unrecovered, with unstable
-  granularity, even on well-documented Java projects.
+- Recovering what a system does for its users from code alone left, on
+  average per model, a quarter to two fifths of reference subfunction use
+  cases and two fifths to two thirds of user-goal use cases unmatched,
+  with unstable granularity, even on well-documented Java projects.
 
 ## Hypotheses
 

@@ -23,9 +23,10 @@ related = []
 - Stale triggers: later snapshots; new configuration mechanisms; tools
   adding AGENTS.md support.
 - Topics: [Adoption](../../TOPICS.md#adoption).
-- Earlier versions: notes for this atlas first read an earlier version that
-  reported 2,923 repositories; v5 reports 2,853 after removing vendored and
-  empty files (section 6.4). This record uses v5 only.
+- Earlier versions: v1 reported 2,926 repositories; v5 reports 2,853
+  after removing vendored, empty and unmatched configuration files
+  (section 6.4). Notes for this atlas first read an earlier version; this
+  record uses v5 only.
 
 ## Study setup
 
@@ -78,8 +79,10 @@ Shared by the claims below (section 3, section 6.4).
   repositories (90.6%); CLAUDE.md 34.4% of files, AGENTS.md 31.6%,
   copilot-instructions.md 29.2% (section 6.1). 17.3% of repositories used
   AGENTS.md with no tool-specific artifact (section 5.1). Skills and
-  subagents grew slowly; no mechanism other than context files, Cursor rules
-  and Gemini settings exceeded 20% adoption for any tool (section 5.2).
+  subagents grew slowly. Apart from context files, only Cursor rules and
+  Gemini settings exceeded 20% adoption among Claude, Copilot, Cursor or
+  Gemini repositories; Codex, with 4 repositories, was too small to
+  characterize (section 5.2).
 - Source quality and rationale: see [study setup](#study-setup).
 - Independent reproduction: unknown.
 - Applicability: established, active open-source GitHub projects that carry agent configuration; see [study setup](#study-setup).
@@ -108,5 +111,6 @@ Shared by the claims below (section 3, section 6.4).
 - In this February 2026 sample of established open-source projects, fewer
   than one in ten carried any agent configuration, and those that did
   mostly relied on a single context file.
-- Teams adopting agents on an existing project start, in practice, from a
-  context file rather than from skills, hooks or subagents.
+- Among configured repositories, context files were nearly universal and
+  skills, hooks and subagents rare. This cross-sectional count of files
+  does not show which mechanism teams adopt first.
