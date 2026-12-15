@@ -46,13 +46,14 @@ high-impact event; keeping it has maintenance and cognitive costs.
 Suppose a host silently runs the reviewer on a model other than the one
 requested, and that model still differs from the implementer's. In a replay of
 the [routing example](../experiences/concord-coordination-scope.md#example-host-routing-replaces-named-providers),
-the retained check of reviewer and implementer model distinctness passes; the
-removed check comparing requested and executed models would flag it. PR 348
-accepted that loss because, once Concord stopped requesting a model, the
-substitution check had nothing to compare. The checks agree on routine
-assignments but protect different properties: whether the reviewer's model
-differs, and whether it is the requested one. A different model is not
-established as an independent check. In the one direct study, a verifier from
+the check that the two models differ passes. Comparing the requested model
+with the one that ran would catch the substitution. [Concord's PR 348](https://github.com/Sharper-Flow/concord/pull/348)
+explains why it dropped that comparison: once the host chose the model,
+Concord no longer specified a model to compare against. The requirement
+changed; the two checks were not duplicates.
+
+Using a different model does not establish independent verification.
+In the one direct study, a verifier from
 another provider, used in place of the same-model one, found fewer seeded
 faults; provider was confounded with capability
 ([independent verification](../syntheses/independent-verification.md#agreement-and-conflict)).

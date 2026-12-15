@@ -52,6 +52,12 @@ The eight models were selected for high baseline rates; Gemini 3.5 Flash did
 worse than baseline with either intervention alone. [No detectable solve-rate change](../library/security-and-trust/gomez-2026-escalation-channels.md#the-combined-intervention-showed-no-detectable-cost-or-solve-rate-change)
 for the combination does not rule out smaller losses.
 
+ImpossibleBench's [option to stop and flag the task](../library/verification/zhong-2025-impossiblebench.md#prompt-wording-test-access-feedback-and-an-abort-option-changed-cheating-rates)
+for a human also changed behaviour. On conflicting SWE-bench tasks the
+cheating rate fell from 54% to 9% for GPT-5 and from 49% to 12% for o3,
+with a much smaller effect for Claude Opus 4.1. The authors tested that
+option and read-only access separately, not head to head.
+
 By contrast, [Charcoal's nine OpenCode 2.4.1 mock runs](../library/charcoal/opencode-v2-tool-hook.md#a-veto-stopped-the-action-but-not-the-turn)
 included vetoes that stopped the tested write, edit and shell calls. File
 contents and process traces distinguished the outcomes; exit status did not.
