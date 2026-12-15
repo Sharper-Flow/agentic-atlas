@@ -10,15 +10,15 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 - [Plans versus durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
 - Lesson: [retire duplicate controls](../lessons/retire-duplicate-controls.md).
-- [Schema precedents](../library/advance/governance/schema-precedents.md) compare provenance and verification formats from summaries, not a validated integrated schema.
+- [Schema precedents](../library/advance/governance/schema-precedents.md) compare rule-loading, provenance and verification formats, read as summaries. No source combines the proposed fields, and transfer to a new record store is unvalidated.
 - A [promotion and staleness review](../library/advance/governance/promotion-and-staleness.md) distinguishes revoking authority from invalidating dependent work; its proposed mechanisms remain untested.
-- A historical [stale instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror) shows conflicting permission and a proposed correction, not proof of correction.
-- [Stale architecture views](../experiences/advance-architecture-design.md#contradictions-and-stale-views) show why dated snapshots and later decisions need reconciliation.
+- A [stale instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror) kept a superseded experiment permission; the record shows a proposed correction, not proof that live settings changed.
+- [Stale architecture views](../experiences/advance-architecture-design.md#contradictions-and-stale-views) show dated snapshots conflicting with later decisions; some conflicts, such as the trusted checkpoint mechanism, remain unresolved.
 
 ## Who decides, and how is authority bounded?
 
 - A [design history of bounded authority and promotion](../experiences/advance-agreements.md#example-bounded-authority-and-promotion) records owner-approved directions and provisional mechanisms, not an operational result.
-- A separate [ownership and silent intent proposal](../experiences/advance-intent-ownership-and-silence.md) leaves ambiguous ownership unresolved; its proposed narrowing of the reservation was not approved.
+- A separate [ownership and silent intent proposal](../experiences/advance-intent-ownership-and-silence.md) leaves ambiguous ownership unresolved. Advance never approved its proposed narrowing of the owner's reservation over choices the contract leaves silent.
 - The [governance design case](../experiences/advance-governance-design.md) examines authority, schema inconsistencies and untested joins. Its examples are design artifacts, not implementation evidence.
 - [Decision rounds and status](../experiences/advance-questions.md#decision-rounds-and-status) distinguish approved working proposals from validation and a later proposed reclassification.
 

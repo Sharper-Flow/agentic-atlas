@@ -11,12 +11,12 @@ Start with [greenfield context for the first slice](../library/charcoal/03-green
 - [Meta precomputed context files](../library/ganeriwal-2026-meta-precomputed-context-files.md)
 - [AutoCommenter randomized rollout](../library/code-review/vijayvergiya-2024-autocommenter.md)
 - The [context-file synthesis](../syntheses/do-repository-context-files-help-coding-agents.md) and its [research question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost) compare evidence under different documentation conditions.
-- A [review of existing checks and recovered behavior](../library/advance/intent/advance-intent-brownfield-research.md) draws mostly on secondary summaries; it found no comparison of first-touch adoption with an up-front inventory.
 
 ## Starting in an existing repository
 
-- A [brownfield start proposal](../experiences/advance-intent-brownfield-start.md) separates discovered behavior from intent while retaining existing checks. Its first-touch approach was not piloted; effort estimates are not measurements.
-- A [base-harness needs inventory](../experiences/advance-architecture-design.md#needs-before-selecting-a-base) includes brownfield bring-up among its selection questions. The inventory is design history, not evidence of a successful adoption.
+- A [brownfield start proposal](../experiences/advance-intent-brownfield-start.md) separates discovered behavior from intent while retaining existing checks. Its first-touch approach, which defers untouched areas until work reaches them, was not piloted; effort estimates are not measurements.
+- A [review of existing checks and recovered behavior](../library/advance/intent/advance-intent-brownfield-research.md) treats recovered behavior as a drafting lead, not an intent inventory. It read most sources as summaries and found no study comparing first-touch adoption with an up-front inventory.
+- A [base-harness needs inventory](../experiences/advance-architecture-design.md#needs-before-selecting-a-base) lists brownfield bring-up among its 17 need areas. The inventory is design history, not evidence of a successful adoption.
 
 ## Adjacent guides
 

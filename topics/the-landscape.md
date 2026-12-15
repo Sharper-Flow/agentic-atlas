@@ -15,12 +15,12 @@ Start with [Charcoal’s guide to agentic coding context](../library/charcoal/RE
 - [Why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md) compares selected first-hand cases and their limits.
 - A [source comparison of OpenCode and omp](../library/advance/harness/comparison.md) examines hooks and prompt templates without running either harness. The [omp hook inventory](../library/advance/harness/hooks.md) describes a later version's documented coverage, not a runtime test or process isolation.
 - A [Concord source review](../library/advance/harness/concord-review.md) reports mechanisms and their trade-offs; the author did not run Concord or independently validate outcomes.
-- A [Pi package audit](../library/advance/harness/package-audit.md) probes extension loading in omp, not task value. Its cost and retrieval claims from vendors were not independently verified.
+- A [Pi package audit](../library/advance/harness/package-audit.md) probes extension loading in omp, not task value. The vendor cost and retrieval claims it relays were not independently verified.
 
 ## What does a harness add to a request?
 
 - [First-request measurements across harnesses](../library/advance/harness/first-requests.md) combine single stub captures with separately constructed requests. The methods are not a controlled comparison; token conversions are estimates, not measured costs or task outcomes.
-- The [restricted-tool omp baseline](../library/advance/harness/baseline.md) and [first-hand case](../experiences/advance-harness-baseline.md) report constructed request characters in an empty project, not provider tokens or accepted results. The repeated baseline is not an independent reproduction.
+- The [restricted-tool omp baseline](../library/advance/harness/baseline.md) and [first-hand case](../experiences/advance-harness-baseline.md) report fewer constructed request characters with four tools in an empty project, not provider tokens or accepted results. The repeated baseline is not an independent reproduction.
 
 ## Adjacent guides
 
