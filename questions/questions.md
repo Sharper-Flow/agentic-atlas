@@ -28,6 +28,32 @@ Copy this form into the register; replace prompts with supported details.
 - Earlier answers: retain prior answers and evidence when reopening.
 ```
 
+## When should a coding agent clarify incomplete requirements?
+
+- Topic: [Intent](../TOPICS.md#intent), [Verification](../TOPICS.md#verification).
+- Status: open.
+- Evidence: [clarification synthesis](../syntheses/when-to-clarify.md#sources-agreement-and-differences)
+  compares drafts before answers, clarification before versus during coding,
+  and missed versus unnecessary interaction in simulated benchmarks.
+- Evidence needed: matched real-client tasks varying draft, timing and
+  reconciliation of later answers; count missed and unnecessary questions,
+  accepted outcomes, all attempts, client effort and total cost.
+- Reopen if: models, task mix, client access or reconciliation protocols change.
+
+## Which repository agent rules improve accepted work?
+
+- Topic: [Context](../TOPICS.md#context), [Verification](../TOPICS.md#verification).
+- Status: open.
+- Evidence: [rule synthesis](../syntheses/which-agent-rules-help.md#rule-ablations-and-whole-files)
+  compares screened rule ablations and whole-file results; its
+  [compliance discussion](../syntheses/which-agent-rules-help.md#availability-is-not-compliance)
+  covers synthetic prompting and chat, not accepted repository work.
+- Evidence needed: matched rule-level, whole-file and task-routed comparisons
+  on varied repositories and agents, with actual loading, discovery of routed
+  documents and compliance observed;
+  independently assess accepted work, failures and all-attempt cost.
+- Reopen if: models, client loading policy, rule content or task mix change.
+
 ## When does another concurrent coding agent stop saving human time per independently accepted change at equal quality?
 
 - Topic: [Human supervision](../TOPICS.md#human-supervision)

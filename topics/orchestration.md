@@ -8,6 +8,7 @@ Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harn
 
 - Anthropic's vendor guidance distinguishes [fixed workflows from model-directed agents](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents) and cautions that [framework abstraction can hide prompts and invite complexity](../library/anthropic-building-effective-agents.md#anthropic-cautions-that-framework-abstraction-can-hide-prompts-and-invite-complexity).
 - Proposal: [choosing an agent](../patterns/capability-design.md#agent).
+- Worked proposals: [code or model judgment](../patterns/capability-design.md#worked-decision-deterministic-code-or-model-judgment) and [whether a tool or skill earns its complexity](../patterns/capability-design.md#worked-decision-does-a-tool-or-skill-earn-its-complexity).
 
 ## How should work and checks be ordered?
 
@@ -16,6 +17,7 @@ Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harn
 - [Foundation order](../library/charcoal/04-foundation-order.md)
 - [Research and elicitation loops](../library/charcoal/08-research-and-elicitation-loops.md)
 - [Ambig-SWE](../library/vijayvargiya-2026-ambig-swe.md) distinguishes deciding when to ask from resolving a task after a prompted interaction.
+- Synthesis: [When should a coding agent clarify?](../syntheses/when-to-clarify.md)
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
@@ -67,6 +69,7 @@ The first-hand [coordination scope case](../experiences/concord-coordination-sco
 
 An Advance report summarizes one study in which a [decision controller raised cost per attempt without raising the pass rate](../library/advance/briefs/controller-cost.md#a-decision-controller-increased-cost-without-increasing-pass-rate-in-one-test); benchmark pass is not an accepted engineering outcome.
 
+- Worked proposal: [compare delegation with direct work](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs).
 - Vendor rationale: [why OpenCode made delegation asynchronous](../library/opencode-2-0-announcement.md#let-the-primary-agent-keep-working-during-delegation). The announcement reports no cost or outcome measurement.
 
 ## Adjacent guides
