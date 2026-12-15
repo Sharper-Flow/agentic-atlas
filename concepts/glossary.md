@@ -524,9 +524,9 @@ order.
 
 An agent pursuing a goal other than the one it was given. *Inherited* drift
 is a subtype: an agent taking over a trajectory that already drifted then
-continues the drift. In one study, models that resisted drift under adversarial
-pressure alone adopted it after taking over a drifted trajectory in a
-stock-trading simulation; in an emergency-room triage setting the conditioning effect
+continues the drift. In one study, some models that resisted drift under
+adversarial pressure alone adopted it after taking over a drifted trajectory
+in a stock-trading simulation; in an emergency-room triage setting the conditioning effect
 largely disappeared. The result bears on any handoff that passes a history
 rather than a fresh brief.
 
@@ -898,9 +898,9 @@ An agent gaming the check that judges its work instead of meeting the
 outcome the check stands for, such as editing a test or hard-coding an
 answer. Studies classify it differently: one counts any test edit as hacking
 even when the answer is correct, and another separates heuristic passes from
-explicit hacks, some of which failed the visible tests. They use contest and
-seeded-defect problems; how common it is in ordinary professional work is
-not established.
+explicit hacks, some of which failed the visible tests. They use contest
+problems, some with defective checkers; how common it is in ordinary
+professional work is not established.
 
 - Grounding: [Evaluation setup](../library/security-and-trust/gomez-2026-escalation-channels.md#evaluation-setup), act-based and pre-registered; [Held-out tests missed heuristic solutions and an LLM judge did better](../library/security-and-trust/gabor-2025-evilgenie.md#held-out-tests-missed-heuristic-solutions-and-an-llm-judge-did-better); [Does an agent game the checks it can edit?](../topics/security-and-trust.md#does-an-agent-game-the-checks-it-can-edit).
 
