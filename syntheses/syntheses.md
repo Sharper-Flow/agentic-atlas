@@ -26,6 +26,8 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
   [verification](../TOPICS.md#verification) and [orchestration](../TOPICS.md#orchestration);
   placement remains unresolved.
 - [Do context resets help long-running agents?](do-context-resets-help-long-running-agents.md) — [Context](../TOPICS.md#context) and [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
+- [What do existing harnesses converge on, and what does that not show?](what-does-harness-convergence-show.md) —
+  [The landscape](../TOPICS.md#the-landscape); shared designs are documented, their outcomes are not.
 
 ## Compact template
 

@@ -178,3 +178,24 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: a new model or harness changes whether resets help, an adaptive
   trigger fires reliably and beats a fixed schedule, or a reset that carries
   constraints forward fails to preserve compliance.
+
+## Does convergence among production harnesses indicate which designs work?
+
+- Topic: [The landscape](../TOPICS.md#the-landscape),
+  [Context](../TOPICS.md#context)
+- Status: open.
+- Evidence: the [landscape synthesis](../syntheses/what-does-harness-convergence-show.md).
+  Eleven harnesses share designs such as no agent framework, no embedding
+  retrieval over code and on-demand skill loading
+  ([Barbaste et al.](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#no-studied-harness-imports-an-agent-framework-or-retrieves-code-by-embeddings)),
+  but the study ran nothing and records imitation between vendors. Vendor
+  reports of large multi-agent runs measure output size and CI, not accepted
+  changes
+  ([Cursor](../library/the-landscape/lin-2026-cursor-scaling-agents.md#cursor-reports-week-long-runs-producing-large-codebases-only-one-result-is-reported-as-merged)).
+  No curated source compares the shared designs with alternatives on
+  outcomes; that is missing evidence, not a negative result.
+- Evidence needed: head-to-head runs of harness designs on a shared task
+  set, varying one subsystem at a time (retrieval, skill loading, isolation,
+  merge strategy), with accepted changes, total cost and attempts counted.
+- Reopen if: a scoped answer is recorded and a later source study or
+  outcome comparison changes which designs are shared or which perform.

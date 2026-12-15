@@ -23,6 +23,14 @@ These research reports and first-hand design history inform Advance v2 decisions
 - Research: [OpenCode and omp comparison](../library/advance/harness/comparison.md); [Concord mechanisms and trade-offs](../library/advance/harness/concord-review.md); [omp hooks](../library/advance/harness/hooks.md); [package audit](../library/advance/harness/package-audit.md); [omp restricted-tool baseline](../library/advance/harness/baseline.md); [first-request captures across harnesses](../library/advance/harness/first-requests.md).
 - First-hand: [restricted omp tool set](../experiences/advance-harness-baseline.md). The probe counted constructed request characters, not task outcomes.
 
+## What do shipped harnesses share, and does it show what works?
+
+Start with the [landscape synthesis](../syntheses/what-does-harness-convergence-show.md) and its [open question](../questions/questions.md#does-convergence-among-production-harnesses-indicate-which-designs-work).
+
+- Eleven harnesses read at source: [Barbaste et al.](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md) (no frameworks or code embeddings, on-demand skills, memory write paths, isolation).
+- Many agents on one repository: [Cursor's scaling report](../library/the-landscape/lin-2026-cursor-scaling-agents.md), with outside checks of its browser by [Willison](../library/the-landscape/willison-2026-fastrender-build.md) and [SIG](../library/the-landscape/heijstek-2026-fastrender-maintainability.md).
+- Documentation against wiring: [Gas Town's merge queue](../library/the-landscape/gastown-2026-source-reading.md).
+
 ## Adjacent guides
 
 [Adoption](adoption.md) · [Context](context.md) · [Orchestration](orchestration.md) · [Security and trust](security-and-trust.md)
