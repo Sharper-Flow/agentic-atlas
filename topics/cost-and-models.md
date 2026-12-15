@@ -55,11 +55,12 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 
 ## Orchestration structure and cost
 
-See the [orchestration structure synthesis](../syntheses/orchestration-structure.md#agreement-and-conflict). Every measured gain below came with more spend, and none is cost per accepted change.
+See the [orchestration structure synthesis](../syntheses/orchestration-structure.md#agreement-and-conflict). Most measured gains below came with more spend; two harness-search studies are exceptions at run time. None is cost per accepted change.
 
 - [GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#the-scaffold-roughly-tripled-cost-but-some-scaffolded-cheaper-models-matched-a-frontier-single-call-at-lower-cost) roughly tripled cost with its scaffold; [OOPMAS](../library/orchestration/cheng-2026-oopmas.md) cost two to eleven times its baseline; [AFlow](../library/orchestration/zhang-2024-aflow.md) reports inference cost without the search; [SICA](../library/orchestration/robeyns-2025-self-improving-coding-agent.md) scored on a utility that includes cost and spent about $7,000 on one run.
 - [Attention Tax, Handoff Tax](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md) matched per-step budgets, not totals.
 - Vendor guidance: Anthropic's [dynamic workflows](../library/orchestration/anthropic-2026-dynamic-workflows.md) warns that workflows often use more tokens and recommends explicit budgets.
+- Harness search can cut run-time cost but is costly to search. [AHE](../library/orchestration/lin-2026-agentic-harness-engineering.md#the-frozen-harness-held-its-success-rate-on-swe-bench-verified-with-12-fewer-tokens) held SWE-bench Verified success with 12% fewer tokens than its seed, and [Shah and Kathrotia](../library/orchestration/shah-2026-harnesses-that-improve-themselves.md#gated-module-by-module-evolution-matched-an-unconstrained-rewrite-at-about-a-tenth-of-the-tokens) report a gated harness matching a full rewrite at about a tenth of the tokens on 40 tasks. One [DGM](../library/orchestration/zhang-2025-darwin-godel-machine.md#an-archive-of-self-edited-agents-rose-from-200-to-500-on-a-swe-bench-subset) run cost about USD 22,000, and its authors say higher-performing agents cost more to run; [Meta-Harness](../library/orchestration/lee-2026-meta-harness.md#on-held-out-maths-problems-one-searched-retrieval-harness-helped-all-five-models) does not report the cost of its coding search, and one harness it found helped five models, four of them unused in search, on held-out maths problems.
 
 ## Cache accounting and harness upgrades
 
