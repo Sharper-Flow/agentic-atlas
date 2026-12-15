@@ -53,6 +53,7 @@ For peak context versus cost per accepted change, see the [delegation and verifi
 - Static index paths do not measure agent lookup: a [static index demonstration](../library/advance/retrieval/static-organization.md) estimates reading paths in one snapshot. A separate [unrun pilot design](../experiences/advance-retrieval-organization-and-code-map.md#example-a-pilot-design-not-a-pilot-result) proposes measuring retrieval and estimates its token cost.
 - Peak context differs from completeness and from total tokens, a distinction drawn in [Advance's agreement history](../experiences/advance-agreements.md#example-context-cost-and-elicitation). A proposed [context budget](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness) compares configurations by estimated tokens, not accepted outcomes, and Advance's [context-selection hypotheses](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) remain unvalidated.
 - Concord report: [Instruction effectiveness review](../library/concord/instruction-effectiveness.md) separates external evidence from untested local instruction hypotheses.
+- Standing instructions per role: first-hand cases of [Advance's instruction budgets](../experiences/advance-instruction-budget.md) and [Concord's helper standing context](../experiences/concord-standing-load.md) report size cuts, not task outcomes.
 - Concord report: [Code Mode discovery benchmark](../library/concord/code-mode-benchmark.md) compares scripted request bytes, not model reliability or billing.
 
 ## Can retrieval find enough context?
@@ -74,7 +75,6 @@ For peak context versus cost per accepted change, see the [delegation and verifi
 - Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).
 - [Oh My Pi](../library/oh-my-pi.md) documents project memory and subagent prompt construction; effectiveness is untested.
 - [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md): in one benchmark, handoffs carrying context cut a successor's rediscovery work, while raw traces solved more tasks than notes.
-- Standing instructions per role: first-hand cases of [Advance's instruction budgets](../experiences/advance-instruction-budget.md) and [Concord's helper standing context](../experiences/concord-standing-load.md) report size cuts, not task outcomes.
 
 ## Which rules survive compaction?
 

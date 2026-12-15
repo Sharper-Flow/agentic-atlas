@@ -8,6 +8,9 @@ Concord's [CD-0012](https://github.com/Sharper-Flow/concord/blob/4c2fd90bd35de14
 dated August 8, 2026 and subsequently amended, describes work completing
 its process while delivering a different outcome. The inferred pressure was to
 keep the requested result visible without freezing a research candidate list.
+Concord's [research report of the same date](../library/concord/goal-to-outcome-binding.md#a-passing-proxy-can-miss-the-intended-outcome)
+relates verb dilution to specification gaming and Goodhart's law; this case
+covers the decision's failure classes and review duties.
 
 ## Choices and rationale
 

@@ -133,6 +133,17 @@ the time.
   verify ([handoffs](../library/kc-budathoki-2026-handoff-debt.md#context-bearing-handoffs-reduced-measured-rediscovery-in-the-reported-benchmark),
   [evidence to verify](../library/kc-budathoki-2026-handoff-debt.md#handoff-text-was-presented-as-evidence-to-verify)).
   That fits Concord's derived boot packet and advisory summaries.
+- **Summaries are not authority.** The
+  [constraints synthesis](do-constraints-survive-compaction-and-handoff.md#best-supported-answer)
+  finds that compaction and handoff summaries lose behavioural rules, in
+  three studies more readily than the facts kept beside them. That supports
+  Concord's rule that summaries are advisory, though the realistic studies
+  show the loss more clearly than the resulting violations.
+- **Smaller context is not cheaper.** The
+  [cost synthesis](what-drives-agent-run-cost-and-which-levers-lower-it.md#best-supported-answer)
+  reports billed runs in which prompt-cache traffic was about 80% of the
+  bill and tool-output compression raised cost. That matches the direction
+  of the host pruning measurement in pressure 9.
 - **Governed removal.** Rae et al. describe controls that are easier to add
   than to remove, producing a ratchet, and a higher evidence demand for removal
   than addition ([ratchet](../library/rae-2018-safety-clutter.md#addition-and-removal-pressures-produce-a-ratchet),
@@ -194,6 +205,9 @@ the time.
 - Several pressures are inferred from what was built and removed. A different
   reading of the same changes, such as ordinary churn in fast-moving tools,
   cannot be excluded.
+- Survival across these rewrites, like
+  [convergence across shipped harnesses](what-does-harness-convergence-show.md#interpretation-and-limits),
+  records what builders chose, not which designs produce accepted changes.
 
 ## Open questions
 
@@ -206,3 +220,5 @@ the time.
 
 - 2026-12-15: First version, from the second retrospective pass and six new
   research records.
+- 2026-12-15: review. Compared the pressures with the constraints, cost and
+  convergence syntheses.

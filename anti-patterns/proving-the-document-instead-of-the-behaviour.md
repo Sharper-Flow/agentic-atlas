@@ -63,7 +63,9 @@ compliant case, and confirm the live effect after deployment. The related
 lesson [check the grader as well as the subject](../lessons/check-the-grader.md#applying-the-lesson)
 applies the same idea to rubrics. [Overclaiming an acknowledgement](overclaiming-an-acknowledgement.md)
 is a neighbouring mechanism: a status promises more than its reader can
-retrieve. After an upgrade, settings can also stay in place with no effect;
+retrieve. [Treating a check label as sufficient proof](treating-a-check-label-as-sufficient-proof.md)
+is another: there a pass label or digest stands in for the run it should
+identify, while here the check itself examines only text or configuration. After an upgrade, settings can also stay in place with no effect;
 see [recheck harness tuning after a major upgrade](../lessons/recheck-harness-tuning-after-a-major-upgrade.md#observations-and-explanation).
 
 Document checks remain appropriate when the document is the product, such as

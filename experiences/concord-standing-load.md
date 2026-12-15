@@ -67,6 +67,9 @@ counts, total cost and independent reproduction are unknown.
 Revisit with matched task outcomes and coverage of obligations for each role.
 Provider token counts are model-dependent; the project report notes that its
 Concord-owned budget excludes some descriptions presented by the host.
+Concord's earlier [instruction effectiveness review](../library/concord/instruction-effectiveness.md#proposed-edits-require-outcome-and-safety-evaluation)
+designed paired outcome experiments for instruction edits but completed none;
+this change likewise reports prompt size rather than outcomes.
 
 ## Derived lessons
 
