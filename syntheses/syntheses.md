@@ -15,6 +15,7 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [Human supervision and concurrent coding agents](human-supervision.md) —
   throughput, self-reported burden and the missing accepted-change cost.
 - [Do repository context files help coding agents?](do-repository-context-files-help-coding-agents.md) — [Context](../TOPICS.md#context)
+- [Do context resets help long-running agents?](do-context-resets-help-long-running-agents.md) — [Context](../TOPICS.md#context) and [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
 
 ## Compact template
 

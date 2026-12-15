@@ -26,6 +26,12 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
 - [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
 - [Do repository context files help coding agents?](syntheses/do-repository-context-files-help-coding-agents.md)
+- [Scaling Discovery Requires Forgetting](library/tan-2026-scaling-discovery-requires-forgetting.md)
+- [Fork-and-Flush](library/cai-2026-fork-and-flush.md)
+- [Do as I Say, Not as I Do](library/camassa-2026-instruction-induction-conflict.md)
+- [Evaluating Goal Drift](library/arike-2025-goal-drift.md)
+- [Effective context engineering for AI agents](library/rajasekaran-2025-effective-context-engineering.md)
+- [Do context resets help long-running agents?](syntheses/do-context-resets-help-long-running-agents.md)
 
 ## Intent
 
@@ -40,6 +46,7 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Constraints by role: design choices and local obligations](library/charcoal/12-constraints-by-role.md)
 - [Charcoal’s guide to agentic coding context](library/charcoal/README.md)
 - [CAFE(S)](library/houck-2026-cafes-context-quality.md)
+- [Evaluating Goal Drift](library/arike-2025-goal-drift.md)
 
 ## Decision governance
 
@@ -64,6 +71,9 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - [Agent pitfall and recovery proposal](patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call)
 - [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
+- [Scaling Discovery Requires Forgetting](library/tan-2026-scaling-discovery-requires-forgetting.md)
+- [Fork-and-Flush](library/cai-2026-fork-and-flush.md)
+- [Effective context engineering for AI agents](library/rajasekaran-2025-effective-context-engineering.md)
 
 ## Human supervision
 
@@ -116,6 +126,10 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 - [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
 - [MCP recovery proposal](patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry)
 - [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
+- [Scaling Discovery Requires Forgetting](library/tan-2026-scaling-discovery-requires-forgetting.md)
+- [Fork-and-Flush](library/cai-2026-fork-and-flush.md)
+- [Effective context engineering for AI agents](library/rajasekaran-2025-effective-context-engineering.md)
+- [Do context resets help long-running agents?](syntheses/do-context-resets-help-long-running-agents.md)
 
 ## Cost and models
 
@@ -128,6 +142,8 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 - [Lost in the Middle](library/liu-2024-lost-in-the-middle.md)
 - [Context Rot](library/hong-2025-context-rot.md)
 - [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
+- [Scaling Discovery Requires Forgetting](library/tan-2026-scaling-discovery-requires-forgetting.md)
+- [Do as I Say, Not as I Do](library/camassa-2026-instruction-induction-conflict.md)
 
 ## Security and trust
 
@@ -139,6 +155,7 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 - [OpenCode 2.4.1: what a before-tool hook actually stopped](library/charcoal/opencode-v2-tool-hook.md)
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - [CAFE(S)](library/houck-2026-cafes-context-quality.md)
+- [Evaluating Goal Drift](library/arike-2025-goal-drift.md)
 
 ## Adoption
 

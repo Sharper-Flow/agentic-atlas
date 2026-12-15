@@ -72,3 +72,21 @@ Copy this form into the register; replace prompts with supported details.
   (passing tests, human review or merge).
 - Reopen if: a new model, loading policy or level of existing documentation
   changes the success and cost trade-off.
+
+## When should an agent clear its context, and what must carry over?
+
+- Topic: [Context](../TOPICS.md#context),
+  [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
+- Status: investigating.
+- Evidence: [synthesis](../syntheses/do-context-resets-help-long-running-agents.md).
+  Fixed-schedule resets that keep the best candidate or the workspace beat
+  continuation at a matched budget on graded optimization tasks
+  ([Tan et al.](../library/tan-2026-scaling-discovery-requires-forgetting.md#forgetting-teams-beat-parallel-agents-on-three-of-four-tasks-at-a-matched-budget);
+  [Cai et al.](../library/cai-2026-fork-and-flush.md#fork-and-flush-beat-single-runs-and-best-of-4-at-a-matched-budget)).
+  Neither tests when to reset, and neither covers human-accepted engineering work.
+- Evidence needed: equal-budget comparisons on software engineering tasks
+  that vary reset timing and what is carried over (workspace, notes, best
+  result), count all attempts and their cost, and define acceptance
+  (passing tests, review or merge).
+- Reopen if: a new model or harness changes whether resets help, or an
+  adaptive trigger beats a fixed schedule.
