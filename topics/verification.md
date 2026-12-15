@@ -4,6 +4,8 @@
 
 Start with the [feedback and acceptance synthesis](../syntheses/feedback-and-acceptance.md), then the [open question on independent checking and escalation](../questions/questions.md#how-are-results-independently-checked-and-escalated).
 
+For Advance v2, also start with the [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md), which separates findings from open questions.
+
 For reviewer choice and timing, see the [review placement synthesis](../syntheses/review-placement.md) and the narrower [open question on placement and independence](../questions/questions.md#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent). The synthesis identifies no direct comparison of review placements in its curated sources.
 
 ## Specify and check the result
@@ -54,6 +56,22 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 
 - Cases: [unresolvable test ID](../experiences/advance-evidence-handoff.md), [review baseline digest](../experiences/concord-review-baseline.md), [inferred check results](../experiences/goost-contract-checks.md), [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [check the grader](../lessons/check-the-grader.md) and [transport evidence identity](../lessons/transport-evidence-identity.md).
+
+## Advance v2 (December 2026)
+
+Start the batch at [Advance v2 intake](../inbox/advance-v2.md).
+
+These research reports and first-hand design histories are not Atlas decisions.
+Advance decisions are Advance's own. The walkthroughs are paper simulations,
+not observed production failures.
+
+- Research: [review records versus independent review](../library/advance/harness/concord-review.md); [fresh verification context and buggy oracles](../library/advance/execution/verification.md); [clean merges that break integration](../library/advance/execution/parallel-merging.md); [newly applicable rules](../library/advance/execution/piece-contracts.md).
+- Research: [controller cost without a pass-rate gain](../library/advance/briefs/controller-cost.md); [underpowered correctness tests](../library/advance/briefs/context-files.md); [retrieval recall versus correctness](../library/advance/briefs/retrieval-errors.md); [similar text versus independent evidence](../library/advance/briefs/result-synthesis.md); [model-judge false rejection](../library/advance/briefs/decision-ready-evidence.md); [budget thresholds and stopping](../library/advance/briefs/budgets-and-stopping.md).
+- Research: [unrun rule-delivery evaluation](../library/advance/briefs/seeded-constraint-evaluation.md); [trace replay and process criteria](../library/advance/briefs/observability-and-evaluation.md); [incompatible evidence grades](../library/advance/briefs/source-verification.md); [read-only checks and semantic correctness](../library/advance/checks/advance-checks-threat-evidence.md); [protected tests and verifier independence](../library/advance/governance/transfer-screen.md); [testing a constraint checker](../library/advance/governance/constraint-delivery.md); [seeded omissions](../library/advance/intent/advance-intent-gap-analysis.md).
+- Paper simulations: [first-pass joins between intent and enforcement](../library/advance/checks/advance-checks-first-walks.md); [second-pass combined-proposal contradictions](../library/advance/checks/advance-checks-second-walks.md).
+- First-hand design history: [design walks and a local gate](../experiences/advance-checks-design-walks.md); [fourteen walkthrough cases](../experiences/advance-checks-walkthrough-cases.md); [gap finding](../experiences/advance-intent-gap-finding.md); [piece contracts and current basis](../experiences/advance-execution-design.md#piece-contracts-and-current-basis); [governance joins remained proposals](../experiences/advance-governance-design.md#example-joins-and-invalidation-remained-proposals).
+- First-hand design history: [independent-acceptance hypothesis (H09)](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers); [hidden-test protection question](../experiences/advance-agreements.md#later-answers-and-working-proposals); [independent-validation questions](../experiences/advance-questions.md#foundational-questions-crosswalk); [architecture joins exposed by composition](../experiences/advance-architecture-design.md#joins-exposed-by-composition).
+- Lesson: [scope changes](../lessons/advance-scope-changes.md).
 
 ## Adjacent guides
 

@@ -27,6 +27,24 @@ Start with [task briefs](../library/charcoal/01-task-briefs.md) for outcomes and
 - [Evaluating Goal Drift](../library/arike-2025-goal-drift.md): a stronger goal statement reduced drift under pressure. Some drift remained after a goal switch with the strong prompt, but switching had no weak-prompt control; inaction drift scores exceeded action scores.
 - [Do as I Say, Not as I Do](../library/camassa-2026-instruction-induction-conflict.md): contrary examples in hardcoded chat histories drew tested models away from explicit instructions in some conditions, with substantial differences by model and task.
 
+## Advance v2 (December 2026)
+
+The [Advance v2 batch](../inbox/advance-v2.md) brings together research and first-hand design history, not Atlas decisions.
+
+Research: [similarity and seeded omissions](../library/advance/intent/advance-intent-gap-analysis.md);
+[brownfield evidence before intent](../library/advance/intent/advance-intent-brownfield-research.md);
+[question coverage and owner judgment](../library/advance/intent/advance-intent-question-research.md);
+[dispositions and question ordering](../library/advance/intent/advance-intent-charcoal.md).
+
+First-hand design history: [Intent Contract elicitation](../experiences/advance-intent-contract-elicitation.md);
+[gap finding](../experiences/advance-intent-gap-finding.md);
+[brownfield start](../experiences/advance-intent-brownfield-start.md);
+[ownership and silence](../experiences/advance-intent-ownership-and-silence.md);
+[question flow](../experiences/advance-intent-question-flow.md);
+[Intent Contract versus Engineering Plan](../experiences/advance-foundation.md#choices-and-rationale);
+[foundational questions](../experiences/advance-questions.md#foundational-questions-crosswalk);
+[intent through proposed act points](../experiences/advance-architecture-design.md#example-one-work-item-through-proposed-act-points).
+
 ## Adjacent guides
 
 [Context](context.md) · [Decision governance](decision-governance.md) · [Verification](verification.md) · [Orchestration](orchestration.md)

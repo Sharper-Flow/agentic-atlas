@@ -54,9 +54,13 @@ Copy this form into the register; replace prompts with supported details.
 
 ## How are results independently checked and escalated?
 
-- Topic: [Verification](../TOPICS.md#verification)
+- Topic: [Verification](../TOPICS.md#verification), [Decision governance](../TOPICS.md#decision-governance).
 - Status: open.
-- Evidence: In Goost, [static code inspection](../experiences/goost-contract-checks.md#example-missing-exit-status-can-yield-a-green-inferred-result)
+- Evidence: the [Advance synthesis](../syntheses/advance-delegation-and-verification.md)
+  compares a narrow seeded-fault study, model-judge errors and an untested
+  escalation proposal. A separate checker can share the builder's mistaken
+  requirements or stale evidence.
+  In Goost, [static code inspection](../experiences/goost-contract-checks.md#example-missing-exit-status-can-yield-a-green-inferred-result)
   found that missing exit status and empty output could yield green; runtime
   frequency is unknown. In Concord, a [review baseline](../experiences/concord-review-baseline.md#example-a-digest-correction-was-not-a-new-evaluation)
   paired historical runs with a different digest; the correction was not a new
@@ -69,10 +73,28 @@ Copy this form into the register; replace prompts with supported details.
   [review placement synthesis](../syntheses/review-placement.md) covers who
   reviews and where, for the narrower
   [review placement question](#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent).
-- Evidence needed: source claims and practical evaluations of independent
-  checking and escalation, including their scope and limitations.
+- Evidence needed: matched checker evaluations with known faults, ambiguous
+  requirements, false acceptances and rejections, version changes and unavailable
+  owners; include source claims, actual escalation outcomes and independent
+  adjudication, with their scope and limitations.
 - Reopen if: new evidence or changed conditions materially challenge a
   scoped answer.
+
+## When does delegation or reduced peak context reduce cost per accepted change?
+
+- Topic: [Cost and models](../TOPICS.md#cost-and-models),
+  [Context](../TOPICS.md#context), [Orchestration](../TOPICS.md#orchestration).
+- Status: open.
+- Evidence: the [Advance synthesis](../syntheses/advance-delegation-and-verification.md#sources-dependencies-and-competing-evidence)
+  contrasts a model-free prompt-size probe with mixed orchestration and serving
+  results. None measures the complete accepted-change cost for Advance.
+  The [human supervision comparison](../syntheses/human-supervision.md#best-supported-answer)
+  examines the human-time component separately.
+- Evidence needed: matched single-loop, parallel-reader and parallel-writer
+  comparisons with equal acceptance criteria, actual request sizes and serving
+  costs, all attempts, integration, verification, rework and human effort.
+- Reopen if: a different model, serving regime, task mix or acceptance standard
+  challenges a scoped answer.
 
 ## When do repository context files improve accepted results per unit cost?
 

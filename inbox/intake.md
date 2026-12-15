@@ -21,6 +21,9 @@ reason. Check existing IDs and citations first. If a possible duplicate cannot
 be resolved, preserve both pieces of information without overwriting and report
 the ambiguity.
 
+The [Advance v2 batch](advance-v2.md) shows a mixed batch: research
+dispositions alongside first-hand design cases.
+
 For an actual search, record where and when it ran, the exact public query,
 limits and exclusions, and their reasons. Mark unknown details rather than
 inventing them. Identify a supplied batch as supplied, not as a search; retain
