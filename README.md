@@ -78,6 +78,10 @@ Start with [intake](inbox/intake.md) for public links, then use the
 [open questions](questions/questions.md) and [glossary](concepts/glossary.md).
 Use the [patterns index](patterns/patterns.md) for transferable proposals and
 the [retrieval guide](docs/retrieval.md) to check how well a batch can be found.
+For first-hand experience from our own prior work, use the
+[retrospective ingestion method](docs/retrospectives.md) and browse
+[experiences](experiences/experiences.md), [lessons](lessons/lessons.md) and
+[anti-patterns](anti-patterns/anti-patterns.md).
 These starter files are guides, not research findings. Cite and assess evidence,
 and name the owner who approves any decision. Do not put secrets or private
 material in this public repository, or publish third-party full texts without
