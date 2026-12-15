@@ -70,7 +70,10 @@ Behavior can live in more than one place; the entries name its primary home.
   judgment but should not occupy every task's instructions.
 - **Choose another shape:** Use ordinary documentation for human reference, code
   for deterministic enforcement, or an agent when the missing capability is
-  model-directed execution rather than reusable guidance.
+  model-directed execution rather than reusable guidance. Charcoal's
+  [tool-surface analysis](../library/charcoal/charcoal-tool-surface.md#changing-transport-moves-costs-and-checks)
+  argues that the engine must enforce its rules in every route, because skills
+  alone cannot.
 - **Shape:** Name the job and activation conditions in the description, then
   put the method and limits in the body. Do not treat experimental
   [`allowed-tools`](../library/agent-skills-specification.md#skill-allowed-tools-support-is-experimental)
@@ -113,10 +116,21 @@ Behavior can live in more than one place; the entries name its primary home.
   discoverable, structured access to a shared operation or service.
 - **Choose another shape:** Use a CLI or library when the actual caller already
   has suitable local access and a protocol server adds no needed capability;
-  use a skill when only instructions are missing.
+  use a skill when only instructions are missing. In Charcoal's
+  [design analysis](../library/charcoal/charcoal-tool-surface.md#changing-transport-moves-costs-and-checks)
+  of typed MCP, a command line and a hybrid over one engine, a CLI avoids
+  loading MCP definitions but needs argument checks and shell access, and a
+  hybrid adds another surface to maintain.
 - **Shape:** Describe input, output, effects and boundaries clearly, and choose
   arguments that are hard to misuse; Anthropic recommends this for
   [agent tool interfaces](../library/anthropic-building-effective-agents.md#anthropic-recommends-understandable-tool-interfaces).
+  Keep the exposed surface small: reviewer-reported studies cite
+  [worse tool selection as the number of functions grows](../library/charcoal/10-agent-tooling.md#tool-selection-and-valid-output-are-different-failure-points),
+  without establishing a tool-count ceiling. Charcoal
+  [proposes](../library/charcoal/10-agent-tooling.md#expose-a-small-task-shaped-surface)
+  deferring rarely used definitions, separating reads from writes and treating
+  MCP annotations as untrusted hints. How many definitions reach the model
+  depends on [host configuration](../library/charcoal/charcoal-tool-surface.md#host-configuration-changes-what-loads).
   For MCP 2025-11-25, distinguish [protocol and execution errors](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
   and apply its [output-schema contract](../library/mcp-tools-2025-11-25.md#mcp-clients-should-validate-structured-results-against-an-output-schema).
   Document reconciliation and idempotency for writes instead of assuming an
@@ -154,11 +168,15 @@ are vendor recommendations first published in 2024, not controlled
 comparisons. The
 [CLI guidance](../library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams)
 is practitioner advice. The skill, MCP, SDK and GNU grep records linked above
-describe particular contracts, not observed universal behavior. No linked
-source compares skills, CLI tools and MCP servers with each other or with
-documentation; the reach-for-it and choose-another-shape criteria for those
-three are this proposal's reasoning. Comparative counterevidence and
-independent reproduction for this proposal are unknown.
+describe particular contracts, not observed universal behavior. The closest
+comparison of shapes is Charcoal's
+[design analysis](../library/charcoal/charcoal-tool-surface.md#changing-transport-moves-costs-and-checks)
+of typed MCP, a command line and a hybrid over one engine. It is not a
+measured comparison of acceptance rates and does not weigh skills against
+tools. The reach-for-it criteria for skills are this proposal's reasoning;
+those for CLI and MCP combine that analysis with this proposal's reasoning.
+Comparative counterevidence and independent reproduction for this proposal
+are unknown.
 
 ## Alternatives
 
