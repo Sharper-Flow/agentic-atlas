@@ -142,6 +142,8 @@ Copy this form into the register; replace prompts with supported details.
   but measured more than forbidden edits. [Zhao et al. found a check could
   break a different task type](../syntheses/rule-text-and-enforcement.md#when-a-check-travels-to-the-wrong-task)
   but did not compare the check with prose.
+  A [synthetic editing comparison](../examples/enforcement/README.md) replays
+  three readers' choices; it does not observe real edits or establish reliability.
 - Evidence needed: compare the same restriction as written guidance, a tool
   veto and both at a matched budget. Include authorised exceptions and tasks
   outside the rule's scope. Independently measure violations, false blocks,
