@@ -1,0 +1,166 @@
+# Where should review sit in an agentic workflow, and what makes it independent?
+
+Scope: review inside the development loop, after a step and before
+integration, compared with separate pull-request review. The reviewer may be
+a human, the authoring model, another instance of it, or a different model.
+
+## Best-supported answer
+
+Where review should sit is unresolved. No curated source compares review
+inside the loop with pull-request review using the same reviewer, changes and
+outcome measure. What the evidence does support is narrower. Each bold lead
+line below is Atlas inference from the linked claims beneath it.
+
+- **A reviewer helps when it adds information the author lacks.**
+  - Prompted models that corrected their own reasoning without external
+    feedback ended less accurate ([Huang et al.](../library/code-review/huang-2024-llms-cannot-self-correct.md#intrinsic-correction-lowered-final-accuracy-in-the-tested-reasoning-tasks)).
+  - A survey abstract says correction works with reliable external feedback
+    ([Kamoi et al.](../library/code-review/kamoi-2024-when-llms-self-correct.md#reliable-external-feedback-and-fine-tuning-can-enable-correction)).
+  - Islam et al. report that MapCoder's debugging step, which runs code
+    against sample cases, had the most significant impact in their ablation
+    ([Islam et al.](../library/code-review/islam-2024-mapcoder.md#removing-debugging-reduced-humaneval-performance-in-a-mapcoder-ablation)).
+  - Anthropic says a Claude Code subagent is by default the same model, or a
+    smaller one, and gives a fresh perspective "but not a smarter answer"
+    ([Claude Code](../library/code-review/claude-code-best-practices-review.md#a-fresh-subagent-is-not-necessarily-a-different-or-stronger-model)).
+    Atlas inference: a separate context alone is therefore a weaker form of
+    independence than external feedback.
+- **Model judges of their own output were not neutral in the tested settings,
+  and swapping models did not reliably help.** In summarization, evaluators
+  favoured their own generations
+  ([Panickssery et al.](../library/code-review/panickssery-2024-self-preference.md#summarization-evaluators-favored-their-own-generations)).
+  The only curated code-review comparison of same-model and cross-model
+  reviewers is a preprint with no confirmed peer review. On 116 contest tasks, a reviewer that
+  could not run tests raised one model's pass rate. Self-review also raised
+  it, but by less. The same reviewer setup lowered the other model's pass
+  rate when the reviewer was the other model, and left it unchanged under
+  self-review. The direct comparison between the two cross-model orderings
+  was not significant
+  ([Xiang et al.](../library/code-review/xiang-2026-cross-model-code-review.md#static-review-effects-differed-by-writer-and-reviewer-on-livecodebench)).
+  Review also cost money and sometimes broke drafts that had passed
+  ([Xiang et al.](../library/code-review/xiang-2026-cross-model-code-review.md#review-added-cost-and-sometimes-regressed-passing-drafts)).
+- **Two common arguments for early, small human reviews, a fixed line limit
+  and 100-fold late-fix cost, rest on contested evidence.**
+  - The 200–400 line limit comes from a vendor report
+    ([Cohen](../library/code-review/cohen-2006-cisco-largest-case-study.md#the-cisco-report-recommends-a-200-to-400-line-review-limit)).
+    The analysis behind it assumes that true defect density is the same
+    across change sizes
+    ([chapter](../library/code-review/cohen-cisco-case-study-chapter.md#the-cisco-size-comparison-assumes-constant-underlying-defect-density)).
+    An independent critique challenges how it reads its own plot
+    ([Aptekar-Cassels](../library/code-review/aptekar-cassels-2017-bogus-code-review-study.md#the-recovered-plot-does-not-establish-the-400-line-limit)).
+  - The claim that late fixes often cost 100 times more
+    ([Boehm and Basili](../library/code-review/boehm-basili-2001-defect-reduction-top-10.md#the-column-claims-post-delivery-fixes-often-cost-100-times-as-much))
+    conflicts with Menzies et al.'s abstract. Across 171 projects, Menzies et
+    al. found that issues resolved later did not consistently take more effort
+    ([Menzies et al.](../library/code-review/menzies-2017-delayed-issue-effect.md#later-issue-resolution-did-not-consistently-require-more-effort)).
+- **Human review does more than find defects, and its quality associations
+  depend on who reviews and how.**
+  - Defect comments were a minority of sampled Microsoft review comments
+    ([Bacchelli and Bird](../library/code-review/bacchelli-bird-2013-modern-code-review.md#defect-comments-were-less-frequent-than-improvement-comments-in-sampled-discussions)).
+  - Interviewed Google developers named education, maintaining norms,
+    gatekeeping and accident prevention as expectations of review
+    ([Sadowski et al.](../library/code-review/sadowski-2018-code-review-at-google.md#review-expectations-include-education-and-norms-as-well-as-defect-prevention)).
+  - In regression models of post-release defects, review discussion metrics
+    added explanatory power in all studied systems
+    ([McIntosh et al.](../library/code-review/mcintosh-2016-review-practices-software-quality.md#discussion-metrics-contributed-explanatory-power-in-all-studied-systems)),
+    whereas review coverage did so in only two of four releases
+    ([coverage](../library/code-review/mcintosh-2016-review-practices-software-quality.md#review-coverage-alone-did-not-consistently-explain-post-release-defects)).
+- **AI review at the pull request has no measured defect advantage in these
+  sources.**
+  - A randomized Google rollout of a best-practice commenter found no
+    significant change in review time or iterations
+    ([Vijayvergiya et al.](../library/code-review/vijayvergiya-2024-autocommenter.md#the-randomized-rollout-detected-no-significant-change-in-review-time-or-iterations)).
+  - Developers rejected 56.3% of the CodeRabbit comments they replied to
+    ([Lin et al.](../library/code-review/lin-2026-coderabbit-reviews-in-the-wild.md#among-replied-to-comments-developers-rejected-more-than-half)).
+  - Neither study measures defects caught or missed against a baseline.
+
+## Scope and currency
+
+- Last checked: 2026-12-14.
+- Version and scope:
+  - Human studies, published from 2001 to 2019, cover Cisco, Microsoft,
+    Google and open-source projects.
+  - Model studies cover GPT-3.5 to GPT-4-era reasoning and summarization
+    benchmarks and competitive-programming problems.
+  - The cross-model preprint uses 2026 frontier models.
+  - The pull-request studies cover one Google tool and one commercial
+    service.
+  - Agent workflows in real repositories are not directly measured.
+- Revisit triggers: a controlled comparison of review placements; a study that
+  varies reviewer model, context or tool access on real repository changes and
+  measures missed defects; new model generations, which may change
+  self-correction results.
+
+## Sources and dependencies
+
+[The intake batch](../inbox/review-placement.md) lists curated, deferred and
+rejected sources and the exact queries. Two Cisco records report one study;
+count it once. The Aptekar-Cassels post reanalyses that study's published
+figure and is not an independent study. The McIntosh record extends an
+MSR 2014 paper by the same authors. Kamoi et al. is a survey, so its
+conclusions may rest partly on studies such as Huang et al.
+
+## Agreement and conflict
+
+- **Size.** Baum et al. found higher detection on small changes in an
+  experiment
+  ([record](../library/code-review/baum-2019-working-memory-change-ordering.md#small-changes-had-higher-defect-detection-in-the-experiment)).
+  Splitting one change in di Biase et al. reduced false positives but did not
+  change the defects found
+  ([record](../library/code-review/di-biase-2019-change-decomposition.md#decomposing-one-change-reduced-false-positives-but-not-detected-defects)).
+  The two experiments compare different things, distinct changes versus one
+  change split up, so they qualify each other rather than conflict.
+- **Cost of late fixes.** Boehm and Basili compare finding and fixing costs
+  after delivery with requirements and design. Menzies et al. measure the
+  effort to resolve issues by phase. The two results conflict for overlapping
+  claims about escalation, but their measures differ, and this batch read
+  Menzies et al. only at abstract level.
+- **Reviewer count.** Rigby and Bird report a median of two reviewers across
+  their projects
+  ([record](../library/code-review/rigby-bird-2013-convergent-review-practices.md#median-participation-was-two-reviewers-across-studied-projects));
+  Google's median was one
+  ([record](../library/code-review/sadowski-2018-code-review-at-google.md#google-changes-had-a-median-of-one-reviewer)).
+  Rigby and Bird call two reviewers optimal, citing earlier inspection
+  studies; their own data count participants and do not test detection by
+  reviewer count
+  ([record](../library/code-review/rigby-bird-2013-convergent-review-practices.md#the-authors-call-two-reviewers-optimal-citing-earlier-inspection-studies)).
+  Neither paper's measurements show an optimal count.
+- **Feedback.** These results support the existing
+  [feedback and acceptance](feedback-and-acceptance.md) synthesis: a check
+  helps when it reaches the agent and can distinguish right behavior from
+  wrong. In a related [multi-agent failure study](../library/charcoal/18-multi-agent-failures.md#prompts-and-review-cycles-had-mixed-effects),
+  the authors call the effects of a ChatDev topology with a review-completion
+  gate modest and variable; the topology bundled other changes.
+
+## Interpretation and limits
+
+This section is Atlas inference, not a source claim.
+
+- For agent workflows, the evidence points to what a reviewer can see and run
+  more than to where it sits. A reviewer inside the loop that executes tests
+  or checks the change against an independent specification has external
+  signal. A reviewer that only reads a diff in a fresh context with the same
+  model has less, and may share the author's blind spots. A pull-request
+  review by people adds what the human studies associate with review:
+  discussion, expertise and shared knowledge. Those are partly different jobs.
+- Do not justify early review mainly by a cost-escalation curve or a fixed
+  line limit; both rest on contested evidence. Measured reasons are weaker but
+  better grounded: higher detection on small changes in one experiment, which
+  a decomposition experiment qualifies, and associations between discussion,
+  expertise and defects.
+- Human working-memory and fatigue findings may not transfer to model
+  reviewers. The long-context degradation that model reviewers may suffer is
+  not measured in the curated sources.
+- What would change this answer: a matched comparison of the same reviewer
+  inside the loop and at the pull request, with missed defects measured; or
+  evidence that a different reviewer model reliably beats the same model on
+  real repository changes.
+
+## Open questions
+
+[Where should review sit in an agentic development workflow, and what makes it independent?](../questions/questions.md#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent)
+remains open. It sits under the broader question
+[How are results independently checked and escalated?](../questions/questions.md#how-are-results-independently-checked-and-escalated)
+
+## Revisions
+
+- 2026-12-14: created from the [review placement batch](../inbox/review-placement.md).

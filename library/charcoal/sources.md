@@ -44,6 +44,15 @@ Charcoal excludes the unavailable Data Ownership chapter, Unlocking the Codex ha
 
 Reference leads, not independent Atlas reviews. The link names and check labels below come from [Charcoal](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/sources.md); each line number opens its scope and sample notes. Several entries group multiple publications or link the same study. A chapter link means a matching URL, not corroboration.
 
+The Checked column records how far Charcoal read a source, not how strong
+the evidence is. Section headings group source types, not the chapters’
+evidence labels (measured, observational, vendor guidance, practitioner,
+judgment). The same “Primary text read” label can cover a full paper, selected
+tables or sections, or only the abstract, introduction and arXiv record.
+Charcoal [describes those differences](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/sources.md#L3).
+In a grouped entry, a qualifier can limit the label to one linked item. Atlas
+did not review these publications for this register.
+
 ### Studies and experiments
 
 | Source | Checked | Upstream row | Matching chapters |

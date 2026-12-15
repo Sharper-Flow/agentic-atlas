@@ -38,7 +38,7 @@ supports: [Implementers need the contract at the edit](12-constraints-by-role.md
 
 ### Batch only independent questions
 
-Charcoal cites reviewer reports: CLARITI reports an 8B clarification model matching GPT-5’s resolution rate with 41% fewer questions, and Prism found batching worked best when independent questions were grouped and dependent ones deferred, but studied web intent rather than software requirements. Charcoal judges that questions should go one at a time when trade-offs are hard or an answer reshapes the next question. No cited study compares one-at-a-time with batched questions for software requirements.
+Charcoal cites reviewer reports: CLARITI reports an 8B clarification model matching GPT-5’s resolution rate with 41% fewer questions, and Prism found batching worked best when independent questions were grouped and dependent ones deferred, but studied web intent rather than software requirements. Charcoal judges that questions should go one at a time when trade-offs are hard or an answer reshapes the next question. No cited study compares one-at-a-time with batched questions for software requirements. Recent LLM clarification benchmarks have little human-user replication, and several use simulated users.
 
 [Charcoal, line 26](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/11-elicitation-methods.md#L26); [Charcoal, line 85](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/11-elicitation-methods.md#L85); [CLARITI](https://arxiv.org/abs/2604.14624); [Prism](https://arxiv.org/abs/2601.08653).
 

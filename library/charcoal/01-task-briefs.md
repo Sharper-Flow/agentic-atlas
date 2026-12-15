@@ -42,9 +42,9 @@ Charcoal recommends one bounded outcome with real non-goals and write limits, sp
 
 ### Label examples and resolve conflicts before dispatch
 
-Charcoal recommends labeling a linked implementation or test as a required pattern or an example, stating why a required pattern matters, and naming non-obvious setup and stop conditions. Claude Code’s documentation warns that Claude may choose arbitrarily between conflicting instructions, so Charcoal would resolve conflicts before dispatch. Anthropic’s context-engineering guidance recommends a few representative examples rather than an exhaustive list. This is vendor guidance and Charcoal’s ranking judgment, not a measured comparison.
+Charcoal recommends labeling a linked implementation or test as a required pattern or an example, stating why a required pattern matters, and naming non-obvious setup and stop conditions; setup ranks first when no check can run without it. Anthropic’s Haiku guide, reviewer-reported, notes early handbacks under long system prompts at low effort. Claude Code’s documentation warns that Claude may choose arbitrarily between conflicting instructions, so Charcoal would resolve conflicts before dispatch. Anthropic’s context-engineering guidance recommends a few representative examples rather than an exhaustive list. This is vendor guidance and Charcoal’s ranking judgment, not a measured comparison.
 
-[Charcoal, lines 12–15](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L12-L15); [Claude Code memory documentation](https://code.claude.com/docs/en/memory); [Anthropic's context-engineering guidance](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents).
+[Charcoal, lines 12–15](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L12-L15); [Anthropic's Haiku 5.5 guide](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-haiku-5-5); [Claude Code memory documentation](https://code.claude.com/docs/en/memory); [Anthropic's context-engineering guidance](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents).
 
 ### Repository inventories can add little
 

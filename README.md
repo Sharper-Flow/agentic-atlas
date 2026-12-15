@@ -6,8 +6,9 @@
 
 Research on how AI agents can do professional software engineering well, and on the harnesses and workflows that direct, inform, coordinate and check them. It spans the theory of agentic development, how agentic work is organized in practice, and how the systems that run agents should be designed. It treats engineering as continuous discovery of both the problem and the solution, and tries to avoid converting uncertainty into false certainty.
 
-Building or troubleshooting agents, skills, CLI or MCP tools?
-Start with [pitfalls and proposed checks](patterns/agent-pitfalls.md).
+Choosing a design for agents, skills, CLI or MCP tools? Start with
+[capability design](patterns/capability-design.md). For troubleshooting, see
+[pitfalls and proposed checks](patterns/agent-pitfalls.md).
 
 ## Purposes
 
@@ -73,6 +74,10 @@ count against it:
 A finished framework, a product recommendation or settled answers. The research is evidence for decisions, not the decisions themselves.
 
 ## Browse and contribute
+
+[Why we replaced our harnesses](syntheses/why-we-replaced-our-harnesses.md)
+traces what went wrong in Goost, Advance and Concord, what we tried to fix
+in place and what we redesigned.
 
 The index is linked Markdown. Each topic above links to its entry in the
 [subject map](TOPICS.md).
