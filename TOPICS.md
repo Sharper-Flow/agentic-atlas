@@ -97,6 +97,10 @@ First-hand: [execution design](experiences/advance-execution-design.md);
 [architecture enforcement and integration](experiences/advance-architecture-design.md#enforcement-and-parallel-integration).
 The [delegation and verification synthesis](syntheses/advance-delegation-and-verification.md) separates findings from open questions.
 
+- [Python SDK parallel input checks](library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
+- [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
+- [Agent pitfall and recovery proposal](patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call)
+
 ## Verification
 
 `verification` — How are results independently checked and escalated?
@@ -132,6 +136,10 @@ First-hand: [design walks and trust boundary](experiences/advance-checks-design-
 [architecture joins exposed by composition](experiences/advance-architecture-design.md#joins-exposed-by-composition).
 See the [open verification question](questions/questions.md#how-are-results-independently-checked-and-escalated), [independent verification](concepts/glossary.md#independent-verification), the [delegation synthesis](syntheses/advance-delegation-and-verification.md), and the [scope-change lesson](lessons/advance-scope-changes.md).
 
+- [GNU grep exit status](library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception)
+- [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
+- [CLI pitfall proposal](patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation)
+
 ## Information organization
 
 `information-organization` — How do naming and hierarchy support navigation?
@@ -154,6 +162,9 @@ First-hand: [code-map selection and unrun pilot](experiences/advance-retrieval-o
 [governance schema inconsistency](experiences/advance-governance-design.md#example-a-schema-developed-an-internal-inconsistency);
 [architecture components and stores](experiences/advance-architecture-design.md#components-stores-and-boundaries).
 
+- [Skill metadata](library/agent-skills-specification.md#skill-metadata-precedes-body-instructions)
+- [Skill discovery pitfall proposal](patterns/agent-pitfalls.md#skill-the-relevant-instruction-is-never-loaded)
+
 ## State, concurrency and recovery
 
 `state-concurrency-and-recovery` — How does work persist, run in parallel and resume?
@@ -172,6 +183,9 @@ First-hand: [recovery and uncertain effects](experiences/advance-execution-desig
 [questions and design decisions](experiences/advance-questions.md);
 [architecture enforcement and parallel integration](experiences/advance-architecture-design.md#enforcement-and-parallel-integration).
 The [scope-change lesson](lessons/advance-scope-changes.md) connects the cases without treating proposals as proven systems.
+
+- [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
+- [MCP recovery proposal](patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry)
 
 ## Cost and models
 
@@ -214,6 +228,8 @@ First-hand: [local gate trust boundary](experiences/advance-checks-design-walks.
 [brownfield start](experiences/advance-intent-brownfield-start.md);
 [hypotheses and disconfirmers](experiences/advance-hypotheses.md#hypotheses-and-disconfirmers);
 [architecture contradictions and stale views](experiences/advance-architecture-design.md#contradictions-and-stale-views).
+
+- [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 
 ## Adoption
 
