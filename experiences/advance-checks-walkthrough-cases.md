@@ -90,4 +90,4 @@ No production attempt, accepted engineering result, independent reproduction, ac
 
 ## Derived lessons
 
-These walks are parts of one design case, not independent implementations. They qualify the related [design experience](advance-checks-design-walks.md) but do not alone warrant a new cross-case lesson.
+These walks are parts of one design case, not independent implementations. They qualify the related [design experience](advance-checks-design-walks.md) and support a scoped [design-review caution about changing scope](../lessons/advance-scope-changes.md#old-dependencies-can-miss-changes-in-scope), not a general cross-case failure rate.

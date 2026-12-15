@@ -20,6 +20,18 @@ harmful mechanisms. A lesson is not an owner-approved decision.
 
 Add each note under a heading named for its subject map heading.
 
+### Verification
+
+- [Old dependencies can miss changes in scope](advance-scope-changes.md#old-dependencies-can-miss-changes-in-scope)
+
+### State, concurrency and recovery
+
+- [Old dependencies can miss changes in scope](advance-scope-changes.md#old-dependencies-can-miss-changes-in-scope)
+
+### Cost and models
+
+- [Old dependencies can miss changes in scope](advance-scope-changes.md#old-dependencies-can-miss-changes-in-scope)
+
 ## Template
 
 Copy into a new note; replace prompts with supported claims or mark unknown.
