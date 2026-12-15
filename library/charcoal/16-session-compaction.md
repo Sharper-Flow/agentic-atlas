@@ -1,0 +1,61 @@
++++
+id = "charcoal-session-compaction"
+title = "Session compaction: preserve decisions that cannot be recovered"
+source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/16-session-compaction.md"
+kind = "research synthesis"
+date = ""
+topics = ["context", "state-concurrency-and-recovery", "security-and-trust"]
+related = ["charcoal-constraints-by-role"]
++++
+
+# Session compaction: preserve decisions that cannot be recovered
+
+## Scope and currency
+
+Source: [Charcoal report](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/16-session-compaction.md). Last checked: 2026-12-14.
+
+The evidence below comes from the published Charcoal report. Atlas checked the report, not the underlying studies or runs. Independent reproduction is unknown. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
+
+Topics: [Context](../../TOPICS.md#context), [State, concurrency and recovery](../../TOPICS.md#state-concurrency-and-recovery), [Security and trust](../../TOPICS.md#security-and-trust).
+
+See [Charcoal’s verification tiers](sources.md). Shared evidence is not independent.
+
+## Evidence
+
+### Summaries lost process constraints more often than feature requirements
+
+Salle et al. compared 269 user constraints in 44 Claude Code sessions from SWE-chat with the next summary. A model judge found 19% missing overall (24.5% with a second judge), including 35.9% of process instructions versus 6.2% of feature requirements. On ProgramBench in OpenCode, about a third of anti-cheating rules disappeared at first compaction. Charcoal checked the paper. Omission is not observed violation.
+
+[Charcoal, lines 9–9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/16-session-compaction.md#L9-L9); [Salle et al.](https://arxiv.org/abs/2610.31778); [Chen's ConstraintRot benchmark](https://arxiv.org/abs/2606.22528).
+
+### Pinning restored compliance in synthetic scenarios
+
+Chen’s ConstraintRot reports 1,323 episodes across seven model families. Prohibited actions rose from 0% with the policy present to 30% after compaction: 0% when the summary kept the constraint versus 38% when it dropped it. Keeping constraints outside lossy summaries restored 0%. Charcoal checked this single-author preprint. Its synthetic violations are not field estimates for the sessions Salle et al. studied.
+
+[Charcoal, lines 9–9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/16-session-compaction.md#L9-L9); [Salle et al.](https://arxiv.org/abs/2610.31778); [Chen's ConstraintRot benchmark](https://arxiv.org/abs/2606.22528).
+
+extends: [A summary can lose the force of a constraint](12-constraints-by-role.md#a-summary-can-lose-the-force-of-a-constraint) — ConstraintRot measures actions after policy loss in a separate synthetic setting.
+
+### A resumable note needs the next safe action
+
+Charcoal proposes keeping the exact decision, authority, scope, exclusions, fallback and next owner alongside the goal, acceptance criteria, progress and blockers. Preserve exact identifiers, failed approaches worth avoiding and a pointer to the live work. Verify state again before acting. Link retrievable documentation instead of copying it. No study tests this template.
+
+[Charcoal, lines 9–42](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/16-session-compaction.md#L9-L42).
+
+### What reloads depends on the host
+
+Charcoal reports Claude Code reloads root instructions and unscoped rules, with narrower rules returning on matching file access. OpenAI’s Responses API uses an opaque encrypted item. OpenHands can retain initial and recent events while condensing the middle. LangGraph’s memory distinction is reviewer-reported. Vendor documentation describes mechanisms, not reliable human handoffs. Charcoal recommends a readable progress note as well.
+
+[Charcoal, lines 44–59](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/16-session-compaction.md#L44-L59).
+
+### Task-aware compression helped outside coding
+
+Charcoal reports ACON improvements for smaller agents such as Qwen3-14B of 32% on AppWorld, 20% on OfficeBench and 46% on multi-objective QA. The same chapter reports peak tokens falling 26–54% against compression baselines [earlier in the chapter](#a-resumable-note-needs-the-next-safe-action). The study used failure analysis to refine compression, not coding repositories. Charcoal’s short fixed-field format remains a proposal.
+
+[Charcoal, lines 61–67](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/16-session-compaction.md#L61-L67); [Liu et al.](https://arxiv.org/abs/2307.03172).
+
+### Pointers only help when their targets return
+
+Charcoal warns against burying constraints under logs, confusing guesses with facts or relying on unavailable instructions. Keep binding language when a reliable reload is uncertain. The authors did not verify current Cursor, Cline or Amp behavior or the local Codex CLI compaction prompt. Client version changes warrant checking what actually survives.
+
+[Charcoal, lines 69–82](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/16-session-compaction.md#L69-L82).
