@@ -52,9 +52,10 @@ Charcoal recommends pairing each rule with examples, counterexamples and accepta
 
 Charcoal proposes inspecting existing contracts, drafting requirements,
 asking about decisions whose prerequisites are settled, writing obligations
-and examples, then challenging contradictions with the user. Stop when no
-open choice materially changes scope or behavior, every critical requirement
-has an observable check and remaining unknowns have named impacts. A reservation
+and examples, then checking contradictions, hidden assumptions and testability
+before the user confirms understanding. Its stopping rule: no open choice
+materially changes scope or behavior, every critical requirement has an
+observable check and remaining unknowns have named impacts. A reservation
 confirmation example illustrates why a scenario still needs definitions of
 validity, persistence and relevant failures. The sequence is not a tested bundle.
 

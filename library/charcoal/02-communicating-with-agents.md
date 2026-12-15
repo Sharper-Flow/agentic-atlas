@@ -32,10 +32,11 @@ Charcoal recommends telling an agent the user outcome, a way to check the result
 
 Charcoal ranks inputs by the cost of guessing wrong: invariants and compatibility,
 production conditions and rollback authority, budgets with measurement methods,
-proof beyond passing tests, and exclusions or stop conditions. Keep lasting rules
-and runbooks in repository context. Name affected consumers, current rollout
-limits and required proof in the brief. This partition is Charcoal’s judgment,
-not a comparison tested by the clarification benchmarks.
+proof beyond passing tests, and exclusions or stop conditions. It puts invariants,
+runbook links and escalation triggers in standing context, and affected
+consumers, current rollout conditions and required proof in the task. This
+partition is Charcoal’s judgment, not a comparison tested by the clarification
+benchmarks.
 
 [Charcoal, lines 38–46](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L38-L46).
 
