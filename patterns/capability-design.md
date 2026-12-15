@@ -159,23 +159,58 @@ Behavior can live in more than one place; the entries name its primary home.
 
 ### Worked example: repair a failing repository check
 
-This is a hypothetical design, not an experiment. Start with a fixed sequence:
-run the named check, capture its result and report failure. If the task is only
-to report that result, stop there. For a repair task, suppose acceptance requires
-a fix limited to the assigned files, a passing named check and human approval.
-In a hypothetical baseline run, the fixed sequence reports the failure but
-makes no repair, so it fails those criteria. If diagnosis requires choosing files
-and repairs based on the failure, that result justifies trying an agent, not
-assuming it will succeed. Bound its edits and attempts; require the check and
-human review before accepting a repair.
+This hypothetical proposal assumes a repository link checker exists and reports
+broken links, and that repair is limited to assigned files and requires a
+passing check and human review. These are premises, not observed results.
 
-A skill earns its place if the same repository diagnosis method recurs and a
-client can load it at the right time; it is unnecessary for a one-line command.
-A CLI earns its place if the check needs a reusable executable interface; use
-the existing command if it already provides one. An MCP server earns its place
-only if supported clients need structured access to that operation; otherwise
-the local CLI suffices. Compare the full accepted outcome and cost against the
-fixed sequence before adopting the extra parts.
+1. **Report only:** Run the existing checker and report its result; no new
+   agent or wrapper is needed. If repair is required, reporting alone cannot
+   satisfy acceptance.
+2. **Authoritative repair:** If a supplied, authoritative rename map identifies
+   exactly one valid target for a broken link, a reusable CLI fix can apply
+   that mapping deterministically and rerun the checker. Refuse missing,
+   conflicting or invalid mappings. A unique basename is not evidence of
+   intended identity: do not guess a repair from it. If reliable mappings are
+   unavailable, this automatic path no longer applies.
+3. **Recurring judgment:** If diagnosis repeatedly needs contextual judgment,
+   a loadable skill can guide that method; it is not a permission boundary.
+   One-off work or an entirely deterministic method does not warrant a skill.
+   The [skill specification](../library/agent-skills-specification.md#skill-metadata-precedes-body-instructions)
+   describes loading guidance, not client selection or enforcement; the
+   [instruction lesson](../lessons/preserve-executable-instructions.md#observations-and-explanation)
+   cautions against losing needed branches when compressing guidance.
+4. **Ambiguous repair:** If what you learn determines where to look next,
+   consider a model-directed loop. Require useful feedback, limits on edits and
+   attempts, and a way to escalate. Anthropic's
+   [feedback and stopping guidance](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents)
+   supports those conditions, not the success of this case. A passing link
+   check alone cannot establish intended identity; without evidence identifying
+   the target, leave the link unresolved for a human. If a fixed path can
+   resolve the cases to the same acceptance standard, prefer it.
+5. **Access:** Add an MCP adapter only when real protocol clients need shared
+   access to the operation and lack a suitable path. Both CLI and adapter
+   should call one operation with one enforcement boundary; a skill grants no
+   permissions. Charcoal's [transport analysis](../library/charcoal/charcoal-tool-surface.md#changing-transport-moves-costs-and-checks)
+   argues for engine-level enforcement and notes the cost of another surface,
+   but does not measure this case. Remove an unused adapter when all consumers
+   have a suitable path; a new protocol-only consumer could reverse that choice.
+
+These branches are reasoning, not evidence that a proposed tool will work.
+Use the [reasoned design case guide](../docs/evidence.md#reasoned-design-cases)
+for material uncertainty and verify any implementation, including effects,
+the named check and review. Compare accepted outcomes and costs where a
+consequential choice depends on them.
+
+### Contrasting case: routine documentation validation
+
+Assume a fixed release checklist already runs the needed documentation checker,
+reports failures and requires review. If those steps meet acceptance, neither a
+new agent nor a wrapper adds a needed capability. If failures instead require
+variable investigation with useful feedback and bounded actions, consider an
+agent; if multiple callers need a shared operation the checker does not expose,
+consider an interface. These are conditional design judgments, not measured
+results. Anthropic's [simplest-solution guidance](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents)
+is vendor advice, not proof that this checklist is sufficient.
 
 ## Evidence and counterevidence
 

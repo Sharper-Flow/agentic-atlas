@@ -15,7 +15,7 @@ Choosing a design for agents, skills, CLI or MCP tools? Start with
 - Learn before building. Find what research, practice and existing tools already show, so nothing is reinvented without reason.
 - Grade the evidence. Separate what is well supported from what is only claimed, and say how strong each source is. Much of this field is new and not yet independently reproduced.
 - Keep evidence and decisions apart. Principles guide inquiry; hypotheses are testable expectations; findings are scoped interpretations of evidence; proposals suggest action; decisions require evidence and domain owner approval.
-- Test ideas before committing to them. Walk whole scenarios through a design to find weak joins and remove machinery that does not earn its place.
+- Reason through designs before committing to them. Use [worked scenarios](docs/evidence.md#reasoned-design-cases) to find weak points and test uncertainties that could change the decision.
 - Make agentic work trustworthy, affordable and repeatable. Judge cost and quality by the accepted result, not by the attempt.
 - Serve people and agents alike. Written for human judgment, and organized by meaning so an agent can find the right thing quickly.
 
