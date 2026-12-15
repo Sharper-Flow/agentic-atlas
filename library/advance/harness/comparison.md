@@ -12,6 +12,8 @@ related = ["advance-harness-baseline", "advance-harness-hooks"]
 
 ## Scope and currency
 
+Last checked: 2026-12-14.
+
 The author compared OpenCode source at `a45602fb` and omp source at `05c04a3d`, including coding-agent 19.4.11. This report was checked at the pinned revision; changed versions or configuration may invalidate the comparison. Topics: [security and trust](../../../TOPICS.md#security-and-trust), [the landscape](../../../TOPICS.md#the-landscape).
 
 ## Evidence

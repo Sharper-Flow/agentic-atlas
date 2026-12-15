@@ -12,6 +12,8 @@ related = ["advance-harness-baseline"]
 
 ## Scope and currency
 
+Last checked: 2026-12-14.
+
 The report audits twelve packages as of 2026-12-12 and probes nine extensions using the omp 19.5.1 SDK. Package and harness updates may change compatibility or behavior. Topics: [cost and models](../../../TOPICS.md#cost-and-models), [security and trust](../../../TOPICS.md#security-and-trust), [the landscape](../../../TOPICS.md#the-landscape).
 
 ## Evidence

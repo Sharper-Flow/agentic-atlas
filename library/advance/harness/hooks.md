@@ -12,6 +12,8 @@ related = ["advance-harness-comparison"]
 
 ## Scope and currency
 
+Last checked: 2026-12-14.
+
 This documentation inventory covers omp 19.5.1, not a runtime test. Changes to event semantics or platform support can make it stale. Topics: [orchestration](../../../TOPICS.md#orchestration), [security and trust](../../../TOPICS.md#security-and-trust), [the landscape](../../../TOPICS.md#the-landscape).
 
 ## Evidence

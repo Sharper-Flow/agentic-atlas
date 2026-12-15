@@ -12,6 +12,8 @@ related = ["advance-harness-comparison"]
 
 ## Scope and currency
 
+Last checked: 2026-12-14.
+
 The report measures session construction for omp coding-agent 19.4.11 on an empty project. It was checked against the pinned report; newer versions, real project context or provider wrappers may change the results. Topics: [cost and models](../../../TOPICS.md#cost-and-models), [the landscape](../../../TOPICS.md#the-landscape).
 
 ## Evidence

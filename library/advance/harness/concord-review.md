@@ -12,6 +12,8 @@ related = ["advance-harness-comparison"]
 
 ## Scope and currency
 
+Last checked: 2026-12-14.
+
 The report reviews Concord at `2325197` without running it. Recommendations are the report author's interpretation, not validated outcomes. Later Concord revisions may differ. Topics: [decision governance](../../../TOPICS.md#decision-governance), [verification](../../../TOPICS.md#verification), [the landscape](../../../TOPICS.md#the-landscape).
 
 ## Evidence
