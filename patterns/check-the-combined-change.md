@@ -94,6 +94,15 @@ failed integration needs diagnosis and repair, not a waived result. The
 discusses broader stale-input limits; it too is a proposal. Checks alone do not
 resolve conflicting requirements or grant authority to land a change.
 
+In the [simulated export amendment](../lessons/advance-scope-changes.md#observations-and-explanation),
+previously cited clauses and work files can remain unchanged while a new email
+opt-in requirement applies. Discover applicable requirements again when
+membership may have changed; rerunning the same check alone cannot discover a
+missing requirement.
+Assess which evidence the new scope affects and retain proof whose subject,
+inputs and obligations remain applicable. This paper example does not establish
+runtime behavior or require blanket invalidation.
+
 ## Revisit triggers
 
 Reconsider the mechanism and whether parallel work is worthwhile when comparable

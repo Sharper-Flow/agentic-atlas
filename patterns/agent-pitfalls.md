@@ -99,18 +99,28 @@ channel alone proves whether a write took effect.
 
 **Do now.** Inspect the error channel and tool-specific contract. Correct an
 invalid request only when authorized. After a timeout or uncertain write,
-reconcile authoritative state or use a documented idempotency mechanism before
-any retry; if the effect cannot be established, stop and report uncertainty.
+reconcile authoritative state before retrying. A negative read that could be
+stale or incomplete does not disprove an effect. Retry only after confirmed no
+effect or under a valid documented replay mechanism; otherwise stop and report
+uncertainty. A confirmed effect needs no replay.
 
 **When building.** Surface both error channels, preserve actionable details,
 and document effect state, safe reconciliation and idempotency for writes.
+For a replay, the receiver must still recognize the same key for the same
+intended action across restart; check the receiver's retention window, which
+can expire.
 Validate structured results when the tool provides an
 [output schema](../library/mcp-tools-2025-11-25.md#mcp-clients-should-validate-structured-results-against-an-output-schema).
 
 **Check.** Feed a client a protocol error and an `isError: true` result; accept
 distinct error handling, not success. Simulate a write that commits before its
 response is lost: accept reconciliation showing one effect and no blind replay.
-An authorized idempotent retry should still leave exactly one effect.
+In a hypothetical fixture, delay visibility of that committed effect until
+after the receiver's deduplication key expires, then restart the caller. An
+initial negative read must leave the effect unknown and stop replay; reusing an
+expired key is not safe deduplication. Separately test confirmed effect (no
+replay), confirmed no effect (authorized retry), and documented replay while
+the receiver still recognizes the same action's key (one effect).
 
 ## Example response
 
@@ -121,10 +131,15 @@ write's effect remains unknown.”
 
 ## Evidence and counterevidence
 
-Each section links source records for documented contracts of specific systems.
-The sources provide contracts, not observed runs, prevalence or comparative
-counterevidence; independent reproduction and contrary runtime evidence remain
-unknown.
+The sections link documented contracts of specific systems. Advance's
+[secondary recovery summary](../library/advance/execution/recovery.md#retry-safety-depends-on-the-receiver-and-key-lifetime)
+also describes receiver deduplication and key lifetime; independent
+reproduction is unknown. Concord's
+[installation-key fault fixture](../experiences/concord-durable-acknowledgement.md#uncertainty-and-follow-up)
+reports a possible commit despite an error, not an observed operational
+incident. The [acknowledgement anti-pattern](../anti-patterns/overclaiming-an-acknowledgement.md#a-failed-response-did-not-rule-out-a-committed-write)
+includes a countercase that reported a possible effect. Neither establishes the
+proposed probe's effectiveness or failure prevalence.
 
 ## Alternatives
 
