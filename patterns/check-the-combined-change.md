@@ -23,6 +23,14 @@ the old result no longer proves the new combination: construct and check the
 new landing state before accepting it. A serialized, test-gated queue is one
 possible implementation, not a prerequisite for this proposal.
 
+If a required check fails on the proposed landing state, hold the change
+even if the cause is unknown. This also applies to a newly discovered
+requirement. To test whether the changes interact, use the same check, base,
+test inputs and environment for each change alone and for the combination.
+Both changes must pass alone, and the combined-only failure must be
+reproducible. A check that cannot run against one change alone is not a pass
+for that change.
+
 For example, suppose a page shows unescaped user names, and two parallel edits
 each fix this in a different file. One edit HTML-escapes names where the
 profile service stores them; the other escapes names where the page template
@@ -32,8 +40,12 @@ the page shows `Tom &amp; Jerry`. A combined-state test that saves
 `Tom & Jerry` through the service, renders the page and asserts the visible
 text is `Tom & Jerry` fails on the landing state. Keep the raw name in storage,
 escape it in the HTML template and rerun the check on the combined change.
-This is a hypothetical illustration, not a reported incident; neither edit's
-own tests would catch it.
+If the same end-to-end check passes with either edit alone and consistently
+fails with both under the same conditions, the result identifies an
+interaction. If the check has only been run on the combination, the failure
+still blocks acceptance but does not yet establish an interaction. This is a
+hypothetical illustration, not a reported incident; neither edit's own tests
+would catch it.
 
 ## Evidence and counterevidence
 
@@ -44,14 +56,21 @@ denominator: a breakdown of 5,355 merges in three systems gives 76% clean, 1%
 build failures and 6% test failures. Methods and data were not independently
 checked.
 
-The same [summary of semantic interference](../library/advance/execution/parallel-merging.md#semantic-interference-rates-cannot-be-transferred-between-samples)
-reports 105 of 108 runs with interference in constructed tasks on 12 Django
-helpers, versus one event in 834 runs on 417 mined Django pull-request pairs.
-The constructed sample does not estimate practice; review may hide collisions
-in the mined sample. Neither measures unreviewed parallel agent work, so neither
-is an agent failure rate. Independent reproduction is unknown. These
-secondhand reports motivate checking interactions; they do not establish this
-proposal's effectiveness or frequency of failures.
+[Xia et al.](../library/xia-2026-passes-alone-fails-together.md#evaluation-setup)
+counted interference as a test that passes with each patch alone but fails
+on the merge, using the same combined test set in every condition. They
+[corrected an earlier grader](../library/xia-2026-passes-alone-fails-together.md#grading-patches-on-different-test-sets-produced-false-interference)
+that used different test sets and allowed agents' test edits, inflating
+the apparent interference. They report interference in
+[105 of 108 runs on constructed interface changes to Django helpers](../library/xia-2026-passes-alone-fails-together.md#constructed-interface-changes-on-real-django-helpers-caused-interference-in-97-of-runs),
+versus [one in 834 runs on 417 mined, reviewed pull-request pairs](../library/xia-2026-passes-alone-fails-together.md#mined-reviewed-pull-request-pairs-showed-almost-no-interference).
+The constructed rate does not estimate practice; review may hide collisions in the mined sample. Neither estimates interference
+in unreviewed parallel agent work; independent reproduction is unknown.
+Advance's [summary](../library/advance/execution/parallel-merging.md#semantic-interference-rates-cannot-be-transferred-between-samples)
+reports the same study, not independent evidence. The
+[parallel-merge synthesis](../syntheses/what-keeps-parallel-agent-work-correct-when-merged.md#agreement-and-conflict)
+compares these findings with other work. They motivate checking interactions,
+but do not establish this proposal's effectiveness or failure frequency.
 
 [Advance's bounded-authority and promotion design](../experiences/advance-agreements.md#example-bounded-authority-and-promotion)
 accepted a provisional direction for verified increments in a serialized,

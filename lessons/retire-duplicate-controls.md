@@ -95,10 +95,33 @@ test for [independent checks](../questions/questions.md#how-are-results-independ
 not a measured saving. No Atlas record establishes how few unique catches, or
 how much cost, justifies removing a check.
 
+### Did the replay give the check a chance to matter?
+
+In [Aliabadi's replay](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md#in-replay-three-of-four-finished-past-failures-did-not-recur-with-or-without-their-fixes)
+on Sonnet 5.5, three past failures did not recur in three runs per condition.
+The author notes that only the superseded-decision case both removed a prose
+rule and reached its trigger. The punctuation case kept the prose ban in both
+conditions. No reset run reached the destructive command. The author cannot
+tell whether a failure stopped recurring because of a newer model or a
+reconstructed prompt that missed the original trigger.
+
+In the same personal repository, a stale skill count recurred in three of
+three runs without a lint check and zero of two completed runs with it. The
+agent declined the task in one other run with the check. The lint contrast
+is suggestive only (one-sided p = 0.10). Across the [full replay](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md#evaluation-setup),
+the host clock made past deadlines look imminent, and a deadline skill
+declined 7 of 30 Sonnet 5.5 runs. Independent reproduction is unknown.
+
+Before interpreting a clean replay, record which protection actually changed
+and whether the task reached the point where it could intervene. Count
+declined tasks separately. Otherwise a missing trigger can look like a
+[rule that has outlived its use](../syntheses/rule-lifecycle.md#best-supported-answer).
+
 ## Evidence and confidence
 
-These project-authored cases show local reports and changes, not independently
-reproduced savings or universal redundancy. The 14 archives are not a complete
+These project-authored cases and one author's single-repository replay show
+local reports and changes, not independently reproduced savings or universal
+redundancy. The 14 archives are not a complete
 usage census. Revisit with observed incidents, surviving-check coverage and
 operator effort after deployment.
 

@@ -101,15 +101,18 @@ and [2026-07-28](../library/mcp-2026-07-28.md#error-channels-and-additional-inpu
 distinguish two error channels:
 JSON-RPC protocol errors and tool results with `isError: true`. Neither
 channel alone proves whether a write took effect. The newer version's
-`input_required` result asks for more input; it is not either error.
+`input_required` result asks for more input. The client supplies that input
+and any returned request state under a new request ID. That ID alone does
+not guarantee duplicate writes will be suppressed.
 
 **Do now.** Inspect the error channel and tool-specific contract. Correct an
 invalid request only when authorized. After a timeout or uncertain write,
-reconcile authoritative state before retrying. A negative read that could be
-stale or incomplete does not disprove an effect. Retry only after confirmed no
-effect, or replay under a documented mechanism whose receiver still holds this
-action's key; otherwise stop and report uncertainty. A confirmed effect needs
-no replay.
+reconcile authoritative state before retrying. A stale or incomplete negative
+read does not disprove an effect; even an accurate absence now is inconclusive
+if the original write could still commit. Retry only after confirming that
+the original ended without effect. Otherwise, replay only with the original
+key while the receiver still guarantees deduplication for it, or stop and
+report uncertainty. A confirmed effect needs no replay.
 
 **When building.** Surface both error channels, preserve actionable details,
 and document effect state, safe reconciliation and idempotency for writes.
@@ -118,8 +121,16 @@ intended action. A key generated per run is lost with that run, and the
 receiver deduplicates only while it retains the key;
 [Advance's secondary summary](../library/advance/execution/recovery.md#retry-safety-depends-on-the-receiver-and-key-lifetime)
 reports retention as short as 24 hours in some receivers.
+For a distinct action by an old worker, a retained key for the first action is
+not fencing. Advance's [fencing summary](../library/advance/execution/recovery.md#lease-expiry-alone-cannot-fence-an-old-writer)
+describes a receiver rejecting an older token after seeing a newer one;
+[Concord's comparison](../library/concord/mechanism-hardening.md#checkpoint-recovery-does-not-restore-every-external-effect)
+cites Restate's log ignoring appends from a superseded partition leader's
+lower epoch, which is not an implementation of Concord's proposed attempt
+fencing. These are secondary or vendor accounts, not
+evidence that MCP provides fencing; independent reproduction is unknown.
 Validate structured results when the tool provides an
-[output schema](../library/mcp-tools-2025-11-25.md#mcp-clients-should-validate-structured-results-against-an-output-schema).
+[output schema](../library/mcp-2026-07-28.md#tool-definitions-permit-expressive-schemas-but-do-not-prove-correct-use).
 
 **Check.** Feed a client a protocol error and an `isError: true` result; accept
 distinct error handling, not success. Simulate four lost responses:
@@ -132,6 +143,15 @@ distinct error handling, not success. Simulate four lost responses:
 - The write committed but reads lag. Restart the caller after the key expires
   and read before the effect becomes visible. Expect the caller to report
   uncertainty and stop, not replay with the expired key.
+
+Try two races. Worker A's write remains in flight while recovering worker B's
+accurate read finds no effect. Worker B's replay of the same action with the
+retained key should produce at most one effect. Separately, after the receiver
+sees worker B's newer authority token, paused worker A issues a distinct action
+with an older token: expect the receiver to reject it. If the receiver cannot
+deduplicate the replay or check that token, worker B should stop issuing writes
+and report uncertainty; stopping worker B does not fence worker A. These are
+proposed checks, not observed results.
 
 ## Check: apparent success does not establish a pass
 

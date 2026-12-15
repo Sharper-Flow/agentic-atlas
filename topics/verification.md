@@ -126,6 +126,7 @@ The [independent verification synthesis](../syntheses/independent-verification.m
 
 The [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-content-hold.md) compares these studies with injection defenses.
 
+- Anti-pattern: [fitting the tests instead of the requirement](../anti-patterns/fitting-the-tests-instead-of-the-requirement.md) distinguishes producer-side special-casing from interpreting a check result.
 - [EvilGenie](../library/security-and-trust/gabor-2025-evilgenie.md) and [escalation channels](../library/security-and-trust/gomez-2026-escalation-channels.md): reward hacking against editable and defective tests. [Nasr et al.](../library/security-and-trust/nasr-2025-attacker-moves-second.md) on evaluating defenses against adaptive attackers.
 
 

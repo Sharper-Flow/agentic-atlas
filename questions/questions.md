@@ -129,15 +129,23 @@ Copy this form into the register; replace prompts with supported details.
 - Topic: [Context](../TOPICS.md#context), [Verification](../TOPICS.md#verification),
   [Security and trust](../TOPICS.md#security-and-trust).
 - Status: open.
+- Scope: coding agents making repository changes, starting with restrictions
+  on which files they may edit.
 - Evidence: the [rule text and enforcement synthesis](../syntheses/rule-text-and-enforcement.md)
-  compares test passes under written guidance, voluntary escalation and
-  prevention at direct tool calls; these are different outcomes, not a settled ranking.
-  [Charcoal found no same-rule comparison](../library/charcoal/09-agent-rules.md#enforcement-and-wording-have-not-been-compared-directly);
-  ImpossibleBench's read-only ablation comes closest, with the
-  [limits the synthesis states](../syntheses/rule-text-and-enforcement.md#what-would-settle-the-comparison).
-- Evidence needed: matched tests of the same rule and tasks with written
-  guidance and enforcement; measure violations, false blocks, recovery, task
-  utility and total cost across attempts.
+  distinguishes test passes under written guidance from changes in hacking
+  rates with voluntary escalation and prevention of direct calls in a mock
+  tool-veto test. These outcomes do not rank the controls.
+  [TellOnce compared the same rules as text and with run-time checks](../syntheses/rule-text-and-enforcement.md#what-changes-when-the-rules-stay-the-same)
+  for simulated preferences, not repository edits, and the checks used more
+  computation. [ImpossibleBench varied
+  file access](../syntheses/rule-text-and-enforcement.md#what-would-settle-the-comparison)
+  but measured more than forbidden edits. [Zhao et al. found a check could
+  break a different task type](../syntheses/rule-text-and-enforcement.md#when-a-check-travels-to-the-wrong-task)
+  but did not compare the check with prose.
+- Evidence needed: compare the same restriction as written guidance, a tool
+  veto and both at a matched budget. Include authorised exceptions and tasks
+  outside the rule's scope. Independently measure violations, false blocks,
+  recovery and accepted changes; count total cost across all attempts.
 - Reopen if: models, rules, tool boundaries or task conditions change.
 
 ## When does moving evidence help more than shortening the input?

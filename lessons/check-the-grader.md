@@ -65,11 +65,35 @@ requirements the grader actually tested. This extends
 [Advance's proposed delivery and obedience measures](../library/advance/briefs/seeded-constraint-evaluation.md#a-rule-being-delivered-and-a-rule-being-obeyed-are-different-measurements)
 to the grader itself. Advance did not run that evaluation.
 
+### Did the check apply, and did it run?
+
+In [Mehtiyev et al.'s stale-command case](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#the-stale-test-command-failed-silently-and-task-success-did-not-show-the-cost),
+64 of the 80 runs given the stale test command included at least one call
+that ran no tests. The command failed, but Claude Code flagged none of these
+calls as errors after the output passed through `tail` or `head`. Bugs were
+fixed in nearly every run under every condition. A working patch does not
+show that the documented check ran. The [study](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#evaluation-setup)
+used two models in one harness and graded fixes separately with the
+repository tests restored.
+
+[Voria et al.](../library/decision-governance/voria-2026-context-file-adherence.md#the-measuring-scripts-were-permissive-by-default-and-about-seven-in-ten-were-faithful)
+measured context-file compliance with scripts that one local model wrote.
+2,569 of 4,123 accepted scripts returned true on a commit that touched no
+relevant file. That can inflate compliance if the applicability filter misses
+such cases. Errors also ran the other way: one reviewer judged 67 of 94
+sampled scripts faithful, and the most common error was enforcing an
+example as a literal requirement.
+
+Try a hypothetical rule requiring tests for changed parsers. A prose-only edit is outside
+scope. A parser edit with no tests collected lacks verification. A passing
+test under a different name from the example can still satisfy the rule.
+Check which cases actually ran before counting a pass or rejecting a result.
+
 ## Evidence and confidence
 
-Primary code and project reports support the scoped failure modes, not a
-general grader error rate. Independent reproduction, acceptance and total
-costs are unknown.
+Primary code, project reports and preprints support these failure modes,
+not a general grader error rate. Independent reproduction, human acceptance
+and total costs are unknown.
 
 ## Related research and revision
 

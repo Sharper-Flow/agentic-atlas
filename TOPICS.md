@@ -18,8 +18,11 @@ and the [glossary](concepts/glossary.md) alongside the map.
   [security and trust](topics/security-and-trust.md), and the
   [feedback and acceptance synthesis](syntheses/feedback-and-acceptance.md).
 - Choosing where and how to review: [review placement and reviewer independence](syntheses/review-placement.md).
+- Combining parallel changes: [merge evidence](syntheses/what-keeps-parallel-agent-work-correct-when-merged.md)
+  and [how to check the result](patterns/check-the-combined-change.md).
 - Retrying a write or resuming: [state, concurrency and recovery](topics/state-concurrency-and-recovery.md),
-  the [MCP error contract](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors),
+  the [MCP 2026-07-28 error contract](library/mcp-2026-07-28.md#error-channels-and-additional-input-results-have-different-meanings)
+  ([2025-11-25 for older deployments](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)),
   and the [retry proposal](patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry).
 
 ## Understanding the work
