@@ -1,20 +1,21 @@
 # Do context resets help long-running agents?
 
 Scope: clearing or replacing an agent's conversation history during a task
-while keeping its workspace or best result, judged by task outcome at a
-matched budget.
+while keeping its workspace or best result, judged by task outcome and
+the resources spent.
 
 ## Best-supported answer
 
-On graded optimization and research tasks, yes, in two independent studies,
-with limits. Restarting from the best candidate with an empty context beat
-continuing and parallel agents at a matched budget on three of four tasks
-([Tan et al.](../library/tan-2026-scaling-discovery-requires-forgetting.md#forgetting-teams-beat-parallel-agents-on-three-of-four-tasks-at-a-matched-budget)),
-and forking with a fresh context while keeping the workspace beat single and
-best-of-4 runs on 12 of 13 tasks
-([Cai et al.](../library/cai-2026-fork-and-flush.md#fork-and-flush-beat-single-runs-and-best-of-4-at-a-matched-budget)).
-Whether resets help software engineering work judged by tests, review or
-merge is untested in these sources, and neither study says when to reset.
+On graded optimization tasks, direct comparisons favour clearing context,
+within limited conditions. In [Tan et al.'s table 3](../library/tan-2026-scaling-discovery-requires-forgetting.md#from-the-same-plateaued-ahc014-state-forgetting-gained-more-than-continuing-at-lower-spend),
+30 more proposals per agent from the same AHC014 plateau yielded team gains
+of 9.2% after forgetting versus 1.4% continuing (three replicates); spending
+was unequal, $15.32 versus $24.67 per replicate. Forgetting retained the best
+candidate and score, reissued instructions and discarded search state too.
+In [Cai et al.'s section 5.3](../library/cai-2026-fork-and-flush.md#fork-and-flush-ablations-both-improve-the-normalized-average),
+flush only scored 0.55 versus 0.45 for a single run on the normalized mean
+across 11 tasks. Neither establishes benefit for human-accepted engineering
+work or a general reset schedule.
 
 ## Scope and currency
 
@@ -28,11 +29,11 @@ merge is untested in these sources, and neither study says when to reset.
 
 ## Sources and dependencies
 
-- Two independent runs with different harnesses, models, tasks and reset
+- Two independent runs with different harnesses, models, task sets and reset
   designs: [Tan et al.](../library/tan-2026-scaling-discovery-requires-forgetting.md#evaluation-setup)
   and [Cai et al.](../library/cai-2026-fork-and-flush.md#evaluation-setup).
 - Mechanism evidence from other settings:
-  [Camassa and Shiller](../library/camassa-2026-instruction-induction-conflict.md#repeated-contrary-examples-in-history-erode-instruction-following-in-every-model-tested)
+  [Camassa and Shiller](../library/camassa-2026-instruction-induction-conflict.md#contrary-chat-examples-reduced-instruction-following-in-some-conditions-for-each-model)
   (chat, hardcoded history) and
   [Arike et al.](../library/arike-2025-goal-drift.md#drift-rose-when-earlier-turns-were-replaced-with-noise-suggesting-pattern-matching)
   (simulated trading agent; suggestive only).
@@ -40,30 +41,43 @@ merge is untested in these sources, and neither study says when to reset.
   [Breunig's talk](../library/breunig-2026-state-of-context-engineering.md#breunig-hypothesizes-context-inertia-in-long-running-agents)
   cites both studies;
   [Anthropic's post](../library/rajasekaran-2025-effective-context-engineering.md#anthropic-recommends-compaction-external-notes-and-sub-agents-for-long-horizon-work)
-  recommends compaction and notes without measurements.
+  predates these papers and recommends compaction and notes without measurements;
+  a connection to resets is an inference, not a citation.
 
 ## Agreement and conflict
 
-- Outcome: both studies favour resets at a matched budget. Units differ: Tan
-  et al. compare means of task scores (for example AHC014, the mean of 30 test
-  cases); Cai et al. compare a min–max normalized mean across tasks. Tan et
-  al.'s budget is dollars per replicate; Cai et al.'s is compute credits.
-- Exceptions: in Tan et al. parallel agents kept improving on Frontier-CS and
-  gains shrank with each reset; nanochat gains were small.
-- Mechanism: Tan et al. measure edits and reasoning tokens shrinking and
-  recovering after a reset; Cai et al. measure runs staying in an idea basin.
-  These are different measures of a similar narrowing, not the same finding.
+- Combined systems: [Tan et al.'s communicating team with forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md#a-communicating-team-with-forgetting-had-the-best-mean-and-best-run-scores-on-all-four-tasks)
+  had the best mean on all four tasks against single and parallel agents;
+  communication and forgetting are confounded. [Cai et al.'s fork-and-flush](../library/cai-2026-fork-and-flush.md#fork-and-flush-beat-single-runs-and-best-of-4-at-a-matched-budget)
+  had the highest mean on 12 of 13 tasks, except LWE-rec. Neither combined
+  comparison isolates resetting.
+- Units differ: Tan et al. compare task scores, with AHC014 itself averaging
+  30 test cases; Cai et al.'s ablation aggregates min–max normalized scores.
+  Tan et al. report dollars per replicate; Cai et al. use compute credits.
+  The studies overlap in tasks but differ in models, harnesses and designs;
+  neither reproduces the other.
+- Exceptions: in Tan et al. parallel agents kept improving on Frontier-CS;
+  gains generally, but not always, shrank across resets, and nanochat gains
+  were small.
+- Mechanism: [Tan et al.](../library/tan-2026-scaling-discovery-requires-forgetting.md#edits-and-reasoning-shrink-as-an-agents-history-grows-and-recover-after-a-reset)
+  measure shrinking edits and reasoning tokens; convergence on a good solution
+  is an alternative to anchoring. [Cai et al.](../library/cai-2026-fork-and-flush.md#runs-settle-into-idea-basins-that-a-flush-can-escape)
+  measure idea distance, not edit size. These are different measures.
+- Timing: [Cai et al.'s appendix D](../library/cai-2026-fork-and-flush.md#fixed-schedules-and-plateau-triggers-have-mixed-evidence)
+  reports 15 of 25 development runs exhausted the budget before a plateau
+  trigger fired. Two fixed schedules beat single runs on six development tasks,
+  but neither dominated; this is not a general scheduling rule.
 - Neither study reports human review, so cost per accepted result in the
   collection's sense does not apply.
 
 ## Interpretation and limits
 
-Inference, not a source claim: accumulated history appears to narrow what an
-agent tries, and a fresh context that keeps the useful state can widen it
-again. The chat and trading results show history steering behaviour in other
-settings, but they do not test resets. Aggressive resets can lose context
-that matters, as Anthropic warns. Equal-budget comparisons on engineering
-tasks with human acceptance, with reset timing varied, would test this.
+Inference, not an established mechanism: accumulated history may narrow what
+an agent tries, though convergence also fits shrinking edits. The chat and
+trading results concern other settings, not resets. Anthropic warns that
+aggressive compaction can lose critical context; applying that warning to
+resets is an inference. Equal-budget comparisons on engineering tasks with
+human acceptance, varying timing and retained state, would test applicability.
 
 ## Open questions
 

@@ -114,14 +114,18 @@ Copy this form into the register; replace prompts with supported details.
   [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
 - Status: investigating.
 - Evidence: [synthesis](../syntheses/do-context-resets-help-long-running-agents.md).
-  Fixed-schedule resets that keep the best candidate or the workspace beat
-  continuation at a matched budget on graded optimization tasks
-  ([Tan et al.](../library/tan-2026-scaling-discovery-requires-forgetting.md#forgetting-teams-beat-parallel-agents-on-three-of-four-tasks-at-a-matched-budget);
-  [Cai et al.](../library/cai-2026-fork-and-flush.md#fork-and-flush-beat-single-runs-and-best-of-4-at-a-matched-budget)).
-  Neither tests when to reset, and neither covers human-accepted engineering work.
+  [Tan et al.](../library/tan-2026-scaling-discovery-requires-forgetting.md#from-the-same-plateaued-ahc014-state-forgetting-gained-more-than-continuing-at-lower-spend)
+  compare forgetting with continuing from the same AHC014 plateau at equal
+  proposal count but unequal cost; [Cai et al.](../library/cai-2026-fork-and-flush.md#fork-and-flush-ablations-both-improve-the-normalized-average)
+  report a higher normalized mean for flush only than single runs over 11 tasks.
+  [Cai's timing tests](../library/cai-2026-fork-and-flush.md#fixed-schedules-and-plateau-triggers-have-mixed-evidence)
+  do not establish a general schedule. Neither study covers human-accepted
+  engineering work. [Charcoal's secondary account](../library/charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements)
+  reports summaries omitting user process constraints and scope exclusions;
+  omission is not observed violation.
 - Evidence needed: equal-budget comparisons on software engineering tasks
   that vary reset timing and what is carried over (workspace, notes, best
-  result), count all attempts and their cost, and define acceptance
-  (passing tests, review or merge).
+  result, user constraints and exclusions), count all attempts and their cost,
+  and define acceptance (passing tests, review or merge).
 - Reopen if: a new model or harness changes whether resets help, or an
   adaptive trigger beats a fixed schedule.
