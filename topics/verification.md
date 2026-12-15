@@ -44,6 +44,7 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) measures repository-rule effects in one agent setup, not enforcement.
 - [Agent tooling: selection and feedback](../library/charcoal/10-agent-tooling.md)
 - [Multi-agent failures: handoffs, stopping and verification](../library/charcoal/18-multi-agent-failures.md)
+- [Passes Alone, Fails Together](../library/xia-2026-passes-alone-fails-together.md): a clean textual merge of patches that each pass does not show the combined result passes.
 - [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)
 - [Charcoal’s source register and verification limits](../library/charcoal/sources.md)
 - Contracts: [GNU grep exit status](../library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception) and [MCP error channels](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors).

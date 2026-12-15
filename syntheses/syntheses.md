@@ -58,6 +58,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [What drives the cost of an agent run, and which levers lower it?](what-drives-agent-run-cost-and-which-levers-lower-it.md) —
   [cost and models](../TOPICS.md#cost-and-models); token counts did not
   track billed cost, and no study reports cost per accepted change.
+- [What keeps parallel agent work correct when it is merged?](what-keeps-parallel-agent-work-correct-when-merged.md) —
+  [state, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery);
+  how often interference happens before review is unknown.
 
 ## Compact template
 

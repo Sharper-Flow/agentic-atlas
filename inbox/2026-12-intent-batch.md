@@ -56,8 +56,9 @@
   curated as [luitel-2024-requirements-completeness](../library/intent/luitel-2024-requirements-completeness.md).
   A short record; an encoder model surfacing missing terms, mostly noise.
 - [Liu, Agents Cannot Hand Over What They Have Not Yet Understood, arXiv 2611.18642](https://arxiv.org/abs/2611.18642):
-  deferred; measures loss of learned knowledge through handoff notes, which
-  bears more on state and recovery than on constraints.
+  deferred here, then curated in the state and recovery batch as
+  [liu-2026-agents-cannot-hand-over](../library/liu-2026-agents-cannot-hand-over.md);
+  it measures loss of learned knowledge through handoff notes.
 - [Dongre et al., Drift No More? Context Equilibria in Multi-Turn LLM Interactions, arXiv 2510.07777](https://arxiv.org/abs/2510.07777):
   deferred; goal drift in conversation, to assess against Arike and Menon in a
   follow-up.

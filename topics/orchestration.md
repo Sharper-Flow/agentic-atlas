@@ -79,6 +79,7 @@ An Advance report summarizes one study in which a [decision controller raised co
 - Worked proposal: [compare delegation with direct work](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs).
 - Vendor rationale: [why OpenCode made delegation asynchronous](../library/opencode-2-0-announcement.md#let-the-primary-agent-keep-working-during-delegation). The announcement reports no cost or outcome measurement.
 - Model escalation: a [simulated small-model-first cascade](../library/zhou-2026-timeout-cascades.md) and a [learned router after a few cheap turns](../library/son-2026-swe-router.md); see the [cost synthesis](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md).
+- [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md) measures one manager-and-engineers design against a single agent: higher scores at higher cost, without budgets matched; see [parallel merging](state-concurrency-and-recovery.md#integrate-parallel-work).
 
 
 ## Adjacent guides

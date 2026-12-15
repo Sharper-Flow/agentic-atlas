@@ -28,6 +28,11 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 
 ## Integrate parallel work
 
+- [Parallel-merge synthesis](../syntheses/what-keeps-parallel-agent-work-correct-when-merged.md): constructed interface changes failed together after clean merges, while reviewed history showed almost none; how often this happens in parallel agent work before review is unknown.
+- [Passes Alone, Fails Together](../library/xia-2026-passes-alone-fails-together.md): constructed interface changes failed together after clean merges in 105 of 108 runs; a message describing the completed change recovered 82%.
+- [MergeGym lineage](../library/subramanian-2026-mergegym-lineage.md): nearly half of sampled textual conflicts came from pull requests with disjoint authored files.
+- [NP-Bench](../library/muku-2026-np-bench-coordination-planner.md): exact contract changes given up front recovered a breaking change; disjoint scopes removed conflicts in simulation.
+- [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md): separate worktrees beat a shared workspace, at higher cost than one agent and without matched budgets.
 - An Advance [parallel-merging survey](../library/advance/execution/parallel-merging.md) describes clean merges that break builds or tests; its reported share has an unclear denominator and is not an agent failure rate.
 - Source reading: [Gas Town's merge queue](../library/the-landscape/gastown-2026-source-reading.md) is documented as batch-then-bisect, but at the pinned commit branches merge one at a time.
 - Advance's [agreement history](../experiences/advance-agreements.md#example-bounded-authority-and-promotion) records a serialized, test-gated merge direction, not evidence of an implemented queue.
@@ -36,6 +41,7 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 
 ## What a summary keeps
 
+- [Agents Cannot Hand Over What They Have Not Yet Understood](../library/liu-2026-agents-cannot-hand-over.md): in synthetic worlds, notes written from earlier notes lost most of what was learned; a note written from the full record regained most of it.
 - [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md): work kept on disk survives compaction; rules stated only in conversation erode with each compaction.
 
 ## Restart with a fresh context
@@ -44,6 +50,7 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - [Reset timing and carry-over question](../questions/questions.md#when-should-an-agent-clear-its-context-and-what-must-carry-over).
 - [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) and [Fork-and-Flush](../library/cai-2026-fork-and-flush.md) restart from the best candidate or the workspace on graded tasks.
 - Vendor guidance: [Anthropic on compaction and external notes](../library/rajasekaran-2025-effective-context-engineering.md).
+- Vendor practice: [Effective harnesses for long-running agents](../library/young-2025-anthropic-long-running-agent-harnesses.md) resumes from git history, a progress file and a feature list; it reports no measurements.
 
 ## Recover after interruption or refusal
 
