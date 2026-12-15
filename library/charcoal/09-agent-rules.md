@@ -24,7 +24,7 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 ### One negative constraint stood out in one configuration
 
-Zhang et al. tested Claude Code with Opus 4.6 on 58 Python SWE-bench Verified tasks. Removing the prohibition on unrelated refactoring cut pass rates by 20 points (p = 0.016). It was the only individually significant rule in their ablation and would not survive strict multiple-comparison correction. Random and curated rules both helped by 13.8 points, which the authors read as context priming rather than rule content. Charcoal checked this study's primary text.
+Zhang et al. tested Claude Code with Opus 4.6 on 58 Python SWE-bench Verified tasks. Removing the prohibition on unrelated refactoring cut pass rates by 20 points (p = 0.016). It was the only individually significant rule in their ablation and would not survive strict multiple-comparison correction. Every individually beneficial rule was a negative constraint. Random and curated rules both helped by 13.8 points, which the authors read as context priming rather than rule content. Charcoal checked this study's primary text.
 
 [Charcoal, line 9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L9); [Zhang et al.](https://arxiv.org/abs/2604.11088).
 
@@ -60,6 +60,6 @@ For local 7–35B coding models, Charcoal proposes fewer, higher-priority rules,
 
 ### Enforcement and wording have not been compared directly
 
-Charcoal found no comparison of the same rule as prose, a hook and a path-scoped instruction, or of these rules on local 7–35B coding models. The individual-rule result comes from one frontier setup. This gap limits transfer; it is not evidence that enforcement and prompts are equally reliable.
+Charcoal’s central judgment is to enforce what must not slip: Anthropic’s guidance, as relayed by a reviewer, calls `CLAUDE.md` instructions non-deterministic, while hooks and permission rules apply regardless of the model’s choice. Charcoal would therefore enforce secret access, protected paths and irreversible operations with permissions, hooks or CI, and use prose to explain exceptions. It found no comparison of the same rule as prose, a hook and a path-scoped instruction, or of these rules on local 7–35B coding models. The individual-rule result comes from one frontier setup. This gap limits transfer; it is not evidence that enforcement and prompts are equally reliable.
 
-[Charcoal, line 55](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L55).
+[Charcoal, line 3](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L3); [line 9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L9); [line 55](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L55); [Anthropic](https://code.claude.com/docs/en/best-practices).
