@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd3
 kind = "research report"
 date = "2026-12-11"
 topics = ["cost-and-models", "the-landscape"]
-related = ["advance-harness-comparison"]
+related = ["advance-harness-comparison", "advance-harness-first-requests"]
 +++
 
 # Restricted-tool baseline for omp
@@ -25,3 +25,5 @@ The authors report 31,531 characters for the default system prompt and 11 tool s
 This is a character count from session construction, not a provider request or tokenizer measurement; the source's four-characters-per-token conversion is approximate. No model call, provider, project extensions, MCP, memory or later turns were included. The replacement prompt was a placeholder and may omit required project rules. The measurement scripts are available in the pinned repository; no functional rerun by another party is reported, and the default row repeats the same authors' earlier measurement rather than reproducing it independently. Independent reproduction and acceptance outcomes are unknown. This directly applies to this configuration, not real end-to-end costs.
 
 The measurement **extends** the [earlier static comparison](comparison.md#static-source-reading-did-not-measure-a-live-request): it measures omp construction, but still does not capture a provider request. The [case](../../../experiences/advance-harness-baseline.md#example-restricting-the-omp-tool-set) records the attempt.
+
+The [first-request report](first-requests.md#pi-and-omp-counts-used-library-construction-instead-of-capture) reports the same omp default construction measurement; this default is not an independent reproduction. That report also captures four other harnesses against a stub, using a different method.
