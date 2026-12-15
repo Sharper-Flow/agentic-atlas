@@ -139,6 +139,11 @@ reads the same history for recurring pressures and compares them with research.
   to record [experiences](experiences/experiences.md). Browse the resulting
   [lessons](lessons/lessons.md) and [anti-patterns](anti-patterns/anti-patterns.md).
   [Patterns](patterns/patterns.md) propose approaches to try.
+- **What can I run?** Calculate [cost per accepted repair](patterns/cost-per-accepted-result.md#reuse-the-calculation)
+  or replay [a blind review](examples/verification/README.md) and
+  [a tool veto](examples/enforcement/README.md) on synthetic tasks.
+  To test how well readers find evidence, try the
+  [fresh-reader exercise](docs/retrieval.md#fresh-reader-exercise).
 
 Before contributing, read [Organizing records](docs/organization.md), the
 [evidence rubric](docs/evidence.md), and the [retrieval guide](docs/retrieval.md).
@@ -181,8 +186,8 @@ provides them.
 
 Use the [writing guide](docs/writing.md) when writing or reviewing records.
 Manually review the metadata and underlying claims, check for duplicate IDs
-and citations, and verify links and references to related records. Follow
-the checklist in
+and citations, and verify links and references to related records. See
+the automated checks and manual checklist in
 [Organizing records](docs/organization.md#check-the-collection). Agents should
 also follow [AGENTS.md](AGENTS.md).
 
