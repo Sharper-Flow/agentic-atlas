@@ -12,6 +12,9 @@ It covers Goost (December 2025–January 2026), Advance (January–October 2026)
 Concord (July 2026 onward) and the OpenCode host layer that ran the sessions
 (May 2026 onward). [Why we replaced our harnesses](why-we-replaced-our-harnesses.md)
 covers the individual replacement decisions; this synthesis looks across them.
+Here evolution means changes people made over successive generations. Harnesses
+that an agent searches or edits automatically are compared in the
+[orchestration structure synthesis](orchestration-structure.md#best-supported-answer).
 
 ## Best-supported answer
 
@@ -79,6 +82,7 @@ rubber-stamped.
   [KC and Budathoki 2026](../library/kc-budathoki-2026-handoff-debt.md), and
   existing records such as [Wu et al.](../library/human-supervision/wu-action-approval.md),
   [Liu et al.](../library/liu-2024-lost-in-the-middle.md),
+  [Liu 2026](../library/liu-2026-agents-cannot-hand-over.md),
   [Hong et al.](../library/hong-2025-context-rot.md) and
   [Gloaguen et al.](../library/gloaguen-2026-evaluating-agents-md.md).
 
@@ -142,8 +146,8 @@ the time.
 - **Smaller context is not cheaper.** The
   [cost synthesis](what-drives-agent-run-cost-and-which-levers-lower-it.md#best-supported-answer)
   reports billed runs in which prompt-cache traffic was about 80% of the
-  bill and tool-output compression raised cost. That matches the direction
-  of the host pruning measurement in pressure 9.
+  bill and the most aggressive tool-output compression raised cost. That
+  matches the direction of the host pruning measurement in pressure 9.
 - **Governed removal.** Rae et al. describe controls that are easier to add
   than to remove, producing a ratchet, and a higher evidence demand for removal
   than addition ([ratchet](../library/rae-2018-safety-clutter.md#addition-and-removal-pressures-produce-a-ratchet),
@@ -173,6 +177,14 @@ the time.
   main comparison, raw traces solved more tasks than notes, while notes had a
   much smaller initial prompt; initial prompt size is not full takeover cost
   ([raw traces](../library/kc-budathoki-2026-handoff-debt.md#raw-traces-solved-more-than-notes-in-the-main-aggregate-comparison)).
+  In Liu's synthetic text worlds, a chain of short notes learned less than one
+  agent with its whole history, mostly because each note was written from the
+  previous note; a note written from the full record regained most of the loss
+  ([chain](../library/liu-2026-agents-cannot-hand-over.md#every-model-learned-less-through-a-chain-of-notes-than-with-its-whole-history),
+  [cause](../library/liu-2026-agents-cannot-hand-over.md#writing-each-note-from-the-previous-note-caused-most-of-the-loss-changing-the-agent-caused-none)).
+  That fits deriving the start-up packet from durable records rather than
+  from the last summary; the study measured no cost and does not claim
+  transfer to software work.
 
 ### Where research challenges it
 
@@ -221,4 +233,5 @@ the time.
 - 2026-12-15: First version, from the second retrospective pass and six new
   research records.
 - 2026-12-15: review. Compared the pressures with the constraints, cost and
-  convergence syntheses.
+  convergence syntheses, added Liu's hand-over study and separated automated
+  harness evolution.

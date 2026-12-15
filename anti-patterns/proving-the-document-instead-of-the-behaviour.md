@@ -65,7 +65,8 @@ applies the same idea to rubrics. [Overclaiming an acknowledgement](overclaiming
 is a neighbouring mechanism: a status promises more than its reader can
 retrieve. [Treating a check label as sufficient proof](treating-a-check-label-as-sufficient-proof.md)
 is another: there a pass label or digest stands in for the run it should
-identify, while here the check itself examines only text or configuration. After an upgrade, settings can also stay in place with no effect;
+identify, while here the check itself examines only text or configuration.
+After an upgrade, settings can also stay in place with no effect;
 see [recheck harness tuning after a major upgrade](../lessons/recheck-harness-tuning-after-a-major-upgrade.md#observations-and-explanation).
 
 Document checks remain appropriate when the document is the product, such as

@@ -89,3 +89,5 @@ registration and disk presence answered a different question from live effect.
 It is also a case of [proving the document instead of the behaviour](../anti-patterns/proving-the-document-instead-of-the-behaviour.md#cases-and-evidence).
 The [host tuning case](opencode-host-tuning-across-a-major-upgrade.md#example-a-code-mode-flag-the-new-version-ignored)
 records a related failure after an upgrade: a configured flag that no longer did anything.
+The move from prose to a tool-execution gate is one uncontrolled instance of the
+comparison in [when enforcing a rule prevents more violations than stating it](../syntheses/rule-text-and-enforcement.md#what-would-settle-the-comparison).
