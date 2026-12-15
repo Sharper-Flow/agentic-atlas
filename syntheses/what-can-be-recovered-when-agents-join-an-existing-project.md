@@ -43,6 +43,10 @@ for agents.
   changes accepted on an existing project.
 - Lulla is an author of both the Galster and CODEOWNERS studies, and
   Treude of both; they are different datasets and questions.
+- The [Advance brownfield research](../library/advance/intent/advance-intent-brownfield-research.md)
+  is a secondary account of UCRBench, Agrawal et al. and Sadowski et al.,
+  read through summaries; the primary records here confirm its figures and
+  are not independent of it.
 - The context-file
   [synthesis](do-repository-context-files-help-coding-agents.md) covers
   whether such files help; this one covers what exists and what can be

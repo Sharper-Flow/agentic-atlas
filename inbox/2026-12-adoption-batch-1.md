@@ -7,7 +7,10 @@
   Sadowski et al. article, with the public query
   `Sadowski "Lessons from building static analysis tools at Google" Communications of the ACM 2018`;
   that article and the Lutellier thesis were read through a fetch tool that
-  returns a model-written summary of the page.
+  returns a model-written summary of the page; the Sadowski quotations
+  were then rechecked verbatim against the CACM page. The Advance
+  brownfield research record on main is a secondary account of three of
+  these sources; the records link to it.
 - Selection: primary studies of what an existing repository already holds
   (configuration, owners), what can be recovered from it (use cases,
   business rules), and one large-scale practice report on adopting checks
@@ -45,7 +48,8 @@
   [Charcoal's architecture-documentation chapter](../library/charcoal/06-architecture-documentation.md);
   to curate with a batch on context-file content.
 - ["Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories", arXiv 2607.27250](https://arxiv.org/abs/2607.27250):
-  deferred; belongs with the context-file evidence; earlier notes describe
+  deferred; covered secondhand in [the Advance context-files brief](../library/advance/briefs/context-files.md);
+  belongs with the context-file evidence; earlier notes describe
   it as small and underpowered.
 - ["When Instruction Files Go Stale", arXiv 2611.09802](https://arxiv.org/abs/2611.09802):
   duplicate avoided; being curated in the parallel Verification batch.

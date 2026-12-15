@@ -72,7 +72,7 @@ Shared by the claims below (sections II and III).
   effect sizes, table VI).
 - Source quality and rationale: see [study setup](#study-setup).
 - Independent reproduction: unknown.
-- Applicability: as above.
+- Applicability: popular public GitHub repositories with a CODEOWNERS file; see [study setup](#study-setup).
 - Limitations and unknowns: teams are excluded from the comparison.
 - Relations: none.
 
@@ -88,7 +88,7 @@ Shared by the claims below (sections II and III).
   section IV-B1, appendix C).
 - Source quality and rationale: see [study setup](#study-setup).
 - Independent reproduction: unknown.
-- Applicability: as above.
+- Applicability: popular public GitHub repositories with a CODEOWNERS file; see [study setup](#study-setup).
 - Limitations and unknowns: rates understate participation through hidden
   team membership (section VI).
 - Relations: none.

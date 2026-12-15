@@ -5,7 +5,7 @@ source = "Xiao, S., Zhang, Y., Sun, W., Chen, X., Liu, Y., Jin, Z. UCRBench: Ben
 kind = "preprint"
 date = "2025-12-15"
 topics = ["adoption"]
-related = ["agrawal-2026-business-rules-reverse-engineering"]
+related = ["advance-intent-brownfield-research", "agrawal-2026-business-rules-reverse-engineering"]
 +++
 
 # UCRBench: recovering use cases from code
@@ -59,7 +59,10 @@ Shared by the claims below (sections 3 and 4).
 - Applicability: Java projects with good documentation; deep, multi-module
   and domain-specific systems did worse (section 5).
 - Limitations and unknowns: per-project variation is large.
-- Relations: none.
+- Relations: supports
+  [repository evidence needs evaluation before becoming intent](../advance/intent/advance-intent-brownfield-research.md#repository-evidence-needs-evaluation-before-becoming-intent)
+  — this primary read confirms the 49–64% omission range that Advance
+  reports from a summary; it is the same study, not independent evidence.
 
 ### Models produced the wrong granularity and confused actors
 
@@ -71,7 +74,7 @@ Shared by the claims below (sections 3 and 4).
 - Evidence and conditions: [evaluation setup](#evaluation-setup).
 - Source quality and rationale: see [evaluation setup](#evaluation-setup).
 - Independent reproduction: unknown.
-- Applicability: as above.
+- Applicability: well-documented Java projects; see [evaluation setup](#evaluation-setup).
 - Limitations and unknowns: name accuracy is a similarity score, not a
   human judgment of usefulness.
 - Relations: none.

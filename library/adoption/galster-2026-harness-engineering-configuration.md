@@ -82,7 +82,7 @@ Shared by the claims below (section 3, section 6.4).
   and Gemini settings exceeded 20% adoption for any tool (section 5.2).
 - Source quality and rationale: see [study setup](#study-setup).
 - Independent reproduction: unknown.
-- Applicability: as above.
+- Applicability: established, active open-source GitHub projects that carry agent configuration; see [study setup](#study-setup).
 - Limitations and unknowns: content and effect of the files are not
   measured here; the
   [context-file synthesis](../../syntheses/do-repository-context-files-help-coding-agents.md)

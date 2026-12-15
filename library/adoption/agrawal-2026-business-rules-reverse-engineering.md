@@ -5,7 +5,7 @@ source = "Agrawal, G., Das, P., L, P., N, M., Sarvade, A., Manivanan, H., Joshna
 kind = "preprint"
 date = "2026-09-19"
 topics = ["adoption"]
-related = ["xiao-2025-ucrbench-use-case-recovery"]
+related = ["advance-intent-brownfield-research", "xiao-2025-ucrbench-use-case-recovery"]
 +++
 
 # From Code to Requirements: business-rule recovery at one enterprise
@@ -77,10 +77,13 @@ Shared by the claims below (sections 3 and 4).
 - Source quality and rationale: limited; it shows some extracted rules are
   real, not what share are real or what share of real rules were found.
 - Independent reproduction: unknown.
-- Applicability: as above.
+- Applicability: enterprise Java services with test suites and defect-triage records; see [case setup](#case-setup).
 - Limitations and unknowns: no precision or recall; per-service counts
   withheld.
-- Relations: none.
+- Relations: supports
+  [repository evidence needs evaluation before becoming intent](../advance/intent/advance-intent-brownfield-research.md#repository-evidence-needs-evaluation-before-becoming-intent)
+  — this primary read confirms that the report gives no precision or recall,
+  which Advance reports from a summary; same study, not independent evidence.
 
 ### The reported 98% cost reduction compares a measured run with a modeled baseline
 

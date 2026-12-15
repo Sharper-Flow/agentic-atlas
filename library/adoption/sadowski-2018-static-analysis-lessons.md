@@ -5,7 +5,7 @@ source = "Sadowski, C., Aftandilian, E., Eagle, A., Miller-Cushon, L., Jaspan, C
 kind = "magazine article"
 date = "2018-04-01"
 topics = ["adoption"]
-related = ["vijayvergiya-2024-autocommenter"]
+related = ["advance-intent-brownfield-research", "vijayvergiya-2024-autocommenter"]
 +++
 
 # Lessons from Building Static Analysis Tools at Google
@@ -17,7 +17,8 @@ related = ["vijayvergiya-2024-autocommenter"]
 - Last checked: 2026-12-15, through a fetch tool's summaries of the
   [CACM page](https://cacm.acm.org/?p=95791) and a
   [course copy of the PDF](https://6826.csail.mit.edu/2020/papers/google-analysis-cacm.pdf);
-  numbers below were confirmed in both, but quotations are not verbatim.
+  numbers below were confirmed in both, and the quoted phrases were
+  rechecked against the CACM page text on 2026-12-15.
 - Environment: Google's monolithic repository, Tricorder code-review
   analysis, Error Prone and Clang compile-time checks.
 - Stale triggers: later reports from Google; agent-generated changes, which
@@ -76,7 +77,7 @@ related = ["vijayvergiya-2024-autocommenter"]
   10% are disabled until improved; code-review checks may carry up to 10%
   effective false positives, compiler checks none.
 - Evidence and conditions: [report setup](#report-setup). Reviewers
-  clicked "Please fix" more than 5,000 times a day against 250 "Not useful"
+  clicked "Please Fix" more than 5,000 times a day against 250 "Not useful"
   clicks.
 - Source quality and rationale: limited; a description of practice, not a
   comparison with alternatives.
@@ -85,11 +86,16 @@ related = ["vijayvergiya-2024-autocommenter"]
   monorepo; specialized domains may need other workflows (authors).
 - Limitations and unknowns: no controlled comparison with baseline files or
   inventory-first adoption.
-- Relations: extends
-  [ratcheting existing debt needs exception review](../charcoal/13-static-checks.md#ratcheting-existing-debt-needs-exception-review)
-  — a large-scale practice of enforcing on new or changed code and only
-  after cleanup, where the Charcoal chapter proposes baselines without
-  reported outcomes.
+- Relations:
+  - extends
+    [ratcheting existing debt needs exception review](../charcoal/13-static-checks.md#ratcheting-existing-debt-needs-exception-review)
+    — a large-scale practice of enforcing on new or changed code and only
+    after cleanup, where the Charcoal chapter proposes baselines without
+    reported outcomes.
+  - supports
+    [existing checks can guide incremental adoption](../advance/intent/advance-intent-brownfield-research.md#existing-checks-can-guide-incremental-adoption)
+    — this primary read confirms the changed-code and cleanup-first practice
+    that Advance cites from its review; same report, not independent evidence.
 
 ## Findings
 
