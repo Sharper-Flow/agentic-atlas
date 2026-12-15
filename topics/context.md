@@ -39,6 +39,7 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 ## How should context be judged and loaded?
 
 - [CAFE(S) context quality](../library/houck-2026-cafes-context-quality.md) and [Charcoal's discussion](../library/charcoal/17-context-quality-cafes.md)
+- [AX session scoring](../library/fu-2026-agent-experience-context-health.md#naturalistic-ratings-depended-on-the-scoring-configuration-and-incomplete-transcripts) operationalizes four CAFE dimensions, but ratings depend on configuration and partial transcripts; security is excluded.
 - [Meta's precomputed context files](../library/ganeriwal-2026-meta-precomputed-context-files.md)
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
 - Measurable context-file instructions were mostly followed always or never in real commits ([context-file adherence](../library/decision-governance/voria-2026-context-file-adherence.md#instructions-were-mostly-followed-always-or-never)). In one personal harness, total rule text kept growing after the always-loaded file was capped ([lessons outliving failures](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md#total-rule-text-kept-growing-after-the-always-loaded-file-was-capped)).
