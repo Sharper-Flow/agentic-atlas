@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad
 kind = "research synthesis"
 date = ""
 topics = ["intent", "context"]
-related = ["charcoal-planning-decisions"]
+related = ["charcoal-planning-decisions", "vijayvargiya-2026-ambig-swe", "li-2026-swe-clar"]
 +++
 
 # Communicating with agents: outcomes, proof and what agents may not ask
@@ -14,7 +14,10 @@ related = ["charcoal-planning-decisions"]
 
 Source: [Charcoal report](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md). Last checked: 2026-12-14.
 
-The evidence below comes from the published Charcoal report. Atlas checked the report, not the underlying studies or runs. Independent reproduction is unknown. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
+Atlas checked the Charcoal report and the original Ambig-SWE and SWE-Clar
+results linked below. Other cited results remain at their stated check depth.
+Atlas did not rerun the studies. Recheck when the models, tasks or methods
+change; budgets, retries and human effort are unknown unless reported.
 
 Topics: [Intent](../../TOPICS.md#intent), [Context](../../TOPICS.md#context).
 
@@ -54,14 +57,20 @@ Charcoal cites reviewer-reported results: IFScale reports declining compliance a
 
 ### Coding performance does not predict asking for clarification
 
-Charcoal reports that in Ambig-SWE table 2, under a neutral prompt, Sonnet 4, Sonnet 3.5 and Haiku 3.5 missed the need to clarify within the first three turns on 44%, 81% and 97% of underspecified issues. With strong encouragement to ask, Sonnet 4’s miss rate fell to 18% and Haiku 3.5’s to 66%. Qwen 3 Coder missed 100% under every prompt despite SWE-bench performance comparable to Sonnet 4. Charcoal’s register records the primary text as read; GPT-4o simulated the user, and miss rates change with prompt wording.
-
-[Charcoal, line 36](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L36); [Charcoal register, line 14](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/sources.md#L14); [Ambig-SWE table 2](https://arxiv.org/html/2502.13069v3#S4.T2); [Ambig-SWE limitations](https://arxiv.org/html/2502.13069v3#S7).
+[Ambig-SWE table 2](../vijayvargiya-2026-ambig-swe.md#strong-prompting-reduced-missed-clarification-for-some-models-and-worsened-it-for-others)
+measured missed questions in the first three turns with simulated users.
+[Charcoal uses the comparison](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L34-L38)
+to caution against inferring clarification skill from coding performance.
+Prompt changes helped some models and hurt others. This is one benchmark,
+not evidence about how often real users must intervene.
 
 extends: [Investigate facts but ask about preferences](07-planning-decisions.md#investigate-facts-but-ask-about-preferences) — Charcoal, line 36; Ambig-SWE adds model- and prompt-dependent miss rates to HumanEvalComm’s report that responses often produced code rather than questions. The three-turn window measures missed questions, not how often requirements are missing.
 
 ### Complete requirements beat simulated clarification in SWE-Clar
 
-Charcoal reports that on SWE-Clar’s 100 paid greenfield commissions, GPT-5.6 Luna and GLM-5.3 Flash scored about 5–6% without client interaction, 39–49% with simulated clarification and 71–75% with complete requirements. The chapter does not name the score’s measure. Charcoal’s register records the primary text as read. A simulated client is not a human acceptance decision, and the result does not establish that every ambiguity warrants a question.
-
-[Charcoal, line 36](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L36); [Charcoal register, line 15](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/sources.md#L15); [SWE-Clar](https://arxiv.org/html/2610.31854v1#S3.SS3).
+[SWE-Clar measured task pass rates](../li-2026-swe-clar.md#simulated-clarification-improved-pass-rates-but-left-a-gap-to-complete-requirements)
+on tasks reconstructed from 100 paid greenfield commissions.
+[Charcoal cites the gap](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L36)
+to motivate providing constraints upfront. The original used pass/fail
+acceptance tests and a simulated client, not a delivery decision by the
+people who commissioned the work.

@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad
 kind = "research synthesis"
 date = ""
 topics = ["context", "security-and-trust", "verification"]
-related = ["charcoal-task-briefs"]
+related = ["charcoal-task-briefs", "zhang-2026-agent-rules"]
 +++
 
 # Agent rules: what deserves standing attention
@@ -14,7 +14,7 @@ related = ["charcoal-task-briefs"]
 
 Source: [Charcoal report](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md). Last checked: 2026-12-14.
 
-The evidence below comes from the published Charcoal report. Atlas checked the report, not the underlying studies or runs. Independent reproduction is unknown. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
+The evidence below comes from the published Charcoal report. Atlas checked the report and Zhang et al.'s primary text, not the other underlying studies or runs. Independent reproduction is unknown. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
 
 Topics: [Context](../../TOPICS.md#context), [Security and trust](../../TOPICS.md#security-and-trust), [Verification](../../TOPICS.md#verification).
 
@@ -24,7 +24,7 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 ### One negative constraint stood out in one configuration
 
-Zhang et al. tested Claude Code with Opus 4.6 on 58 Python SWE-bench Verified tasks. Removing the prohibition on unrelated refactoring cut pass rates by 20 points (p = 0.016). It was the only individually significant rule in their ablation and would not survive strict multiple-comparison correction. Every individually beneficial rule was a negative constraint. Random and curated rules both helped by 13.8 points, which the authors read as context priming rather than rule content. Charcoal checked this study's primary text.
+Charcoal reports Zhang et al.'s experiment with Claude Code and Opus 4.6 on Python SWE-bench Verified tasks. In the [35-task ablation](../zhang-2026-agent-rules.md#removing-one-negative-rule-lowered-the-observed-pass-rate), removing the prohibition on unrelated refactoring cut the pass rate by 20 percentage points (nominal p = 0.016). It was the only individually significant rule and would not survive strict multiple-comparison correction. Each rule with a beneficial point estimate above the authors' threshold was a negative constraint. In a separate [58-task comparison](../zhang-2026-agent-rules.md#curated-and-random-rules-tied-in-a-screened-comparison), random and curated rules both scored 13.8 points above baseline, but no condition differed significantly from another; context priming is the authors' hypothesis. Charcoal and Atlas checked the same primary text.
 
 [Charcoal, line 9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L9); [Zhang et al.](https://arxiv.org/abs/2604.11088).
 
@@ -39,9 +39,9 @@ extends: [Give a runnable check](01-task-briefs.md#give-a-runnable-check) — Ch
 ### Some positive directives had negative but inconclusive estimates
 
 Zhang et al. found lower pass rates with some positive instructions, including
-following code style and handling edge cases. None of those harmful effects
-was individually significant. Charcoal checked the study. The comparison used
-Claude Code with Opus 4.6 on 58 Python SWE-bench Verified tasks; it does not
+following code style and handling edge cases. None of those harmful estimates
+was individually significant. Charcoal checked the study. The 35-task ablation
+used Claude Code with Opus 4.6 on Python SWE-bench Verified tasks; it does not
 show that positive instructions generally hurt.
 
 [Charcoal, lines 9–19](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L9-L19); [Zhang et al.](https://arxiv.org/abs/2604.11088).
