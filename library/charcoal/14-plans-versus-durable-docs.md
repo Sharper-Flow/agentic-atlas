@@ -20,7 +20,7 @@ Publication date unknown; pinned chapter checked 2026-12-14. The scope is plans 
 
 Under [what survives the change](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/14-plans-versus-durable-docs.md#what-survives-the-change), Charcoal judges that a plan serves one change while architecture reference describes continuing boundaries, ownership, contracts, operational semantics and consequential rationale. Promote changed standing rules, durable migration constraints and consequential decisions; normally discard sequencing, assignees, checkpoints and one-off test commands. This classification is a proposal informed by practitioner documentation, not a measured lifecycle outcome. Retention or audit obligations can require keeping the plan.
 
-This **supports** [architecture documentation's invariant and ownership guidance](06-architecture-documentation.md#connect-architecture-invariants-to-owners-and-checks) by distinguishing those enduring facts from task coordination.
+This **supports** [architecture documentation's invariant and ownership guidance](06-architecture-documentation.md#connect-architecture-invariants-to-owners-and-checks) by distinguishing those enduring facts from task coordination; both are judgments from the same report, so the agreement is consistency, not independent evidence.
 
 ### A compact plan summary does not replace canonical authority
 
