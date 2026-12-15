@@ -12,7 +12,9 @@ related = []
 
 ## Scope and currency
 
-Panickssery, Bowman and Feng, 2024; arXiv v1, 15 April 2024. Last checked:
+Panickssery, Bowman and Feng, NeurIPS 2024
+([proceedings](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7f1f0218e45f5414c79c0679633e47bc-Abstract-Conference.html));
+this record uses arXiv v1, 15 April 2024. Last checked:
 2026-12-14. The experiments study news summarization, not code. New models,
 fine-tuning, prompts or evaluation tasks may change results. Topic:
 [verification](../../TOPICS.md#verification).

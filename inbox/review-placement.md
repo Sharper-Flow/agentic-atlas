@@ -1,6 +1,7 @@
 # Review placement and reviewer independence: Exa search batch
 
-- Origin: two Exa searches run on 2026-12-14 for the question
+- Origin: two Exa search sessions, of 31 and 16 queries, run on 2026-12-14
+  for the question
   [Where should review sit in an agentic development workflow, and what makes
   it independent?](../questions/questions.md#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent)
   The operator approved Exa search and direct page fetch as the only backends.
@@ -139,11 +140,11 @@ Model self-review and agent review:
   practice guidance, not evidence.
 - [Practitioner proposal, anthropics/claude-code#72206](https://github.com/anthropics/claude-code/issues/72206):
   a user report without measurement.
+- [Bossavit, The Leprechauns of Software Engineering](https://leanpub.com/leprechauns):
+  the cost-of-change chapter could not be read.
 
 ### Rejected
 
-- [Bossavit, The Leprechauns of Software Engineering](https://leanpub.com/leprechauns):
-  the cost-of-change chapter could not be read.
 - Madeyski 2008 on pair programming: measures test-suite quality, not review.
 - An IEEE Access paper on automated review in DevOps pipelines: not fetched,
   and its developer sample is small.

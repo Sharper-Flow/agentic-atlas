@@ -8,7 +8,8 @@ a human, the authoring model, another instance of it, or a different model.
 
 Where review should sit is unresolved. No curated source compares review
 inside the loop with pull-request review using the same reviewer, changes and
-outcome measure. What the evidence does support is narrower:
+outcome measure. What the evidence does support is narrower. Each bold lead
+line below is Atlas inference from the linked claims beneath it.
 
 - **A reviewer helps when it adds information the author lacks.**
   - Prompted models that corrected their own reasoning without external
@@ -18,16 +19,17 @@ outcome measure. What the evidence does support is narrower:
   - MapCoder's debugging step, which runs code against sample cases, was the
     largest single loss in its ablation
     ([Islam et al.](../library/code-review/islam-2024-mapcoder.md#removing-debugging-reduced-humaneval-performance-in-a-mapcoder-ablation)).
-  - Separating the reviewer's context is a weaker form of independence.
-    Anthropic says its default reviewer subagent is the same model, or a
+  - Anthropic says a Claude Code subagent is by default the same model, or a
     smaller one, and gives a fresh perspective "but not a smarter answer"
     ([Claude Code](../library/code-review/claude-code-best-practices-review.md#a-fresh-subagent-is-not-necessarily-a-different-or-stronger-model)).
-- **Model reviewers are not neutral judges of their own output, and swapping
-  models is not a reliable fix.** In summarization, evaluators favoured their
-  own generations
+    Atlas inference: a separate context alone is therefore a weaker form of
+    independence than external feedback.
+- **Model judges of their own output were not neutral in the tested settings,
+  and swapping models did not reliably help.** In summarization, evaluators
+  favoured their own generations
   ([Panickssery et al.](../library/code-review/panickssery-2024-self-preference.md#summarization-evaluators-favored-their-own-generations)).
-  The one code-review comparison of same-model and cross-model reviewers is a
-  preprint with no confirmed peer review. On 116 contest tasks, a reviewer that
+  The only curated code-review comparison of same-model and cross-model
+  reviewers is a preprint with no confirmed peer review. On 116 contest tasks, a reviewer that
   could not run tests raised one model's pass rate. Self-review also raised
   it, but by less. The same reviewer setup lowered the other model's pass
   rate when the reviewer was the other model, and left it unchanged under
@@ -36,8 +38,8 @@ outcome measure. What the evidence does support is narrower:
   ([Xiang et al.](../library/code-review/xiang-2026-cross-model-code-review.md#static-review-effects-differed-by-writer-and-reviewer-on-livecodebench)).
   Review also cost money and sometimes broke drafts that had passed
   ([Xiang et al.](../library/code-review/xiang-2026-cross-model-code-review.md#review-added-cost-and-sometimes-regressed-passing-drafts)).
-- **The usual human arguments for early, small reviews are weaker than often
-  cited.**
+- **Two common arguments for early, small human reviews, a fixed line limit
+  and 100-fold late-fix cost, rest on contested evidence.**
   - The 200–400 line limit comes from a vendor report
     ([Cohen](../library/code-review/cohen-2006-cisco-largest-case-study.md#the-cisco-report-recommends-a-200-to-400-line-review-limit)).
     The analysis behind it assumes that true defect density is the same
@@ -57,9 +59,11 @@ outcome measure. What the evidence does support is narrower:
   - Google reviewers named education, norms and gatekeeping as purposes of
     review
     ([Sadowski et al.](../library/code-review/sadowski-2018-code-review-at-google.md#review-expectations-include-education-and-norms-as-well-as-defect-prevention)).
-  - Review discussion, not coverage alone, was associated with fewer
-    post-release defects
-    ([McIntosh et al.](../library/code-review/mcintosh-2016-review-practices-software-quality.md#discussion-metrics-contributed-explanatory-power-in-all-studied-systems)).
+  - In regression models of post-release defects, review discussion metrics
+    added explanatory power in all studied systems
+    ([McIntosh et al.](../library/code-review/mcintosh-2016-review-practices-software-quality.md#discussion-metrics-contributed-explanatory-power-in-all-studied-systems)),
+    whereas review coverage did so in only two of four releases
+    ([coverage](../library/code-review/mcintosh-2016-review-practices-software-quality.md#review-coverage-alone-did-not-consistently-explain-post-release-defects)).
 - **AI review at the pull request has no measured defect advantage in these
   sources.**
   - A randomized Google rollout of a best-practice commenter found no
@@ -73,8 +77,8 @@ outcome measure. What the evidence does support is narrower:
 
 - Last checked: 2026-12-14.
 - Version and scope:
-  - Human studies cover Cisco, Microsoft, Google and open-source projects
-    from 2001 to 2019.
+  - Human studies, published from 2001 to 2019, cover Cisco, Microsoft,
+    Google and open-source projects.
   - Model studies cover GPT-3.5 to GPT-4-era reasoning and summarization
     benchmarks and competitive-programming problems.
   - The cross-model preprint uses 2026 frontier models.
@@ -119,8 +123,9 @@ conclusions may rest partly on studies such as Huang et al.
 - **Feedback.** These results support the existing
   [feedback and acceptance](feedback-and-acceptance.md) synthesis: a check
   helps when it reaches the agent and can distinguish right behavior from
-  wrong. A related [ChatDev result](../library/charcoal/18-multi-agent-failures.md#prompts-and-review-cycles-had-mixed-effects)
-  reports modest, variable effects from a review-completion gate.
+  wrong. In a related [multi-agent failure study](../library/charcoal/18-multi-agent-failures.md#prompts-and-review-cycles-had-mixed-effects),
+  the authors call the effects of a ChatDev topology with a review-completion
+  gate modest and variable; the topology bundled other changes.
 
 ## Interpretation and limits
 

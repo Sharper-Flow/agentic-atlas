@@ -23,8 +23,10 @@ can make the results stale. Topics: [verification](../../TOPICS.md#verification)
 
 ### Removing debugging reduced HumanEval performance in a MapCoder ablation
 
-Islam et al. report a “performance drop of 17.5%” when removing only the
-debugging agent and an average drop of 24.83% across cases
+Islam et al. report that the debugging agent “has the most significant
+impact on the pipeline”: a “performance drop of 17.5%” when removing only the
+debugging agent and an average drop of 24.83% across cases. The planning
+agent ranked second, with an average drop of 16.7%
 ([§6.1](https://arxiv.org/html/2405.11403v1#S6.SS1)). The ablation uses
 ChatGPT on 164 HumanEval programming problems; the paper labels Table 6
 pass@1. The HTML rendering does not expose its table values, so the exact

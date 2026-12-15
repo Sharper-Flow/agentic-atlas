@@ -36,7 +36,7 @@ Sadowski and colleagues identify “education, maintaining norms, gatekeeping, a
 
 This peer-reviewed qualitative account reports perceptions, not measured learning or defect prevention, and 12 interviews and 44 survey responses cannot represent all projects. Artifacts, functionality and independent reproduction are unknown. Human educational and gatekeeping roles do not establish equivalent agent outcomes.
 
-**Qualifies** [defect comments were less frequent than improvement comments](bacchelli-bird-2013-modern-code-review.md#defect-comments-were-less-frequent-than-improvement-comments-in-sampled-discussions): section 4.2 describes expectations at Google, whereas the Microsoft study classified discussion comments and surveyed motivations.
+**Supports** [defect comments were less frequent than improvement comments](bacchelli-bird-2013-modern-code-review.md#defect-comments-were-less-frequent-than-improvement-comments-in-sampled-discussions): section 4.2 reports Google expectations beyond defect finding, consistent with Microsoft's non-defect comment majority; the Google evidence is interview and survey perception, whereas the Microsoft claim classified discussion comments.
 
 ### Interviewees perceived distance as a source of review breakdowns
 

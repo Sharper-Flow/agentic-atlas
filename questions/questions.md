@@ -97,8 +97,10 @@ Copy this form into the register; replace prompts with supported details.
   [2026-12-14 search batch](../inbox/review-placement.md). No curated source
   compares placements directly. That is missing evidence, not a negative
   result. Model evidence favours reviewers with external feedback, such as
-  executed tests, over a model judging its own output. Human-review evidence
-  for small, early reviews is weaker than often cited.
+  executed tests, over a model judging its own output, though one code-review
+  preprint found that same-model review raised one model's pass rate. Two
+  common arguments for small, early human reviews, a fixed line limit and
+  100-fold late-fix cost, rest on contested evidence.
 - Evidence needed: a matched comparison of the same reviewer inside the loop
   and at the pull request, measuring missed defects and total cost. Studies on
   real repository changes that vary the reviewer's model, context and tool
