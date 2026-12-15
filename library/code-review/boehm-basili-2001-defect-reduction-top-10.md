@@ -4,7 +4,7 @@ title = "Software defect reduction top 10 list"
 source = "Barry Boehm and Victor R. Basili, Software Defect Reduction Top 10 List, Computer 34(1), 135–137 (2001), https://doi.org/10.1109/2.962984"
 kind = "magazine article"
 date = "2001-01-31"
-topics = ["verification"]
+topics = ["verification", "code-review"]
 related = ["menzies-2017-delayed-issue-effect"]
 +++
 
@@ -12,7 +12,7 @@ related = ["menzies-2017-delayed-issue-effect"]
 
 ## Scope and currency
 
-The [IEEE Computer article](https://doi.org/10.1109/2.962984) is a Software Management magazine column, not established here as a refereed research paper. The [author-hosted copy](https://www.cs.umd.edu/users/basili/publications/journals/J81.pdf) is the basis for the claims below. Last checked: 2026-12-14. The column summarizes earlier findings rather than reporting a new comparative study. Reassess with the underlying studies, later data and changes in software development practice. Topic: [verification](../../TOPICS.md#verification).
+The [IEEE Computer article](https://doi.org/10.1109/2.962984) is a Software Management magazine column, not established here as a refereed research paper. The [author-hosted copy](https://www.cs.umd.edu/users/basili/publications/journals/J81.pdf) is the basis for the claims below. Last checked: 2026-12-14. The column summarizes earlier findings rather than reporting a new comparative study. Reassess with the underlying studies, later data and changes in software development practice. Topics: [verification](../../TOPICS.md#verification), [code review](../../TOPICS.md#code-review).
 
 ## Evidence
 

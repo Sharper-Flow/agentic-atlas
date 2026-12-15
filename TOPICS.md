@@ -17,7 +17,7 @@ and the [glossary](concepts/glossary.md) alongside the map.
 - Trusting a check: [verification](topics/verification.md),
   [security and trust](topics/security-and-trust.md), and the
   [feedback and acceptance synthesis](syntheses/feedback-and-acceptance.md).
-- Choosing where and how to review: [review placement and reviewer independence](syntheses/review-placement.md).
+- Choosing where and how to review: [code review](topics/code-review.md) and [review placement and reviewer independence](syntheses/review-placement.md).
 - Combining parallel changes: [merge evidence](syntheses/what-keeps-parallel-agent-work-correct-when-merged.md)
   and [how to check the result](patterns/check-the-combined-change.md).
 - Retrying a write or resuming: [state, concurrency and recovery](topics/state-concurrency-and-recovery.md),
@@ -64,7 +64,12 @@ Related: [orchestration](#orchestration) and [verification](#verification).
 ### Verification
 
 `verification` — [How are results independently checked and escalated?](topics/verification.md)
-Related: [security and trust](#security-and-trust) and [human supervision](#human-supervision).
+Related: [code review](#code-review), [security and trust](#security-and-trust) and [human supervision](#human-supervision).
+
+### Code review
+
+`code-review` — [Who reviews a change, when, and with what information?](topics/code-review.md)
+Related: [verification](#verification), [human supervision](#human-supervision) and [adoption](#adoption).
 
 ### Security and trust
 

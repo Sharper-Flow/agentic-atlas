@@ -4,7 +4,7 @@ title = "When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of
 source = "https://aclanthology.org/2024.tacl-1.78/"
 kind = "peer-reviewed paper"
 date = ""
-topics = ["verification"]
+topics = ["verification", "code-review"]
 related = ["huang-2024-llms-cannot-self-correct"]
 +++
 
@@ -16,8 +16,8 @@ Kamoi et al., TACL 12 (2024), DOI
 [10.1162/tacl_a_00713](https://doi.org/10.1162/tacl_a_00713).
 Last checked: 2026-12-14. This record uses the abstract, not the full survey;
 its coverage and inclusion criteria remain unverified. Later studies, models,
-and feedback techniques can change the survey's conclusions. Topic:
-[verification](../../TOPICS.md#verification).
+and feedback techniques can change the survey's conclusions. Topics:
+[verification](../../TOPICS.md#verification), [code review](../../TOPICS.md#code-review).
 
 ## Evidence
 

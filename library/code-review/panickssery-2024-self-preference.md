@@ -4,7 +4,7 @@ title = "LLM Evaluators Recognize and Favor Their Own Generations"
 source = "https://arxiv.org/abs/2404.13076"
 kind = "peer-reviewed paper"
 date = ""
-topics = ["verification"]
+topics = ["verification", "code-review"]
 related = []
 +++
 
@@ -16,8 +16,8 @@ Panickssery, Bowman and Feng, NeurIPS 2024
 ([proceedings](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7f1f0218e45f5414c79c0679633e47bc-Abstract-Conference.html));
 this record uses arXiv v1, 15 April 2024. Last checked:
 2026-12-14. The experiments study news summarization, not code. New models,
-fine-tuning, prompts or evaluation tasks may change results. Topic:
-[verification](../../TOPICS.md#verification).
+fine-tuning, prompts or evaluation tasks may change results. Topics:
+[verification](../../TOPICS.md#verification), [code review](../../TOPICS.md#code-review).
 
 ## Evidence
 

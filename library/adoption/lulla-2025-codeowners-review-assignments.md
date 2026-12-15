@@ -4,7 +4,7 @@ title = "Automated Code Review Assignments: An Alternative Perspective of Code O
 source = "Lulla, J. L., Kula, R. G., Treude, C. Automated Code Review Assignments: An Alternative Perspective of Code Ownership on GitHub. arXiv:2512.05551, v3 2026-11-11. https://arxiv.org/abs/2512.05551"
 kind = "preprint"
 date = "2025-12-05"
-topics = ["adoption"]
+topics = ["adoption", "code-review"]
 related = []
 +++
 
@@ -19,7 +19,7 @@ related = []
 - Data cutoff: 2024-10-09 (section II-B).
 - Stale triggers: later versions; GitHub changes to rulesets or review
   routing.
-- Topics: [Adoption](../../TOPICS.md#adoption).
+- Topics: [Adoption](../../TOPICS.md#adoption), [Code review](../../TOPICS.md#code-review).
 - Earlier versions: notes for this atlas first read v1, whose adherence
   figures differ from v3. This record uses v3 only.
 

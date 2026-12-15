@@ -4,7 +4,7 @@ title = "AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Ent
 source = "Hao He et al., AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise '2×' Mandate, arXiv:2607.01904v4, https://arxiv.org/html/2607.01904v4"
 kind = "research paper"
 date = "2026-12-01"
-topics = ["human-supervision", "verification"]
+topics = ["human-supervision", "code-review"]
 related = ["chou-developers-as-managers"]
 +++
 
@@ -12,7 +12,7 @@ related = ["chou-developers-as-managers"]
 
 ## Scope and currency
 
-Checked 2026-12-14; arXiv v4. This longitudinal study covers one anonymized AI-forward enterprise from January 2024 through April 2026, using Cursor and Claude Code telemetry and pull-request records. Model use per developer is not recorded. Revisit for a revised paper, changed tools or independent replication. Topics: [Human supervision](../../TOPICS.md#human-supervision), [Verification](../../TOPICS.md#verification).
+Checked 2026-12-14; arXiv v4. This longitudinal study covers one anonymized AI-forward enterprise from January 2024 through April 2026, using Cursor and Claude Code telemetry and pull-request records. Model use per developer is not recorded. Revisit for a revised paper, changed tools or independent replication. Topics: [Human supervision](../../TOPICS.md#human-supervision), [Code review](../../TOPICS.md#code-review).
 
 ## Evidence
 

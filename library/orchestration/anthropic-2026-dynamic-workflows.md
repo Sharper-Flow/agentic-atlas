@@ -4,7 +4,7 @@ title = "A harness for every task: dynamic workflows in Claude Code"
 source = "Shihipar, T., Bidasaria, S. A harness for every task: dynamic workflows in Claude Code. Claude blog, Anthropic, 2026. https://claude.com/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code"
 kind = "vendor guidance"
 date = "2026-06-02"
-topics = ["orchestration", "verification", "cost-and-models"]
+topics = ["orchestration", "verification", "cost-and-models", "code-review"]
 related = ["anthropic-building-effective-agents", "advance-execution-dynamic-orchestration"]
 +++
 
@@ -25,7 +25,8 @@ related = ["anthropic-building-effective-agents", "advance-execution-dynamic-orc
   against the default harness.
 - Topics: [Orchestration](../../TOPICS.md#orchestration),
   [Verification](../../TOPICS.md#verification),
-  [Cost and models](../../TOPICS.md#cost-and-models).
+  [Cost and models](../../TOPICS.md#cost-and-models),
+  [Code review](../../TOPICS.md#code-review).
 - Secondary account: Advance's
   [dynamic orchestration report](../advance/execution/dynamic-orchestration.md#executing-and-choosing-a-plan-are-different-problems)
   notes this post gives no measurements; same source.

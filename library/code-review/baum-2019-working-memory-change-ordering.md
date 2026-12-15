@@ -4,7 +4,7 @@ title = "Working memory, change ordering and code review performance"
 source = "Tobias Baum, Kurt Schneider and Alberto Bacchelli, Associating working memory capacity and code change ordering with code review performance, Empirical Software Engineering 24, 1762–1798 (2019), https://doi.org/10.1007/s10664-018-9676-8"
 kind = "peer-reviewed paper"
 date = "2019-01-02"
-topics = ["verification"]
+topics = ["code-review"]
 related = []
 +++
 
@@ -12,7 +12,7 @@ related = []
 
 ## Scope and currency
 
-The [paper](https://doi.org/10.1007/s10664-018-9676-8) reports a confirmatory experiment with 50 developers, 46 professionals, reviewing one small and two larger open-source changes with seeded defects. Last checked: 2026-12-14. Revisit with independent replications or changed review populations and tasks. Topic: [verification](../../TOPICS.md#verification).
+The [paper](https://doi.org/10.1007/s10664-018-9676-8) reports a confirmatory experiment with 50 developers, 46 professionals, reviewing one small and two larger open-source changes with seeded defects. Last checked: 2026-12-14. Revisit with independent replications or changed review populations and tasks. Topic: [code review](../../TOPICS.md#code-review).
 
 ## Evidence
 

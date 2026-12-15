@@ -4,7 +4,7 @@ title = "Multi-Agents: What's Actually Working"
 source = "Yan, W. Multi-Agents: What's Actually Working. Cognition blog, 2026. https://cognition.com/blog/multi-agents-working"
 kind = "vendor guidance"
 date = "2026-04-22"
-topics = ["orchestration", "verification"]
+topics = ["orchestration", "code-review"]
 related = ["cognition-2025-dont-build-multi-agents"]
 +++
 
@@ -21,7 +21,7 @@ related = ["cognition-2025-dont-build-multi-agents"]
   models named include SWE-1.5, Sonnet 4.5, Claude and GPT.
 - Stale triggers: later Cognition posts; measured comparisons.
 - Topics: [Orchestration](../../TOPICS.md#orchestration),
-  [Verification](../../TOPICS.md#verification).
+  [Code review](../../TOPICS.md#code-review).
 
 ## Evidence
 

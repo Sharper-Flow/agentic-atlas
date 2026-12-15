@@ -4,7 +4,7 @@ title = "A bogus study on code review"
 source = "Wesley Aptekar-Cassels, A bogus study on code review, 2017-12-19, https://blog.wesleyac.com/posts/bogus-code-review-data"
 kind = "blog post"
 date = "2017-12-19"
-topics = ["verification"]
+topics = ["code-review"]
 related = ["cohen-2006-cisco-largest-case-study", "cohen-cisco-case-study-chapter"]
 +++
 
@@ -12,7 +12,7 @@ related = ["cohen-2006-cisco-largest-case-study", "cohen-cisco-case-study-chapte
 
 ## Scope and currency
 
-The [blog post](https://blog.wesleyac.com/posts/bogus-code-review-data) independently inspects a graph associated with the Cisco study, including the [chapter](cohen-cisco-case-study-chapter.md). Last checked: 2026-12-14. Revisit if the original data or a corrected analysis becomes available. Topic: [verification](../../TOPICS.md#verification).
+The [blog post](https://blog.wesleyac.com/posts/bogus-code-review-data) independently inspects a graph associated with the Cisco study, including the [chapter](cohen-cisco-case-study-chapter.md). Last checked: 2026-12-14. Revisit if the original data or a corrected analysis becomes available. Topic: [code review](../../TOPICS.md#code-review).
 
 ## Evidence
 

@@ -4,7 +4,7 @@ title = "An empirical study of the impact of modern code review practices on sof
 source = "McIntosh, Kamei, Adams and Hassan, Empirical Software Engineering 21 (2016), https://doi.org/10.1007/s10664-015-9381-9"
 kind = "peer-reviewed paper"
 date = ""
-topics = ["verification", "orchestration"]
+topics = ["code-review", "orchestration"]
 related = ["bacchelli-bird-2013-modern-code-review"]
 +++
 
@@ -12,7 +12,7 @@ related = ["bacchelli-bird-2013-modern-code-review"]
 
 ## Scope and currency
 
-[Preprint](https://rebels.cs.uwaterloo.ca/papers/emse2016_mcintosh.pdf). Last checked: 2026-12-14. This observational study models post-release defects in components across four releases of the Qt, VTK and ITK open-source systems. It extends the authors' [MSR 2014 paper](https://doi.org/10.1145/2597073.2597076), a separate publication of the same study line, not an independent replication; the extension adds expertise analysis and participation metrics. Human review, not AI agents or models, was studied. Recheck after a source revision or major process changes. Topics: [verification](../../TOPICS.md#verification), [orchestration](../../TOPICS.md#orchestration).
+[Preprint](https://rebels.cs.uwaterloo.ca/papers/emse2016_mcintosh.pdf). Last checked: 2026-12-14. This observational study models post-release defects in components across four releases of the Qt, VTK and ITK open-source systems. It extends the authors' [MSR 2014 paper](https://doi.org/10.1145/2597073.2597076), a separate publication of the same study line, not an independent replication; the extension adds expertise analysis and participation metrics. Human review, not AI agents or models, was studied. Recheck after a source revision or major process changes. Topics: [code review](../../TOPICS.md#code-review), [orchestration](../../TOPICS.md#orchestration).
 
 The evaluation targets engineering outcomes, using regression models with other software-quality indicators as controls. Task acceptance criteria, attempts, accepted results, review budgets, retries, human effort and total cost are unknown; defect records are not a complete measure of quality.
 

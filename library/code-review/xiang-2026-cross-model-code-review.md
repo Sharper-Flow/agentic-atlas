@@ -4,7 +4,7 @@ title = "Cross-Model LLM Code Review: Should you use Claude to review Codex or v
 source = "https://arxiv.org/html/2607.21656"
 kind = "preprint"
 date = "2026-07-22"
-topics = ["verification", "orchestration", "cost-and-models"]
+topics = ["code-review", "orchestration", "cost-and-models"]
 related = []
 +++
 
@@ -16,7 +16,7 @@ Zuodong Xiang, Yike Zhang, YueMing Zhang and Hailu Xu, arXiv:2607.21656v1,
 22 July 2026. This four-author preprint names a conference but does not
 establish refereeing. Last checked: 2026-12-14. Changes to model versions,
 prompts, CLI harnesses, reasoning effort, task distribution or pricing can
-change the results. Topics: [verification](../../TOPICS.md#verification),
+change the results. Topics: [code review](../../TOPICS.md#code-review),
 [orchestration](../../TOPICS.md#orchestration),
 [cost and models](../../TOPICS.md#cost-and-models).
 
