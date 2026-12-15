@@ -120,9 +120,13 @@ unknown. The access changes do not establish adoption or user impact.
 ## Uncertainty and follow-up
 
 These are author-reported changes and tests, not independently reproduced
-results. The evidence does not show why access was restored after PR 2317.
-Review usage evidence before inferring a causal failure or user rate.
+results. The [planning store case](concord-planning-store-choice.md#example-retain-the-authority-and-repair-the-planning-path)
+records the reported reason for restoring access: implementers and reviewers
+could not read stored plans and clarification answers. The records do not
+establish how often missing access caused a user-visible failure.
 
 ## Derived lessons
 
-The step view, explicit over-limit refusal, later documents view and core-derived boot packet illustrate [the distinction between bounded next steps and accessible working state](../lessons/restore-working-state.md#observations-and-explanation). The reports do not establish why document access was restored or whether its absence caused a user-visible failure.
+The step view, explicit over-limit refusal, later documents view and
+core-derived boot packet illustrate [the distinction between bounded next
+steps and accessible working state](../lessons/restore-working-state.md#observations-and-explanation).
