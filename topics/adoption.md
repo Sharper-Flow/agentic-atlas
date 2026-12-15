@@ -7,6 +7,7 @@ Start with [greenfield context for the first slice](../library/charcoal/03-green
 ## Feedback and existing context
 
 - [Static checks: when diagnostic feedback helps](../library/charcoal/13-static-checks.md)
+- [Type-Error Ablation](../library/krishnamurthi-2026-type-error-ablation.md) and [Pyrefly’s vendor report](../library/nilsen-2026-pyrefly-feedback.md) differ in task scale, feedback design and comparability.
 - [Meta precomputed context files](../library/ganeriwal-2026-meta-precomputed-context-files.md)
 - [AutoCommenter randomized rollout](../library/code-review/vijayvergiya-2024-autocommenter.md)
 - The [context-file synthesis](../syntheses/do-repository-context-files-help-coding-agents.md) and its [research question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost) compare evidence under different documentation conditions.
