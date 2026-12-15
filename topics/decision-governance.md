@@ -10,6 +10,9 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 - [Plans versus durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
 - Lesson: [retire duplicate controls](../lessons/retire-duplicate-controls.md).
+- [Who Verifies the Builder?](../library/verification/sion-2026-who-verifies-the-builder.md#proposals) proposes a human-approved verification contract fixed before implementation, with release left to a human; its study tests neither.
+- Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).
+- Vendor rationale: the [OpenCode V1 migration guide](../library/opencode-v1-migration-guide.md#administered-restrictions-belong-in-policies-because-settings-cannot-stop-users-adding-things) puts administered restrictions in a separate policy layer, because ordinary settings cannot stop users adding providers, servers, agents or plugins.
 
 ## Advance v2 (December 2026)
 

@@ -36,6 +36,33 @@ Browse the [subject map](TOPICS.md) for related topics and fast paths.
 - [Adoption](topics/adoption.md): working on a fresh project versus an existing codebase with its own conventions.
 - [The landscape](topics/the-landscape.md): existing harnesses, methods and tools, studied as sources of ideas and evidence.
 
+## What the collection holds
+
+Counts from the [15 December 2026 snapshot](https://github.com/Sharper-Flow/agentic-atlas/tree/d4a6f6df4665fb81593dea6656501c0c612b9e0b).
+They describe the collection's size, not the strength of its evidence.
+
+| What | Count | Index |
+| --- | --- | --- |
+| Research topics | 12 | One reading guide each; [subject map](TOPICS.md) |
+| Source records | 127 | Curated notes in the [library](library/) |
+| Claims with their own heading | 355 | **Evidence** sections in the [library](library/) |
+| Syntheses comparing sources | 7 | [Synthesis index](syntheses/syntheses.md) |
+| Research questions | 6 | [Question register](questions/questions.md) |
+| Glossary terms | 9 | [Glossary](concepts/glossary.md) |
+| Working hypotheses | 4 | [Listed below](#working-hypotheses) |
+| First-hand experience records | 39 | 48 documented examples; [experience index](experiences/experiences.md) |
+| Lessons from experience cases | 12 | [Lesson index](lessons/lessons.md) |
+| Anti-patterns | 1 | [Anti-pattern index](anti-patterns/anti-patterns.md) |
+| Pattern proposals | 3 | [Pattern index](patterns/patterns.md) |
+| Intake notes | 9 | [Inbox](inbox/) |
+
+Source records are not independent studies. For example, Atlas catalogued 23
+documents from [Charcoal](library/charcoal/README.md) and
+[separately recorded original sources](inbox/charcoal.md#original-source-follow-up)
+behind some of their claims. When a Charcoal report summarizes a study that Atlas
+also records from the original, the two records describe the same study, not
+independent confirmations.
+
 ## North stars
 
 - The agent works on the problem; the harness manages what the agent needs to know.

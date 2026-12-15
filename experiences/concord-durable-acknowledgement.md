@@ -76,4 +76,4 @@ changes, or when the `fsync` gap is resolved.
 
 ## Derived lessons
 
-The post-commit checkpoint failure supports [separating a fact's authority, durability and known effect](../lessons/one-writer-per-fact.md#observations-and-explanation). The repair report still identifies an uncertain-effect gap for failed durable commits.
+The post-commit checkpoint failure supports [separating a fact's authority, durability and known effect](../lessons/one-writer-per-fact.md#observations-and-explanation). The repair report still identifies an uncertain-effect gap for failed durable commits. The abandonment and installation-key paths, which ruled out an effect after a possible commit, illustrate the risk in [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md#a-failed-response-did-not-rule-out-a-committed-write); the old checkpoint is its countercase. Neither repair report describes an observed operational incident.
