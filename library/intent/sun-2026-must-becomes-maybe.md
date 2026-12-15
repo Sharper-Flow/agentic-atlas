@@ -5,7 +5,7 @@ source = "Sun, Y., Wang, H., Zhu, Y., Li, Z., Zhao, Z., Yuan, Y. When \"Must\" B
 kind = "preprint"
 date = "2026-10-13"
 topics = ["intent", "orchestration", "verification", "security-and-trust"]
-related = ["wang-2026-facts-without-rules"]
+related = ["wang-2026-facts-without-rules", "charcoal-constraints-by-role"]
 +++
 
 # When "Must" Becomes "Maybe": Erosion of Workflow Constraints in Agent Handoffs
@@ -23,6 +23,10 @@ related = ["wang-2026-facts-without-rules"]
   [Orchestration](../../TOPICS.md#orchestration),
   [Verification](../../TOPICS.md#verification),
   [Security and trust](../../TOPICS.md#security-and-trust).
+- Secondary account: Charcoal's
+  [constraints-by-role chapter](../charcoal/12-constraints-by-role.md#a-summary-can-lose-the-force-of-a-constraint)
+  summarizes this study from a reviewer report. Same study, not independent
+  evidence.
 
 ## Evaluation setup
 

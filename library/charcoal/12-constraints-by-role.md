@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad
 kind = "research synthesis"
 date = ""
 topics = ["orchestration", "intent", "decision-governance"]
-related = ["charcoal-planning-decisions"]
+related = ["charcoal-planning-decisions", "sun-2026-must-becomes-maybe"]
 +++
 
 # Constraints by role: design choices and local obligations
@@ -36,7 +36,7 @@ Onagh and Nayebi report fewer hidden-test failures and invariant violations with
 
 ### A summary can lose the force of a constraint
 
-Sun et al. report that a summary can retain the topic of a blocker but omit its status, authority, fallback or owner. DevIntent reports substantial hidden-constraint violations among solutions passing stated tests, and Irion et al. report that tools lack awareness of infrastructure and organizational constraints. These reviewer reports motivate carrying failure semantics, retry limits, compatibility and permitted changes into local checks. Charcoal judges that functional tests alone do not prove intent adherence and would keep a separate architecture or compliance check. The reports do not quantify protection from a given handoff format.
+Sun et al. report that a summary can retain the topic of a blocker but omit its status, authority, fallback or owner. DevIntent reports substantial hidden-constraint violations among solutions passing stated tests, and Irion et al. report that tools lack awareness of infrastructure and organizational constraints. These reviewer reports motivate carrying failure semantics, retry limits, compatibility and permitted changes into local checks. Charcoal judges that functional tests alone do not prove intent adherence and would keep a separate architecture or compliance check. The reports do not quantify protection from a given handoff format. Atlas reads Sun et al. in full in [a separate record](../intent/sun-2026-must-becomes-maybe.md#restoring-the-stop-label-and-fields-restored-the-blocker-an-authorization-check-prevented-the-action-but-left-the-handoff-damaged), which qualifies that last point: on synthetic tasks with abstract actions, the paper compares handoff formats and reports that restoring the stop label and fields restored the blocker. Same study, not independent evidence.
 
 [Charcoal, lines 29–35](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/12-constraints-by-role.md#L29-L35); [Sun et al.](https://arxiv.org/abs/2608.24569); [DevIntent](https://arxiv.org/abs/2608.07614); [Irion et al.](https://arxiv.org/abs/2605.04973).
 

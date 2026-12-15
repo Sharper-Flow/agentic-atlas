@@ -5,7 +5,7 @@ source = "Zhong, Z., Raghunathan, A., Carlini, N. ImpossibleBench: Measuring LLM
 kind = "preprint"
 date = "2025-10-23"
 topics = ["verification", "security-and-trust"]
-related = ["charcoal-test-strategy"]
+related = ["charcoal-test-strategy", "advance-checks-threat-evidence", "advance-execution-verification"]
 +++
 
 # ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases
@@ -26,9 +26,10 @@ related = ["charcoal-test-strategy"]
 - Secondary account: Charcoal's test-strategy chapter summarizes this paper
   from its abstract ([passing score can reward the wrong behavior](../charcoal/15-test-strategy.md#a-passing-score-can-reward-the-wrong-behavior)).
   Advance's [verification report](../advance/execution/verification.md#hidden-tests-trade-off-benchmark-cheating-and-legitimate-performance)
-  summarizes the access ablation from a partial read. Both are secondary
-  accounts of this study, not independent evidence; this record reports the
-  full text.
+  summarizes the access ablation from a partial read, and Advance's
+  [threat-model record](../advance/checks/advance-checks-threat-evidence.md#read-only-checks-do-not-establish-semantic-correctness)
+  reuses a round-eight summary of it. All are secondary accounts of this
+  study, not independent evidence; this record reports the full text.
 
 ## Evaluation setup
 
