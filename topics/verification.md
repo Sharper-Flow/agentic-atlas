@@ -23,6 +23,9 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 
 ## Interpret checks and their limits
 
+- Synthesis: [did the tool run?](../syntheses/did-the-tool-run.md) distinguishes turn exit, action and check timing.
+- Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
+- Anti-pattern: [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md).
 - [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) measures repository-rule effects in one agent setup, not enforcement.
 - [Agent tooling: selection and feedback](../library/charcoal/10-agent-tooling.md)
@@ -46,6 +49,7 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - [Review mandate](../library/human-supervision/he-review-mandate.md) reports falling human review coverage and rising reviewer load at one enterprise, not review quality.
 - [Cognitive forcing](../library/human-supervision/bucinca-cognitive-forcing.md) reports less agreement with wrong suggestions in a simulated decision aid, without restoring unaided accuracy on those items.
 - [Beginners and generated code](../library/human-supervision/zi-beginners-llm-code.md) compares students' prompt and generated-code output predictions, not expert review.
+- [Expert and novice debugging](../library/human-supervision/jeffries-expert-novice-debugging.md) compares ten programmers debugging human-written Pascal, not agent output.
 - [AutoAnalysis](../library/human-supervision/vaccaro-autoanalysis.md) synthesizes generative-AI collaboration studies; its AI-alone subset may not represent the full corpus.
 - [Jagged frontier](../library/human-supervision/dellacqua-jagged-frontier.md) reports lower assisted correctness but greater persuasiveness on one preselected consultant task.
 - Human review: [Microsoft](../library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google](../library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](../library/code-review/rigby-bird-2013-convergent-review-practices.md) and [coverage, discussion and expertise](../library/code-review/mcintosh-2016-review-practices-software-quality.md).
