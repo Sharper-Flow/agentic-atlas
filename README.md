@@ -1,4 +1,4 @@
-# agentic-atlas
+# Agentic Atlas
 
 A local research hub for organizing and searching evidence about agentic
 software development. Records are Markdown files you prepare yourself; Atlas
@@ -24,7 +24,7 @@ The empty library returns JSON arrays with no results. `init` creates `inbox/`,
 ## Workflow
 
 Place material for manual triage in `inbox/`. Prepare records in `library/`
-using the metadata and linking rules in [Organizing records](docs/organization.md).
+using the intake structure, metadata and linking rules in [Organizing records](docs/organization.md).
 Run `check` to validate the whole collection, then `index` after changes. Indexing
 validates before writing; search reads the last built index, not live files.
 `list` reads the library directly, newest dated records first, then undated,
@@ -32,6 +32,8 @@ with IDs breaking ties. List and search return JSON; both accept `--topic`
 for a case-insensitive exact topic and `--limit` for a positive result count.
 Search defaults to 10 results; list has no default limit. Paths are relative
 to `library/`.
+
+Agents organizing research should also follow [AGENTS.md](AGENTS.md).
 
 Search ranks the best matching body chunk per record using a combination of
 embedding similarity and exact case-insensitive word overlap with the title
