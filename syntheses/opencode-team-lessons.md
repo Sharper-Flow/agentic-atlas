@@ -57,7 +57,8 @@ Topics: [The landscape](../TOPICS.md#the-landscape).
 - **Separate compatibility from conversion.** Keep supported V1 definitions
   working without a rewrite. Let the agent help convert configuration if
   desired, but port incompatible extensions and API clients deliberately.
-  Warn when accepting a legacy field that no longer takes effect.
+  The guide says V2 warns about ignored legacy fields so they are not
+  mistaken for active configuration.
   [Compatibility](../library/opencode-v1-migration-guide.md#supported-v1-behavior-should-keep-working-and-a-failure-is-a-compatibility-bug) ·
   [Warnings](../library/opencode-v1-migration-guide.md#accepted-but-ignored-settings-warn-instead-of-looking-active)
 - **Separate ordinary permissions from administrator restrictions.** Ordered

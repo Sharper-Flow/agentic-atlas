@@ -34,10 +34,14 @@ Start with the [human-supervision comparison](../syntheses/human-supervision.md)
 - [Jagged frontier](../library/human-supervision/dellacqua-jagged-frontier.md) reports improved assisted performance on one preselected task and lower correctness despite more persuasive output on another.
 - [MemoSync](../library/decision-governance/zhang-2026-memosync.md) reports higher task scores when developers reviewed and scoped a coding agent's proposed memories, with more oversight actions and no detected rise in self-reported workload over about two hours.
 - [Who Verifies the Builder?](../library/verification/sion-2026-who-verifies-the-builder.md#proposals) proposes per-requirement assurance reports with release left to a human; its small study measures verifier separation, not human review.
+- [Oh My Pi](../library/oh-my-pi.md) documents model-curated memory; the cited pipeline describes no human approval step.
+- [MemoSync](../library/decision-governance/zhang-2026-memosync.md#ten-times-more-memory-oversight-actions-came-with-no-detected-increase-in-workload): developers who approved and scoped an agent's memory took about ten times more monitoring actions with no detected increase in workload, in one short study (equivalence shown within a medium effect).
 
 ## What does delegation cost?
 
 The first-hand [delegation cutoff case](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope) describes coordination overhead, but does not measure universal time savings or cost per accepted result. The supervision studies also do not measure that cost; see the [comparison's limits](../syntheses/human-supervision.md#interpretation-and-limits).
+
+For a worked proposal, [compare delegation with direct work](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs).
 
 ## Adjacent guides
 

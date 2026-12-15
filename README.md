@@ -56,12 +56,9 @@ They describe the collection's size, not the strength of its evidence.
 | Pattern proposals | 3 | [Pattern index](patterns/patterns.md) |
 | Intake notes | 9 | [Inbox](inbox/) |
 
-Source records are not independent studies. For example, Atlas catalogued 23
-documents from [Charcoal](library/charcoal/README.md) and
-[separately recorded original sources](inbox/charcoal.md#original-source-follow-up)
-behind some of their claims. When a Charcoal report summarizes a study that Atlas
-also records from the original, the two records describe the same study, not
-independent confirmations.
+Source records are not independent studies. For example, when one source
+summarizes a study that Atlas also records from the original, the two records
+describe the same study, not independent confirmations.
 
 ## North stars
 
@@ -100,7 +97,10 @@ count against it:
 
 ## What you will not find
 
-A finished framework, a product recommendation or settled answers. The research is evidence for decisions, not the decisions themselves.
+A finished framework, a product recommendation or settled answers. Atlas
+collects evidence for product decisions. Keep product notes, plans, architecture
+specifications, decisions and progress reports in the product's own repository
+and cite Atlas from there.
 
 ## Browse and contribute
 
@@ -121,10 +121,10 @@ in place and what we redesigned.
   [Patterns](patterns/patterns.md) propose approaches to try.
 
 See [Organizing records](docs/organization.md), the [evidence rubric](docs/evidence.md)
-and the [retrieval guide](docs/retrieval.md). Cite and assess evidence,
-and name the owner who approves any decision. Do not put secrets or private
-material in this public repository, or publish third-party full texts without
-the necessary rights.
+and the [retrieval guide](docs/retrieval.md). Cite and assess evidence. For
+decisions in prior work, name the owner who approved them. Do not put secrets
+or private material in this public repository, or publish third-party full
+texts without the necessary rights.
 
 ## Navigate with Graphify
 

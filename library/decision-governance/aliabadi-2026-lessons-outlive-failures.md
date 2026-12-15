@@ -56,8 +56,9 @@ Shared by all claims below.
   measuring tools (§7). Strengths are the blind second coding pass
   (κ = 0.65 for category, 0.89 for fix type, 0.56 for recurrence), a
   ground-truth key for the audit, and replay clones that differ only by the
-  fix. The author is listed as an independent researcher; funding and product
-  interest are unknown.
+  fix. The title page lists the author as an independent researcher; funding
+  is not stated. The author publishes a harness template built from this
+  work (below), so an interest in the approach is possible.
 - Artifacts and reproduction: the repository and transcripts are private. An
   anonymized ledger, audit scores and replay scripts are available from the
   author on request; a harness template without personal data is at
