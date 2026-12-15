@@ -41,13 +41,14 @@ Shared by every claim below; each claim links here rather than restating it.
   summaries per cell (sections 4.3 and 4.4; table 3).
 - Run budget: summaries and replays per cell; cost not reported.
 - Total effort: author adjudication of decisive cases; not quantified.
-- Source quality: limited. Small samples, a single compaction step, adjudication
-  concentrated on decisive cases rather than a random sample (a
+- Source quality: limited. Small samples, a single compaction step,
+  adjudication concentrated on decisive cases rather than a random sample (a
   verification-bias limit the authors flag), and small open replay models
   whose rule-following shapes the protection rates. The authors are at
-  Accenture (one also at Harvard Extension School); Accenture sells AI
-  advisory services, a possible interest in the audit framing. No peer review
-  stated; no code link found.
+  Accenture (one also at Harvard Extension School), in responsible-AI and
+  AI-practice roles. Inference: Accenture sells AI advisory services, so the
+  audit framing may serve a commercial interest; the paper states none. No
+  peer review stated; no code link found.
 - Artifacts and reproduction: unknown.
 
 ## Evidence
@@ -81,7 +82,8 @@ Shared by every claim below; each claim links here rather than restating it.
 - Author's claim, source and locator: with the Qwen summarizer, 50 of 185 rule
   items (27%) survived against 7 of 175 facts (4%), β ≈ 2.5; exact-target
   survival was 37 of 185 (20%) against 2 of 175 (1%). Claude under a
-  150-token cap reproduced the gap and dropped 38% of rules. A condition
+  150-token cap reproduced the gap, keeping 62% of rules against 14% of
+  facts. A stricter labelling pass gave 21% against 3% for Qwen. A condition
   designed to separate a rule's normative form from its prominence was
   inconclusive (section 4.3, table 3; section 4.5).
 - Evidence and conditions: the between-items comparison in the

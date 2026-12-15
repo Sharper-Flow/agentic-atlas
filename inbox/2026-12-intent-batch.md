@@ -100,3 +100,17 @@
 - Remaining gaps: Chen's supplementary tables were not available; no code
   release was found for Chen, Sun et al. or Kwartler et al.; the deferred
   sources above.
+
+## Revision
+
+- 2026-12-15, self-review against the PR 17 review standard: re-read each
+  full text and appendix. Corrected Menon et al.'s triage result (the
+  conditioning effect largely reversed there) and added a cross-reference to
+  the Arike record. Added Chen's counterfactual-summary and
+  summarizer-by-agent ablations, and separated manipulated tests from
+  associations in the synthesis. Added deeper-depth and per-model results
+  (Gamage, Sun et al.), the low-withholding exception (Luitel et al.), the
+  oracle simulated user (Mu et al.), external-annotator agreement and
+  compute (Wang et al.), and artifact links (Laban et al.). Replaced
+  "as above" cross-references and labelled affiliation interests as
+  inferences.

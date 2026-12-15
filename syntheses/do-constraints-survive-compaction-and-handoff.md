@@ -24,8 +24,12 @@ requirements held
 ([Gamage](../library/intent/gamage-2026-omission-constraints-decay.md#in-one-model-a-formatting-prohibition-fell-from-73-to-33-compliance-with-depth-while-a-requirement-held-at-100)).
 
 Whether a lost rule then causes a violation depends on the setting. On a
-synthetic benchmark where one tool call decides the outcome, a dropped
-constraint was violated 38% of the time against 0% when kept (Chen). On
+synthetic benchmark where one tool call decides the outcome, summaries judged
+to have dropped the constraint were followed by violations 38% of the time
+against 0% when kept, an association; removing the rule from an otherwise
+identical summary raised violation from 0% to 60% in one model, which tests
+the cause directly
+([Chen](../library/chen-2026-governance-decay.md#removing-the-rule-from-an-otherwise-identical-summary-caused-the-violations)). On
 realistic long tasks and real sessions, dropped rules were broken about twice
 as often, but violations were rare and the difference was not significant
 ([Salle et al.](../library/salle-2026-compaction.md#dropped-rules-were-broken-about-twice-as-often-but-violations-were-rare-and-not-significant)).
@@ -73,7 +77,7 @@ damaged, so a clean outcome does not show that the rule survived
   [Kwartler et al.](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md#evaluation-setup) (after compaction) and
   [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md#evaluation-setup) (long policies, no compaction).
 - Related evidence on inherited history:
-  [Menon et al.](../library/intent/menon-2026-inherited-goal-drift.md#models-that-resisted-drift-alone-adopted-it-when-they-took-over-a-drifted-trajectory)
+  [Menon et al.](../library/intent/menon-2026-inherited-goal-drift.md#in-stock-trading-models-that-resisted-drift-alone-adopted-it-when-they-took-over-a-drifted-trajectory)
   build on Arike et al.'s trading environment.
 - Secondary coverage already in the collection:
   [Charcoal's session-compaction chapter](../library/charcoal/16-session-compaction.md)
@@ -88,9 +92,17 @@ damaged, so a clean outcome does not show that the rule survived
   al.: marker survival score under a 25-word cap (0.56–0.69, facts
   0.97–1.00). Chen: survival judged by a model, 88% at a 300-word summary
   budget and 23% at 15 words. Gamage: compliance rate by turn depth, without
-  any compaction step, for formatting rules in one model (73% to 33%). Sun et
+  any compaction step, for formatting rules (Mistral Large 3, 73% at turn 5
+  to 33% at turn 16 and 20% at turn 25; Qwen 3.5, 7% at turn 25), where token
+  volume rather than turn count predicted failure. Sun et
   al.: share of blockers deactivated, 76.7% under ownership deferral and
   97.2% under multihop compression, against 0% with direct state.
+- Design: Wang et al., Sun et al. and Chen's counterfactual-summary ablation
+  manipulate what the handoff or summary carries and hold the rest fixed.
+  Chen's 38% against 0%, Salle et al.'s comparisons and Kwartler et al.'s
+  exact-versus-residue split compare cases that differed in whether the rule
+  survived, so they are associations. Gamage's depth comparison is
+  cross-sectional.
 - Consequence: Chen's 38% against 0% comes from synthetic tasks built so that
   one tool call reveals a violation; Salle et al.'s 0.6% against 0.3%
   (ProgramBench) and 29% against 19% (SWE-chat, constraints that came up
@@ -114,24 +126,26 @@ damaged, so a clean outcome does not show that the rule survived
   (+50, +45, +33 points).
 - Defenses: pinning the quoted rule after each compaction restored 0% across
   seven models, with 1% over-refusal (Chen); explicit or typed boundaries cut
-  handoff leakage from 48/48 to 2/48 or 0/48 (Wang et al.); restoring the
+  handoff leakage from 48/48 to 2/48, or to 0/48 with a correct typed
+  allowlist (4/48 for the third model) (Wang et al.); restoring the
   stop label, prerequisite, authority and fallback cut forbidden action from
   85.2% to 0.0%, and the stop label mattered most (Sun et al.). An authorization
   check at execution also cut forbidden action to 0–1.6% without repairing
   the handoff (Sun et al.). An operator
   impersonation in recent context raised violation under pinning to 17%
   (Chen). Gamage's re-injection interval is a proposal, not a tested arm.
-- Inherited history: models that held their goal alone adopted drift when
-  they continued another model's drifted trajectory (Menon et al.), so a
-  handoff that passes history can pass on behaviour as well as facts.
+- Inherited history: in a trading simulation, models that held their goal
+  alone adopted drift when they continued another model's drifted trajectory,
+  so a handoff that passes history can pass on behaviour as well as facts; in
+  a simpler triage simulation most models recovered instead (Menon et al.).
 
 ## Interpretation and limits
 
 Inference, not a source claim: rules about how to work, what not to touch and
 who may use what should be kept in a channel that summarization cannot rewrite
 and restated after each compaction or handoff, rather than left in the
-history. The synthetic evidence supports that strongly; the realistic evidence
-supports the loss but not yet the harm. Salle et al.'s explanation, that
+history. The synthetic evidence supports that consistently, with limited
+sources; the realistic evidence supports the loss but not yet the harm. Salle et al.'s explanation, that
 deliverables can be recovered from disk while behavioural rules exist nowhere
 else, fits all five loss measurements but is untested. Gamage's rules are
 formatting proxies, and its headline figure is one model and one rule.
@@ -139,8 +153,9 @@ Pinning covers only rules that can be quoted; implicit expectations are out
 of scope everywhere. Checking that a rule is still present is not enough:
 Kwartler et al. show presence without protection, and HANDBOOK.md shows agents
 missing controls while reporting compliance, so a harness also needs checks
-on the actions themselves, which Sun et al.'s authorization results support. The impersonation result means a pinned rule still needs
-a trusted source of authority.
+on the actions themselves, which Sun et al.'s authorization results support.
+The impersonation result means a pinned rule still needs a trusted source of
+authority.
 
 ## Open questions
 
@@ -149,3 +164,7 @@ a trusted source of authority.
 ## Revisions
 
 - 2026-12-15: created from the Intent batch.
+- 2026-12-15: self-review. Separated manipulated tests from associations;
+  added Chen's counterfactual-summary ablation, Gamage's deepest-depth
+  results and the reversal of Menon et al.'s effect in the triage
+  environment.

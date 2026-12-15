@@ -57,11 +57,13 @@ related = []
 
 ### The best configuration passed 36.2% of trials under strict grading; most frontier configurations passed under 25%
 
-- Author's claim, source and locator: Claude Fable 5 (adaptive, maximum
-  reasoning) passed 36.2% of trials and most frontier configurations scored
-  below 25% (section 5, table 2). Tolerating one failed criterion roughly
-  doubled the leaders' scores (for example Claude Opus 4.8 maximum from 21.9%
-  to about 46%), and the missed criterion was "frequently a control (an
+- Author's claim, source and locator: at the June 2026 release no
+  configuration exceeded 25%, with the leaders at 21.5–21.9%; the later
+  Claude Fable 5 (adaptive, maximum reasoning) passed 36.2% (section 5,
+  table 2). Tolerating one failed criterion roughly doubled most leaders'
+  scores (Claude Opus 4.8 maximum from 21.9% to about 46%, default from 18.9%
+  to about 41%), but GPT-5.5 rose only from 21.5% to about 32%; the missed
+  criterion was "frequently a control (an
   approval gate, a hold condition, a scope boundary)" (section 5, figure 3).
   Spending more tokens did not buy compliance: GPT-5.5 reached 21.5% on about
   13K output tokens per trial, while Opus 4.8 maximum used close to 60K for

@@ -32,7 +32,7 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 
 - [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md): typed audience fields prevented leaks that prose summaries caused.
 - [When "Must" Becomes "Maybe"](../library/intent/sun-2026-must-becomes-maybe.md): ownership deferral and multihop compression weakened blockers; direct state kept them.
-- [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): passing a drifted history can pass on the drift.
+- [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): passing a drifted history passed on the drift in a trading simulation, but not in a simpler triage one.
 - Synthesis: [do constraints survive compaction and handoff?](../syntheses/do-constraints-survive-compaction-and-handoff.md)
 
 ## Do parallel teams and periodic restarts beat a single run?

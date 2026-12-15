@@ -31,14 +31,14 @@ The [constraints synthesis](../syntheses/do-constraints-survive-compaction-and-h
 - [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md): handoff summaries kept facts and dropped who may use them; explicit or typed boundaries cut leakage.
 - [When "Must" Becomes "Maybe"](../library/intent/sun-2026-must-becomes-maybe.md): handoffs turned blockers into caveats; restoring a stop label and three fields restored them.
 - [Omission Constraints Decay](../library/intent/gamage-2026-omission-constraints-decay.md): formatting prohibitions decayed with conversation depth in some models while requirements held.
-- [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): models that held their goal alone adopted drift when they continued a drifted trajectory.
+- [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): in a trading simulation, models that held their goal alone adopted drift when they continued a drifted trajectory; in a triage simulation most recovered.
 - [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): a rule kept only in vague form after compaction usually failed to stop the prohibited action.
 - [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): agents governed by long policy documents usually missed at least one control.
 
 ## Can intent be drawn out before work starts?
 
 - [LLMs Get Lost In Multi-Turn Conversation](../library/intent/laban-2025-lost-in-multi-turn-conversation.md): when a request arrived in pieces, performance fell 39% on average; stating everything up front recovered it.
-- [ClarifyGPT](../library/intent/mu-2024-clarifygpt.md): asking clarifying questions when sampled programs disagreed raised benchmark pass rates; cost not measured.
+- [ClarifyGPT](../library/intent/mu-2024-clarifygpt.md): asking clarifying questions when sampled programs disagreed raised benchmark pass rates, with real answers on one benchmark and simulated answers that saw the tests on four; cost not measured.
 - [Requirements completeness with a language model](../library/intent/luitel-2024-requirements-completeness.md): masked-word prediction surfaced some missing terms, mostly as noise.
 
 ## How do goals hold over a long task?

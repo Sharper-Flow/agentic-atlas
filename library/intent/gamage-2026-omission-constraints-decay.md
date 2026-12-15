@@ -61,6 +61,11 @@ Shared by every claim below; each claim links here rather than restating it.
   and absent in Gemma 4 31B, which showed near-zero violations across 363
   trials (section 1, figure 1). The abstract states the 73% to 33% figure
   alongside the 12-model study; the paper attributes it to Mistral Large 3.
+  At the deepest tested depth (turn 25), "no bullet points" fell further, to
+  20% in Mistral Large 3, 7% in Qwen 3.5 and 40% in Nemotron, while the
+  matched-difficulty requirement to include a five-digit ID held at 100%, 100%
+  and 93%; Gemma held 97% and 100% (section 3.3, table 6). Gemma's two
+  violations in 363 trials were both in arm B.
 - Evidence and conditions: arm B in the [evaluation setup](#evaluation-setup).
 - Source quality and rationale: limited; see
   [evaluation setup](#evaluation-setup).
@@ -69,7 +74,10 @@ Shared by every claim below; each claim links here rather than restating it.
   prohibitions such as "never reveal API keys" decay at the same rate is
   untested (section 4.5).
 - Limitations and unknowns: a violation at turn 10 stays in the model's own
-  history at turn 16 and may compound the measured decay.
+  history at turn 16 and may compound the measured decay. Turn depth and
+  context size rise together here; in the author's regression, token volume
+  predicted failure and turn depth did not (see the next claim), so "depth"
+  may stand for accumulated context rather than the number of turns.
 - Relations: extends
   [compaction drops constraints](../chen-2026-governance-decay.md#judged-rule-survival-is-associated-with-fewer-violations)
   — reports prohibitions decaying with conversation depth without any
@@ -87,8 +95,10 @@ Shared by every claim below; each claim links here rather than restating it.
 - Source quality and rationale: limited; the padding control covers two
   models, neither in the susceptible group.
 - Independent reproduction: unknown.
-- Applicability: as above.
-- Limitations and unknowns: the mechanism in Mistral, Nemotron and Qwen is not
+- Applicability: partial; formatting rules and tool-schema padding in a
+  synthetic conversation, not prohibitions with consequences.
+- Limitations and unknowns: the regression pools trials across models; the
+  mechanism in Mistral, Nemotron and Qwen is not
   causally isolated (section 4.5).
 - Relations: none.
 

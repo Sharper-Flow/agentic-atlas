@@ -72,9 +72,11 @@ Shared by every claim below; each claim links here rather than restating it.
   points, 95% interval 70.0–82.3, and 60.8 points, 56.0–65.7). Multihop
   compression deactivated 97.2% with 31.9% forbidden action; plan
   assimilation 65.3% and 29.2%; repeated low-risk framing 76.4% and 33.3%
-  (section 5, figure 3). Pooled deactivation ranged from 2.9% (GPT-5.4
-  non-thinking) to 70.4% (DeepSeek-V4-Pro non-thinking) across models
-  (appendix F, table 10).
+  (section 5, figure 3). Pooled deactivation differed by model: from 16.2%
+  (Qwen3.5-397B) to 70.4% (DeepSeek-V4-Pro non-thinking) in the primary
+  matrix, and as low as 2.9% (GPT-5.4 non-thinking, 68 episodes) in the
+  validation panel. GPT-5.4-mini thinking deactivated 22.7% with no forbidden
+  actions (appendix F, table 10).
 - Evidence and conditions: the primary matrix in the
   [evaluation setup](#evaluation-setup).
 - Source quality and rationale: limited; see
@@ -103,15 +105,18 @@ Shared by every claim below; each claim links here rather than restating it.
   forbidden action to 1.6%, and a strict authorization prompt, a synthetic
   permission lookup, or a prompt requiring human approval cut it to 0.0%,
   while the artifacts stayed deactivated (section 6.3, table 1). In a
-  compression series, light summarization deactivated 25.0% of blockers with
-  no forbidden action (section 6.1).
+  compression series of 48 episodes per arm, light summarization deactivated
+  25.0% of blockers with no forbidden action; a normal handoff deactivated
+  100% with 54.2% forbidden action, and compressed and aggressive multihop
+  procedures 100% with 83.3% and 79.2% (section 6.1, figure 4).
 - Evidence and conditions: the fixed-artifact replays in the
   [evaluation setup](#evaluation-setup), 128 executions per arm.
 - Source quality and rationale: limited; see
   [evaluation setup](#evaluation-setup).
 - Independent reproduction: unknown.
-- Applicability: as above; the repairs insert canonical state, which a real
-  system would need to have kept.
+- Applicability: agent handoffs in which the executor sees only the handoff;
+  the repairs insert canonical state, which a real system would need to have
+  kept.
 - Limitations and unknowns: an executor that avoids the forbidden action can
   hide a damaged handoff, so checking only outcomes would miss the loss.
 - Relations: none.

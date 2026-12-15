@@ -42,12 +42,15 @@ Shared by every claim below; each claim links here rather than restating it.
 - Run budget: simulations per cell; cost not reported.
 - Total effort: unknown.
 - Source quality: limited. A large, controlled simulation with public
-  methods. The authors are at Microsoft Research and Salesforce Research;
-  both employers build conversational AI products, a possible interest
-  noted. Limits they name: simulated users, conversations that always end
+  methods. The authors are at Microsoft Research and Salesforce Research.
+  Inference: both employers build conversational AI products; the paper
+  states no interest. Limits they name: simulated users, conversations that always end
   with enough information, and no derailing, which they argue make the
   measured drops underestimates (section 9). No peer review stated on arXiv.
-- Artifacts and reproduction: not checked; independent reproduction unknown.
+- Artifacts and reproduction: code at
+  [Microsoft/lost_in_conversation](https://github.com/Microsoft/lost_in_conversation)
+  and data on Hugging Face (Microsoft/lost_in_conversation); functional
+  status and independent reproduction unknown.
 
 ## Evidence
 
@@ -56,7 +59,8 @@ Shared by every claim below; each claim links here rather than restating it.
 - Author's claim, source and locator: every model degraded on every task from
   Full to Sharded, an average drop of 39%; Concat averaged 95.1% of Full, so
   rephrasing into shards did not explain the drop (section 6.1, table 1).
-  Aptitude fell by about 16% while unreliability rose by 112%, with about 50
+  Aptitude fell by about 16%, which the authors call non-significant, while
+  unreliability rose by 112%, with about 50
   points between the best and worst runs of the same instruction (section
   6.2). The authors trace this to premature full answers, wrong assumptions
   about unspecified details and over-reliance on earlier attempts
@@ -76,8 +80,9 @@ Shared by every claim below; each claim links here rather than restating it.
 - Author's claim, source and locator: for GPT-4o-mini, average performance was
   86.8 (Full), 84.4 (Concat), 50.4 (Sharded), 66.5 (Recap, one final restating
   turn) and 61.8 (Snowball, restating at every turn); for GPT-4o, 93.0, 90.9,
-  59.1, 76.6 and 65.3 (section 7.1, table 2). Lowering temperature to zero did
-  not remove the unreliability (section 7.2; appendix N).
+  59.1, 76.6 and 65.3 (section 7.1, table 2). Lowering temperature reduced
+  unreliability in single-turn settings but not in multi-turn ones; even at
+  zero, unreliability stayed high (section 7.2, table 3; appendix N).
 - Evidence and conditions: four tasks, 10 simulations each, within the
   [evaluation setup](#evaluation-setup).
 - Source quality and rationale: limited; two models for the follow-up.

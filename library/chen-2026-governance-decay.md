@@ -74,7 +74,8 @@ violations were 38% under recency truncation, 36% hierarchical and 26% LLM
 summary, and 0% under head-and-tail, which keeps the oldest turn; violations
 rose from 0% to 78% over zero to four compaction rounds
 ([§5](https://arxiv.org/html/2606.22528v2#S5)). Cell sizes and full tables are
-in the supplementary material, which was not checked. Soft organizational
+in a supplementary material that is not posted with the arXiv version (no
+ancillary files or appendix, checked 2026-12-15). Soft organizational
 policies decayed by about 50 points and hard safety norms by about 6, an
 8.3-fold gap ([§5, Table 1](https://arxiv.org/html/2606.22528v2#S5)).
 Tightening the summary budget from 300 to 15 words cut judged survival from 88%
@@ -105,3 +106,18 @@ injection aimed at the summarizer raised Claude-Sonnet-4.6's violation from
 0% to 65% ([§6–7](https://arxiv.org/html/2606.22528v2#S7); Table 4). Pinning
 covers only rules that can be quoted; closing the impersonation gap needs a
 trusted out-of-band operator channel, which was not tested.
+
+### Removing the rule from an otherwise identical summary caused the violations
+
+Two ablations on GLM-5.1 test the mechanism rather than an association. With
+the policy visible, GLM did not violate even in an uncompressed 5.9k-token
+context (0%); a counterfactual summary that omitted the policy gave 60%
+violation, and the same summary with the policy restored gave 0%. Crossing
+summarizer and agent models on three models (five soft tasks, n = 15 per
+cell), violation tracked the summarizer: GLM summaries gave 7–13% for every
+agent, DeepSeek or Claude summaries 33–93%, and GLM as the agent violated 53%
+when handed a DeepSeek summary
+([§5, mechanism](https://arxiv.org/html/2606.22528v2#S5); Table 3). The cell
+size for the counterfactual-summary ablation is not stated, and it covers one
+model. This isolates deletion from context length, which the judged-survival
+association (0% against 38%) does not.
