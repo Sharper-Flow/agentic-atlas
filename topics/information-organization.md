@@ -28,6 +28,7 @@ Terms: [Context file](../concepts/glossary.md#context-file) · [Skill](../concep
 - [Charcoal's source register and verification limits](../library/charcoal/sources.md)
 - First-hand case: [manual cleanup](../experiences/advance-manual-cleanup.md).
 - [Skill Retrieval Augmentation](../library/su-2026-skill-retrieval-augmentation.md) evaluates skill retrieval separately from application.
+- Concord's [instruction review](../library/concord/instruction-effectiveness.md#skill-discovery-and-application-are-separate-uncertainties) considers skill discovery separately from application; its proposed catalog experiment was not run.
 - Misleading identifiers hurt code tasks more than anonymous names, and no evidence shows that grouping by feature beats technical layers, according to a secondary [naming review](../library/advance/retrieval/naming.md); some reported figures remain unresolved.
 - Findability and fitness matter beyond brevity. The [CAFE(S) review](../library/advance/retrieval/cafes-review.md) offers a conceptual lens, not a validated score, and a [context-quality review](../library/advance/retrieval/context-quality.md) warns that short context can omit necessary information.
 - Static index paths do not measure agent lookup: a [static index demonstration](../library/advance/retrieval/static-organization.md) estimates paths in one snapshot. Advance's [organization hypotheses](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) propose comparisons, not established outcomes.

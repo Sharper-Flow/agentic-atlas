@@ -97,6 +97,13 @@ counts only tracked files, then run `python3 scripts/collection_stats.py`; use
 graphics are current. CI runs the same `--check` on pull requests and on pushes
 to `main`.
 
+Install `Markdown==3.10.2` and run `python3 -B scripts/collection_integrity.py`
+to check duplicate IDs and exact source citations, related IDs, and topic slugs.
+The script also reports missing direct links from assigned topic guides as
+advisories; inspect these manually, including links through intermediate pages.
+Run `python3 -B -m unittest discover -s tests` to exercise the collection checks.
+CI runs both commands. The checks do not assess evidence or citation quality.
+
 Also check the [generated topic chart](../README.md#topics). Split the largest
 topic into at least two narrower topics when its source record count reaches
 roughly 1.5 times the next largest topic's count. Add the new topics to the
