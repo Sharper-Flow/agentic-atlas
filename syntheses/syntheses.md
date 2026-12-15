@@ -10,7 +10,7 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 
 ## Index
 
-No syntheses yet. Add links here when supported work exists.
+- [Do repository context files help coding agents?](do-repository-context-files-help-coding-agents.md) — [Context](../TOPICS.md#context)
 
 ## Compact template
 

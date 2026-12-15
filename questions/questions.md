@@ -36,3 +36,19 @@ Copy this form into the register; replace prompts with supported details.
   checking and escalation, including their scope and limitations.
 - Reopen if: new evidence or changed conditions materially challenge a
   scoped answer.
+
+## When do repository context files improve accepted results per unit cost?
+
+- Topic: [Context](../TOPICS.md#context),
+  [Information organization](../TOPICS.md#information-organization)
+- Status: investigating.
+- Evidence: [synthesis](../syntheses/do-repository-context-files-help-coding-agents.md);
+  a controlled evaluation on public Python repositories found no significant
+  success gain and higher cost
+  ([Gloaguen et al.](../library/gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success));
+  a practitioner report found lower cost with opt-in files on proprietary code
+  but reported no success rate
+  ([Ganeriwal et al.](../library/ganeriwal-2026-meta-precomputed-context-files.md#meta-reports-about-40-fewer-tool-calls-and-tokens-in-preliminary-tests)).
+- Evidence needed: a controlled comparison on unfamiliar or proprietary code
+  that reports both success and cost, and separates always-loaded from opt-in files.
+- Reopen if: not yet resolved.
