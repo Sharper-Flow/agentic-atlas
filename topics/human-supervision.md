@@ -1,0 +1,40 @@
+# Human supervision
+
+[Subject map](../TOPICS.md#human-supervision) — When can one person follow several agents, spot trouble and intervene in time?
+
+Start with the [human-supervision comparison](../syntheses/human-supervision.md): the threshold for human time per independently accepted change at equal quality is unknown, and simulated robot models do not establish coding-agent capacity. The [human-judgment synthesis](../syntheses/human-judgment-with-agents.md) finds that human involvement alone does not guarantee better results. The [supervision pattern](../patterns/supervising-concurrent-agents.md) proposes, but does not validate, interventions and indicators. The [capacity question](../questions/questions.md#when-does-another-concurrent-coding-agent-stop-saving-human-time-per-independently-accepted-change-at-equal-quality) and [judgment question](../questions/questions.md#which-parts-of-agent-work-most-need-human-judgment-and-how-should-they-be-presented-to-avoid-over-reliance) describe the missing evidence.
+
+## How many agents can one person follow?
+
+- [ParallelPilot](../library/human-supervision/long-parallelpilot.md) examines bundled supervision support in short coding tasks.
+- [Action approval](../library/human-supervision/wu-action-approval.md) reports survey participants' workload and mental demand.
+- [UNAGI](../library/human-supervision/savelieva-unagi.md) reports tracking ratings and objective-dependent scores in short coding blocks; tasks and order confound session-count comparisons.
+- [Developers as managers](../library/human-supervision/chou-developers-as-managers.md) observes checking and task switching in short workplace sessions, without measuring agent capacity.
+- [Review mandate](../library/human-supervision/he-review-mandate.md) reports rising review load and falling human review coverage at one enterprise; concurrent agents were not measured.
+
+## How can supervisory capacity be modeled?
+
+- [Crandall and Cummings' journal paper](../library/human-supervision/crandall-cummings-fan-out.md) compares capacity formulas in a simulated robot task; none consistently predicted observed effectiveness.
+- Their [conference report](../library/human-supervision/crandall-cummings-hri-2007.md) reports increasing robot waiting in the same experiment, not an independent replication; the reports contain unexplained statistical discrepancies.
+- [Fan-out revisited](../library/human-supervision/perkins-fan-out-revisited.md) separates robot self-sufficiency from human return time and compares models against active robots in another simulation.
+
+## How should attention and interruptions be scheduled?
+
+- [Operator attention scheduling](../library/human-supervision/chien-operator-attention-scheduling.md) compares queue designs in simulated robot rescue, with different trade-offs for missed victims and false positives.
+- [Interruption timing](../library/human-supervision/bailey-iqbal-interruption-timing.md) reports shorter resumption lag at previously identified low-workload boundaries in prescribed tasks, not automatic detection.
+
+## What does human judgment add or lose?
+
+- [Human–AI combinations](../library/human-supervision/vaccaro-human-ai-combinations.md) reviews mixed experiments: combinations beat humans alone on average, but not the better standalone performer.
+- [AutoAnalysis](../library/human-supervision/vaccaro-autoanalysis.md) reports a similar average pattern in a generative-AI corpus; its AI-alone subset may not represent the full corpus.
+- [Cognitive forcing](../library/human-supervision/bucinca-cognitive-forcing.md) reports less agreement with wrong suggestions across forcing conditions in a simulated decision aid, without restoring unaided accuracy on those items.
+- [Beginners and generated code](../library/human-supervision/zi-beginners-llm-code.md) studies students' predictions of generated Python behavior, not expert review.
+- [Jagged frontier](../library/human-supervision/dellacqua-jagged-frontier.md) reports improved assisted performance on one preselected task and lower correctness despite more persuasive output on another.
+
+## What does delegation cost?
+
+The first-hand [delegation cutoff case](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope) describes coordination overhead, but does not measure universal time savings or cost per accepted result. The supervision studies also do not measure that cost; see the [comparison's limits](../syntheses/human-supervision.md#interpretation-and-limits).
+
+## Adjacent guides
+
+[Orchestration](orchestration.md) · [Cost and models](cost-and-models.md) · [Verification](verification.md) · [Intent](intent.md)

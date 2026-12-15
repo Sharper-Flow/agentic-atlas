@@ -15,24 +15,26 @@ Choosing a design for agents, skills, CLI or MCP tools? Start with
 - Learn before building. Find what research, practice and existing tools already show, so nothing is reinvented without reason.
 - Grade the evidence. Separate what is well supported from what is only claimed, and say how strong each source is. Much of this field is new and not yet independently reproduced.
 - Keep evidence and decisions apart. Principles guide inquiry; hypotheses are testable expectations; findings are scoped interpretations of evidence; proposals suggest action; decisions require evidence and domain owner approval.
-- Test ideas before committing to them. Walk whole scenarios through a design to find weak joins and remove machinery that does not earn its place.
+- Reason through designs before committing to them. Use [worked scenarios](docs/evidence.md#reasoned-design-cases) to find weak points and remove machinery that does not earn its place. Test uncertainties that could change the decision.
 - Make agentic work trustworthy, affordable and repeatable. Judge cost and quality by the accepted result, not by the attempt.
 - Serve people and agents alike. Written for human judgment, and organized by meaning so an agent can find the right thing quickly.
 
 ## Topics
 
-- [Context](TOPICS.md#context): what an agent should know, when, and how much, and what makes context correct rather than merely small.
-- [Intent](TOPICS.md#intent): drawing out what a person wants early, finding the gaps, and keeping goals and constraints intact as work changes hands.
-- [Decision governance](TOPICS.md#decision-governance): who decides what, how rules carry strength and are enforced, and how knowledge is promoted, revised or rolled back.
-- [Orchestration](TOPICS.md#orchestration): how work is split, delegated, coordinated and adapted, including coordination written as code rather than fixed sequences.
-- [Human supervision](TOPICS.md#human-supervision): supervisory capacity, attention, interruptions, trust calibration, decision fatigue and situational awareness.
-- [Verification](TOPICS.md#verification): how results are checked independently of the agent that produced them, and when to escalate.
-- [Information organization](TOPICS.md#information-organization): naming, grouping and hierarchy that make code and records easy for agents to navigate.
-- [State, concurrency and recovery](TOPICS.md#state-concurrency-and-recovery): memory that outlasts a run, parallel agents and merging, and resuming after failure.
-- [Cost and models](TOPICS.md#cost-and-models): budgets, stopping, model choice, and how the model and the system around it interact.
-- [Security and trust](TOPICS.md#security-and-trust): boundaries that hold whether or not a model complies, and outside content treated as data rather than instructions.
-- [Adoption](TOPICS.md#adoption): working on a fresh project versus an existing codebase with its own conventions.
-- [The landscape](TOPICS.md#the-landscape): existing harnesses, methods and tools, studied as sources of ideas and evidence.
+Browse the [subject map](TOPICS.md) for related topics and fast paths.
+
+- [Context](topics/context.md): what an agent should know, when, and how much, and what makes context correct rather than merely small.
+- [Intent](topics/intent.md): drawing out what a person wants early, finding the gaps, and keeping goals and constraints intact as work changes hands.
+- [Decision governance](topics/decision-governance.md): who decides what, how rules carry strength and are enforced, and how knowledge is promoted, revised or rolled back.
+- [Orchestration](topics/orchestration.md): how work is split, delegated, coordinated and adapted, including coordination written as code rather than fixed sequences.
+- [Human supervision](topics/human-supervision.md): supervisory capacity, attention, interruptions, trust calibration, decision fatigue and situational awareness.
+- [Verification](topics/verification.md): how results are checked independently of the agent that produced them, and when to escalate.
+- [Information organization](topics/information-organization.md): naming, grouping and hierarchy that make code and records easy for agents to navigate.
+- [State, concurrency and recovery](topics/state-concurrency-and-recovery.md): memory that outlasts a run, parallel agents and merging, and resuming after failure.
+- [Cost and models](topics/cost-and-models.md): budgets, stopping, model choice, and how the model and the system around it interact.
+- [Security and trust](topics/security-and-trust.md): boundaries that hold whether or not a model complies, and outside content treated as data rather than instructions.
+- [Adoption](topics/adoption.md): working on a fresh project versus an existing codebase with its own conventions.
+- [The landscape](topics/the-landscape.md): existing harnesses, methods and tools, studied as sources of ideas and evidence.
 
 ## North stars
 
@@ -79,21 +81,20 @@ A finished framework, a product recommendation or settled answers. The research 
 traces what went wrong in Goost, Advance and Concord, what we tried to fix
 in place and what we redesigned.
 
-The index is linked Markdown. Each topic above links to its entry in the
-[subject map](TOPICS.md).
+- **What did the source say?** The [library](library/) holds one curated
+  note per public source, whether it’s a paper, a specification or someone
+  else’s review. Start new sources in the [inbox](inbox/intake.md), then use
+  the [source record template](library/record-template.md).
+- **What does the evidence add up to?** Atlas [syntheses](syntheses/syntheses.md)
+  compare sources. [Open questions](questions/questions.md) identify missing
+  evidence. The [glossary](concepts/glossary.md) defines shared terms.
+- **What happened in our own work?** Use the [retrospective method](docs/retrospectives.md)
+  to record [experiences](experiences/experiences.md). Browse the resulting
+  [lessons](lessons/lessons.md) and [anti-patterns](anti-patterns/anti-patterns.md).
+  [Patterns](patterns/patterns.md) propose approaches to try.
 
-Start with [intake](inbox/intake.md) for public links, then use the
-[source record template](library/record-template.md) for curated research.
-[Organizing records](docs/organization.md) connects the
-[evidence rubric](docs/evidence.md), [synthesis index](syntheses/syntheses.md),
-[open questions](questions/questions.md) and [glossary](concepts/glossary.md).
-Use the [patterns index](patterns/patterns.md) for transferable proposals and
-the [retrieval guide](docs/retrieval.md) to check how well a batch can be found.
-For first-hand experience from our own prior work, use the
-[retrospective ingestion method](docs/retrospectives.md) and browse
-[experiences](experiences/experiences.md), [lessons](lessons/lessons.md) and
-[anti-patterns](anti-patterns/anti-patterns.md).
-These starter files are guides, not research findings. Cite and assess evidence,
+See [Organizing records](docs/organization.md), the [evidence rubric](docs/evidence.md)
+and the [retrieval guide](docs/retrieval.md). Cite and assess evidence,
 and name the owner who approves any decision. Do not put secrets or private
 material in this public repository, or publish third-party full texts without
 the necessary rights.
