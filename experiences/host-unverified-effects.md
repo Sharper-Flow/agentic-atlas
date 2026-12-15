@@ -87,3 +87,5 @@ observations and evidence of whether the added checks catch comparable failures.
 This case extends [checking what a grader actually tests](../lessons/check-the-grader.md#observations-and-explanation):
 registration and disk presence answered a different question from live effect.
 It is also a case of [proving the document instead of the behaviour](../anti-patterns/proving-the-document-instead-of-the-behaviour.md#cases-and-evidence).
+The [host tuning case](opencode-host-tuning-across-a-major-upgrade.md#example-a-code-mode-flag-the-new-version-ignored)
+records a related failure after an upgrade: a configured flag that no longer did anything.

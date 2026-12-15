@@ -2,7 +2,7 @@
 
 [Subject map](../TOPICS.md#orchestration) — How is work split, coordinated and adapted?
 
-Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md), a synthesis of selected first-hand cases, and [multi-agent failures](../library/charcoal/18-multi-agent-failures.md) for handoff loss, stopping and verification.
+Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md), a synthesis of selected first-hand cases, and [what the harness evolution selected for](../syntheses/what-the-harness-evolution-selected-for.md), which reads the same history for recurring pressures, and [multi-agent failures](../library/charcoal/18-multi-agent-failures.md) for handoff loss, stopping and verification.
 
 ## When does work need an agent?
 

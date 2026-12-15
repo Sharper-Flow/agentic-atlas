@@ -73,6 +73,8 @@ For peak context versus cost per accepted change, see the [delegation and verifi
 - An instruction mirror can keep a permission after its source is superseded. An Advance case of a [stale permission in the instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror) documents the conflicting guidance and a proposed correction, not proof of correction.
 - Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).
 - [Oh My Pi](../library/oh-my-pi.md) documents project memory and subagent prompt construction; effectiveness is untested.
+- [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md): in one benchmark, handoffs carrying context cut a successor's rediscovery work, while raw traces solved more tasks than notes.
+- Standing instructions per role: first-hand cases of [Advance's instruction budgets](../experiences/advance-instruction-budget.md) and [Concord's helper standing context](../experiences/concord-standing-load.md) report size cuts, not task outcomes.
 
 ## Which rules survive compaction?
 

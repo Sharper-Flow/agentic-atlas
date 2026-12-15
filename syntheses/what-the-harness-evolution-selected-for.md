@@ -32,7 +32,7 @@ unverified claims of completion or a second copy of authority were removed.
    Workflows, mirrors and ledgers that drifted were removed, and later
    removals recorded why.
 5. **Parallel sessions moved cost onto shared resources.** Running many
-   sessions on one machine exposed contention for CPU, storage and quota.
+   sessions on one machine exposed contention for CPU, storage and tokens.
 
 Research supports parts of this direction and qualifies others. In
 simulated tasks, constantly reliable automation reduced failure detection, and
@@ -67,7 +67,10 @@ rubber-stamped.
   [parallel load](../experiences/host-parallel-load.md),
   [removal records](../experiences/host-removal-records.md) and
   [unverified effects](../experiences/host-unverified-effects.md). They come
-  from one machine and have no public locator.
+  from one machine and have no public locator. The separate
+  [host tuning case](../experiences/opencode-host-tuning-across-a-major-upgrade.md)
+  covers the same host's configuration choices and their staleness after an
+  upgrade.
 - Research: [Bainbridge 1983](../library/human-supervision/bainbridge-1983-ironies-of-automation.md),
   [Parasuraman and Manzey 2010](../library/human-supervision/parasuraman-manzey-2010-complacency-and-bias.md),
   [Bravo-Lillo et al. 2014](../library/human-supervision/bravo-lillo-2014-pop-up-fatigue.md),
@@ -91,7 +94,7 @@ rubber-stamped.
 | 6. Away from duplicate truth | One planning authority outside the harness ([Concord](../experiences/concord-subtraction-wave.md#example-planning-copies-and-per-decision-proof-ledgers-retire)) | A planning mirror ([Concord](../experiences/concord-subtraction-wave.md#example-planning-copies-and-per-decision-proof-ledgers-retire)); a host rule file that Concord came to restate ([host](../experiences/concord-standing-load.md#example-host-instructions-removed-duplicated-obligations)) | Each copy adds a way to fall out of sync ([lesson](../lessons/one-writer-per-fact.md)) |
 | 7. Away from machinery that needed tending | Successor criteria, do-not-revive entries and retiring clauses ([host](../experiences/host-removal-records.md#example-removal-named-what-could-replace-the-status-plugin), [Concord](../experiences/concord-subtraction-wave.md#example-other-coordination-surfaces-were-retired)) | Dead workflow surfaces ([Advance](../experiences/advance-mechanism-culls.md#example-dead-workflow-and-verification-surfaces-were-culled)), the Temporal store ([Advance](../experiences/advance-workflow-store.md#example-recovery-queried-the-workflow-it-needed-to-recover)) and much of Concord's coordination machinery ([Concord](../experiences/concord-subtraction-wave.md#example-other-coordination-surfaces-were-retired)) | Trace what a control protects and record why it went; neither the host nor Concord records show that this prevented a revival ([lesson](../lessons/retire-duplicate-controls.md#observations-and-explanation)) |
 | 8. Away from the standing cost of instructions | Role-partitioned instructions and generator budgets that refuse regrowth ([Concord](../experiences/concord-standing-load.md#example-helper-loads-shrink-and-profile-growth-is-bounded)) | A ratcheting line guard, removed at the owner's request after repeated compression ([Advance](../experiences/advance-instruction-budget.md#example-repeated-compression-and-a-removed-line-guard)) | Size is not behaviour: each cut reported bytes, lines or tokens, and Concord's review restored five weakened obligations ([lesson](../lessons/preserve-executable-instructions.md#observations-and-explanation)) |
-| 9. Parallel sessions moved cost onto shared resources | A host-wide test gate and per-project state ([host](../experiences/host-parallel-load.md#example-parallel-tests-and-shared-state-strained-the-host)) | Uncapped parallel test runs, one shared store, per-session language servers and context pruning that, in one subscription measurement, spent about 15 quota tokens per context token saved ([host](../experiences/host-parallel-load.md#example-local-savings-changed-the-cost-boundary)) | Many sessions turn the machine and the quota into the bottleneck ([lesson](../lessons/count-operator-work.md)) |
+| 9. Parallel sessions moved cost onto shared resources | A host-wide test gate and per-project state ([host](../experiences/host-parallel-load.md#example-parallel-tests-and-shared-state-strained-the-host)) | Uncapped parallel test runs, one shared store, per-session language servers ([host](../experiences/host-parallel-load.md#example-local-savings-changed-the-cost-boundary)) and context pruning that wrote roughly 10 to 17 cache tokens per token it removed ([host tuning](../experiences/opencode-host-tuning-across-a-major-upgrade.md#example-pruning-tool-output-multiplied-cache-writes)) | Many sessions turn the machine and the token meter into the bottleneck ([lesson](../lessons/count-operator-work.md), [cache lesson](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md)) |
 
 ## What the owner was finding out
 

@@ -30,11 +30,11 @@ exclude necessary work; they do not measure the same outcome.
 The owner's private host records show the same boundary problem on one machine.
 Parallel sessions overloaded the host and contended for one shared database
 ([parallel tests](../experiences/host-parallel-load.md#example-parallel-tests-and-shared-state-strained-the-host)),
-and a context-pruning feature was disabled after a quota measurement
-attributed most charged tokens to cache writes
-([local savings](../experiences/host-parallel-load.md#example-local-savings-changed-the-cost-boundary)).
-Those reports measure resource use under one subscription, not complete
-operator effort. Likewise, Concord's cut in helper prompt size reported
+and context pruning was turned off after a measurement showed that it
+multiplied prompt-cache writes
+([pruning](../experiences/opencode-host-tuning-across-a-major-upgrade.md#example-pruning-tool-output-multiplied-cache-writes)).
+Those reports measure resource use and token volume, not plan consumption or
+complete operator effort. Likewise, Concord's cut in helper prompt size reported
 tokens, not task outcomes or operator work
 ([helper load](../experiences/concord-standing-load.md#example-helper-loads-shrink-and-profile-growth-is-bounded)).
 

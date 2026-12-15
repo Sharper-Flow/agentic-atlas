@@ -26,6 +26,8 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - Concord report: [Mechanism hardening](../library/concord/mechanism-hardening.md) compares authority, storage concurrency and checkpoint boundaries across durable-execution and agent-state systems.
 - Concord report: [Impact propagation](../library/concord/impact-propagation.md) separates keyed notices from acknowledgment and freshness checks.
 - Concord report: [Workflow composition](../library/concord/workflow-composition.md) compares independent recovery with parent/child execution.
+- First-hand case: [parallel sessions moved cost onto one machine](../experiences/host-parallel-load.md), adding maintenance latency to the [host tuning case](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
+- [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md) measures what a successor coding agent rediscovers after takeover.
 
 ## Integrate parallel work
 
@@ -64,6 +66,7 @@ and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
 - A [crash-and-resume walkthrough](../experiences/advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment) explores liveness during a store outage; its token cost is an estimate in a paper scenario.
 - First-hand case: [preventing a timeout replay did not repair persisted session history](../experiences/concord-dispatch-timeout-replay.md#observed-consequence).
 - First-hand case: Concord's [effect-aware retry investigation](../experiences/concord-effect-aware-retry.md) narrowed safe retry to enforced containment; host cancellations exhausted its own attempt limit.
+- Research question: [does the documented recovery path work without the failed component?](../questions/questions.md#after-a-refusal-or-failed-gate-how-often-does-the-documented-recovery-path-work-without-the-failed-component)
 
 ## How should work pass from one session to the next?
 

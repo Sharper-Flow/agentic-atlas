@@ -200,5 +200,6 @@ Not curated in this pass; candidates for later intake.
   and [recovery after refusal](../questions/questions.md#after-a-refusal-or-failed-gate-how-often-does-the-documented-recovery-path-work-without-the-failed-component);
   the [context-files question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost)
   now covers per-role standing instructions.
+- Reading guides in `topics/` list the new records, cases, lesson, anti-pattern and synthesis under their subject questions.
 - Remaining gap: no source measures operator time and accepted changes for
   coding agents under different approval or handoff designs.

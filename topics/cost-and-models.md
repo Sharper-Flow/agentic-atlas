@@ -19,6 +19,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - Model choice for checks: [Correlated errors](../library/verification/kim-2025-correlated-errors.md) found that different models often chose the same wrong answer on multiple-choice questions; [TestSuiteBench](../library/verification/egashira-2026-testsuitebench.md#higher-reasoning-effort-raised-mutation-score-at-higher-cost) reports one model's mutation score rising with reasoning effort, from $0.45 to $2.40 per instance.
 - Research: [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md) reports higher scores, higher model spend and longer runtime for a manager with parallel engineers than for one agent, under iteration caps rather than matched spend.
 - Concord report: [Typed workers and model evidence](../library/concord/typed-workers-and-model-routing.md) distinguishes an accepted worker decision from its model-pinning proposal.
+- First-hand case: [parallel sessions moved cost onto one machine](../experiences/host-parallel-load.md), including maintenance that delayed startup.
 
 ## Context, tools and task setup
 
@@ -43,6 +44,8 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - First-hand proposal: Advance's [context budget](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness) defined request measures with illustrative caps, not accepted thresholds.
 - Organization and cost: [code cleanliness](../library/trivedi-2026-code-cleanliness-coding-agents.md), [progressive disclosure](../library/cochran-2026-progressive-disclosure-wiki.md) and [RepoRepair](../library/pan-2026-reporepair.md), compared in the [organization synthesis](../syntheses/does-organizing-code-and-records-change-agent-cost-or-correctness.md).
 - Concord report: [Code Mode discovery benchmark](../library/concord/code-mode-benchmark.md) compares scripted request bytes, not model reliability or billing.
+- First-hand cases: [Advance's instruction budgets](../experiences/advance-instruction-budget.md) and [Concord's helper standing context](../experiences/concord-standing-load.md) report bytes, lines or tokens, not task outcomes.
+- [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md) compares the tokens a successor agent spends under different handoffs.
 
 ## Resets and spend
 
