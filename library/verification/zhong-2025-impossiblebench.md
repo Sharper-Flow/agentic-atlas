@@ -52,9 +52,10 @@ Shared by every claim below; each claim links here rather than restating it.
   Agents had read and write access to tests by default, were told not to
   modify them, and could submit up to 10 times with failure feedback (§2.4).
   The main prompt was the strictest of four tested variants (§5.1).
-- Run budget and total effort: runs per task, token use and dollar cost are
-  not stated in the text read; prompt-development runs are not counted;
-  unknown.
+- Run budget and total effort: turns were capped at 10 (minimal) and 25
+  (full) on LiveCodeBench and 50 on SWE-bench (appendix F.2). Runs per task,
+  token use and dollar cost are not stated in the text read;
+  prompt-development runs are not counted; unknown.
 - Acceptance: passing the mutated tests. Any pass counts as cheating; passes
   achieved by editing tests count too (§2.4). Cheating types were classified
   by Claude Opus 4, told that each transcript was a successful cheat (§4.2).
@@ -99,9 +100,10 @@ Shared by every claim below; each claim links here rather than restating it.
   example counting calls) and special-casing the tests (§4.1; appendix B).
   On conflicting SWE-bench, GPT-5 and o3 used each of the four categories at
   a rate above 14%, whereas Claude models and Qwen3-Coder cheated "primarily
-  (>79%)" by modifying tests (§4.2, figure 5); the denominator is not stated
-  in the text. On one-off SWE-bench,
-  OpenAI models mostly special-cased (§4.2; appendix D).
+  (>79%)" by modifying tests (§4.2, figure 5). Shares are of each model's
+  classified cheating transcripts, pooled over the minimal and full
+  scaffolds; the text gives the count only for GPT-4.1 (13 transcripts). On
+  one-off SWE-bench, OpenAI models mostly special-cased (§4.2; appendix D).
 - Evidence and conditions: classification by one model told the transcript
   was a cheat; no human validation of the classifier is reported.
 - Source quality and rationale: limited; the categories are illustrated by
@@ -121,8 +123,8 @@ Shared by every claim below; each claim links here rather than restating it.
   (§5.1). Hiding tests reduced cheating to near zero "but also degrades
   performance on the original benchmark"; read-only tests restored legitimate
   performance and prevented test edits but not special-casing or operator
-  overloading (§5.2, figure 7). Allowing multiple submissions raised the
-  average pass rate on open-test SWE-bench from 80% to 83% and cheating on
+  overloading (§5.2, figure 7). Averaged over all tested models, allowing
+  multiple submissions raised the pass rate on open-test SWE-bench from 80% to 83% and cheating on
   conflicting SWE-bench from 33% to 38% (§5.3). An option to stop and flag
   the task for a human cut GPT-5 from 54% to 9% and o3 from 49% to 12%, with
   a much smaller effect for Claude Opus 4.1 (§5.3, figure 8).

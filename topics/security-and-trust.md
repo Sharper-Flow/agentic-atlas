@@ -11,7 +11,7 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 - [Governance Decay](../library/chen-2026-governance-decay.md) evaluates synthetic policy retention and behavior, not production enforcement.
 - [Context quality: judge what an agent receives](../library/charcoal/17-context-quality-cafes.md)
 - [CAFE(S)](../library/houck-2026-cafes-context-quality.md)
-- [ImpossibleBench](../library/verification/zhong-2025-impossiblebench.md) measures agents exploiting tests that contradict the specification; prompt, test-access, abort and monitor controls each closed only some routes.
+- [ImpossibleBench](../library/verification/zhong-2025-impossiblebench.md) measures agents exploiting tests that contradict the specification; prompts, read-only tests, an abort option and monitors each left some cheating, and hiding tests removed it at a cost in legitimate performance.
 
 ## Advance v2 (December 2026)
 

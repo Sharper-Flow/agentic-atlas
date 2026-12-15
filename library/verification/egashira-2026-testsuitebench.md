@@ -40,8 +40,8 @@ Shared by every claim below; each claim links here rather than restating it.
   implementation, a reference test suite (median 679 test functions) and
   mutants (median 67), each mutant violating one requirement (§2.5, table 1).
   Specifications were generated from the reference tests and refined until
-  test and code generation succeeded; mutants were agent-generated and
-  audited (§§2.1–2.4).
+  under 5% of trial test failures were attributed to the specification;
+  mutants were agent-generated and audited (§§2.1–2.4).
 - Measures: mutation score, the share of mutants killed by generated tests
   that pass on the reference; validity, the share of generated tests that
   pass on the reference; and, for implementations written from the same

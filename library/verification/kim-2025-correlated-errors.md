@@ -36,7 +36,9 @@ related = ["panickssery-2024-self-preference", "xiang-2026-cross-model-code-revi
   figure 1). In regressions, same developer, same base architecture, similar
   size and higher accuracy of either model, and especially of both, predicted
   higher agreement; the features explained 34%
-  to 62% of variation (§3.2, table 1). "Larger and more accurate models have
+  to 62% of variation (§3.2, table 1). In table 1, architecture is a
+  covariate only for HuggingFace, and same company is not significant for
+  resumes. "Larger and more accurate models have
   highly correlated errors, even with distinct architectures and providers"
   (abstract).
 - Evidence and conditions: agreement when both are wrong, designed to
@@ -46,8 +48,10 @@ related = ["panickssery-2024-self-preference", "xiang-2026-cross-model-code-revi
   public leaderboard data with a stated measure and regression, accepted at
   ICML; funding includes Meta and Amazon research awards, which the authors
   disclose (acknowledgements).
-- Independent reproduction: unknown. The underlying leaderboard data are
-  public; no reanalysis was checked.
+- Independent reproduction: unknown. The authors release code and data
+  (github.com/nikhgarg/llm_correlated_errors_public, §1), and the underlying
+  leaderboard data are public; functionality and any reanalysis were not
+  checked.
 - Applicability: partial. Multiple-choice and numeric ratings, not code
   generation, code review or open-ended verification. The authors flag this
   (§6).

@@ -74,7 +74,8 @@ related = ["charcoal-test-strategy"]
 
 - Author's claim, source and locator: counting "unsure" as equivalent, the
   LLM detector had precision 0.79 and recall 0.47; ignoring unsure, 0.97 and
-  0.44 on 335 labelled mutants. Removing syntactically identical mutants and
+  0.44, on a manually labelled sample of 381 mutants (335 once unsure
+  answers are dropped) (§5.2, table 5). Removing syntactically identical mutants and
   comment-only changes first raised precision and recall to 0.95 and 0.96
   (abstract; §5.3, table 6). About 25% of mutants that built and passed were
   syntactically identical to the original (§3, table 2). The authors say the

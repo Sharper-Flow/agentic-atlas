@@ -11,7 +11,7 @@
 - Selection: primary sources on whether a check made apart from the builder
   catches what the builder's own checks miss. Sources on escalation,
   uncertainty and verifier architectures are deferred to a later batch.
-  Main already covers review placement and self-correction
+  The collection already covers review placement and self-correction
   ([review placement](../syntheses/review-placement.md)); those records were
   not duplicated.
 
@@ -54,7 +54,7 @@
   [VReAct (V-model pilot), arXiv 2609.31937](https://arxiv.org/abs/2609.31937):
   deferred to a batch on verifier architectures.
 - [Why Do Multi-Agent LLM Systems Fail? (MAST), arXiv 2503.13657](https://arxiv.org/abs/2503.13657):
-  deferred; main covers it secondhand in
+  deferred; the collection covers it secondhand in
   [multi-agent failures](../library/charcoal/18-multi-agent-failures.md).
 - Escalation and uncertainty, deferred to a later batch:
   [Agents' Last Doubt, arXiv 2610.24194](https://arxiv.org/abs/2610.24194),
