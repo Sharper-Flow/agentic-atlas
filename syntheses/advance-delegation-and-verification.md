@@ -17,7 +17,8 @@ separate checker is not automatically correct or independent of the same
 requirements and evidence. The
 [seeded-fault study summary](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider)
 reports more faults found with fresh-context verification than builder-authored
-tests. The gains concentrated in a few faults and one service. The study
+tests. The gains concentrated in a few faults and in one or two of three
+services, depending on which Advance summary is read. The study
 used another provider's model only as a **replacement** verifier, never as an
 addition; that replacement detected fewer faults, but it was also the weaker
 model, so provider and capability are confounded. The two-phase verifier's
