@@ -65,8 +65,10 @@ intended outcome a unique `id` within its workflow. Set `accepted` to `true`,
 their costs add up, but the outcome can be accepted only once.
 
 The JSON output reports attempts, outcomes, known accepted outcomes, minutes,
-labor cost, machine cost and total cost for each workflow. Monetary values are
-decimal strings. `acceptance` is `unknown` if any outcome is unassessed;
+labor cost, machine cost and total cost for each workflow. Minutes and money
+are exact plain decimal strings; the calculator rejects a ledger whose totals
+need more than 28 significant digits and rounds only `cost_per_accepted` to
+that precision. `acceptance` is `unknown` if any outcome is unassessed;
 `cost_per_accepted` is null in that case or when none was accepted. Unknown
 costs cannot be entered as zero: obtain them first or report them separately
 without claiming a complete total. The calculator rejects missing, extra,

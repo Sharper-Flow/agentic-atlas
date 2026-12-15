@@ -4,7 +4,12 @@
 import argparse
 import json
 import sys
-from decimal import Decimal, InvalidOperation
+from decimal import Context, Decimal, DecimalException, Inexact, InvalidOperation, localcontext
+
+# Totals must be exact; only the final ratio may round.
+PRECISION = 28
+EXACT = Context(prec=PRECISION, traps=[InvalidOperation, Inexact])
+RATIO = Context(prec=PRECISION)
 
 
 def unique_object(pairs):
@@ -24,7 +29,11 @@ def fields(value, expected, label):
 def number(value, label):
     if not isinstance(value, Decimal) or not value.is_finite() or value < 0:
         raise ValueError(f"{label} must be a finite non-negative number")
-    return value
+    return value.copy_abs()
+
+
+def plain(value):
+    return format(value, "f")
 
 
 def name(value, label):
@@ -34,6 +43,11 @@ def name(value, label):
 
 
 def calculate(ledger):
+    with localcontext(EXACT):
+        return totals(ledger)
+
+
+def totals(ledger):
     fields(ledger, ("human_cost_per_minute", "workflows"), "ledger")
     rate = number(ledger["human_cost_per_minute"], "human_cost_per_minute")
     workflows = ledger["workflows"]
@@ -73,13 +87,14 @@ def calculate(ledger):
                 attempts += 1
         labor = minutes * rate
         total = labor + machine
+        ratio = RATIO.divide(total, accepted) if accepted and not unknown else None
         result.append({
             "workflow": workflow_name, "attempts": attempts,
             "outcomes": len(outcomes), "known_accepted": accepted,
             "acceptance": "unknown" if unknown else "known",
-            "human_minutes": str(minutes), "human_cost": str(labor),
-            "machine_cost": str(machine), "total_cost": str(total),
-            "cost_per_accepted": str(total / accepted) if accepted and not unknown else None,
+            "human_minutes": plain(minutes), "human_cost": plain(labor),
+            "machine_cost": plain(machine), "total_cost": plain(total),
+            "cost_per_accepted": None if ratio is None else plain(ratio),
         })
     return result
 
@@ -93,7 +108,11 @@ def main():
             ledger = json.load(source, parse_float=Decimal, parse_int=Decimal,
                                object_pairs_hook=unique_object)
         print(json.dumps(calculate(ledger), indent=2))
-    except (OSError, ValueError, InvalidOperation, OverflowError) as error:
+    except DecimalException:
+        print(f"error: totals must be exact within {PRECISION} significant digits",
+              file=sys.stderr)
+        return 1
+    except (OSError, ValueError) as error:
         print(f"error: {error}", file=sys.stderr)
         return 1
     return 0
