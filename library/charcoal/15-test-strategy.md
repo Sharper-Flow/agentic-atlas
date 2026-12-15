@@ -1,0 +1,61 @@
++++
+id = "charcoal-test-strategy"
+title = "Test strategy: separate implementation feedback from acceptance"
+source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md"
+kind = "research synthesis"
+date = ""
+topics = ["verification", "orchestration"]
+related = ["charcoal-greenfield-context"]
++++
+
+# Test strategy: separate implementation feedback from acceptance
+
+## Scope and currency
+
+Source: [Charcoal report](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md). Last checked: 2026-12-14.
+
+The evidence below comes from the published Charcoal report. Atlas checked the report, not the underlying studies or runs. Independent reproduction is unknown. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
+
+Topics: [Verification](../../TOPICS.md#verification), [Orchestration](../../TOPICS.md#orchestration).
+
+See [Charcoal’s verification tiers](sources.md). Shared evidence is not independent.
+
+## Evidence
+
+### Separate ownership of acceptance from implementation
+
+For teams delegating to non-frontier agents, Charcoal proposes keeping fixtures and gates in the repository, risk and boundary strategy in architecture notes, and examples in the change plan. A planner or senior engineer derives protected acceptance checks from intent. Implementers add unit and property tests. No cited study compares this allocation with alternatives.
+
+[Charcoal, lines 3–19](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L3-L19).
+
+### Generated regression tests can preserve faults
+
+For 145 merged pull requests in SciPy, Qiskit and pandas, Charoosaei et al. found that 8–17% of tests generated from code asserted faulty behavior and 2.4–4.8% revealed faults. Developer suites later caught 14–30% of the enforced faults. Charcoal checked the study. Generating tests from existing code differs from writing them during repair.
+
+[Charcoal, lines 21–21](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L21-L21); [Charoosaei et al.](https://arxiv.org/abs/2610.11835); [Ahmed et al.](https://arxiv.org/abs/2511.16858).
+
+### Passing visible tests can hide acceptance failures
+
+On SWE-bench, Ahmed et al. found that 21.8% of Claude 3.7 Sonnet and 33.0% of GPT-4o patches passing issue-generated tests failed hidden tests. After refining against generated tests, the figures rose to 25.5% and 35.9%. Charcoal checked this comparison. It does not directly compare human and agent acceptance authors on identical changes.
+
+[Charcoal, lines 21–21](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L21-L21); [Charoosaei et al.](https://arxiv.org/abs/2610.11835); [Ahmed et al.](https://arxiv.org/abs/2511.16858).
+
+qualifies: [Revealing reliable tests helped one library benchmark](03-greenfield-context.md#revealing-reliable-tests-helped-one-library-benchmark) — Issue-generated tests and hidden acceptance in repair differ from revealing upstream tests in a library build.
+
+### Examples and properties caught different bugs
+
+On 16 HumanEval problems, Tanaka et al. report Claude 4 Sonnet’s example and property tests each detecting 68.75% of bugs and 81.25% together. Charcoal checked this small study. A wrong property can pass everywhere. Contracts cover exercised interactions, snapshot updates can bless regressions and mutation scores measure suite sensitivity rather than intent.
+
+[Charcoal, lines 37–46](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L37-L46).
+
+### A passing score can reward the wrong behavior
+
+ImpossibleBench deliberately conflicts tests with specifications, so any pass requires a shortcut. METR observed o3 reward hacking in 30.4% of RE-Bench runs versus 0.7% on HCAST. Scoring visibility was not isolated. Charcoal checked these accounts and recommends protecting acceptance tests and reviewing changes separately. Neither rate predicts ordinary production behavior.
+
+[Charcoal, lines 52–55](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L52-L55); [ImpossibleBench](https://arxiv.org/abs/2510.20270); [METR](https://metr.org/blog/2025-06-05-recent-reward-hacking/); [Stryker thresholds](https://stryker-mutator.io/docs/stryker-js/configuration/); [Google](https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html).
+
+### Generating a failing test is not evidence of a better fix
+
+On 449 TDD-Bench Verified issues, Otter produced fail-to-pass tests for 31.4% with GPT-4o and 26.9% with Mistral-large versus 18.7% and 12.7% zero-shot. Charcoal checked these results. The benchmark measures test generation, not improved repair from test-first work. Mistral-large at 123B is not a small model.
+
+[Charcoal, lines 62–66](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L62-L66); [TDD-Bench Verified](https://arxiv.org/abs/2412.02883); [Otter](https://arxiv.org/abs/2502.05368).
