@@ -24,38 +24,36 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 ### A taxonomy describes the traces used to build it
 
-Cemri et al. developed MAST from 150 traces in five frameworks. Human agreement reached κ = 0.88. An o1 judge annotated 1,642 traces across seven frameworks; against held-out labels it achieved 94% accuracy, κ = 0.77, recall 0.77 and precision 0.83. The coding, math and general tasks do not exhaust possible failures. Charcoal uses arXiv v3, not the older rendering with different frequencies.
+Cemri et al. developed the Multi-Agent System Failure Taxonomy (MAST) from 150 traces in five frameworks. Three annotators refining it on 15 traces reached Cohen’s κ = 0.88. An o1 judge annotated 1,642 traces across seven frameworks; against held-out human labels it achieved 94% accuracy, κ = 0.77, recall 0.77 and precision 0.83, so it misses about a quarter of human-labelled modes. The paper says the taxonomy is not exhaustive; its frequencies characterize these coding, math and general traces. Charcoal checked the paper and uses arXiv v3, not the older rendering with different frequencies.
 
-[Charcoal, lines 7–9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L7-L9); [Cemri et al., “Why Do Multi-Agent LLM Systems Fail?”](https://arxiv.org/html/2503.13657v3); [NeurIPS 2025 Datasets and Benchmarks](https://proceedings.neurips.cc/paper_files/paper/2025/file/b1041e52d3be19f0a9bc491657488e4a-Paper-Datasets_and_Benchmarks_Track.pdf).
+[Charcoal, lines 7–9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L7-L9); [Charcoal, line 75](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L75-L75); [Cemri et al., “Why Do Multi-Agent LLM Systems Fail?”](https://arxiv.org/html/2503.13657v3); [NeurIPS 2025 Datasets and Benchmarks](https://proceedings.neurips.cc/paper_files/paper/2025/file/b1041e52d3be19f0a9bc491657488e4a-Paper-Datasets_and_Benchmarks_Track.pdf).
 
 ### Missing a stop condition differs from stopping early
 
-MAST v3 reports repetition at 15.7%, reasoning–action mismatch at 13.2%, missed termination conditions at 12.4% and task violations at 11.8%. Incorrect verification (9.1%), incomplete or missing verification (8.2%) and premature termination (6.2%) are distinct. The linked table lists all 14 modes. Missing information may be lost, withheld or ignored. These observational shares are not production forecasts.
+Across the 1,642 traces, MAST v3 reports step repetition in 15.7%, reasoning–action mismatch in 13.2%, unawareness of termination conditions in 12.4% and disobeyed task specifications in 11.8%. Incorrect verification (9.1%), no or incomplete verification (8.2%) and premature termination (6.2%) are distinct modes. Charcoal’s linked table lists all 14 modes. Missing information may be lost, withheld or ignored. These observational shares are not forecasts for another system.
 
 [Charcoal, lines 13–35](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L13-L35); [v3 analysis](https://arxiv.org/html/2503.13657v3).
 
-extends: [An agent stopping early is not a rollout failure rate](07-planning-decisions.md#an-agent-stopping-early-is-not-a-rollout-failure-rate) — The taxonomy distinguishes several ways to mishandle termination in the same underlying traces.
+extends: [Agent termination failures do not measure missing rollout plans](07-planning-decisions.md#agent-termination-failures-do-not-measure-missing-rollout-plans) — Charcoal line 35; the taxonomy separates not knowing the stop condition from stopping before it is met in the same traces.
 
 ### Prompts and review cycles had mixed effects
 
-On 200 GSM-Plus problems run six times, AG2 MathChat with GPT-4 rose from 84.75% to 89.75% with verification prompting. A topology change reached 85.50% (p = 0.4); both interventions were significant for GPT-4o (p = 0.03). In ChatDev, role prompts took a 32-task programming result from 25.0% to 34.4%; cyclic review reached 40.6%. HumanEval moved from 89.6% to 90.3% and 91.5%. The topology bundled changes.
+On 200 GSM-Plus problems run six times, AG2 MathChat with GPT-4 rose from 84.75% to 89.75% accuracy with a prompt adding a verification section. A topology change reached 85.50%, not significant (p = 0.4); both interventions were significant for GPT-4o (p = 0.03). In ChatDev, role prompts took a custom 32-task programming result from 25.0% to 34.4%; a cyclic topology with a review-completion gate reached 40.6%. HumanEval moved from 89.6% to 90.3% and 91.5%. The authors call these effects modest and variable, and the topology bundled changes.
 
 [Charcoal, lines 39–41](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L39-L41); [Appendix H](https://arxiv.org/html/2503.13657v3).
 
 ### Define acceptance before delegation
 
-Charcoal proposes handing off authority, scope, unresolved decisions and stop conditions, preserving decisions and progress in durable state and requiring executable checks. This is design judgment for a strong planner with bounded implementers. MAST does not establish the best agent count or that a template prevents the observed failures.
+Charcoal proposes setting acceptance criteria before delegation and requiring task-specific executable checks. Handoffs carry authority, scope, unresolved decisions and stop conditions; durable state preserves decisions and progress. This is design judgment for a strong planner with bounded implementers. No cited study tests that setup, and no evidence establishes the best agent count or that a handoff template prevents the observed failures.
 
-[Charcoal, lines 56–65](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L56-L65).
+[Charcoal, lines 56–65](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L56-L65); [Charcoal, line 75](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L75-L75).
 
 ### Finding the decisive step was harder than finding the agent
 
 Across logs from 127 multi-agent systems, Who&When’s best method identified the responsible agent 53.5% of the time but the decisive step only 14.2%. All three methods declined with longer logs. Charcoal checked this study and advises treating automated attribution as a lead rather than a verdict.
 
-[Charcoal, lines 69–69](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L69-L69); [Who&When](https://arxiv.org/abs/2505.00212).
+[Charcoal, line 69](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L69-L69); [Charcoal, line 75](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L75-L75); [Who&When](https://arxiv.org/abs/2505.00212).
 
 ### Inputs and replay can change the diagnosis
 
-TraceElephant’s abstract reports up to 76% improvement in attribution with full rather than output-only traces. AgenTracer reports 4.8–14.2% gains from its 8B tracer’s feedback; generic reflection harmed some runs. Who&When Pro injected faults in 12,326 traces: classification reached 17% on text and 37% on video. Different labels, modalities and tasks preclude comparing these percentages with MAST or blaming a planner from its presence alone.
-
-[Charcoal, lines 71–75](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L71-L75); [TraceElephant](https://arxiv.org/abs/2604.22708); [AgenTracer](https://arxiv.org/abs/2509.03312); [Who&When Pro](https://arxiv.org/abs/2607.09996); [FAMAS](https://arxiv.org/abs/2509.13782).
+TraceElephant’s abstract reports up to 76% better attribution accuracy with full rather than output-only traces. AgenTracer reports 4.8–14.2% gains from its 8B tracer’s feedback; generic CRITIC reflection degraded some runs. Who&When Pro injected faults in 12,326 traces: failure-mode classification reached 17% on text and 37% on video. FAMAS attributes failures from variation across repeated executions. Charcoal says Who&When Pro’s injected labels, full traces and task mix make its rates incomparable with MAST. It judges that a planner should not be blamed merely because its decisions appear in a failing trace.

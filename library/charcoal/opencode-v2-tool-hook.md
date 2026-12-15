@@ -22,11 +22,11 @@ Topics: [Security and trust](../../TOPICS.md#security-and-trust), [Verification]
 
 ### A veto stopped the action but not the turn
 
-Charcoal reports nine runs with a loopback mock provider: baseline, veto and input rewrite for each of write, edit and shell. A veto left the new file absent, retained the edit fixture and prevented the sentinel command. Rewrites changed the executed input. The authors inspected file bytes and process traces. Every CLI run exited zero, including denied calls. Process status alone would have missed the difference.
+Charcoal reports nine runs of an OpenCode 2.4.1 Promise plugin that threw from or edited input in its `execute.before` hook, using a loopback mock provider: baseline, veto and input rewrite for each of write, edit and shell. A veto left the new file absent, retained the edit fixture and prevented the sentinel command. Rewrites changed the executed input. The authors inspected file bytes and process traces. Every CLI run exited zero, including denied calls, because the model turn continued. Process status alone would have missed the difference.
 
 [Charcoal, lines 3–29](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/opencode-v2-tool-hook.md#L3-L29).
 
-qualifies: [Enforcement and wording have not been compared directly](09-agent-rules.md#enforcement-and-wording-have-not-been-compared-directly) — The experiment shows one host mechanism can block direct calls, not how it compares with the same rule in prose.
+qualifies: [Enforcement and wording have not been compared directly](09-agent-rules.md#enforcement-and-wording-have-not-been-compared-directly) — Charcoal lines 3–29; the experiment shows one host mechanism can block direct calls, not how it compares with the same rule in prose.
 
 ### The model received a tool error
 
@@ -42,7 +42,7 @@ The procedure used one advertised call per session, controlled markers, file che
 
 ### The repeat was not a complete sandbox audit
 
-The authors observed unrelated local discovery and socket activity in early runs. The repeat restricted local discovery and redirected temporary sockets. The checks did not audit every filesystem write. A controlled fixture narrows the experiment without demonstrating general isolation.
+The authors observed unrelated local discovery and socket activity in early runs. The repeat restricted local discovery and redirected temporary sockets. The checks did not audit every filesystem write, and the fixture was not an operating-system sandbox. A controlled fixture narrows the experiment without demonstrating general isolation.
 
 [Charcoal, lines 79–89](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/opencode-v2-tool-hook.md#L79-L89).
 

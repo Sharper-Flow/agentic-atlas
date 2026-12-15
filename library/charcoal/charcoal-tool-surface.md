@@ -22,7 +22,7 @@ Topics: [The landscape](../../TOPICS.md#the-landscape), [Context](../../TOPICS.m
 
 ### The engine did not require a tool per operation
 
-Charcoal counted 23 Model Context Protocol tools on the [earlier branch](https://github.com/Sharper-Flow/charcoal/pull/3): six subject operations, 13 registrations through a helper, one confirmation check and three output operations. The helper exposed separate tools over shared dispatch. The report found a transport choice but no requirement for this mapping or a context budget. This is historical, not the current tool count.
+Charcoal counted 23 Model Context Protocol tools on the [earlier branch](https://github.com/Sharper-Flow/charcoal/pull/3) at commit `8c6973b`: six subject operations, 13 registrations through a helper, one confirmation check and three output operations. The helper exposed separate tools over shared dispatch. The report found a transport choice but no requirement for this mapping or a context budget. This is historical, not the current tool count.
 
 [Charcoal, lines 8–29](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/charcoal-tool-surface.md#L8-L29); [PR #3 branch](https://github.com/Sharper-Flow/charcoal/pull/3).
 
@@ -34,11 +34,11 @@ The author measured 11,670 characters for the earlier 23-tool list, including 9,
 
 ### Host configuration changes what loads
 
-Charcoal reports that Claude Code can defer definitions subject to settings, deployment and model. The measured branch selected direct OpenCode exposure rather than default Code Mode. One OpenCode 2.4.1 account describes unusable result text and a different invocation path; the transcript was unavailable. Neither vendor behavior nor that account quantifies actual context savings.
+Charcoal reports that Claude Code can defer definitions subject to settings, deployment and model. The measured branch selected direct OpenCode exposure rather than default Code Mode, so OpenCode sessions loaded all 23 definitions. The author reports an OpenCode 2.4.1 run in which tool results showed only `Completed.` and the model scripted the server directly; the transcript was not supplied for verification. Neither vendor behavior nor that account quantifies actual context savings.
 
 [Charcoal, lines 50–67](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/charcoal-tool-surface.md#L50-L67); [Claude Code tool search](https://code.claude.com/docs/en/mcp#scale-with-mcp-tool-search); [OpenCode](https://opencode.ai/docs/mcp-servers/#permissions).
 
-qualifies: [Expose a small task-shaped surface](10-agent-tooling.md#expose-a-small-task-shaped-surface) — Definition count alone does not establish how many definitions reach the model.
+qualifies: [Expose a small task-shaped surface](10-agent-tooling.md#expose-a-small-task-shaped-surface) — Charcoal lines 50–58; definition count alone does not establish how many definitions reach the model.
 
 ### Changing transport moves costs and checks
 

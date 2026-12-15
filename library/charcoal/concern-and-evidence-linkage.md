@@ -22,21 +22,21 @@ Topics: [Decision governance](../../TOPICS.md#decision-governance), [Context](..
 
 ### Choosing a transport left a second question open
 
-Charcoal’s report traces a decision to use typed MCP rather than a CLI. The research also discussed small interfaces and deferred definitions, yet the earlier build review found no explicit tool-count or context budget choice. The authors infer evidence reached one decision but not its neighbor. This case does not establish that a different presentation would have changed the result.
+Charcoal’s report traces a decision to use typed MCP rather than a CLI. The research also discussed small interfaces and deferred definitions, yet the earlier build review found no explicit tool-count or context budget choice. The authors infer evidence reached one decision but not its neighbor. The engine-form decision now requires a plan adding tools to state their count and loaded size; that plan-time rule does not raise the concern during a session. The merged install now recommends OpenCode’s default Code Mode, whose context cost is unmeasured. This case does not establish that a different presentation would have changed the result.
 
-[Charcoal, lines 11–35](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/concern-and-evidence-linkage.md#L11-L35); [merged install](https://github.com/Sharper-Flow/charcoal/blob/e59dd5e5da064952d2c5b27060faa9045355a660/INSTALL.md#L51-L53).
+[Charcoal, lines 11–35](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/concern-and-evidence-linkage.md#L11-L35); [Charcoal, lines 102–106](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/concern-and-evidence-linkage.md#L102-L106); [merged install](https://github.com/Sharper-Flow/charcoal/blob/e59dd5e5da064952d2c5b27060faa9045355a660/INSTALL.md#L51-L53).
 
-extends: [The engine did not require a tool per operation](charcoal-tool-surface.md#the-engine-did-not-require-a-tool-per-operation) — The follow-up uses the same 23-tool case to examine when the design guidance reached the planner.
+extends: [The engine did not require a tool per operation](charcoal-tool-surface.md#the-engine-did-not-require-a-tool-per-operation) — Charcoal lines 20–29; the follow-up uses the same 23-tool case to examine when the design guidance reached the planner.
 
 ### Disposition does not guarantee discovery
 
-The later three-tool revision cited in the report seeded seven concerns and allowed updating existing entries. The skill placed review after design. A late review may catch omissions but cannot guarantee a risk shaped the original choice. This describes the specific linked revision, not a claim about later engine versions.
+The later three-tool revision cited in the report seeded seven concerns, and its concern operation could only update an existing entry. The skill placed concern disposition near challenge, after design. A late review may catch omissions but cannot guarantee a risk shaped the original choice. The engine specification already separates disposing of recorded concerns from discovering every concern. This describes the specific linked revision, not a claim about later engine versions.
 
 [Charcoal, lines 37–45](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/concern-and-evidence-linkage.md#L37-L45); [three-tool implementation](https://github.com/Sharper-Flow/charcoal/blob/e59dd5e5da064952d2c5b27060faa9045355a660/server/src/server.ts#L66-L153); [seeds seven concerns](https://github.com/Sharper-Flow/charcoal/blob/e59dd5e5da064952d2c5b27060faa9045355a660/server/src/engine.ts#L8-L25); [concern operation](https://github.com/Sharper-Flow/charcoal/blob/e59dd5e5da064952d2c5b27060faa9045355a660/server/src/engine.ts#L168-L175); [/sear skill](https://github.com/Sharper-Flow/charcoal/blob/e59dd5e5da064952d2c5b27060faa9045355a660/skills/sear/SKILL.md#L75-L99).
 
 ### A fixed checklist misses risks outside its scope
 
-Charcoal compares adding one baseline concern, assigning reading by phase, matching findings to decisions, and searching the whole corpus. Phase reading can arrive at the wrong time; broad searches cost attention. Targeted links still miss untagged findings and misclassified choices. These are design trade-offs rather than measured retrieval rates.
+Charcoal compares adding one baseline concern, assigning reading by phase, matching findings to decisions, and searching the whole corpus. A fixed baseline leaves the next unlisted concern without a record. Phase reading shows irrelevant material and can miss a decision revisited in another phase; broad searches make relevance and currency harder to establish. Targeted links still miss untagged findings and misclassified choices. These are design trade-offs rather than measured retrieval rates.
 
 [Charcoal, lines 47–61](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/concern-and-evidence-linkage.md#L47-L61).
 
