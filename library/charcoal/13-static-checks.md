@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad
 kind = "research synthesis"
 date = ""
 topics = ["verification", "adoption"]
-related = ["charcoal-agent-tooling", "charcoal-architecture-documentation"]
+related = ["charcoal-agent-tooling", "charcoal-architecture-documentation", "krishnamurthi-2026-type-error-ablation", "nilsen-2026-pyrefly-feedback", "mundler-sasahara-2026-generative-compilation"]
 +++
 
 # Static checks: when diagnostic feedback helps
@@ -14,7 +14,9 @@ related = ["charcoal-agent-tooling", "charcoal-architecture-documentation"]
 
 Source: [Charcoal report](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md). Last checked: 2026-12-14.
 
-The evidence below comes from the published Charcoal report. Atlas checked the report, not the underlying studies or runs. Independent reproduction is unknown. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
+Atlas checked the Charcoal report and the specific original studies and vendor
+report linked through Atlas records below. Other studies remain at their
+stated check depth. Atlas did not rerun the studies.
 
 Topics: [Verification](../../TOPICS.md#verification), [Adoption](../../TOPICS.md#adoption).
 
@@ -30,7 +32,16 @@ Charcoal proposes silent formatting and safe fixes, fast advisory diagnostics wh
 
 ### Diagnostics depend on repository quality and actual use
 
-Krishnamurthi and Flatt report improved repair with richer diagnostics, including for a 14B model, on a small set of seeded errors in one language. Pyrefly's vendor blog reports type feedback helped in well-typed repositories but distracted agents in poorly typed ones, and that end-only feedback was not acted on. A TypeScript/JavaScript benchmark found typing did not reliably improve success when agents seldom ran the checker; Charcoal notes confounding by task labels, checker use and sample size, and unverified attribution. Charcoal reports all three secondhand. It concludes that strictness is a correctness boundary not shown by itself to raise agent success; the stronger evidence favors relevant feedback that agents actually receive.
+[Krishnamurthi and Flatt](../krishnamurthi-2026-type-error-ablation.md#richer-diagnostics-improved-aggregate-repair-in-a-seeded-corpus)
+found better aggregate repair with richer diagnostics for one 14B model
+on seeded errors in one language. The untyped comparison changes both
+checker availability and feedback kind. [Pyrefly’s vendor report](../nilsen-2026-pyrefly-feedback.md#type-coverage-and-feedback-delivery-affected-the-reported-agent-behavior)
+describes distraction in low-coverage repositories and agents not revisiting
+fixes after an end-only check; it does not isolate type coverage across its
+two setups. Charcoal also cites a TypeScript/JavaScript comparison secondhand,
+noting unverified attribution and confounding by task labels and checker use.
+Charcoal’s conclusion is that strictness can define a correctness boundary
+without showing that strictness alone raises agent success.
 
 [Charcoal, line 3](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L3); [line 23](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L23); [Charcoal, line 73](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L73); [Krishnamurthi and Flatt](https://arxiv.org/abs/2606.01522); [Pyrefly](https://pyrefly.org/blog/type-checking-agentic-workflows/); [TypeScript/JavaScript benchmark](https://www.worldprogramming.org/posts/type-errors-cost-our-coding-agents-under-1-of-their-time-xe5han).
 
@@ -52,6 +63,12 @@ extends: [Some documented dependency rules were already broken](06-architecture-
 
 ### More compiler feedback did not always help
 
-Generative Compilation reports that compiler-guided Rust generation reduced errors overall, but its 9B model regressed on one task. Charcoal cites opposing results for type-constrained generation when the constrainer is incomplete. These reviewer-reported studies do not establish an optimal strictness level, diagnostic cap or check timing for small agents.
+[Generative Compilation](../mundler-sasahara-2026-generative-compilation.md#earlier-compiler-feedback-did-not-improve-every-model-task-result)
+reported fewer compiler errors on average with live feedback, but the
+9B model’s functional score fell on the UpdatedAPI task without a change in
+compiler-error rate. The functional difference was not statistically
+significant. Charcoal also cites opposing results for type-constrained
+generation secondhand. Neither comparison establishes a general diagnostic
+cap or check timing for small agents.
 
 [Charcoal, lines 69–73](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L69-L73); [Generative Compilation](https://arxiv.org/abs/2607.13921); [PLDI 2025](https://arxiv.org/abs/2504.09246); [2026 analysis](https://arxiv.org/abs/2606.21619).

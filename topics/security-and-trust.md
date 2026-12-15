@@ -8,6 +8,7 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 
 - [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
 - [Session compaction: preserve decisions that cannot be recovered](../library/charcoal/16-session-compaction.md)
+- [Governance Decay](../library/chen-2026-governance-decay.md) evaluates synthetic policy retention and behavior, not production enforcement.
 - [Context quality: judge what an agent receives](../library/charcoal/17-context-quality-cafes.md)
 - [CAFE(S)](../library/houck-2026-cafes-context-quality.md)
 

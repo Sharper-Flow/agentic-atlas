@@ -7,6 +7,7 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 ## Preserve and coordinate state
 
 - [Session compaction: preserve decisions that cannot be recovered](../library/charcoal/16-session-compaction.md)
+- [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) compares what runs recover with what summaries actually contain.
 - [Multi-agent failures: handoffs, stopping and verification](../library/charcoal/18-multi-agent-failures.md)
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
 - First-hand cases: [workflow store](../experiences/advance-workflow-store.md), [archive state disagreement](../experiences/advance-archive-state.md), [parallel migration](../experiences/concord-parallel-migration.md), [Advance to Concord](../experiences/advance-to-concord.md).

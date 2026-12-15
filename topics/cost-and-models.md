@@ -15,6 +15,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 
 - [Task briefs: outcome and proof](../library/charcoal/01-task-briefs.md)
 - [Greenfield context: the first slice](../library/charcoal/03-greenfield-context.md)
+- [Jain’s Java experiment](../library/jain-2026-harness-cost.md) reports API-equivalent estimates, not billed cost; [Specify First, Code Later](../library/sacouto-2026-spec-driven-coding.md) compares tokens and elapsed time with a single-call baseline.
 - [Agent tooling: selection, feedback and exposure cost](../library/charcoal/10-agent-tooling.md)
 - [Charcoal’s tool surface: server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - [Lost in the Middle](../library/liu-2024-lost-in-the-middle.md)
