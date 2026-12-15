@@ -4,7 +4,7 @@ Topics: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-rec
 
 ## Context
 
-Concord's [provenance](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/provenance.md#L32-L36) dates its initial design to July 25, 2026 and its public bootstrap to August 7. The bootstrap [postmortem](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/advance-postmortem.md#L27-L34) cites Advance reports dated from July 5 to August 1 as design input. The archive and acknowledgement reports postdate the initial design, so they cannot have triggered it alone. The full alternatives and acceptance criteria for replacing Advance are unknown.
+Concord's [provenance](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/provenance.md#L32-L36) dates its initial design to July 25, 2026. It records the public bootstrap contract as accepted on August 6 and its execution as authorized on August 7. The bootstrap [postmortem](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/advance-postmortem.md#L27-L34) cites Advance reports dated from July 5 to August 1 as design input. The archive and acknowledgement reports postdate the initial design, so they cannot have triggered it alone. The full alternatives and acceptance criteria for replacing Advance are unknown.
 
 ## Choices and rationale
 

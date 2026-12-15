@@ -36,7 +36,7 @@ On August 10, 2026, an [Advance issue](https://github.com/Sharper-Flow/Advance/i
 
 ### Observed consequence
 
-The report qualifies the idea of “specs as laws”: the reported classifications did not distinguish gate behavior. The report postdates Concord's July 25 design start and August 7 bootstrap, so it tests an idea Advance carried forward rather than explaining the move from Goost to Advance or the initial Concord design. It does not establish that Advance enforced no requirements, or that a later design resolved the reported behavior.
+The report qualifies the idea of “specs as laws”: the reported classifications did not distinguish gate behavior. The report postdates Concord's July 25 design start and its August 6–7 bootstrap, so it tests an idea Advance carried forward rather than explaining the move from Goost to Advance or the initial Concord design. It does not establish that Advance enforced no requirements, or that a later design resolved the reported behavior.
 
 ## Outcome and cost
 

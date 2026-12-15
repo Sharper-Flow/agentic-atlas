@@ -16,9 +16,10 @@ Advance's [task continuation](../experiences/advance-task-loop.md#example-soften
 was softened to “continue with next ready task”; the
 [change report](https://github.com/Sharper-Flow/Advance/commit/3a5f473a3200e0c49dc8c93c1eeb33707c58d9bc)
 describes agents stopping after one or two tasks and restores explicit repeat,
-exit and branch instructions. Ready work could remain unfinished. The source
-does not say why continuation was softened, so whether a length reduction
-removed the loop is unknown.
+exit and branch instructions. Ready work could remain unfinished. The commit
+attributes the loss to the February consolidation of two commands, which
+diluted the old loop to that soft instruction. It does not show that the
+consolidation set out to shorten the text.
 
 In a distinct [research delegation case](../experiences/advance-research-templates.md#example-research-delegation-failed-after-template-compression),
 templates were treated as verbose prose. The

@@ -34,10 +34,9 @@ The [case for a different design](../experiences/goost-to-advance.md#choices-and
 went further: changes in formatting could break parsing, agents could edit
 the same task list, and dependencies were implicit. Advance proposed JSON
 for facts and relationships, a SQLite cache and Markdown for human rationale.
-Structure alone didn't guarantee enforcement: an
-Advance issue later [reported that priority and tags did not distinguish gate
-behavior](../experiences/goost-to-advance.md#example-priority-and-tags-did-not-distinguish-gate-behavior).
-That does not mean no requirements were enforced.
+Recording a field didn't make anything act on it: an Advance issue later
+[reported that priority and tags did not distinguish gate behavior](../experiences/goost-to-advance.md#example-priority-and-tags-did-not-distinguish-gate-behavior),
+so a requirement marked optional was enforced like one marked mandatory.
 
 ## From Advance's repair burden to Concord
 
@@ -68,8 +67,9 @@ park inactive work because growth looked small. The team
 when it learned someone had cleaned up immediately before measurement.
 The workaround had hidden the very cost the team was trying to assess.
 
-[Concord's design began July 25, 2026](../experiences/advance-to-concord.md#context),
-with a public bootstrap on August 7. The July 31 archive report postdates that
+[Concord's design began July 25, 2026](../experiences/advance-to-concord.md#context);
+its public bootstrap was accepted on August 6 and authorized to run on August 7.
+The July 31 archive report postdates that
 start, so it cannot explain it. Later, the [bootstrap postmortem](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/advance-postmortem.md#L14-L50)
 blamed competing writers, not the choice of workflow engine. It proposed
 [one authoritative record](../lessons/one-writer-per-fact.md) and views
@@ -102,8 +102,8 @@ interfaces, not current guarantees. Even durable acknowledgement needed repair: 
 [checkpoint could fail after commit](../experiences/concord-durable-acknowledgement.md#example-a-reader-blocked-a-post-commit-checkpoint),
 and a remaining possible-effect gap was reported.
 
-The strongest warning came when an operator asked whether apparently separate
-failures had a common cause. Concord counted [about 17 reports in four days](../experiences/concord-refusal-replay.md#example-a-stale-registry-blocked-its-own-recovery)
+One warning came when an operator asked whether apparently separate failures
+had a common cause. Concord counted [about 17 reports in four days](../experiences/concord-refusal-replay.md#example-a-stale-registry-blocked-its-own-recovery)
 where unfinished work could neither proceed nor recover. The authors traced
 the pattern to rules maintained separately in at least four places. Instead
 of testing one more exception, [test the next ordinary action](../lessons/recover-after-refusal.md):
