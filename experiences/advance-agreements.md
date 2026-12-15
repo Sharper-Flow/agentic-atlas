@@ -21,7 +21,17 @@ Concord was a source of ideas, not an authorized redesign or chosen base;
 omp.sh was a working assumption, not a commitment. Investigate before
 reinventing, verify independently, and capture evidence rather than depend on
 agent narration. Architectural discoverability was a goal, not an established
-effect of file size or proximity.
+effect of file size or proximity. The owner later called Concord not a good
+enough base because of rigid workflows and asked for highly dynamic code
+orchestration; the record states that neither statement dropped a kept
+element or selected a mechanism.
+
+The [working framework and discovery principles](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L13-L32)
+kept three pillars as a reconstruction, not verified original naming, and
+retained earlier dimensions and invariants only as candidates. Owner-confirmed
+additions required an instrumented end-of-work report of agent substitutions,
+incremental architect-then-implement loops rather than one finished
+specification, and generous early documentation lookups.
 
 The [governance and context design](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L34-L67)
 distinguished user-owned intent from agent-owned engineering and required
@@ -89,7 +99,21 @@ kept the design theoretical and called for challenging assumptions. D-114
 treated constrained experimentation as already established; D-118 avoided
 dependence on one model provider; D-115 assumed Linux rather than requiring
 cross-platform support; D-133 required tolerance of concurrent manual edits;
-D-119 avoided making the design depend on a single user.
+D-119 avoided making the design depend on a single user. The same answers
+left D-110, how far dynamic orchestration should go, as a research question
+until round 1 below.
+
+The [typed answers and side notes](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L143-L154)
+added a general preference for simple, fast designs that keep every agreed
+guarantee, and called naming, grouping and hierarchy critical; their design
+consequences remained proposals. A portable shell toolkit was recorded only as
+a cross-platform candidate. Telemetry should be off where possible, while
+external providers such as embedding services were acceptable (D-117).
+Orchestration routes would extend omp's eval before using a Pi package
+(D-131), and the smallest-complete-change rule was advisory, not part of the
+always-delivered mandatory set (D-132). The
+[decision list](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/open-questions/decisions-for-jon.md#L170-L172)
+assigns those three identifiers.
 
 The owner approved provisional working proposals: a short harness-owned prompt
 (D-129), semantic lookup when needed (D-106), investigators for large or

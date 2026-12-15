@@ -39,7 +39,13 @@ The [sixteen-piece skeleton](https://github.com/Sharper-Flow/Advance/blob/1b9ad6
 connected versioned records, scoped delivery, independent checks, promotion,
 conflict handling, orchestration and instrumentation. The rationale separated
 mandatory delivery from semantic discovery and put enforcement outside the
-model. Each piece named unvalidated dependencies, including scope accuracy,
+model, at the repository host, CI and operating system. The later
+[hooks-only D-14 choice](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L138-L138)
+rejected a disposable container or virtual machine per run, so shell commands
+can bypass path controls on the owner's machine. The skeleton's
+semantic-organization piece cited a study in which cleaner repositories
+reduced tokens and revisits but left pass rate unchanged. Each piece named
+unvalidated dependencies, including scope accuracy,
 the actual prompt hook, brief fidelity and tamper resistance. The
 [cost discussion](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/recommended-design-proposal-v0.1.md#L36-L49)
 did not measure candidate-harness baseline overhead or coding adherence as a
@@ -68,8 +74,10 @@ proposed clause-level invalidation and re-verification of affected work,
 keyed conflict detection, origin taint against laundering, explicit budget
 outcomes, claim-root deduplication and bounded verifier returns. They also
 proposed host isolation, separate retention and load classes, and measuring
-overlap before adding agent awareness. The source's external fetches were
-summaries, and the proposals leave authority, thresholds and effectiveness
+overlap before adding agent awareness. Their host-isolation answer assumed a
+container, virtual machine or equivalent wrapper; the owner's later D-14 choice
+instead ran agents directly on the development machine behind hooks. The
+source's external fetches were summaries, and the proposals leave authority, thresholds and effectiveness
 open. The [promotion research](../library/advance/governance/promotion-and-staleness.md#undoing-authority-differs-from-invalidating-dependent-work)
 explains why revoking a record and finding everything that depended on it are
 different problems.
@@ -80,8 +88,11 @@ The unapproved [minimum-schema proposal](https://github.com/Sharper-Flow/Advance
 argued for eleven authored fields, deriving other properties to reduce
 inconsistent copies. Its introduction says two harness stamps, but its
 table lists three: revision, store sequence and origin. The sequence was added
-to detect newly matching records missed by revision checks. The inconsistency
-is in the proposal, not a choice resolved here.
+to detect newly matching records missed by revision checks. The
+[decision list's D-25](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/open-questions/decisions-for-jon.md#L48-L49)
+still asks for two stamps, and D-26 would fold the agreed promotion stages into
+status; both remained open. The inconsistency is in the source, not a choice
+resolved here.
 
 The [worked example](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/minimum-record-schema-and-contract-testability-2026-12-11.md#L121-L170)
 illustrates elicitation, a scoped clause, independently authored checks and

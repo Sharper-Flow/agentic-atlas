@@ -40,7 +40,11 @@ experiment clearance. The mirror itself marks that clearance superseded.
 The [replacement-lines proposal](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/foundation/project-instructions-replacement-lines-2026-12-12.md#L1-L14)
 recorded the later no-pilot position but said the settings owner had to make
 the change. The [resume record](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/foundation/conversation-resume.md#L8-L18)
-also warned that the live instructions retained the older permission.
+also warned that the live instructions retained the older permission. Its
+current-state counts, 94 open and 18 answered decisions, predate the
+[decision list's](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/open-questions/decisions-for-jon.md#L3-L3)
+later 74 open and 38 answered, so the resume record was itself a dated
+snapshot.
 
 This documents a conflicting instruction mirror and a proposed reconciliation,
 not proof the live settings were corrected. The [agreements experience](advance-agreements.md#later-answers-and-working-proposals)

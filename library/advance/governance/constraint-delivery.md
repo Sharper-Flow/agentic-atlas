@@ -30,9 +30,12 @@ could check delivery relative to the computed set, not prove the predicate,
 attention or obedience. A gold panel and mutated predicates could expose scope
 blind spots but still share errors with the gold labels.
 
-This is a proposed design, not an implemented guarantee. The note says
-adjacent-field material was mostly summarized and no cited source tested these
-mechanisms on coding agents. Independent reproduction and artifact
+The manifest check is near-tautological if the same code builds the prompt
+and the manifest, and without a blocking pre-call hook it is only an audit.
+This is a proposed design, not an implemented guarantee. The note's
+[evidence limits](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-designs/g2-verifying-mandatory-constraint-delivery.md#L105-L106)
+say adjacent-field material was mostly summarized and no cited source tested
+these mechanisms on coding agents. Independent reproduction and artifact
 functionality are unknown; applicability depends on access to the actual
 serialized request and enforcement surface.
 
@@ -40,7 +43,11 @@ serialized request and enforcement surface.
 
 The author [proposes](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-designs/g2-verifying-mandatory-constraint-delivery.md#L48-L68)
 seeded violations to test observable checkers and warns that a computed
-traceability matrix can link the wrong predicates. Canaries would probe
+traceability matrix can link the wrong predicates. It cites a
+[2006 XACML policy study](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-designs/g2-verifying-mandatory-constraint-delivery.md#L22-L22) in which reduced test sets lowered mutant-killing from 51.8% to
+42.1%, so hit coverage alone is weak, and a partial read reporting 62.3%
+false passes and 71.3% faithfulness for 94 model-written checking scripts.
+Canaries would probe
 delivery and attention but cannot establish obedience to real rules.
 [Proposed experiments](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-designs/g2-verifying-mandatory-constraint-delivery.md#L81-L106)
 include held-out mutants, oracle delivery and placebo-length baselines; they

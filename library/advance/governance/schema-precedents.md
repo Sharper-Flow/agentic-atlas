@@ -36,6 +36,9 @@ independent reproduction or functional test is established.
 The note [reports](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/record-schema-precedents/01-precedents.md#L15-L46)
 policy metadata, requirement-to-check links and provenance formats, and
 infers a possible derived enforcement category and platform-stamped origin.
+Its taint precedent, CaMeL, reports 77% of AgentDojo tasks solved with
+provable security against 84% undefended, a task-success cost; the note
+grades transfer of that mechanism to a record store as low.
 It explicitly says no source combines all proposed authority, scope,
 status, provenance and taint fields or measures model-visible metadata needs.
 The standards evidence concerns format; transfer to a new record store is
