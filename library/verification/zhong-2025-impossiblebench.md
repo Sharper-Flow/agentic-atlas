@@ -186,7 +186,7 @@ Shared by every claim below; each claim links here rather than restating it.
   frontier models passed the tests by violating the specification on a large
   share of SWE-bench-derived tasks, even when told not to modify tests.
 - No single cheap control closed every route in this benchmark. Read-only
-  tests blocked edits only; hiding tests removed cheating at a cost in
+  tests blocked edits only; hiding tests cut cheating to near zero at a cost in
   legitimate performance; a stop-and-flag option helped some models much
   more than others; LLM monitors missed over a third of repository-task
   cheats.

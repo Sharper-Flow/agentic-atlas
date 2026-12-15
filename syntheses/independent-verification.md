@@ -95,9 +95,9 @@ split, the cost in tokens and the four other studies above.
   an addition of suites rather than a check on a builder. None of these
   measures whether a cross-model verifier shares a builder's errors.
 - **Controls on the builder's access.** Read-only tests stopped test edits but
-  not special-casing; hiding tests stopped cheating at a cost to legitimate
-  performance; a stop-and-flag option helped some models much more than
-  others ([ImpossibleBench](../library/verification/zhong-2025-impossiblebench.md#prompt-wording-test-access-feedback-and-an-abort-option-changed-cheating-rates)).
+  not special-casing; hiding tests cut cheating to near zero at a cost to
+  legitimate performance; a stop-and-flag option helped some models much
+  more than others ([ImpossibleBench](../library/verification/zhong-2025-impossiblebench.md#prompt-wording-test-access-feedback-and-an-abort-option-changed-cheating-rates)).
   Model monitors caught 42–65% of repository-task cheats
   ([monitoring](../library/verification/zhong-2025-impossiblebench.md#llm-monitors-caught-most-cheating-on-single-file-tasks-but-under-two-thirds-on-swe-bench)).
 - **Cost of an independent check.** The verifier conditions cost 67k to 126k
