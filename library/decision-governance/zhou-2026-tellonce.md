@@ -55,8 +55,12 @@ in its claim.
 - Measures: native task score, and preference violation rate, the share of
   questions with at least one confirmed violation of an applicable
   preference, judged by an evaluator that does not see the method, the stored
-  memory or internal check results; the evaluator's model is not named in the
-  sections read. Means over the three users.
+  memory or internal check results. Means over the three users.
+- Shared auxiliary model: GPT-6 Luna performs TellOnce's rule learning, check
+  compilation and run-time checking, and also generates the simulated users'
+  feedback and scores preference violations (appendix, experimental model
+  configuration). Atlas note: the same model therefore writes the checks and
+  judges the outcome they target, which may favour the checking conditions.
 - Held fixed and not: learning tasks, order and feedback policy are shared;
   computation is not matched across methods, as the authors say
   (Limitations).
@@ -114,7 +118,9 @@ in its claim.
   how they are used, which is the comparison a harness designer needs, but
   the tasks are not software repositories.
 - Limitations and unknowns: the checking condition spends more computation
-  than the text conditions; the authors say computation is not matched.
+  than the text conditions; the authors say computation is not matched. The
+  model that runs the checks also scores violations (see the
+  [evaluation setup](#evaluation-setup)).
 - Relations: qualifies
   [Charcoal's note that enforcement and wording have not been compared directly](../charcoal/09-agent-rules.md#enforcement-and-wording-have-not-been-compared-directly)
   — table 2 compares the same learned rules as text and with run-time

@@ -62,8 +62,10 @@ Shared by all claims below.
   but the measurement scripts are themselves model-written and imperfect
   (below), scripts see final file state not the diff, and validation was
   single-annotator. Authors are at the University of Salerno and the Nara
-  Institute of Science and Technology; funding is not stated in the text read,
-  and product interest is unknown.
+  Institute of Science and Technology; the acknowledgment names JSPS KAKENHI,
+  JST ASPIRE and JST CREST grants, and product interest is unknown. The
+  authors used GPT and Claude to edit the manuscript and to partly generate
+  and correct the data collection and analysis scripts.
 - Artifacts and reproduction: replication package at
   github.com/gianwario/Agents-Context-Files-Analysis; functionality and
   independent reproduction are unknown.

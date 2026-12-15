@@ -25,6 +25,7 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - [Context Rot](../library/hong-2025-context-rot.md)
 - Synthesis: [length, position and surrounding material](../syntheses/long-input-position-and-length.md) proposes comparing interventions through accepted outcomes and total cost.
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
+- [Decision Context](../library/decision-governance/vahdat-2026-decision-context.md#the-compiled-rules-used-about-a-tenth-of-the-injected-tokens): compiled rules used about a tenth of the injected tokens of naive retrieval, and capture cost was repaid after about four queries, on the authors' non-coding benchmark.
 - Vendor guidance: [Anthropic on feedback, agent cost and stopping](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents).
 - Proposal: [capability design costs per accepted result](../patterns/capability-design.md#trade-offs-and-cost-per-accepted-result).
 - For context-file cost, see the [scoped research question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost) and its [synthesis](../syntheses/do-repository-context-files-help-coding-agents.md).

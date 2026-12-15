@@ -26,8 +26,8 @@ work, so the question is open. Within narrower scopes:
   Short imperative rules injected when their trigger fired reached 95%
   against 55% for naive retrieval, with about a tenth of the tokens
   ([Decision Context](../library/decision-governance/vahdat-2026-decision-context.md#compiled-rules-injected-at-the-decision-point-reached-95-against-55-for-naive-retrieval)).
-  In one personal harness, a pre-commit check stopped its violation each time
-  it occurred
+  In one personal harness, a stale-count failure recurred in 3 of 3 replay
+  runs without its pre-commit check and 0 of 2 with it (one-sided p = 0.10)
   ([Aliabadi](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md#in-replay-three-of-four-finished-past-failures-did-not-recur-with-or-without-their-fixes)).
 - **A person reviewing what becomes durable helped in one controlled
   study.** Developers who reviewed and scoped the agent's proposed memories
@@ -36,8 +36,10 @@ work, so the question is open. Within narrower scopes:
   ([MemoSync](../library/decision-governance/zhang-2026-memosync.md#reviewed-scoped-memory-scored-higher-than-automatic-memory-or-a-shared-file)).
 - **Rules go stale, and outcome-only evaluation does not see it.** Stale
   paths in instruction files were followed whenever the task led through
-  them, cost extra calls and could make an empty test run look like a pass,
-  while task success did not change; no agent repaired the file
+  them and could make an empty test run look like a pass, while task success
+  did not change; the only effort cost resolved was about two extra tool
+  calls per run for one model on the test command (exploratory), and no
+  agent repaired the file
   ([Mehtiyev et al.](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#the-stale-test-command-failed-silently-and-task-success-did-not-show-the-cost)).
   In one add-only harness, total rule text grew about 3.5-fold in 18 days,
   and drift was the largest failure class
@@ -98,8 +100,13 @@ and are retired.
   direction: rules acted on at the point of use, as a check or a triggered
   injection, were followed more than rules given as text. They differ in
   mechanism and none isolates it: TellOnce's checks add computation the text
-  conditions lack, Decision Context's last step bundles compilation,
-  conflict handling and triggering, and Aliabadi compares different rules.
+  conditions lack and its checker model also scores violations, Decision
+  Context's last step bundles compilation, conflict handling and triggering,
+  and Aliabadi compares different rules in cells of two or three runs.
+  [Mehtiyev et al.](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#a-stale-line-was-followed-when-the-task-led-through-it-and-never-when-it-did-not)
+  qualify the contrast: a plain text line was followed in 78 of 80 runs when
+  the task led through it, so text rules can be followed reliably when the
+  task itself meets them.
   Selecting only relevant rules helped little in both TellOnce comparisons
   (54.0% against 55.0% in the diagnostic; 1.0 to 4.8 points in the ablation).
 - **Rationale.** Decision Context reports that attaching a reason to each
@@ -111,12 +118,15 @@ and are retired.
   grew rule text steadily. Approval is not the same as curation.
 - **Staleness.** Mehtiyev et al. show stale lines cost behaviour, not
   success; Aliabadi shows drift recurring after each narrow check and a
-  single LLM audit finding about half of it. Both find structural drift
-  (paths, counts) mechanically detectable and semantic drift harder. Neither
-  tested semantic staleness in instruction files directly.
+  single LLM audit finding about half of it. Mehtiyev et al. note that a
+  script can find missing paths; Aliabadi's audits found structural errors
+  far more often than semantic ones (planted cron schedules 27 of 27, script
+  descriptions 6 of 18). Neither tested how agents behave when an
+  instruction's meaning, rather than a path, has gone stale.
 - **Measurement.** Voria et al.'s model-written compliance checks passed by
-  default when nothing applied and were wrong about three times in ten; the
-  same risk applies to checks an agent or harness generates from rules.
+  default when nothing applied and were wrong about three times in ten.
+  Atlas inference: the same risk may apply to checks an agent or harness
+  generates from rules.
 
 ## Interpretation and limits
 

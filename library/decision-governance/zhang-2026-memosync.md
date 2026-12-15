@@ -64,9 +64,10 @@ Shared by the controlled-study claims below.
 - Source quality: limited. A between-subjects study sized by an a priori
   power analysis (111 needed), but crowd participants on two similar
   benchmark projects for about two hours, one model, and a whole-system
-  comparison that cannot separate mechanisms (§8.5). Authors are at the Hong
-  Kong University of Science and Technology; funding is not stated in the
-  text read, and product interest is unknown.
+  comparison that cannot separate mechanisms (§8.5). Seven authors are at the
+  Hong Kong University of Science and Technology, one at Peking University
+  and one at the Institute of Software, Chinese Academy of Sciences; funding
+  is not stated in the text read, and product interest is unknown.
 - Artifacts and reproduction: open source at github.com/SLEEPYBQ/MemoSync;
   functionality and independent reproduction are unknown.
 

@@ -13,6 +13,7 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - [Document where to change and what must remain true](../library/charcoal/06-architecture-documentation.md)
 - [Select rules for standing attention](../library/charcoal/09-agent-rules.md)
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) compares rule sets and individual rules in one screened Python benchmark.
+- [Lessons outliving failures](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md) reports total rule text growing in one personal harness after its always-loaded file was capped.
 - [Separate plans from durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [Charcoal's guide to coding context](../library/charcoal/README.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
@@ -29,6 +30,8 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - [CAFE(S) context quality](../library/houck-2026-cafes-context-quality.md) and [Charcoal's discussion](../library/charcoal/17-context-quality-cafes.md)
 - [Meta's precomputed context files](../library/ganeriwal-2026-meta-precomputed-context-files.md)
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
+- Rules after they are written, compared in the [rule lifecycle synthesis](../syntheses/rule-lifecycle.md): [context-file adherence](../library/decision-governance/voria-2026-context-file-adherence.md) found instructions mostly followed always or never in real commits; [stale instruction files](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md) were followed when the task led through them, without changing test outcomes.
+- Loading learned rules and memory: [Decision Context](../library/decision-governance/vahdat-2026-decision-context.md) injects short rules when their trigger fires; [MemoSync](../library/decision-governance/zhang-2026-memosync.md) shows developers which memories the agent will use each turn.
 - [Tool server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - Source reading: [OpenCode v2.5.1 tool placement and compaction](../library/opencode-v2-5-1-source.md).
 - Lesson: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md).

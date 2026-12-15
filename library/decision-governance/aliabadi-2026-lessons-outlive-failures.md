@@ -56,7 +56,7 @@ Shared by all claims below.
   measuring tools (§7). Strengths are the blind second coding pass
   (κ = 0.65 for category, 0.89 for fix type, 0.56 for recurrence), a
   ground-truth key for the audit, and replay clones that differ only by the
-  fix. The author lists no affiliation in the text read; funding and product
+  fix. The author is listed as an independent researcher; funding and product
   interest are unknown.
 - Artifacts and reproduction: the repository and transcripts are private. An
   anonymized ledger, audit scores and replay scripts are available from the
@@ -147,10 +147,14 @@ Shared by all claims below.
   superseded-decision scenario removed a prose rule and reached its trigger;
   the em-dash scenario kept the prose ban in both conditions and no reset
   run reached the destructive command, so those two do not test whether
-  their lessons are still needed. Across older models, Sonnet 4.5 and
-  Sonnet 5 wrote em-dashes in 2 of 12 drafts; the lint check rejected the
-  one that reached a commit. The prose rule on estimates did not change
-  Sonnet 4.5's overestimates (2 of 3 in both conditions) (table 4).
+  their lessons are still needed. The stale-count contrast, 3 of 3 against
+  0 of 2, gives a one-sided Fisher's exact p = 0.10, which the author calls
+  a directional signal short of significance (§7). Across older models,
+  Sonnet 4.5 and Sonnet 5 wrote em-dashes in 2 of 12 drafts: one, on
+  Sonnet 4.5 without the lint check, was committed; the other, on Sonnet 5
+  with the check, was rejected by it and fixed. The prose rule on estimates
+  did not change Sonnet 4.5's overestimates (2 of 3 in both conditions)
+  (table 4).
 - Source quality and rationale: limited; three runs per cell, a clock
   confound that removed one scenario, and replay prompts reconstructed from
   incidents that first occurred on other models (§7).
@@ -162,8 +166,10 @@ Shared by all claims below.
   the author cannot separate the two.
 - Relations: qualifies
   [Charcoal's note that enforcement and wording have not been compared directly](../charcoal/09-agent-rules.md#enforcement-and-wording-have-not-been-compared-directly)
-  — table 4; in this case a lint check stopped its violation each time one
-  occurred and a prose rule did not change estimates on one older model, but
+  — tables 3 and 4; in this case lint checks stopped every violation that
+  reached them (stale counts 0 of 2 runs with the check against 3 of 3
+  without; one em-dash rejected), and a prose rule did not change estimates
+  on one older model, but
   these are different rules in three-run cells, not the same rule as prose
   and as a check.
 

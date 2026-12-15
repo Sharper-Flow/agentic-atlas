@@ -18,7 +18,7 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 
 The [rule lifecycle synthesis](../syntheses/rule-lifecycle.md) compares these; the [research question](../questions/questions.md#once-a-correction-becomes-a-standing-rule-how-is-it-kept-followed-current-and-retired) remains open.
 
-- Followed or not: [context-file adherence](../library/decision-governance/voria-2026-context-file-adherence.md) found instructions followed always or never in real commits.
+- Followed or not: [context-file adherence](../library/decision-governance/voria-2026-context-file-adherence.md) found instructions mostly followed always or never in real commits.
 - Delivered and checked: [TellOnce](../library/decision-governance/zhou-2026-tellonce.md) checked learned rules at run time; [Decision Context](../library/decision-governance/vahdat-2026-decision-context.md) injected short rules when their trigger fired.
 - Approved by a person: [MemoSync](../library/decision-governance/zhang-2026-memosync.md) let developers review and scope what the agent remembered.
 - Stale and retired: [stale instruction files](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md) cost behaviour without changing test outcomes; [lessons outliving failures](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md) followed one harness's rule growth, drift and replay.

@@ -143,9 +143,12 @@ Copy this form into the register; replace prompts with supported details.
   Meta reports fewer tool calls and tokens per task on six tasks, with no
   success counts
   ([Ganeriwal et al.](../library/ganeriwal-2026-meta-precomputed-context-files.md#meta-reports-about-40-fewer-tool-calls-and-tokens-on-six-tasks)).
-  A stale line in a file cost extra calls without changing test outcomes
+  A stale line in a file changed agent behaviour without changing test
+  outcomes; the one effort cost resolved was about two extra tool calls per
+  run for one model on one stale command
   ([Mehtiyev et al.](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#the-stale-test-command-failed-silently-and-task-success-did-not-show-the-cost)),
-  and measurable instructions were followed always or never in real commits
+  and measurable instructions were mostly followed always or never in real
+  commits
   ([Voria et al.](../library/decision-governance/voria-2026-context-file-adherence.md#instructions-were-mostly-followed-always-or-never));
   see the [rule lifecycle synthesis](../syntheses/rule-lifecycle.md#best-supported-answer).
   Stale files add a maintenance question: agents often followed a stale test
@@ -278,14 +281,14 @@ Copy this form into the register; replace prompts with supported details.
   [Context](../TOPICS.md#context), [Verification](../TOPICS.md#verification).
 - Status: open.
 - Evidence: the [rule lifecycle synthesis](../syntheses/rule-lifecycle.md#best-supported-answer).
-  Measurable context-file instructions were followed always or never in real
-  commits. Learned rules checked at run time or injected when their trigger
-  fired were followed more than the same rules as text, in simulated-user and
-  non-coding benchmarks. Stale paths cost agent behaviour without changing
-  test outcomes, and agents never repaired them. In one personal harness,
-  rule text kept growing and most replayed past failures no longer occurred
-  on a current model. Developers reviewing proposed memories did better than
-  automatic memory in one short study.
+  Measurable context-file instructions were mostly followed always or never
+  in real commits. Learned rules checked at run time or injected when their
+  trigger fired were followed more than rules or corrections given as text,
+  in simulated-user and non-coding benchmarks. Stale paths changed agent
+  behaviour without changing test outcomes, and agents never repaired them.
+  In one personal harness, rule text kept growing and most replayed past
+  failures no longer occurred on a current model. Developers reviewing
+  proposed memories did better than automatic memory in one short study.
 - Evidence needed: on repository tasks over months and model upgrades, the
   same rules compared as text, triggered injection and checks at matched
   cost; a tested retirement step that replays a rule's trigger without it;

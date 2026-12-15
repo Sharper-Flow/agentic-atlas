@@ -28,6 +28,8 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - Anti-pattern: [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md).
 - [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) measures repository-rule effects in one agent setup, not enforcement.
+- Checks on standing rules: [TellOnce](../library/decision-governance/zhou-2026-tellonce.md) checks learned rules at run time in simulated-user benchmarks; [context-file adherence](../library/decision-governance/voria-2026-context-file-adherence.md) measured instructions with model-written scripts that passed by default; [lessons outliving failures](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md) scored an LLM documentation audit against known drift.
+- [Stale instruction files](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#the-stale-test-command-failed-silently-and-task-success-did-not-show-the-cost): a documented test command ran no tests, yet piped output hid the error and the call counted as a success.
 - [Agent tooling: selection and feedback](../library/charcoal/10-agent-tooling.md)
 - [Multi-agent failures: handoffs, stopping and verification](../library/charcoal/18-multi-agent-failures.md)
 - [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)
