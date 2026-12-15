@@ -38,9 +38,9 @@ troubleshooting, see [common pitfalls and proposed checks](patterns/agent-pitfal
 
 Choose a question below or browse the [subject map](TOPICS.md) for related topics.
 
-- [Context](topics/context.md): What information does an agent need at each step? How do you keep it accurate and concise?
+- [Context](topics/context.md): What information does an agent need at each step? How do you tell whether its context is accurate and complete, not just brief?
 - [Intent](topics/intent.md): How do you clarify what someone wants, spot gaps early, and preserve goals and constraints across handoffs?
-- [Decision governance](topics/decision-governance.md): Who decides which rules apply? How do teams enforce, revise, or retire them?
+- [Decision governance](topics/decision-governance.md): Who owns each decision? How do teams turn findings into guidance, decide how binding it is, and enforce or revise it?
 - [Orchestration](topics/orchestration.md): How do you divide, delegate, and coordinate work? When should code adapt the plan rather than follow a fixed sequence?
 - [Human supervision](topics/human-supervision.md): How much work can one person oversee? How do interruptions, trust, and decision fatigue affect what they notice?
 - [Verification](topics/verification.md): How can you check a result independently of the agent that produced it? When should you escalate a problem?
@@ -59,7 +59,7 @@ not the strength of the evidence.
 
 | Category | Count | Index |
 | --- | --- | --- |
-| Research topics | 12 | One reading guide per topic in the [subject map](TOPICS.md) |
+| Research topics | 12 | The [subject map](TOPICS.md) links to a reading guide for each topic. |
 | Source records | 127 | Curated notes in the [library](library/) |
 | Claims with individual headings | 355 | **Evidence** sections in the [library](library/) |
 | Syntheses comparing sources | 7 | [Synthesis index](syntheses/syntheses.md) |
@@ -95,12 +95,12 @@ These are predictions to test, not findings.
 | Hypothesis | What would count against it? |
 | --- | --- |
 | Agents act more safely and accountably when the model proposes actions and the system controls permissions and execution. | A model that controls its own permissions performs just as well on the same safety and accountability tests. |
-| Structured records help people and agents preserve and retrieve relevant evidence more accurately than free-text summaries. | Free-text summaries preserve and retrieve the evidence at least as accurately at a comparable cost. |
+| Structured records preserve and retrieve relevant evidence more accurately than free-text summaries. | Free-text summaries preserve and retrieve the evidence at least as accurately at a comparable cost. |
 | Whether delegating work, adding agents, or providing more context lowers the cost per accepted result depends on the task. | These changes consistently lower costs across task types at the same level of quality. |
 | Rules enforced by the environment hold more reliably than rules stated only in prompts. | A reproducible adversarial test shows that prompt-only rules hold just as reliably under comparable conditions. |
 
-The [research on human supervision](syntheses/human-supervision.md) highlights
-a limit of common measures of delegation costs. Higher throughput and lower
+The [research on human supervision](syntheses/human-supervision.md) qualifies
+the delegation hypothesis. Higher throughput and lower
 reported workload alone don't show that people spend less time per
 independently accepted change at the same level of quality.
 
@@ -117,8 +117,8 @@ research there.
 ## Browse and contribute
 
 [Why we replaced our harnesses](syntheses/why-we-replaced-our-harnesses.md)
-traces what went wrong in Goost, Advance, and Concord, what we tried to fix
-in place, and what we redesigned.
+traces what went wrong in Goost, Advance, and Concord. It explains what we
+tried to fix in place and what we redesigned.
 
 - **What did the source say?** The [library](library/) holds one curated
   note per public source, whether it's a paper, a specification, or a review.
