@@ -47,10 +47,19 @@ Copy this form into the register; replace prompts with supported details.
   compares a narrow seeded-fault study, model-judge errors and an untested
   escalation proposal. A separate checker can share the builder's mistaken
   requirements or stale evidence.
-  [Feedback and acceptance](../syntheses/feedback-and-acceptance.md)
+  In Goost, [static code inspection](../experiences/goost-contract-checks.md#example-missing-exit-status-can-yield-a-green-inferred-result)
+  found that missing exit status and empty output could yield green; runtime
+  frequency is unknown. In Concord, a [review baseline](../experiences/concord-review-baseline.md#example-a-digest-correction-was-not-a-new-evaluation)
+  paired historical runs with a different digest; the correction was not a new
+  evaluation. The [instruction pilot](../experiences/concord-instruction-pilot.md#example-a-missing-screenshot-requirement-changes-interpretation)
+  omitted a screenshot requirement from its rubric; the small, combined
+  comparison establishes neither regression nor safety. [Feedback and acceptance](../syntheses/feedback-and-acceptance.md)
   compares checks that helped repair with checks that missed defects.
   [Protected acceptance tests](../library/charcoal/15-test-strategy.md#separate-ownership-of-acceptance-from-implementation)
-  are a proposal, not a tested assignment of decision rights.
+  are a proposal, not a tested assignment of decision rights. The
+  [review placement synthesis](../syntheses/review-placement.md) covers who
+  reviews and where, for the narrower
+  [review placement question](#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent).
 - Evidence needed: matched checker evaluations with known faults, ambiguous
   requirements, false acceptances and rejections, version changes and unavailable
   owners; include source claims, actual escalation outcomes and independent
@@ -73,3 +82,50 @@ Copy this form into the register; replace prompts with supported details.
   costs, all attempts, integration, verification, rework and human effort.
 - Reopen if: a different model, serving regime, task mix or acceptance standard
   challenges a scoped answer.
+
+## When do repository context files improve accepted results per unit cost?
+
+- Topic: [Context](../TOPICS.md#context),
+  [Information organization](../TOPICS.md#information-organization)
+- Status: investigating.
+- Evidence: [synthesis](../syntheses/do-repository-context-files-help-coding-agents.md).
+  With documentation in place on Python benchmarks, files did not
+  significantly improve success and raised inference USD per instance
+  ([Gloaguen et al.](../library/gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison));
+  with other documentation removed, generated files improved average success
+  ([appendix B](../library/gloaguen-2026-evaluating-agents-md.md#generated-files-improved-success-when-other-documentation-was-removed)).
+  Meta reports fewer tool calls and tokens per task on six tasks, with no
+  success counts
+  ([Ganeriwal et al.](../library/ganeriwal-2026-meta-precomputed-context-files.md#meta-reports-about-40-fewer-tool-calls-and-tokens-on-six-tasks)).
+- Evidence needed: matched tasks comparing no file, always-loaded and opt-in
+  files while varying how much other documentation is available; count all
+  attempts and their cost, and state what qualifies as an accepted result
+  (passing tests, human review or merge).
+- Reopen if: a new model, loading policy or level of existing documentation
+  changes the success and cost trade-off.
+
+## Where should review sit in an agentic development workflow, and what makes it independent?
+
+- Topic: [Verification](../TOPICS.md#verification),
+  [Orchestration](../TOPICS.md#orchestration)
+- Status: open.
+- Scope: compares review inside the development loop, after each step and
+  before integration, with a separate review of the pull request. Covers
+  human-authored and agent-authored changes, and reviews by humans, the same
+  model or a different agent. Narrows
+  [How are results independently checked and escalated?](#how-are-results-independently-checked-and-escalated)
+- Evidence: the [review placement synthesis](../syntheses/review-placement.md)
+  links 19 source records from a
+  [2026-12-14 search batch](../inbox/review-placement.md). No curated source
+  compares placements directly. That is missing evidence, not a negative
+  result. Model evidence favours reviewers with external feedback, such as
+  executed tests, over a model judging its own output, though one code-review
+  preprint found that same-model review raised one model's pass rate. Two
+  common arguments for small, early human reviews, a fixed line limit and
+  100-fold late-fix cost, rest on contested evidence.
+- Evidence needed: a matched comparison of the same reviewer inside the loop
+  and at the pull request, measuring missed defects and total cost. Studies on
+  real repository changes that vary the reviewer's model, context and tool
+  access.
+- Reopen if: new evidence or changed conditions materially challenge a
+  scoped answer.

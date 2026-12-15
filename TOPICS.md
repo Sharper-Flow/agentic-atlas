@@ -47,6 +47,19 @@ and the glossary's [context](concepts/glossary.md#context) and [peak request con
 - [Charcoal’s guide to agentic coding context](library/charcoal/README.md)
 - [Charcoal’s tool surface: server payload versus loaded context](library/charcoal/charcoal-tool-surface.md)
 - [How a cited finding can miss the decision it should inform](library/charcoal/concern-and-evidence-linkage.md)
+- [CAFE(S)](library/houck-2026-cafes-context-quality.md)
+- [Lost in the Middle](library/liu-2024-lost-in-the-middle.md)
+- [Context Rot](library/hong-2025-context-rot.md)
+- [Meta precomputed context files](library/ganeriwal-2026-meta-precomputed-context-files.md)
+- [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
+- [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
+- [Do repository context files help coding agents?](syntheses/do-repository-context-files-help-coding-agents.md)
+- Cases: [instruction budget](experiences/goost-instruction-budget.md),
+  [truncated report](experiences/advance-report-truncation.md),
+  [resume context](experiences/concord-resume-context.md),
+  [missing screenshot requirement](experiences/concord-instruction-pilot.md).
+- Lessons: [preserve executable instructions](lessons/preserve-executable-instructions.md),
+  [restore working state](lessons/restore-working-state.md).
 
 ## Intent
 
@@ -74,6 +87,10 @@ First-hand: [Intent Contract elicitation](experiences/advance-intent-contract-el
 - [Elicitation methods: turn an interview into checkable obligations](library/charcoal/11-elicitation-methods.md)
 - [Constraints by role: design choices and local obligations](library/charcoal/12-constraints-by-role.md)
 - [Charcoal’s guide to agentic coding context](library/charcoal/README.md)
+- [CAFE(S)](library/houck-2026-cafes-context-quality.md)
+- Cases: [inferred check results](experiences/goost-contract-checks.md),
+  [Goost to structured work](experiences/goost-to-advance.md).
+- Lesson: [replace the boundary](lessons/replace-the-boundary.md).
 
 ## Decision governance
 
@@ -96,6 +113,7 @@ First-hand: [authority and schema inconsistency](experiences/advance-governance-
 - [Constraints by role: design choices and local obligations](library/charcoal/12-constraints-by-role.md)
 - [Plans versus durable docs: keep knowledge with a continuing use](library/charcoal/14-plans-versus-durable-docs.md)
 - [How a cited finding can miss the decision it should inform](library/charcoal/concern-and-evidence-linkage.md)
+- Lesson: [retire duplicate controls](lessons/retire-duplicate-controls.md).
 
 ## Orchestration
 
@@ -131,6 +149,15 @@ The [delegation and verification synthesis](syntheses/advance-delegation-and-ver
 - [Python SDK parallel input checks](library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - [Agent pitfall and recovery proposal](patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call)
+- [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
+- Cases: [repetition guard and strict loop instructions](experiences/goost-loop-guard.md),
+  [task loop](experiences/advance-task-loop.md),
+  [research templates](experiences/advance-research-templates.md),
+  [worker report identity](experiences/concord-report-identity.md),
+  [coordination scope](experiences/concord-coordination-scope.md).
+- Anti-pattern: [compressing away control flow](anti-patterns/compressing-away-control-flow.md).
+- Synthesis: [why we replaced our harnesses](syntheses/why-we-replaced-our-harnesses.md).
+- Review roles and reviewer selection: [Microsoft review](library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google review](library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](library/code-review/rigby-bird-2013-convergent-review-practices.md), [review expertise](library/code-review/mcintosh-2016-review-practices-software-quality.md), [MapCoder](library/code-review/islam-2024-mapcoder.md), [cross-model review](library/code-review/xiang-2026-cross-model-code-review.md), [Claude Code reviewer subagent](library/code-review/claude-code-best-practices-review.md)
 
 ## Human supervision
 
@@ -143,6 +170,8 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 ## Verification
 
 `verification` — How are results independently checked and escalated?
+See the [feedback and acceptance synthesis](syntheses/feedback-and-acceptance.md)
+and the [open question](questions/questions.md#how-are-results-independently-checked-and-escalated).
 
 Research: [review records versus independent review](library/advance/harness/concord-review.md);
 [fresh verification context and buggy oracles](library/advance/execution/verification.md);
@@ -193,6 +222,18 @@ and the [scope-change lesson](lessons/advance-scope-changes.md).
 - [GNU grep exit status](library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception)
 - [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
 - [CLI pitfall proposal](patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation)
+- Cases: [unresolvable test ID](experiences/advance-evidence-handoff.md),
+  [review baseline digest](experiences/concord-review-baseline.md),
+  [inferred check results](experiences/goost-contract-checks.md),
+  [missing screenshot requirement](experiences/concord-instruction-pilot.md).
+- Lessons: [check the grader](lessons/check-the-grader.md),
+  [transport evidence identity](lessons/transport-evidence-identity.md).
+- Question: [independent checking and escalation](questions/questions.md#how-are-results-independently-checked-and-escalated).
+- [Review placement and reviewer independence](syntheses/review-placement.md): synthesis of the records below.
+  - Human review size, rate and cost: [Cisco report](library/code-review/cohen-2006-cisco-largest-case-study.md), [Cisco chapter](library/code-review/cohen-cisco-case-study-chapter.md), [Cisco critique](library/code-review/aptekar-cassels-2017-bogus-code-review-study.md), [small-change experiment](library/code-review/baum-2019-working-memory-change-ordering.md), [change decomposition](library/code-review/di-biase-2019-change-decomposition.md), [defect reduction list](library/code-review/boehm-basili-2001-defect-reduction-top-10.md), [delayed issue effect](library/code-review/menzies-2017-delayed-issue-effect.md)
+  - What human review achieves: [Microsoft](library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google](library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](library/code-review/rigby-bird-2013-convergent-review-practices.md), [coverage, discussion and expertise](library/code-review/mcintosh-2016-review-practices-software-quality.md)
+  - Model self-review and independence: [intrinsic self-correction](library/code-review/huang-2024-llms-cannot-self-correct.md), [self-correction survey](library/code-review/kamoi-2024-when-llms-self-correct.md), [self-preference](library/code-review/panickssery-2024-self-preference.md), [cross-model review](library/code-review/xiang-2026-cross-model-code-review.md), [MapCoder debugging](library/code-review/islam-2024-mapcoder.md)
+  - AI review at the pull request: [AutoCommenter](library/code-review/vijayvergiya-2024-autocommenter.md), [CodeRabbit feedback](library/code-review/lin-2026-coderabbit-reviews-in-the-wild.md), [Claude Code reviewer placement](library/code-review/claude-code-best-practices-review.md)
 
 ## Information organization
 
@@ -224,6 +265,9 @@ First-hand: [code-map selection and unrun pilot](experiences/advance-retrieval-o
 - [Charcoal’s source register and verification limits](library/charcoal/sources.md)
 - [Skill metadata](library/agent-skills-specification.md#skill-metadata-precedes-body-instructions)
 - [Skill discovery pitfall proposal](patterns/agent-pitfalls.md#skill-the-relevant-instruction-is-never-loaded)
+- [Meta precomputed context files](library/ganeriwal-2026-meta-precomputed-context-files.md)
+- [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
+- Case: [manual cleanup](experiences/advance-manual-cleanup.md).
 
 ## State, concurrency and recovery
 
@@ -249,10 +293,21 @@ The [scope-change lesson](lessons/advance-scope-changes.md) draws a design-revie
 - [Multi-agent failures: distinguish handoff loss, stopping and bad verification](library/charcoal/18-multi-agent-failures.md)
 - [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
 - [MCP recovery proposal](patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry)
+- [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
+- Cases: [workflow store](experiences/advance-workflow-store.md),
+  [archive state disagreement](experiences/advance-archive-state.md),
+  [overlapping recovery tools](experiences/advance-recovery-tools.md),
+  [Advance to Concord](experiences/advance-to-concord.md),
+  [parallel migration](experiences/concord-parallel-migration.md),
+  [refusals that blocked recovery](experiences/concord-refusal-replay.md),
+  [post-commit checkpoint](experiences/concord-durable-acknowledgement.md).
+- Lessons: [one writer per fact](lessons/one-writer-per-fact.md),
+  [recover after refusal](lessons/recover-after-refusal.md).
 
 ## Cost and models
 
 `cost-and-models` — How do budgets, model choice and system design interact?
+See [accepted outcomes versus passing checks](syntheses/feedback-and-acceptance.md#count-accepted-outcomes-not-just-passing-checks).
 
 Research: [extension load and vendor graph-cost claims](library/advance/harness/package-audit.md);
 [omp restricted-tool baseline](library/advance/harness/baseline.md);
@@ -283,6 +338,13 @@ and the [scope-change lesson](lessons/advance-scope-changes.md).
 - [Greenfield context: what to specify before the first slice](library/charcoal/03-greenfield-context.md)
 - [Agent tooling: selection, feedback and the cost of exposure](library/charcoal/10-agent-tooling.md)
 - [Charcoal’s tool surface: server payload versus loaded context](library/charcoal/charcoal-tool-surface.md)
+- [Lost in the Middle](library/liu-2024-lost-in-the-middle.md)
+- [Context Rot](library/hong-2025-context-rot.md)
+- [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
+- Cases: [registry cost](experiences/concord-registry-cost.md),
+  [delegation cutoff and coordination cost](experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope).
+- Lesson: [count operator work](lessons/count-operator-work.md).
+- [Cross-model review cost and regressions](library/code-review/xiang-2026-cross-model-code-review.md)
 
 ## Security and trust
 
@@ -306,6 +368,7 @@ First-hand: [local gate trust boundary](experiences/advance-checks-design-walks.
 - [Context quality: judge what an agent receives](library/charcoal/17-context-quality-cafes.md)
 - [OpenCode 2.4.1: what a before-tool hook actually stopped](library/charcoal/opencode-v2-tool-hook.md)
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
+- [CAFE(S)](library/houck-2026-cafes-context-quality.md)
 
 ## Adoption
 
@@ -318,6 +381,8 @@ First-hand: [brownfield start](experiences/advance-intent-brownfield-start.md);
 - [Greenfield context: what to specify before the first slice](library/charcoal/03-greenfield-context.md)
 - [Foundation order: settle constraints before they invalidate work](library/charcoal/04-foundation-order.md)
 - [Static checks: when diagnostic feedback helps](library/charcoal/13-static-checks.md)
+- [Meta precomputed context files](library/ganeriwal-2026-meta-precomputed-context-files.md)
+- [AutoCommenter randomized rollout](library/code-review/vijayvergiya-2024-autocommenter.md)
 
 ## The landscape
 

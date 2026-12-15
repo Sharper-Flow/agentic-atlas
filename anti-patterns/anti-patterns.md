@@ -19,7 +19,9 @@ not an owner-approved decision.
 
 ## Index
 
-Add each note under a heading named for its subject map heading.
+### Orchestration
+
+- [Compressing away control flow](compressing-away-control-flow.md)
 
 ## Template
 
