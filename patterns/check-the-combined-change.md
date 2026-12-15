@@ -23,6 +23,13 @@ the old result no longer proves the new combination: construct and check the
 new landing state before accepting it. A serialized, test-gated queue is one
 possible implementation, not a prerequisite for this proposal.
 
+Use the landing-state result to decide whether the change meets acceptance,
+even when a newly discovered requirement or test fails. Diagnosing that
+failure as an interaction between the changes requires more: equivalent,
+comparable checks must pass for each change alone on the same base and fail
+for the combination. A probe that cannot apply to one parent is not a pass;
+without comparable results, the cause remains unestablished.
+
 For example, suppose a page shows unescaped user names, and two parallel edits
 each fix this in a different file. One edit HTML-escapes names where the
 profile service stores them; the other escapes names where the page template
@@ -32,8 +39,11 @@ the page shows `Tom &amp; Jerry`. A combined-state test that saves
 `Tom & Jerry` through the service, renders the page and asserts the visible
 text is `Tom & Jerry` fails on the landing state. Keep the raw name in storage,
 escape it in the HTML template and rerun the check on the combined change.
-This is a hypothetical illustration, not a reported incident; neither edit's
-own tests would catch it.
+If the same end-to-end check passes with either edit alone on the same base,
+its failure together identifies an interaction. If the check is new and has
+only been run on the combination, the failure still blocks acceptance, but
+does not yet establish interference. This is a hypothetical illustration,
+not a reported incident; neither edit's own tests would catch it.
 
 ## Evidence and counterevidence
 
@@ -44,14 +54,19 @@ denominator: a breakdown of 5,355 merges in three systems gives 76% clean, 1%
 build failures and 6% test failures. Methods and data were not independently
 checked.
 
-The same [summary of semantic interference](../library/advance/execution/parallel-merging.md#semantic-interference-rates-cannot-be-transferred-between-samples)
-reports 105 of 108 runs with interference in constructed tasks on 12 Django
-helpers, versus one event in 834 runs on 417 mined Django pull-request pairs.
-The constructed sample does not estimate practice; review may hide collisions
-in the mined sample. Neither measures unreviewed parallel agent work, so neither
-is an agent failure rate. Independent reproduction is unknown. These
-secondhand reports motivate checking interactions; they do not establish this
-proposal's effectiveness or frequency of failures.
+[Xia et al.](../library/xia-2026-passes-alone-fails-together.md#evaluation-setup)
+used the same combined test set on each patch alone and on the merge, after
+correcting a grader that produced false interference from differing test sets
+and agent test edits. They report 105 of 108 runs with interference on
+constructed Django helper changes, versus one in 834 runs on 417 mined,
+reviewed pull-request pairs. The constructed rate does not estimate practice;
+review may hide collisions in the mined sample. Neither estimates interference
+in unreviewed parallel agent work; independent reproduction is unknown.
+Advance's [summary](../library/advance/execution/parallel-merging.md#semantic-interference-rates-cannot-be-transferred-between-samples)
+reports the same study, not independent evidence. The
+[parallel-merge synthesis](../syntheses/what-keeps-parallel-agent-work-correct-when-merged.md#agreement-and-conflict)
+compares these findings with other work. They motivate checking interactions,
+but do not establish this proposal's effectiveness or failure frequency.
 
 [Advance's bounded-authority and promotion design](../experiences/advance-agreements.md#example-bounded-authority-and-promotion)
 accepted a provisional direction for verified increments in a serialized,
