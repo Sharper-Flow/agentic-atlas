@@ -286,10 +286,11 @@ Copy this form into the register; replace prompts with supported details.
   held-out SWE-bench Verified but not on unseen repositories for one pair
   ([Son et al.](../library/son-2026-swe-router.md#on-repository-disjoint-swe-smith-tests-the-gain-did-not-hold-for-one-pair));
   a budget signal in context raised resolved tasks at similar cost in one
-  unrepeated coding check
+  coding check without reported repeats
   ([Liu et al.](../library/liu-2025-budget-aware-tool-use.md#in-one-coding-check-the-budget-signal-raised-resolved-tasks-at-similar-cost)).
-  Billed cost tracked trajectories more than token counts
-  ([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#prompt-cache-writes-and-reads-were-about-80-of-the-billed-cost)).
+  In billed runs, tool-output reduction weakly predicted cost change, which
+  the authors attribute to changed trajectories
+  ([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-most-aggressive-compression-cut-tool-output-38-and-raised-billed-cost-68)).
 - Evidence needed: live (not simulated) cascades or routers with an
   escalation signal available before acceptance, repeated runs, billed cost
   in the unit that binds, all attempts counted, and accepted changes
@@ -298,4 +299,3 @@ Copy this form into the register; replace prompts with supported details.
   router reports billed cost per accepted change with repeated runs, or
   when a budget signal is tested on coding tasks with repeated runs and
   review.
-

@@ -79,7 +79,7 @@ No study measures cost per accepted change in the collection's sense.
   escalation appears to use the grading tests, which a deployment would not
   have; Son's router lost its edge on unseen repositories for one pair.
 - **Budget signals.** Liu et al.'s tracker raised accuracy at equal budgets
-  on search and, in one unrepeated coding check, raised resolved tasks from
+  on search and, in one coding check without reported repeats, raised resolved tasks from
   36.8% to 55.4% at a 50-call cap with similar cost. It is advice in
   context, not a cap; the
   [Advance budgets brief](../library/advance/briefs/budgets-and-stopping.md#a-budget-threshold-is-not-necessarily-a-strict-spend-bound)

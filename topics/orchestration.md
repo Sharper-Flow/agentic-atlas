@@ -21,6 +21,7 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
+- [Budget Tracker and BATS](../library/liu-2025-budget-aware-tool-use.md) shows search agents their remaining tool budget and adds budget-aware planning and self-verification; one coding check reports no repeats.
 
 ## Where should review sit, and who should review?
 

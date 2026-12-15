@@ -61,8 +61,8 @@ Shared by the claims below (section IV).
 
 - Author's claim, source and locator: at a 120-minute small-model timeout,
   total cost fell from 2,585 to 2,160 GPU-hours (16.4%) across tasks and
-  from 821 to 546 (33.5%) on easy tasks, with the resolve rate at or
-  slightly above the large model's 71.2% (section V-C, figure 4).
+  from 821 to 546 (33.5%) on easy tasks, with a resolve rate of 73.4%
+  against the large model's 71.2% (section V-C, figure 4; table I).
 - Evidence and conditions: [evaluation setup](#evaluation-setup).
 - Source quality and rationale: limited; see
   [evaluation setup](#evaluation-setup).

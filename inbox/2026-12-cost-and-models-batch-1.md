@@ -45,7 +45,7 @@
   curated as [liu-2025-budget-aware-tool-use](../library/liu-2025-budget-aware-tool-use.md).
   Resolves the notes' open checks: the limitations appendix is read, COLM
   2026 acceptance is confirmed from the arXiv comment, and table 2 matches.
-  Adds the unrepeated SWE-bench check in appendix C.3.
+  Adds the SWE-bench check in appendix C.3, which reports no repeats.
 - [Decision-compliance proof of concept, arXiv 2605.08112](https://arxiv.org/abs/2605.08112):
   deferred; reports cost per merge-ready task on eight confounded tasks,
   better curated with intent or verification evidence.

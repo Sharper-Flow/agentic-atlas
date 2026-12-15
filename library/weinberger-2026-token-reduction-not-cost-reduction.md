@@ -133,8 +133,10 @@ Shared by the claims below (sections 5 to 9 and 14).
   against 27 of 40; resolved tasks were 1 against 2 (section 7.4). An early
   campaign before a guard was added lost 4 tasks to compressed output that
   another program parsed (section 11).
-- Evidence and conditions: one model, one shot, small counts; exact paired
-  p = 0.25 for resolved tasks.
+- Evidence and conditions: one model, one shot, small counts; no test is
+  reported for the 1 against 2 resolved tasks. In a related grounded study on
+  29 rows, three tasks were solved only without compression and none only
+  with it (exact paired p = 0.25; section 7.4, table 12).
 - Source quality and rationale: limited; a mechanism demonstration.
 - Independent reproduction: unknown.
 - Applicability: edit formats that need verbatim text, and shell output

@@ -32,6 +32,7 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - [Tool server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - Source reading: [OpenCode v2.5.1 tool placement and compaction](../library/opencode-v2-5-1-source.md).
 - Lesson: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md).
+- [Token Reduction Is Not Cost Reduction](../library/weinberger-2026-token-reduction-not-cost-reduction.md) reports that in billed Claude Code runs, cutting tool output 38% raised cost 6.8%, because cache traffic dominated the bill and trajectories changed.
 - Vendor rationale: [why OpenCode lets models script tool calls](../library/opencode-2-0-announcement.md#let-models-compose-tools-without-loading-every-schema) and [why the compaction buffer can scale with the model window](../library/opencode-v1-migration-guide.md#a-compaction-buffer-set-as-a-share-of-the-model-window-fits-models-with-different-window-sizes).
 
 ## What survives a handoff or compaction?

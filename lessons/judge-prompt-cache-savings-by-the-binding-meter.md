@@ -74,8 +74,10 @@ add independent billed evidence under per-token API pricing: cache writes
 and reads were about 80% of the bill, and the most aggressive tool-output
 compression
 [raised billed cost by 6.8%](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-most-aggressive-compression-cut-tool-output-38-and-raised-billed-cost-68),
-which the authors attribute to added turns rather than to cache
-invalidation. That qualifies the exception above: under per-token pricing,
-pruning can pay off but did not in that study. Revise
+which the authors attribute to trajectory changes such as added turns. That
+compression acted on new tool output, not on content already cached, and the
+shipped hook it extends lowered pooled cost by 2.7%, not confirmed on the
+holdout. That qualifies the exception above: under per-token pricing,
+reducing tool output paid off little or not at all in that study. Revise
 this lesson if Anthropic publishes plan token accounting, or if a harness
 re-anchors cache breakpoints after trimming.
