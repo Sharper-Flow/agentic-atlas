@@ -88,6 +88,11 @@ See also: [transferable proposals](../patterns/patterns.md) and
 
 ## Check the collection
 
+After adding or moving records, stage them with `git add`, because the script
+counts only tracked files, then run `python3 scripts/collection_stats.py`; use
+`python3 scripts/collection_stats.py --check` to confirm the README counts and
+graphics are current.
+
 Review source records manually: check required metadata, dates and topic slugs;
 compare IDs and citations across records for duplicates; and confirm every
 `related` ID names an existing source record. Check links and topic headings,
