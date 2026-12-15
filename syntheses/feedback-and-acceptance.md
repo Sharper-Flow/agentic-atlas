@@ -5,7 +5,9 @@
 Feedback can help an agent repair a defect without establishing that the
 result meets the requirement. A useful check must reach the agent, distinguish
 the right behavior from the wrong one and cover the risk that matters.
-Those are three different claims.
+Those are three different claims. The evidence comes through one collection,
+mostly from small single-setup comparisons, and much of it is reviewer-reported.
+It shows that each failure can occur, not how often it occurs.
 
 ## What changed with feedback
 
