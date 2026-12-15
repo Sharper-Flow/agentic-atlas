@@ -17,6 +17,20 @@ or patterns.
 - [Check the combined change](check-the-combined-change.md): proposal to check
   interactions on the prospective landing state.
 
+## Worked guides
+
+- [Delegate or work directly](delegation.md#worked-decision-two-independent-documentation-repairs): weigh parallel repairs against handoffs and review.
+- [Compare cost per accepted result](cost-per-accepted-result.md#worked-decision-compare-two-repair-workflows): count failed attempts and human time.
+- [Design AGENTS.md](designing-agents-md.md#worked-example): separate standing rules from guidance for specific tasks.
+- [Choose code or model judgment](capability-design.md#worked-decision-deterministic-code-or-model-judgment).
+- [Decide whether a tool or skill earns its complexity](capability-design.md#worked-decision-does-a-tool-or-skill-earn-its-complexity).
+- [Diagnose repeated agent mistakes](agent-pitfalls.md#diagnose-repeated-agent-mistakes).
+
+For verification symptoms, distinguish [apparent success that is not a pass](agent-pitfalls.md#check-apparent-success-does-not-establish-a-pass)
+from [real evidence rejected as missing](agent-pitfalls.md#handoff-real-evidence-is-rejected-as-missing).
+The [check-label anti-pattern](../anti-patterns/treating-a-check-label-as-sufficient-proof.md)
+compares the cases and limits of strict evidence resolution.
+
 ## Template
 
 Copy this template into a new Markdown file in `patterns/` and link the

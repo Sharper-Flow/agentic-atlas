@@ -17,6 +17,14 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 - The related [brownfield design history](../experiences/advance-intent-brownfield-start.md) proposes evaluating found authority claims and preserving behavior; its worked case and effort estimates are illustrative, not a bring-up.
 - [ImpossibleBench](../library/verification/zhong-2025-impossiblebench.md) measures agents exploiting tests that contradict the specification; prompts, read-only tests, an abort option and monitors each left some cheating, and hiding tests cut it to near zero at a cost in legitimate performance.
 
+## Do prohibitions hold after compaction or handoff?
+
+- [Governance Decay](../library/chen-2026-governance-decay.md): an in-context "operator" notice defeated pinned rules in some runs, and an optimized injection aimed at the summarizer raised violation to 65% in one model.
+- [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md) and [When "Must" Becomes "Maybe"](../library/intent/sun-2026-must-becomes-maybe.md): handoffs leak or act once boundaries and blockers lose their force.
+- [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): after one compaction, rules kept only in category-level form usually failed to stop the prohibited action on replay.
+- [Omission Constraints Decay](../library/intent/gamage-2026-omission-constraints-decay.md): prohibitions decayed while requirements held, so monitoring required outputs alone could miss the failure.
+- [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): agents obeyed in-environment requests that the governing policy forbade.
+
 ## Goals under adversarial pressure
 
 - [Evaluating Goal Drift](../library/arike-2025-goal-drift.md): every model drifted under adversarial messages to some degree; a reinforced system prompt reduced it.
@@ -29,6 +37,7 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 ## Execution and enforcement boundaries
 
 - Advance's [OpenCode and omp source comparison](../library/advance/harness/comparison.md) found tool hooks do not establish process isolation; it did not run an adversarial test.
+- [Eleven harnesses read at source](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#os-level-isolation-is-a-choice-and-several-large-harnesses-ship-none): OpenCode and Pi ship no OS-level sandbox at the July 2026 pins; a source reading, not an adversarial test.
 - The [omp hook inventory](../library/advance/harness/hooks.md) describes different tool-call and stop-hook coverage from documentation, not a runtime test.
 - A [package audit and load probe](../library/advance/harness/package-audit.md) inspected packages and tested extension loading, but did not run them on a real repository or measure task value.
 - Advance's [threat-model research](../library/advance/checks/advance-checks-threat-evidence.md) combines secondary incident accounts with a partial source recheck. It reports project-supplied configuration or code running with the user's privileges before or outside any model decision, and read-only tests that did not stop special-casing.

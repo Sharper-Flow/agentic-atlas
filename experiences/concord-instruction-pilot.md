@@ -49,3 +49,5 @@ The linked reports provide the pilot result and review judgments, but the disclo
 ## Derived lessons
 
 The omitted screenshot requirement supports [checking the grader as well as the subject](../lessons/check-the-grader.md#observations-and-explanation). The confounded candidate also limits what the pilot can establish about [preserving executable instructions](../lessons/preserve-executable-instructions.md#observations-and-explanation): neither regression nor safety was proven.
+
+The [repeated-mistakes guide](../patterns/agent-pitfalls.md#diagnose-repeated-agent-mistakes) applies a proposed diagnosis to S09.
