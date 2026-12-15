@@ -121,7 +121,9 @@ conclusions may rest partly on studies such as Huang et al.
   ([record](../library/code-review/sadowski-2018-code-review-at-google.md#google-changes-had-a-median-of-one-reviewer)).
   Rigby and Bird call two reviewers optimal, citing earlier inspection
   studies; their own data count participants and do not test detection by
-  reviewer count. Neither paper's measurements show an optimal count.
+  reviewer count
+  ([record](../library/code-review/rigby-bird-2013-convergent-review-practices.md#the-authors-call-two-reviewers-optimal-citing-earlier-inspection-studies)).
+  Neither paper's measurements show an optimal count.
 - **Feedback.** These results support the existing
   [feedback and acceptance](feedback-and-acceptance.md) synthesis: a check
   helps when it reaches the agent and can distinguish right behavior from

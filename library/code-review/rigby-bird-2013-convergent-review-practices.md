@@ -20,9 +20,13 @@ related = []
 
 Rigby and Bird report “Two reviewers involved in review in the median case” (section 4.2, Figure 5). Android, Chrome, AMD and three Microsoft projects had a median of two participants other than the author; Microsoft invited medians of three, three and four. The authors describe fast, small, frequent reviews and variable reviewer counts for complex changes (section 7).
 
-The authors state this as the convergent practice “Two reviewers find an optimal number of defects” (section 4.2), citing earlier inspection studies, including one that found two reviewers discovered as many defects as four. The section's own data count reviewers, comments and review rounds, not defects found: with more active reviewers, the authors report only a minimal increase in comments and no increase in review rounds.
+The peer-reviewed observational comparison describes practice. Settings and measurement differ; reviewer invitations are not actual participants. Artifacts, functionality and independent reproduction are unknown. Human-review counts do not establish the optimal number or independence of agent reviewers.
 
-The peer-reviewed observational comparison describes practice, not a controlled test establishing two as optimal. Settings and measurement differ; reviewer invitations are not actual participants. Artifacts, functionality and independent reproduction are unknown. Human-review counts do not establish the optimal number or independence of agent reviewers.
+### The authors call two reviewers optimal, citing earlier inspection studies
+
+Rigby and Bird state the convergent practice “Two reviewers find an optimal number of defects” (section 4.2). They base it on earlier inspection studies, including one that found two reviewers discovered as many defects as four. The section's own data count reviewers, comments and review rounds, not defects found: with more active reviewers, the authors report only a minimal increase in comments and no increase in review rounds.
+
+In this peer-reviewed paper, the optimality rests on the cited inspection literature, not on a controlled test; the paper does not measure detection by reviewer count in the review settings it studies. This batch did not read the cited inspection studies, and their reproduction is unknown. Human-review results do not establish the optimal number of agent reviewers.
 
 ### File exposure through review is a proxy for knowledge spread
 
