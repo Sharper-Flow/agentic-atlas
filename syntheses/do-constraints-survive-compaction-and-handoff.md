@@ -78,8 +78,7 @@ damaged, so a clean outcome does not show that the rule survived
 - Secondary coverage already in the collection:
   [Charcoal's session-compaction chapter](../library/charcoal/16-session-compaction.md)
   summarizes Salle et al. and Chen. It is a citation of the same studies, not
-  a further measurement; Charcoal's register marked Chen as read from the
-  abstract, and the Chen record here reads the full text.
+  a further measurement.
 
 ## Agreement and conflict
 
