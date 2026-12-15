@@ -17,6 +17,7 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - [Test strategy: implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
 - [Static checks: diagnostic feedback](../library/charcoal/13-static-checks.md)
 - Requirement inputs and benchmark outcomes: [ReqClarifyBench](../library/chen-2026-reqclarifybench.md), [SWE-Clar](../library/li-2026-swe-clar.md) and [Specify First, Code Later](../library/sacouto-2026-spec-driven-coding.md).
+- Syntheses: [when to clarify requirements](../syntheses/when-to-clarify.md) and [which agent rules help](../syntheses/which-agent-rules-help.md).
 - Test provenance and exposure: [Investigating Test Overfitting](../library/ahmed-2026-test-overfitting.md), [NL2Repo-Bench](../library/ding-2026-nl2repo-bench.md) and [ExecCritic](../library/tao-2026-execcritic.md).
 - Feedback timing and repair: [Barber’s submission gate](../library/barber-2026-language-server-feedback.md), [Pyrefly’s vendor report](../library/nilsen-2026-pyrefly-feedback.md), [Type-Error Ablation](../library/krishnamurthi-2026-type-error-ablation.md) and [Generative Compilation](../library/mundler-sasahara-2026-generative-compilation.md).
 - [Jain’s Java experiment](../library/jain-2026-harness-cost.md) defines test acceptance separately from the bundled implementation feedback.
@@ -24,6 +25,15 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - An Advance [gap-analysis report](../library/advance/intent/advance-intent-gap-analysis.md) summarizes omission detection and proposes an unrun comparison; its companion [design history](../experiences/advance-intent-gap-finding.md) explains why similarity needs a reference.
 - Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md) separates rule delivery from obedience and proposes counting all attempts against accepted outcomes.
 - The [constraint-delivery design note](../library/advance/governance/constraint-delivery.md) proposes testing the checker itself; a traceability link alone cannot prove a predicate is correct.
+- Concord report: [Obligation bands](../library/concord/obligation-bands.md) proposes evidence obligations by maturity and audience commitment.
+- Concord report: [Binding goals to outcomes](../library/concord/goal-to-outcome-binding.md) separates an objective, its checks and revisable candidates.
+
+## Clarify before generating, and check more than the outcome
+
+- [ClarifyGPT](../library/intent/mu-2024-clarifygpt.md) uses disagreement among sampled programs as the trigger for asking.
+- [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): a presence check on a summary is not a safety check.
+- [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): deterministic grading of prohibited actions found missed controls that completion scores hide.
+- [When "Must" Becomes "Maybe"](../library/intent/sun-2026-must-becomes-maybe.md): an authorization check prevented forbidden actions while the handoff stayed damaged, so a clean outcome can hide a lost rule.
 
 ## Interpret checks and their limits
 
@@ -34,10 +44,15 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) measures repository-rule effects in one agent setup, not enforcement.
 - [Agent tooling: selection and feedback](../library/charcoal/10-agent-tooling.md)
 - [Multi-agent failures: handoffs, stopping and verification](../library/charcoal/18-multi-agent-failures.md)
+- [Passes Alone, Fails Together](../library/xia-2026-passes-alone-fails-together.md): a clean textual merge of patches that each pass does not show the combined result passes.
+- [MergeGym lineage](../library/subramanian-2026-mergegym-lineage.md): an exact `git merge-tree` check decides only textual mergeability; at a median 0.02 seconds the authors recommend running it on every pair rather than predicting conflicts.
 - [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)
 - [Charcoal’s source register and verification limits](../library/charcoal/sources.md)
 - Contracts: [GNU grep exit status](../library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception) and [MCP error channels](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors).
+- Contract revision: [MCP 2026-07-28](../library/mcp-2026-07-28.md#tool-definitions-permit-expressive-schemas-but-do-not-prove-correct-use) keeps output-schema validation guidance and broadens schemas; it supersedes the 2025-11-25 record for that revision.
 - Proposal: [interpret a CLI nonzero exit](../patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation).
+- Check symptoms: [apparent success](../patterns/agent-pitfalls.md#check-apparent-success-does-not-establish-a-pass) and [real evidence rejected as missing](../patterns/agent-pitfalls.md#handoff-real-evidence-is-rejected-as-missing). The [check-label anti-pattern](../anti-patterns/treating-a-check-label-as-sufficient-proof.md) compares the risks.
+- Proposal: [diagnose repeated agent mistakes](../patterns/agent-pitfalls.md#diagnose-repeated-agent-mistakes), including grader errors.
 - Practitioner guidance: [CLI output streams](../library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams), [exit codes](../library/cli-interface-guidelines.md#cli-guidelines-recommend-success-and-failure-exit-codes) and [noninteractive input](../library/cli-interface-guidelines.md#cli-guidelines-recommend-noninteractive-input-behavior). These recommendations are not universal command contracts.
 - [Continual harness evolution](../library/orchestration/zhao-2026-continual-harness-evolution.md#adding-one-evolved-submission-check-to-the-best-harness-dropped-its-score-from-96-to-0) found that one submission check evolved for test generation dropped a code-repair harness from 96% to 0%.
 - An agent evolving its own harness predicted which tasks an edit would fix far better than which it would break ([AHE](../library/orchestration/lin-2026-agentic-harness-engineering.md#the-evolving-agent-could-predict-what-an-edit-would-fix-far-better-than-what-it-would-break), regression precision 11.8%). A written rule against finishing on an empty diff did not stop early exits, while a code check did ([Shah and Kathrotia](../library/orchestration/shah-2026-harnesses-that-improve-themselves.md#a-prompt-rule-against-empty-exits-did-not-stop-them-a-code-check-did), 20 tasks per set).
@@ -106,6 +121,7 @@ The [independent verification synthesis](../syntheses/independent-verification.m
 The [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-content-hold.md) compares these studies with injection defenses.
 
 - [EvilGenie](../library/security-and-trust/gabor-2025-evilgenie.md) and [escalation channels](../library/security-and-trust/gomez-2026-escalation-channels.md): reward hacking against editable and defective tests. [Nasr et al.](../library/security-and-trust/nasr-2025-attacker-moves-second.md) on evaluating defenses against adaptive attackers.
+
 
 ## Adjacent guides
 

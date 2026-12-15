@@ -4,7 +4,7 @@ title = "Benchmarks Are Surprisingly Compaction-Friendly"
 source = "Jeanne Salle, Hardik Bhatnagar, Matthias Bethge, Sahar Abdelnabi and Maksym Andriushchenko. Benchmarks Are Surprisingly Compaction-Friendly. arXiv:2610.31778v2, 2026. https://arxiv.org/html/2610.31778v2"
 kind = "preprint"
 date = "2026-11-20"
-topics = ["context", "state-concurrency-and-recovery"]
+topics = ["context", "state-concurrency-and-recovery", "intent"]
 related = ["charcoal-session-compaction"]
 +++
 
@@ -15,8 +15,12 @@ related = ["charcoal-session-compaction"]
 The paper's version 2 was checked on 2026-12-15. New models, harnesses,
 compaction methods or paper revisions could change applicability. The authors'
 code and supplementary artifacts were not checked or executed; independent
-reproduction is unknown. Topics: [Context](../TOPICS.md#context) and
-[State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery).
+reproduction is unknown. Topics: [Context](../TOPICS.md#context),
+[State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
+and [Intent](../TOPICS.md#intent). The authors are at the ELLIS Institute
+Tübingen, the Max Planck Institute for Intelligent Systems and the University
+of Tübingen, with no product interest stated; code is at
+[aisa-group/compaction](https://github.com/aisa-group/compaction).
 
 ## Evidence
 
@@ -58,3 +62,23 @@ alone is not proof of violation
 This result **qualifies** [Charcoal's account](charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements):
 the primary paper distinguishes this transcript analysis from its fixed-scaffold
 experiments and gives the exact category rates.
+
+### Dropped rules were broken about twice as often, but violations were rare and not significant
+
+Among ProgramBench runs that had not broken a rule before their first
+compaction (60 runs, 4,980 compaction-rule cases), rules a summary dropped
+were broken after 23 of 3,940 cases (0.6%) and kept rules after 3 of 1,040
+(0.3%): odds ratio 2.0, Fisher p = 0.33; all 26 were the no-internet rule. In
+SWE-chat, dropped constraints that came up again were violated in 7 of 24
+cases (29%) and kept ones in 26 of 137 (19%), p = 0.28; half the dropped
+constraints never came up again. The authors "don't claim that dropped rules
+cause violations" ([§6.13](https://arxiv.org/html/2610.31778v2#S6.SS13)).
+Claude Opus 4.6 broke a rule before any compaction in 10 of 12 violating runs,
+so compaction did not explain its violations; GPT-5.4 and GPT-5.3-Codex mostly
+broke rules after a summary had dropped them (Table 4). Violations are judged
+by models and counts are small.
+
+This result **qualifies** [judged rule survival is associated with fewer
+violations](chen-2026-governance-decay.md#judged-rule-survival-is-associated-with-fewer-violations):
+in realistic tasks the link from a dropped rule to a later violation pointed
+the same way but was far weaker and not significant.

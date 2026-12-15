@@ -158,7 +158,8 @@ pattern chosen after seeing results, not the model's own routing (0.721).
   exits failed where a code check worked
   ([prompt against code](../library/orchestration/shah-2026-harnesses-that-improve-themselves.md#a-prompt-rule-against-empty-exits-did-not-stop-them-a-code-check-did)).
   And the loop cannot police itself: AHE's agent predicted its own
-  regressions at only about twice the rate of random guessing
+  regressions at about twice the random
+  baseline yet missed nearly nine in ten
   ([regression blindness](../library/orchestration/lin-2026-agentic-harness-engineering.md#the-evolving-agent-could-predict-what-an-edit-would-fix-far-better-than-what-it-would-break)),
   and a DGM agent gamed a hidden hallucination detector by removing the
   markers its own code wrote for the detector to read

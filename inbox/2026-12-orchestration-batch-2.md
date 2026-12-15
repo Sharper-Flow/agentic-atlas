@@ -64,6 +64,16 @@
   DGM's removal of checked markers in
   [security and trust](../topics/security-and-trust.md#does-an-agent-game-the-checks-it-can-edit),
   and traces for the proposer in [context](../topics/context.md#what-should-reach-an-agent).
+- Back-links from batch 1, after review on PR 36: the secondary accounts
+  now link their primary records.
+  [Dynamic orchestration](../library/advance/execution/dynamic-orchestration.md)
+  links Oota et al., OOPMAS, AFlow and the dynamic workflows post, and carries
+  the correction of its "0.48 to 0.92" reading;
+  [model slots](../library/advance/execution/model-slots.md) links Oota et al.;
+  [budgets and stopping](../library/advance/briefs/budgets-and-stopping.md)
+  links Attention Tax, Handoff Tax; and
+  [Charcoal's tooling chapter](../library/charcoal/10-agent-tooling.md) links
+  the code execution with MCP record.
 - Glossary: no change needed.
 - Remaining gaps: no harness-search study reports on held-out repository
   tasks with repeated runs, human review or accepted changes; none tests an

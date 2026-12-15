@@ -33,10 +33,13 @@ Start with the [human-supervision comparison](../syntheses/human-supervision.md)
 - [Intuitive expertise](../library/human-supervision/kahneman-klein-intuitive-expertise.md) argues that valid cues and learning opportunities matter; confidence alone is unreliable.
 - [Jagged frontier](../library/human-supervision/dellacqua-jagged-frontier.md) reports improved assisted performance on one preselected task and lower correctness despite more persuasive output on another.
 - [Who Verifies the Builder?](../library/verification/sion-2026-who-verifies-the-builder.md#proposals) proposes per-requirement assurance reports with release left to a human; its small study measures verifier separation, not human review.
+- [Oh My Pi](../library/oh-my-pi.md) documents model-curated memory; the cited pipeline describes no human approval step.
 
 ## What does delegation cost?
 
 The first-hand [delegation cutoff case](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope) describes coordination overhead, but does not measure universal time savings or cost per accepted result. The supervision studies also do not measure that cost; see the [comparison's limits](../syntheses/human-supervision.md#interpretation-and-limits).
+
+For a worked proposal, [compare delegation with direct work](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs).
 
 ## Adjacent guides
 

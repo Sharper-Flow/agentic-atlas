@@ -26,6 +26,81 @@ manual method, not software or an automation requirement.
    misses, false positives, and time or effort with Markdown. Report a lack of
    relevant evidence separately from a retrieval miss.
 
+## Fresh-reader exercise
+
+Give the reader the prompts below with these directions: start at
+[AGENTS.md](../AGENTS.md) and follow linked Markdown without opening
+`docs/retrieval.md`, which contains the answers. For each prompt, record
+the route, claim-level evidence and counterevidence, conditions and unknowns,
+and the time or effort spent. State what conclusion the evidence permits.
+Compare the response with the key only after the reader finishes.
+
+1. Do repository context files such as AGENTS.md always help coding agents?
+   Do they help only when other information is unavailable?
+2. Does delegation improve quality enough to justify its cost?
+3. Does a passing check establish that a change is independently accepted?
+   What can independent verification miss or cost?
+
+### Scorer's key
+
+The links identify expected evidence, not the only valid routes or sources.
+Check a reader's claims against their cited notes, not just their links.
+
+1. **Context files:** In the
+   [main comparison](../library/gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison),
+   neither generated nor developer files significantly improved success
+   against no file; [inference cost per instance rose](../library/gloaguen-2026-evaluating-agents-md.md#context-files-raised-inference-cost-per-instance).
+   Counterevidence: [generated files improved average success when other
+   documentation was removed](../library/gloaguen-2026-evaluating-agents-md.md#generated-files-improved-success-when-other-documentation-was-removed),
+   in a subset without a reported significance test. These are Python
+   benchmarks, not human-accepted results. The
+   [synthesis](../syntheses/do-repository-context-files-help-coding-agents.md#interpretation-and-limits)
+   infers that otherwise unavailable information may help; neither that
+   inference nor the subset proves files help *only* under that condition.
+2. **Delegation:** The most direct evidence is
+   [equal-budget reasoning benchmarks](../library/advance/briefs/budgets-and-stopping.md#equal-budget-comparisons-did-not-favor-adding-agents)
+   where single agents matched or beat multi-agent systems. Qualifying it, a
+   system that spawns a subagent only at a narrow dependency boundary used
+   about the same tokens, beat a single agent on two of four benchmarks and
+   trailed on one. The
+   [dynamic-orchestration report](../library/advance/execution/dynamic-orchestration.md#executing-and-choosing-a-plan-are-different-problems)
+   compares per-query generated workflows with fixed ones: generated
+   workflows won at higher cost, and a fixed workflow won with a small model.
+   That compares workflow generation, not delegating to another agent; citing
+   it as direct evidence of delegation is an overconfident interpretation. These
+   reports do not measure accepted engineering changes, and both Advance
+   records read their sources as summaries. The
+   [accounting condition](../syntheses/advance-delegation-and-verification.md#best-supported-answer)
+   compares all-attempt cost per accepted change with a baseline; it is not
+   evidence that delegation saves cost. Quality gains alone do not settle it.
+3. **Verification:** [Ahmed et al.](../library/ahmed-2026-test-overfitting.md#generated-test-passes-included-hidden-test-failures)
+   report hidden-test failures among patches passing generated tests. The
+   denominators are passing subsets of Python benchmark patches, not all
+   tasks, and neither test pass is human acceptance. Counterevidence to a
+   blanket claim that more checking is always beneficial: a
+   [seeded-fault comparison](../library/verification/sion-2026-who-verifies-the-builder.md#a-fresh-context-verifier-detected-more-seeded-faults-than-the-builders-own-tests)
+   reports 85.1% detection by the builder's tests, 95.4% by a fresh-context
+   verifier using the same model and 85.1% when another provider's model
+   [replaced that verifier](../library/verification/sion-2026-who-verifies-the-builder.md#a-verifier-from-another-provider-detected-fewer-faults-than-the-same-model-verifier).
+   The study did not isolate a provider effect. On raw evidence the same-model
+   two-phase gate [blocked correct programs in 14 of 15 units](../library/verification/sion-2026-who-verifies-the-builder.md#raw-independent-evidence-blocked-correct-programs-mostly-through-invalid-tests),
+   mostly because of a harness defect. The
+   [two Advance accounts](../syntheses/advance-delegation-and-verification.md#best-supported-answer)
+   describe this same study. The synthesis warns that a separate checker can
+   share wrong requirements; the study did not observe that failure. The
+   [feedback synthesis](../syntheses/feedback-and-acceptance.md#count-accepted-outcomes-not-just-passing-checks)
+   counts attempts, review and repair effort against independently accepted
+   work, not passing checks alone.
+
+Classify an expected claim present in the collection but not found as a
+**navigation miss**; missing measurement or unsupported applicability in the
+records as an **evidence gap**; and a conclusion stronger than the cited
+evidence as an **overconfident interpretation**. These can coexist. Record
+irrelevant results separately, and do not treat a gap as a negative result.
+
+## Graphify route example
+
+This example illustrates step 5; it is not part of the scorer's key.
 The [verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated)
 links directly to [Verification](../TOPICS.md#verification) in Markdown.
 Graphify 0.9.130 with backend `none` traced six edges between those headings
