@@ -87,6 +87,13 @@ Start with the [synthesis](../syntheses/what-drives-agent-run-cost-and-which-lev
 - [SWE-Router](../library/son-2026-swe-router.md), a [model-escalation](../concepts/glossary.md#model-escalation) router: escalating after a few cheap turns beat issue-only routing, but not on unseen repositories for one pair.
 - [Budget Tracker and BATS](../library/liu-2025-budget-aware-tool-use.md): a [budget signal](../concepts/glossary.md#budget-signal) fixed early stopping in search agents; one coding check.
 
+## What does a seam cost?
+
+- Proposal: [ship together or separate](../patterns/capability-design.md#ship-together-or-separate), with its [open question](../questions/questions.md#when-does-a-seam-in-an-agent-system-cost-more-than-it-returns).
+- Service seams: [Fowler's trade-offs](../library/integration-seams/fowler-2015-microservice-trade-offs.md) are practitioner advice; [Segment](../library/integration-seams/noonan-2018-goodbye-microservices.md) and [Prime Video](../library/integration-seams/kolny-2023-prime-video-monitoring.md) are single-team consolidation reports without controls.
+- Harness seams: [Bölük](../library/boluk-2026-harness-problem.md) and [Foxabbott](../library/the-landscape/foxabbott-2026-ast-edits.md) report large edit-format effects and each favored a different format; [Pi against omp](../library/the-landscape/composio-2026-pi-vs-omp.md) compares cost per success on one model.
+- Agent seams: Anthropic's [multi-agent research system](../library/orchestration/anthropic-2025-multi-agent-research-system.md) reports about fifteen times chat tokens.
+
 ## What does plan-first isolation cost?
 
 - Utility and token cost of plan-first isolation: [CaMeL](../library/security-and-trust/debenedetti-2025-camel.md) and [computer-use agents](../library/security-and-trust/foerster-2026-camel-computer-use.md).

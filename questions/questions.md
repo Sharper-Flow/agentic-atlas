@@ -569,3 +569,28 @@ Copy this form into the register; replace prompts with supported details.
   at all.
 - Reopen if: recovery routes are shown to run independently of the guarded
   component in practice.
+
+## When does a seam in an agent system cost more than it returns?
+
+- Topic: [The landscape](../TOPICS.md#the-landscape),
+  [Cost and models](../TOPICS.md#cost-and-models),
+  [Orchestration](../TOPICS.md#orchestration).
+- Status: open.
+- Evidence: the [ship together or separate](../patterns/capability-design.md#ship-together-or-separate)
+  proposal. Vendors say models do best with
+  [the tools they were trained on](../library/the-landscape/openai-2026-codex-prompting-guide.md#openai-says-the-model-performs-best-with-the-tools-it-was-trained-on),
+  but publish no comparison. Edit-format benchmarks
+  [disagree on the best format](../library/the-landscape/foxabbott-2026-ast-edits.md#hashline-variants-gave-no-consistent-improvement-over-their-plain-formats).
+  One whole-harness comparison
+  [favored a minimal parent over its integrated fork](../library/the-landscape/composio-2026-pi-vs-omp.md#the-minimal-parent-passed-more-tasks-at-lower-cost-than-the-integrated-fork)
+  under unequal settings. Service case reports
+  ([Segment](../library/integration-seams/noonan-2018-goodbye-microservices.md#per-destination-services-raised-operating-cost-with-each-one-added),
+  [Prime Video](../library/integration-seams/kolny-2023-prime-video-monitoring.md#consolidating-the-distributed-pipeline-cut-its-infrastructure-cost-by-over-90))
+  concern conventional services, not agents.
+- Evidence needed: one agent system run with and without a given seam (a
+  separate tool server, subagent, extension package or credential proxy)
+  under the same acceptance criteria, reporting accepted changes, tokens,
+  latency, failures attributed to each side and maintenance effort across at
+  least one harness or model upgrade.
+- Reopen if: a scoped answer is recorded and a new model family, harness
+  release or protocol changes the cost of crossing the seam.
