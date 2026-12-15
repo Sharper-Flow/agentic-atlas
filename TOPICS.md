@@ -81,6 +81,7 @@ and the [glossary](concepts/glossary.md) alongside this map.
   [coordination scope](experiences/concord-coordination-scope.md).
 - Anti-pattern: [compressing away control flow](anti-patterns/compressing-away-control-flow.md).
 - Synthesis: [why we replaced our harnesses](syntheses/why-we-replaced-our-harnesses.md).
+- Review roles and reviewer selection: [Microsoft review](library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google review](library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](library/code-review/rigby-bird-2013-convergent-review-practices.md), [review expertise](library/code-review/mcintosh-2016-review-practices-software-quality.md), [MapCoder](library/code-review/islam-2024-mapcoder.md), [cross-model review](library/code-review/xiang-2026-cross-model-code-review.md), [Claude Code reviewer subagent](library/code-review/claude-code-best-practices-review.md)
 
 ## Human supervision
 
@@ -117,6 +118,11 @@ and the [open question](questions/questions.md#how-are-results-independently-che
 - Lessons: [check the grader](lessons/check-the-grader.md),
   [transport evidence identity](lessons/transport-evidence-identity.md).
 - Question: [independent checking and escalation](questions/questions.md#how-are-results-independently-checked-and-escalated).
+- [Review placement and reviewer independence](syntheses/review-placement.md): synthesis of the records below.
+  - Human review size, rate and cost: [Cisco report](library/code-review/cohen-2006-cisco-largest-case-study.md), [Cisco chapter](library/code-review/cohen-cisco-case-study-chapter.md), [Cisco critique](library/code-review/aptekar-cassels-2017-bogus-code-review-study.md), [small-change experiment](library/code-review/baum-2019-working-memory-change-ordering.md), [change decomposition](library/code-review/di-biase-2019-change-decomposition.md), [defect reduction list](library/code-review/boehm-basili-2001-defect-reduction-top-10.md), [delayed issue effect](library/code-review/menzies-2017-delayed-issue-effect.md)
+  - What human review achieves: [Microsoft](library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google](library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](library/code-review/rigby-bird-2013-convergent-review-practices.md), [coverage, discussion and expertise](library/code-review/mcintosh-2016-review-practices-software-quality.md)
+  - Model self-review and independence: [intrinsic self-correction](library/code-review/huang-2024-llms-cannot-self-correct.md), [self-correction survey](library/code-review/kamoi-2024-when-llms-self-correct.md), [self-preference](library/code-review/panickssery-2024-self-preference.md), [cross-model review](library/code-review/xiang-2026-cross-model-code-review.md), [MapCoder debugging](library/code-review/islam-2024-mapcoder.md)
+  - AI review at the pull request: [AutoCommenter](library/code-review/vijayvergiya-2024-autocommenter.md), [CodeRabbit feedback](library/code-review/lin-2026-coderabbit-reviews-in-the-wild.md), [Claude Code reviewer placement](library/code-review/claude-code-best-practices-review.md)
 
 ## Information organization
 
@@ -168,6 +174,7 @@ See [accepted outcomes versus passing checks](syntheses/feedback-and-acceptance.
 - Cases: [registry cost](experiences/concord-registry-cost.md),
   [delegation cutoff and coordination cost](experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope).
 - Lesson: [count operator work](lessons/count-operator-work.md).
+- [Cross-model review cost and regressions](library/code-review/xiang-2026-cross-model-code-review.md)
 
 ## Security and trust
 
@@ -188,6 +195,7 @@ See [accepted outcomes versus passing checks](syntheses/feedback-and-acceptance.
 - [Foundation order: settle constraints before they invalidate work](library/charcoal/04-foundation-order.md)
 - [Static checks: when diagnostic feedback helps](library/charcoal/13-static-checks.md)
 - [Meta precomputed context files](library/ganeriwal-2026-meta-precomputed-context-files.md)
+- [AutoCommenter randomized rollout](library/code-review/vijayvergiya-2024-autocommenter.md)
 
 ## The landscape
 

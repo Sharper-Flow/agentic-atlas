@@ -52,7 +52,10 @@ Copy this form into the register; replace prompts with supported details.
   comparison establishes neither regression nor safety. [Feedback and acceptance](../syntheses/feedback-and-acceptance.md)
   compares checks that helped repair with checks that missed defects.
   [Protected acceptance tests](../library/charcoal/15-test-strategy.md#separate-ownership-of-acceptance-from-implementation)
-  are a proposal, not a tested assignment of decision rights.
+  are a proposal, not a tested assignment of decision rights. The
+  [review placement synthesis](../syntheses/review-placement.md) covers who
+  reviews and where, for the narrower
+  [review placement question](#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent).
 - Evidence needed: source claims and practical evaluations of independent
   checking and escalation, including their scope and limitations.
 - Reopen if: new evidence or changed conditions materially challenge a
@@ -83,16 +86,22 @@ Copy this form into the register; replace prompts with supported details.
 
 - Topic: [Verification](../TOPICS.md#verification),
   [Orchestration](../TOPICS.md#orchestration)
-- Status: investigating.
+- Status: open.
 - Scope: compares review inside the development loop, after each step and
   before integration, with a separate review of the pull request. Covers
   human-authored and agent-authored changes, and reviews by humans, the same
-  model or a different agent.
-- Evidence: none curated yet. An Exa search for public sources ran on
-  2026-12-14.
-- Evidence needed: comparisons of defect detection and rework cost by review
-  timing and change size. Evaluations of whether a model catches its own
-  errors, compared with a separate reviewer. Measured outcomes of reviewer
-  roles in agent frameworks and of pull-request review by AI tools.
+  model or a different agent. Narrows
+  [How are results independently checked and escalated?](#how-are-results-independently-checked-and-escalated)
+- Evidence: the [review placement synthesis](../syntheses/review-placement.md)
+  links 19 source records from a
+  [2026-12-14 search batch](../inbox/review-placement.md). No curated source
+  compares placements directly. That is missing evidence, not a negative
+  result. Model evidence favours reviewers with external feedback, such as
+  executed tests, over a model judging its own output. Human-review evidence
+  for small, early reviews is weaker than often cited.
+- Evidence needed: a matched comparison of the same reviewer inside the loop
+  and at the pull request, measuring missed defects and total cost. Studies on
+  real repository changes that vary the reviewer's model, context and tool
+  access.
 - Reopen if: new evidence or changed conditions materially challenge a
   scoped answer.
