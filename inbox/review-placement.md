@@ -147,12 +147,15 @@ Model self-review and agent review:
 
 ### Rejected
 
-- Madeyski 2008, "Impact of pair programming on thoroughness and fault
-  detection effectiveness of unit test suites": measures test-suite quality,
-  not review. Seen in search results only; not fetched.
-- Nawnit Kumar, "Automated Code Review in DevOps Pipelines using Artificial
-  Intelligence", IEEE Access: seen in search results only; not fetched, and
-  its reported developer sample is small.
+- [Madeyski 2008, "Impact of pair programming on thoroughness and fault
+  detection effectiveness of unit test suites"](https://doi.org/10.1002/spip.382):
+  measures test-suite coverage and mutation score, not review. Read only as
+  search highlights.
+- [Kumar et al., "Automated Code Review in DevOps Pipelines using Artificial
+  Intelligence", ICICIT 2026](https://ieeexplore.ieee.org/document/11634200):
+  the abstract reports one framework's precision, recall and developer
+  acceptance, not review placement or reviewer independence; its controlled
+  study had 48 developers. Read at abstract level.
 - [MetaGPT](https://arxiv.org/abs/2308.00352): its role ablation does not
   isolate the QA role, so it cannot speak to a reviewer's contribution.
 
@@ -160,9 +163,18 @@ Model self-review and agent review:
 
 - [Review placement synthesis](../syntheses/review-placement.md): new.
 - [Review placement question](../questions/questions.md#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent):
-  evidence and status updated; it remains open.
+  new, status open.
+- [How are results independently checked and escalated?](../questions/questions.md#how-are-results-independently-checked-and-escalated):
+  evidence now links the synthesis and the narrower question; status
+  unchanged.
 - [Verification](../TOPICS.md#verification) and
-  [Orchestration](../TOPICS.md#orchestration) link the new records.
+  [Orchestration](../TOPICS.md#orchestration) link the new records;
+  [Cost and models](../TOPICS.md#cost-and-models) links the cross-model
+  review record and [Adoption](../TOPICS.md#adoption) the AutoCommenter
+  record.
+- [Feedback and acceptance](../syntheses/feedback-and-acceptance.md): the
+  review records support its account of when a check helps; no change was
+  needed.
 - No glossary change was needed.
 - Remaining gaps: no source compared review inside the loop with
   pull-request review using the same reviewer and outcome. No source varied

@@ -16,8 +16,8 @@ line below is Atlas inference from the linked claims beneath it.
     feedback ended less accurate ([Huang et al.](../library/code-review/huang-2024-llms-cannot-self-correct.md#intrinsic-correction-lowered-final-accuracy-in-the-tested-reasoning-tasks)).
   - A survey abstract says correction works with reliable external feedback
     ([Kamoi et al.](../library/code-review/kamoi-2024-when-llms-self-correct.md#reliable-external-feedback-and-fine-tuning-can-enable-correction)).
-  - MapCoder's debugging step, which runs code against sample cases, was the
-    largest single loss in its ablation
+  - Islam et al. report that MapCoder's debugging step, which runs code
+    against sample cases, had the most significant impact in their ablation
     ([Islam et al.](../library/code-review/islam-2024-mapcoder.md#removing-debugging-reduced-humaneval-performance-in-a-mapcoder-ablation)).
   - Anthropic says a Claude Code subagent is by default the same model, or a
     smaller one, and gives a fresh perspective "but not a smarter answer"
@@ -56,8 +56,8 @@ line below is Atlas inference from the linked claims beneath it.
   depend on who reviews and how.**
   - Defect comments were a minority of sampled Microsoft review comments
     ([Bacchelli and Bird](../library/code-review/bacchelli-bird-2013-modern-code-review.md#defect-comments-were-less-frequent-than-improvement-comments-in-sampled-discussions)).
-  - Google reviewers named education, norms and gatekeeping as purposes of
-    review
+  - Interviewed Google developers named education, maintaining norms,
+    gatekeeping and accident prevention as expectations of review
     ([Sadowski et al.](../library/code-review/sadowski-2018-code-review-at-google.md#review-expectations-include-education-and-norms-as-well-as-defect-prevention)).
   - In regression models of post-release defects, review discussion metrics
     added explanatory power in all studied systems
@@ -119,7 +119,9 @@ conclusions may rest partly on studies such as Huang et al.
   ([record](../library/code-review/rigby-bird-2013-convergent-review-practices.md#median-participation-was-two-reviewers-across-studied-projects));
   Google's median was one
   ([record](../library/code-review/sadowski-2018-code-review-at-google.md#google-changes-had-a-median-of-one-reviewer)).
-  Neither result shows an optimal count.
+  Rigby and Bird call two reviewers optimal, citing earlier inspection
+  studies; their own data count participants and do not test detection by
+  reviewer count. Neither paper's measurements show an optimal count.
 - **Feedback.** These results support the existing
   [feedback and acceptance](feedback-and-acceptance.md) synthesis: a check
   helps when it reaches the agent and can distinguish right behavior from
@@ -140,8 +142,9 @@ This section is Atlas inference, not a source claim.
   discussion, expertise and shared knowledge. Those are partly different jobs.
 - Do not justify early review mainly by a cost-escalation curve or a fixed
   line limit; both rest on contested evidence. Measured reasons are weaker but
-  better grounded: detection in small-change experiments, and associations
-  between discussion, expertise and defects.
+  better grounded: higher detection on small changes in one experiment, which
+  a decomposition experiment qualifies, and associations between discussion,
+  expertise and defects.
 - Human working-memory and fatigue findings may not transfer to model
   reviewers. The long-context degradation that model reviewers may suffer is
   not measured in the curated sources.
