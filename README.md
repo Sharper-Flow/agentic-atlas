@@ -6,8 +6,9 @@
 
 Research on how AI agents can do professional software engineering well, and on the harnesses and workflows that direct, inform, coordinate and check them. It spans the theory of agentic development, how agentic work is organized in practice, and how the systems that run agents should be designed. It treats engineering as continuous discovery of both the problem and the solution, and tries to avoid converting uncertainty into false certainty.
 
-Building or troubleshooting agents, skills, CLI or MCP tools?
-Start with [pitfalls and proposed checks](patterns/agent-pitfalls.md).
+Choosing a design for agents, skills, CLI or MCP tools? Start with
+[capability design](patterns/capability-design.md). For troubleshooting, see
+[pitfalls and proposed checks](patterns/agent-pitfalls.md).
 
 ## Purposes
 

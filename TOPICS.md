@@ -21,6 +21,8 @@ and the [glossary](concepts/glossary.md) alongside this map.
 
 `orchestration` — How is work split, coordinated and adapted?
 
+- [Anthropic on workflows and agents](library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents)
+- [Choosing an agent](patterns/capability-design.md#agent)
 - [Python SDK parallel input checks](library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - [Agent pitfall and recovery proposal](patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call)
@@ -37,6 +39,10 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 
 `verification` — How are results independently checked and escalated?
 
+- [CLI output guidance](library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams)
+- [CLI exit-code guidance](library/cli-interface-guidelines.md#cli-guidelines-recommend-success-and-failure-exit-codes)
+- [Choosing a CLI tool](patterns/capability-design.md#cli-tool)
+- [Choosing an MCP tool](patterns/capability-design.md#mcp-tool)
 - [GNU grep exit status](library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception)
 - [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
 - [CLI pitfall proposal](patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation)
@@ -45,6 +51,8 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 
 `information-organization` — How do naming and hierarchy support navigation?
 
+- [CLI interactivity guidance](library/cli-interface-guidelines.md#cli-guidelines-recommend-noninteractive-input-behavior)
+- [Choosing a skill](patterns/capability-design.md#skill)
 - [Skill metadata](library/agent-skills-specification.md#skill-metadata-precedes-body-instructions)
 - [Skill discovery pitfall proposal](patterns/agent-pitfalls.md#skill-the-relevant-instruction-is-never-loaded)
 
@@ -59,6 +67,8 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 
 `cost-and-models` — How do budgets, model choice and system design interact?
 
+- [Anthropic on agent cost and stopping](library/anthropic-building-effective-agents.md#anthropic-recommends-feedback-and-stopping-conditions-for-open-ended-agents)
+- [Capability design costs](patterns/capability-design.md#trade-offs-and-cost-per-accepted-result)
 ## Security and trust
 
 `security-and-trust` — How do boundaries hold when outside content is untrusted?

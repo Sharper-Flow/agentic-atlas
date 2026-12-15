@@ -1,0 +1,67 @@
++++
+id = "anthropic-building-effective-agents"
+title = "Building effective agents"
+source = "https://www.anthropic.com/research/building-effective-agents"
+kind = "vendor guidance"
+date = "2024-12-19"
+topics = ["orchestration", "cost-and-models"]
+related = []
++++
+
+# Building effective agents
+
+## Scope and currency
+
+Anthropic Engineering published this on 2024-12-19; checked 2026-12-14. The
+page notes that much of its tooling landscape has changed since publication.
+Model, harness and customer-task details are unknown. Source revision and new
+comparative evaluations could make these recommendations stale. Topics:
+[orchestration](../TOPICS.md#orchestration) and
+[cost and models](../TOPICS.md#cost-and-models).
+
+## Evidence
+
+### Anthropic distinguishes fixed workflows from model-directed agents
+
+In [What are agents?](https://www.anthropic.com/research/building-effective-agents#what-are-agents),
+Anthropic defines workflows as LLMs and tools orchestrated by predefined code
+paths, and agents as systems in which the LLM dynamically directs process and
+tool use. In [When to use agents](https://www.anthropic.com/research/building-effective-agents#when-and-when-not-to-use-agents),
+Anthropic recommends starting with the simplest solution, including a single
+call with retrieval where sufficient; it recommends workflows for predictability
+on well-defined tasks and agents for flexibility, noting cost and latency
+trade-offs.
+
+This is vendor guidance based on experience, not a controlled comparison.
+Its scope is LLM applications; applicability to a particular task is unknown.
+Methods, task counts and independent reproduction are unknown; the page itself
+is available, but runnable artifacts for these general claims are unspecified.
+
+### Anthropic recommends feedback and stopping conditions for open-ended agents
+
+In [Agents](https://www.anthropic.com/research/building-effective-agents#agents),
+Anthropic recommends agents for open-ended tasks with unpredictable step counts,
+environmental feedback and stopping conditions such as iteration limits. It
+warns of higher costs and compounding errors, and recommends sandbox testing and
+guardrails. In [Coding agents](https://www.anthropic.com/research/building-effective-agents#b-coding-agents),
+it describes automated tests as feedback and says human review remains crucial.
+
+This is vendor guidance and an experience-based account, not evidence that a
+particular guardrail or test suffices. Applicability depends on the task and
+environment. Methods and independent reproduction for these general
+recommendations are unknown; artifact availability and functionality are unknown.
+
+### Anthropic recommends understandable tool interfaces
+
+In [Prompt engineering your tools](https://www.anthropic.com/research/building-effective-agents#appendix-2-prompt-engineering-your-tools),
+Anthropic recommends investing in tool descriptions, boundaries and testing.
+It notes that diff chunk counts and escaping code inside JSON can be harder for
+models to produce than alternative representations. In
+[frameworks](https://www.anthropic.com/research/building-effective-agents#when-and-how-to-use-frameworks),
+it cautions that abstraction can obscure prompts and responses, and recommends
+understanding underlying code.
+
+This is vendor guidance, not an independent comparison of formats or
+frameworks. Applicability depends on the model and interface. The page provides
+examples but not a general controlled method; artifact availability,
+functionality and independent reproduction are unknown.

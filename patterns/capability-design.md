@@ -1,0 +1,174 @@
+# Choosing agent capabilities
+
+Status: proposal
+
+## Problem and context
+
+When designing work for an agent, choose which decisions require model judgment
+and which behavior belongs in instructions or code. This proposal covers agents,
+skills, command-line interface (CLI) tools and Model Context Protocol (MCP)
+tools. These shapes can be combined; none automatically justifies the others.
+The checks below are proposed probes, not measured results or prevalence claims.
+
+## Mechanism
+
+Start with a fixed sequence or one model call. Add model-directed steps only
+when a representative task needs choices that the fixed sequence cannot make
+well enough. Anthropic's [2024 guidance](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents)
+recommends the simplest sufficient solution; its page warns that much of the
+tooling landscape has changed since publication.
+
+### When none of them is the right shape
+
+A single model call, a fixed program or plain documentation can often suffice.
+Anthropic's [simplest-solution guidance](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents)
+supports testing simpler options before adding an agent.
+
+### Compare the shapes
+
+The table proposes the cheapest initial check, not a complete acceptance test.
+Behavior can live in more than one place; the entries name its primary home.
+
+| Surface | Agent decides versus code decides | Where behavior lives | Cheapest check |
+| --- | --- | --- | --- |
+| Agent | Model chooses the next action; the host or selected tool executes it | Instructions, model loop and host | Walk a variable task against a fixed baseline |
+| Skill | Agent chooses the next action using the guidance; the agent or its selected tool executes it | Loadable instructions and optional resources | Try a relevant and an irrelevant request |
+| CLI tool | Caller chooses the command and arguments; the program executes them | Executable command | Run a valid and invalid invocation |
+| MCP tool | Client chooses the tool and arguments; the server executes the operation | Protocol-facing server and underlying operation | Call with valid input and inspect the result |
+
+### Agent
+
+- **For:** A model-directed loop selects steps and tools in response to the
+  task and feedback; this follows Anthropic's
+  [distinction](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents).
+- **Reach for it:** Propose an agent when step count or next action varies with
+  findings and a fixed path cannot meet the acceptance criteria.
+- **Choose another shape:** Use a fixed program, workflow or single model call
+  when that simpler baseline meets the same criteria.
+- **Shape:** Give the agent a goal, observable feedback, stopping limits and
+  escalation conditions; put permission enforcement at the actual effect
+  boundary. Anthropic discusses [feedback and stopping](../library/anthropic-building-effective-agents.md#anthropic-recommends-feedback-and-stopping-conditions-for-open-ended-agents);
+  the OpenAI Python SDK documents [limits of parallel input checks](../library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
+  and [per-tool checks](../library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation).
+- **Working:** Compare accepted outcomes, failures, human effort and total cost
+  against the fixed baseline on varied tasks; verify boundary enforcement.
+- **Way it goes wrong:** A rejected request still causes a write. Probe the
+  [guardrail boundary](agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call).
+
+### Skill
+
+- **For:** A skill packages reusable guidance that a client can load for a
+  relevant task. The Agent Skills specification describes
+  [metadata before body instructions](../library/agent-skills-specification.md#skill-metadata-precedes-body-instructions);
+  client behavior may differ.
+- **Reach for it:** Propose a skill when a repeatable method requires context or
+  judgment but should not occupy every task's instructions.
+- **Choose another shape:** Use ordinary documentation for human reference, code
+  for deterministic enforcement, or an agent when the missing capability is
+  model-directed execution rather than reusable guidance.
+- **Shape:** Name the job and activation conditions in the description, then
+  put the method and limits in the body. Do not treat experimental
+  [`allowed-tools`](../library/agent-skills-specification.md#skill-allowed-tools-support-is-experimental)
+  as a universal permission boundary.
+- **Working:** In the target client, try relevant and near-miss requests, observe
+  loading and the resulting work, and check actual permissions separately.
+- **Way it goes wrong:** Guidance is never loaded; use the
+  [discovery probe](agent-pitfalls.md#skill-the-relevant-instruction-is-never-loaded).
+
+### CLI tool
+
+- **For:** A CLI tool gives a caller an executable interface to an operation
+  through arguments, output and status.
+- **Reach for it:** Propose a command when people or scripts need the same
+  bounded operation in a shell-accessible environment.
+- **Choose another shape:** Use a skill for judgment guidance, or an MCP tool
+  when a supported client needs protocol discovery and structured calls rather
+  than shell access. A library function may suffice inside one program.
+- **Shape:** The [CLI guidelines](../library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams)
+  recommend a parser, data on stdout and messages on stderr. Their
+  [noninteractive guidance](../library/cli-interface-guidelines.md#cli-guidelines-recommend-noninteractive-input-behavior)
+  covers TTY prompts and missing input. Their [exit-code recommendation](../library/cli-interface-guidelines.md#cli-guidelines-recommend-success-and-failure-exit-codes)
+  is general; document each command's actual statuses.
+  [GNU grep](../library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception)
+  shows why nonzero does not always mean an error.
+- **Working:** Exercise valid input, invalid input and noninteractive use;
+  inspect streams and distinguish each documented outcome.
+- **Way it goes wrong:** A caller treats every nonzero status as failure; use the
+  [exit-status probe](agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation).
+
+### MCP tool
+
+- **For:** An MCP server exposes operations to compatible clients as tools;
+  the client chooses calls and the server executes them.
+- **Reach for it:** Propose an MCP server when multiple compatible clients need
+  discoverable, structured access to a shared operation or service.
+- **Choose another shape:** Use a CLI or library when the actual caller already
+  has suitable local access and a protocol server adds no needed capability;
+  use a skill when only instructions are missing.
+- **Shape:** Describe input, output, effects and boundaries clearly. For MCP
+  2025-11-25, distinguish [protocol and execution errors](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
+  and apply its [output-schema contract](../library/mcp-tools-2025-11-25.md#mcp-clients-should-validate-structured-results-against-an-output-schema).
+  Document reconciliation and idempotency for writes instead of assuming an
+  error means no effect.
+- **Working:** Call through the target client with valid and invalid inputs;
+  check structured output, both error channels and uncertain write recovery.
+- **Way it goes wrong:** A caller retries an uncertain write blindly; use the
+  [recovery probe](agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry).
+
+### Worked example: repair a failing repository check
+
+This is a hypothetical design, not an experiment. Start with a fixed sequence:
+run the named check, capture its result and report failure. If the task is only
+to report that result, stop there. For a repair task, suppose acceptance requires
+a fix limited to the assigned files, a passing named check and human approval.
+In a hypothetical baseline run, the fixed sequence reports the failure but
+makes no repair, so it fails those criteria. If diagnosis requires choosing files
+and repairs based on the failure, that result justifies trying an agent, not
+assuming it will succeed. Bound its edits and attempts; require the check and
+human review before accepting a repair.
+
+A skill earns its place if the same repository diagnosis method recurs and a
+client can load it at the right time; it is unnecessary for a one-line command.
+A CLI earns its place if the check needs a reusable executable interface; use
+the existing command if it already provides one. An MCP server earns its place
+only if supported clients need structured access to that operation; otherwise
+the local CLI suffices. Compare the full accepted outcome and cost against the
+fixed sequence before adopting the extra parts.
+
+## Evidence and counterevidence
+
+Anthropic's [agent choice](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents)
+and [tool-interface guidance](../library/anthropic-building-effective-agents.md#anthropic-recommends-understandable-tool-interfaces)
+are vendor recommendations from 2024, not controlled comparisons. The
+[CLI guidance](../library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams)
+is practitioner advice. The skill, MCP, SDK and GNU grep records linked above
+describe particular contracts, not observed universal behavior. Comparative
+counterevidence and independent reproduction for this proposal are unknown.
+
+## Alternatives
+
+For a bounded task compare a program, one model call, a fixed workflow and an
+agent under the same acceptance conditions. Add a skill, CLI or MCP server only
+where the actual consumer needs its interface; these are not competing layers
+that must all be present.
+
+## Trade-offs and cost per accepted result
+
+An agent may add model calls, latency, failures and review effort; a server or
+skill adds maintenance and discovery work. Define acceptance and record all
+attempts, failures, human effort and total cost, then divide by accepted results
+only when at least one is accepted. This proposal has no measured attempts,
+acceptance or cost per accepted result.
+
+## Failure modes and boundaries
+
+The [agent](#agent), [skill](#skill), [CLI](#cli-tool) and [MCP](#mcp-tool)
+sections propose probes for specific failures, not a safety guarantee. A passing
+probe does not establish behavior in another client, version or environment.
+Permissions and side effects need independent verification at their actual
+boundary.
+
+## Revisit triggers
+
+Revisit when a linked contract, client, tool or model changes, or when a
+comparable evaluation changes the cost or acceptance trade-off.
