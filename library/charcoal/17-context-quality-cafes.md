@@ -30,7 +30,13 @@ Charcoal reports that [CAFE(S)](https://doi.org/10.1145/3847288) requires inform
 
 ### Vendor case studies are not independent benchmarks
 
-[Intent becomes context](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/17-context-quality-cafes.md#intent-becomes-context) reports that CAFE(S) cites Notion claiming roughly 90% lower cost with unchanged output quality through prompt caching, and Meta claiming roughly 40% fewer tool calls and tokens from precomputed context for a pipeline spanning multiple repositories and over 4,100 files. Baselines, acceptance criteria, effort, total cost and versions are not given in the chapter. These are vendor case-study claims, not independent benchmarks; Charcoal checked the article's reporting, not the original case studies. Atlas has not checked or replicated either.
+[Intent becomes context](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/17-context-quality-cafes.md#intent-becomes-context) reports that CAFE(S) cites Notion claiming roughly 90% lower cost with unchanged output quality through prompt caching, and Meta claiming roughly 40% fewer tool calls and tokens from precomputed context for a pipeline spanning multiple repositories and over 4,100 files. Baselines, acceptance criteria, effort, total cost and versions are not given in the chapter. These are vendor case-study claims, not independent benchmarks. Atlas has not checked or replicated either.
+
+Charcoal’s [chapter](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/17-context-quality-cafes.md#L80)
+says the figures were checked as CAFE(S) reported them. The
+[register](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/sources.md#L168)
+labels the case studies “Reported by reviewer”. Neither establishes a check
+against Notion’s or Meta’s originals.
 
 ### Context failure patterns include security and goal drift
 

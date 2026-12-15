@@ -11,21 +11,22 @@ literature search. Charcoal does not supply a systematic search protocol.
 
 ## Knowledge changes
 
-Atlas held no earlier source records, so the batch introduces evidence rather
-than revising it. The reports qualify a common assumption that less context is
-always better: [compaction summaries dropped process constraints](../library/charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements),
-and [the source of a test mattered](../library/charcoal/03-greenfield-context.md#revealing-reliable-tests-helped-one-library-benchmark)
-as well as its cost.
+The batch adds evidence on what survives compression and what a passing test
+means. [Compaction summaries dropped process constraints](../library/charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements)
+more often than feature requirements. [Test provenance mattered](../library/charcoal/03-greenfield-context.md#revealing-reliable-tests-helped-one-library-benchmark)
+in the reported repair experiment.
 [Feedback and acceptance](../syntheses/feedback-and-acceptance.md) separates
 repair from proof and adds evidence to the [open verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated).
 The existing glossary distinguishes the harness, independent verification and
 an accepted result; no new definition is needed.
 
 The [197 register entries](../library/charcoal/sources.md#reference-leads-from-charcoal)
-are retained as cited leads. Individual primary-source reviews are deferred:
+are retained as cited leads. The [Agent Skills specification](../library/agent-skills-specification.md#skill-metadata-precedes-body-instructions)
+already has an Atlas record; the register citation is not a second review.
+New primary-source reviews are deferred:
 the supplied material groups some publications and often reports other
-reviewers’ accounts. Atlas has not independently evaluated those originals or
-reproduced the studies. Repeated reports of a result are not replications.
+reviewers’ accounts. This intake did not independently evaluate those originals
+or reproduce the studies. Repeated reports of a result are not replications.
 
 ## Dispositions
 
