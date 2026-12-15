@@ -22,6 +22,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [Do repository context files help coding agents?](do-repository-context-files-help-coding-agents.md) — [Context](../TOPICS.md#context)
 - [Why we replaced our harnesses](why-we-replaced-our-harnesses.md) — selected
   cases from Goost through Concord, including repairs and their limits.
+- [Once a correction becomes a standing rule, how is it kept followed, current and retired?](rule-lifecycle.md) —
+  [decision governance](../TOPICS.md#decision-governance) and [context](../TOPICS.md#context);
+  rules delivered or checked where they apply were followed more, and retirement is untested.
 - [Where should review sit in an agentic workflow, and what makes it independent?](review-placement.md) —
   [verification](../TOPICS.md#verification) and [orchestration](../TOPICS.md#orchestration);
   placement remains unresolved.
