@@ -17,10 +17,11 @@ Copy this form into the register; replace prompts with supported details.
 ```markdown
 ## [Scoped research question?]
 
-- Topic: [relevant subject map heading](../TOPICS.md).
+- Topic: [Subject map heading](../TOPICS.md#heading-anchor), one per relevant heading.
 - Status: open, investigating or resolved.
-- Evidence: link specific claims or syntheses, their conditions and limitations;
-  distinguish an unresolved question from a negative result.
+- Evidence: link specific claim headings or syntheses, with their locators,
+  conditions and limitations; distinguish an unresolved question from a
+  negative result.
 - Evidence needed: what would resolve the question?
 - Scoped answer: when resolved, link its evidence and state remaining uncertainty.
 - Reopen if: what evidence or scope change would challenge the answer?

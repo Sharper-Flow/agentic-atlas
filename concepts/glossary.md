@@ -18,7 +18,8 @@ unsupported alias.
 
 [Working meaning and scope; distinguish nearby concepts.]
 
-- Evidence: link a specific source claim and locator for the meaning.
+- Grounding: link the charter section or specific source claim heading and
+  locator that supports the meaning.
 - Alias, if supported: author's term, source claim and any difference in meaning.
 ```
 

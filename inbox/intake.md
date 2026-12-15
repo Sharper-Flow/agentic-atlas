@@ -57,8 +57,10 @@ provenance and locators; withhold uncleared first-hand details entirely.
 ## Knowledge changes
 
 Link changed syntheses, questions or terms and explain the relationship, or say
-none needed a change. Report remaining public gaps and withheld material without
-disclosing private details.
+none needed a change. Report remaining public gaps.
 ```
 
-Replace prompts with actual links and omit inapplicable dispositions.
+Replace prompts with actual links and omit inapplicable dispositions. Do not
+mention withheld material in the note; report it to the requester outside the
+repository, as the [retrospective method](../docs/retrospectives.md#method)
+requires.
