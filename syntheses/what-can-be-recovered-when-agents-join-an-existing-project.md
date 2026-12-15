@@ -1,0 +1,81 @@
+# What can be recovered when agents join an existing project?
+
+Scope: bringing agents into a repository that already has code, owners and
+conventions: what can be read from the repository itself, and whether to
+adopt per change or start with an inventory. Judged by recovery accuracy,
+participation and reported practice, not by accepted agent changes.
+
+## Best-supported answer
+
+Little can be taken from an existing repository as settled. Most
+established open-source projects in one February 2026 sample carried no
+agent configuration, and those that did mostly had a single context file
+([Galster et al.](../library/adoption/galster-2026-harness-engineering-configuration.md#about-9-of-sampled-engineered-repositories-had-any-agent-configuration)).
+Models recovering user-goal use cases from code missed 49% to 64% of them on
+well-documented Java projects
+([UCRBench](../library/adoption/xiao-2025-ucrbench-use-case-recovery.md#models-missed-about-half-or-more-of-user-goal-use-cases)),
+and an enterprise pipeline that recovered hundreds of business rules
+reported no precision or recall
+([Agrawal et al.](../library/adoption/agrawal-2026-business-rules-reverse-engineering.md#115-extracted-rules-matched-rules-cited-in-production-defect-triage)).
+Declared owner files existed in 6.75% of popular repositories, and named
+owners took part in about one in five pull requests
+([Lulla et al.](../library/adoption/lulla-2025-codeowners-review-assignments.md#designated-owners-took-part-in-a-minority-of-pull-requests)).
+The one large-scale practice report adopts checks per change, not by
+inventory
+([Sadowski et al.](../library/adoption/sadowski-2018-static-analysis-lessons.md#google-shows-findings-only-on-code-being-changed-and-enforces-a-check-only-after-cleanup)).
+No curated source compares per-change adoption with an up-front inventory
+for agents.
+
+## Scope and currency
+
+- Last checked: 2026-12-15.
+- Version and scope: public GitHub repositories (two samples, Feb 2026 and
+  Oct 2024 cutoffs); nine Java projects with GPT-5 and DeepSeek-V3.2; one
+  anonymized enterprise Java programme; Google's internal static analysis
+  up to 2018.
+- Revisit triggers: a study of agent adoption on existing repositories that
+  measures accepted changes; a measured comparison of inventory-first and
+  per-change adoption; recovery studies reporting precision and recall.
+
+## Sources and dependencies
+
+- Four independent studies and one practice report; none measures agent
+  changes accepted on an existing project.
+- Lulla is an author of both the Galster and CODEOWNERS studies, and
+  Treude of both; they are different datasets and questions.
+- The context-file
+  [synthesis](do-repository-context-files-help-coding-agents.md) covers
+  whether such files help; this one covers what exists and what can be
+  recovered.
+
+## Agreement and conflict
+
+- Recovery: UCRBench and Agrawal et al. agree that recovered behavior is
+  incomplete, in different units (use cases against a hand-built reference;
+  rules corroborated by defect triage) and settings; they are not directly
+  comparable. Agrawal et al. report no omission rate at all.
+- Ownership: CODEOWNERS presence, coverage and participation all point to a
+  weak signal of decision rights; no source contradicts this.
+- Adoption order: Google's per-change practice is a report, not a
+  controlled comparison, and predates coding agents.
+
+## Interpretation and limits
+
+- Inference: recovered requirements, conventions and owners are drafts for
+  an owner to correct, not inventories to confirm item by item; at 10 to 187
+  rules per service and half of use cases missing, item-by-item
+  confirmation would cost owner time without covering the gaps.
+- Inference: the reported practice that worked at scale shows findings on
+  changed code and enforces only after cleanup, which favors adopting per
+  change.
+- What would change this: recovery with high measured recall on
+  undocumented systems; an inventory-first adoption shown to reduce owner
+  effort or rejected changes against per-change adoption.
+
+## Open questions
+
+- [Should agent adoption on an existing project start with an inventory or per change?](../questions/questions.md#should-agent-adoption-on-an-existing-project-start-with-an-inventory-or-per-change)
+
+## Revisions
+
+- 2026-12-15: created from [adoption batch 1](../inbox/2026-12-adoption-batch-1.md).

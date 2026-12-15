@@ -26,6 +26,8 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
   [verification](../TOPICS.md#verification) and [orchestration](../TOPICS.md#orchestration);
   placement remains unresolved.
 - [Do context resets help long-running agents?](do-context-resets-help-long-running-agents.md) — [Context](../TOPICS.md#context) and [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
+- [What can be recovered when agents join an existing project?](what-can-be-recovered-when-agents-join-an-existing-project.md) —
+  [Adoption](../TOPICS.md#adoption); recovery is incomplete and no source compares adoption orders.
 
 ## Compact template
 
