@@ -54,6 +54,17 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - Experiments: [small changes](../library/code-review/baum-2019-working-memory-change-ordering.md) and [change decomposition](../library/code-review/di-biase-2019-change-decomposition.md).
 - Late-fix costs: [defect reduction list](../library/code-review/boehm-basili-2001-defect-reduction-top-10.md) and [delayed issue effect](../library/code-review/menzies-2017-delayed-issue-effect.md).
 
+## Does a check made apart from the builder catch more?
+
+The [independent verification synthesis](../syntheses/independent-verification.md) compares the builder's own tests with separately made checks.
+
+- [Who Verifies the Builder?](../library/verification/sion-2026-who-verifies-the-builder.md): a fresh-context verifier found more seeded faults; a replacement verifier from another provider found fewer.
+- [Test generators validated bugs](../library/verification/mathews-2024-test-generators-validate-bugs.md) when they kept only tests passing on the current code.
+- [ImpossibleBench](../library/verification/zhong-2025-impossiblebench.md): agents passed tests that contradicted the specification; prompts, read-only tests, an abort option and monitors each left some cheating, and hiding tests cut it to near zero at a cost in legitimate performance.
+- [TestSuiteBench](../library/verification/egashira-2026-testsuitebench.md): suites written from specifications were valid but weak.
+- [Correlated errors](../library/verification/kim-2025-correlated-errors.md): different models shared wrong answers well above chance, outside code.
+- [Mutation-guided tests at Meta](../library/verification/foster-2025-ach-mutation-guided-test-generation.md) guard regressions, with current behaviour as the oracle.
+
 ## Human and model reviewers
 
 - [Developers as managers](../library/human-supervision/chou-developers-as-managers.md) observes prompt-linked checking in workplace sessions, but cannot establish correctness or later checks.

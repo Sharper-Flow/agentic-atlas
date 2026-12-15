@@ -29,6 +29,16 @@ Start with [repository structure](../library/charcoal/05-repository-structure.md
 - Provenance and verification links have precedents but no integrated, validated schema, according to a [schema precedents review](../library/advance/governance/schema-precedents.md). A [schema design case](../experiences/advance-governance-design.md#example-a-schema-developed-an-internal-inconsistency) documents inconsistent schema counts and illustrative token estimates.
 - Similar text did not reliably identify shared evidence ancestry in a synthetic study, as summarized secondhand by a [result-synthesis review](../library/advance/briefs/result-synthesis.md).
 
+## Does organizing code and records change agent cost or correctness?
+
+Start with the [synthesis](../syntheses/does-organizing-code-and-records-change-agent-cost-or-correctness.md) and its [open question](../questions/questions.md#when-does-reorganizing-code-or-records-lower-cost-per-accepted-result-without-losing-correctness).
+
+- [When Names Disappear](../library/le-2025-when-names-disappear.md): single-call summaries of intent-rich code depend on names.
+- [Face/Off](../library/shen-2026-face-off-lexical-superstition.md): names from unrelated code hurt more than placeholders on snippet tasks.
+- [Code cleanliness and coding agents](../library/trivedi-2026-code-cleanliness-coding-agents.md): no pass-rate change, fewer pooled tokens, mixed per task.
+- [Progressive disclosure for a wiki](../library/cochran-2026-progressive-disclosure-wiki.md): summaries and a retrieval tool cut answer cost; quality held overall but was not shown to hold under preloading.
+- [RepoRepair](../library/pan-2026-reporepair.md): per-unit documentation improved a repair pipeline's localization at higher token cost.
+
 ## How do retrieval methods compare?
 
 - Agents sometimes never open benchmark-relevant files, a [retrieval survey](../library/advance/briefs/retrieval-errors.md) reports, and a [graph retrieval review](../library/advance/retrieval/graph-retrieval.md) finds that no retrieval family wins across tasks. The two reviews share some underlying studies, so they are not independent confirmation.

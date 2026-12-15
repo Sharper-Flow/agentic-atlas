@@ -15,6 +15,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - Research: an Advance survey relays a press account of a support-desk audit in which [forcing review or a specialist subagent raised cost](../library/advance/briefs/decision-ready-evidence.md#forcing-review-or-a-specialist-subagent-raised-cost-in-a-planted-pattern-audit); the task was not coding, and Anthropic called the results illustrative.
 - Research: an Advance source check found [no matched comparison of single-writer and multi-writer strategies](../library/advance/briefs/source-verification.md#a-matched-writer-strategy-comparison-remains-missing).
 - Proposal: Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts) counts failed attempts, rework and escalation in cost per accepted result.
+- Model choice for checks: [Correlated errors](../library/verification/kim-2025-correlated-errors.md) found that different models often chose the same wrong answer on multiple-choice questions; [TestSuiteBench](../library/verification/egashira-2026-testsuitebench.md#higher-reasoning-effort-raised-mutation-score-at-higher-cost) reports one model's mutation score rising with reasoning effort, from $0.45 to $2.40 per instance.
 
 ## Context, tools and task setup
 
@@ -35,6 +36,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - Research: Advance's package audit found that [loading an extension added prompt characters without showing task value](../library/advance/harness/package-audit.md#loading-an-extension-did-not-demonstrate-its-task-value), and relays [vendor-reported graph-retrieval savings alongside more retained context](../library/advance/harness/package-audit.md#graph-retrieval-can-trade-lower-reported-cost-for-retained-context).
 - Estimated context peaks: Advance's [first](../library/advance/checks/advance-checks-first-walks.md#simulations-expose-joins-between-intent-and-enforcement) and [second](../library/advance/checks/advance-checks-second-walks.md#combined-proposals-introduce-new-contradictions) paper walkthroughs, which share scenarios, and the [design-walk case](../experiences/advance-checks-design-walks.md#outcome-and-cost) estimate context without running a system. Lesson drawn from them: [narrow dependency checks save work but can miss changes in scope](../lessons/advance-scope-changes.md).
 - First-hand proposal: Advance's [context budget](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness) defined request measures with illustrative caps, not accepted thresholds.
+- Organization and cost: [code cleanliness](../library/trivedi-2026-code-cleanliness-coding-agents.md), [progressive disclosure](../library/cochran-2026-progressive-disclosure-wiki.md) and [RepoRepair](../library/pan-2026-reporepair.md), compared in the [organization synthesis](../syntheses/does-organizing-code-and-records-change-agent-cost-or-correctness.md).
 
 ## Resets and spend
 

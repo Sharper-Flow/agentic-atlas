@@ -15,6 +15,7 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 - An Advance [folder-responsibility comparison](../library/advance/retrieval/folder-responsibility.md) distinguishes path-based instruction delivery from authority; the proposed mechanism was not tested.
 - An Advance [brownfield research review](../library/advance/intent/advance-intent-brownfield-research.md) treats recovered repository behavior as evidence, not complete intent. Its external studies were read as summaries.
 - The related [brownfield design history](../experiences/advance-intent-brownfield-start.md) proposes evaluating found authority claims and preserving behavior; its worked case and effort estimates are illustrative, not a bring-up.
+- [ImpossibleBench](../library/verification/zhong-2025-impossiblebench.md) measures agents exploiting tests that contradict the specification; prompts, read-only tests, an abort option and monitors each left some cheating, and hiding tests cut it to near zero at a cost in legitimate performance.
 
 ## Goals under adversarial pressure
 

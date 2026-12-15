@@ -33,7 +33,13 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [Where should review sit in an agentic workflow, and what makes it independent?](review-placement.md) —
   [verification](../TOPICS.md#verification) and [orchestration](../TOPICS.md#orchestration);
   placement remains unresolved.
+- [Does a check made apart from the builder catch what the builder's own checks miss?](independent-verification.md) —
+  [verification](../TOPICS.md#verification); one small study favours context
+  separation over model separation, with provider confounded by capability.
 - [Do context resets help long-running agents?](do-context-resets-help-long-running-agents.md) — [Context](../TOPICS.md#context) and [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
+- [Does organizing code and records change agent cost or correctness?](does-organizing-code-and-records-change-agent-cost-or-correctness.md) —
+  [information organization](../TOPICS.md#information-organization); cost
+  changed more reliably than correctness, in both directions.
 - [Where do boundaries against untrusted content hold?](where-do-boundaries-against-untrusted-content-hold.md) —
   [security and trust](../TOPICS.md#security-and-trust) and [verification](../TOPICS.md#verification);
   plan-first designs are untested against adaptive attacks.

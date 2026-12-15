@@ -75,15 +75,28 @@ Copy this form into the register; replace prompts with supported details.
   [review placement synthesis](../syntheses/review-placement.md) covers who
   reviews and where, for the narrower
   [review placement question](#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent).
+  The [independent verification synthesis](../syntheses/independent-verification.md)
+  compares the primary studies: in
+  [one small registered study](../library/verification/sion-2026-who-verifies-the-builder.md#a-fresh-context-verifier-detected-more-seeded-faults-than-the-builders-own-tests)
+  a fresh-context verifier found more seeded faults than the builder's tests,
+  and a [verifier from another provider](../library/verification/sion-2026-who-verifies-the-builder.md#a-verifier-from-another-provider-detected-fewer-faults-than-the-same-model-verifier),
+  used as a replacement, found fewer.
   [Did the tool run?](../syntheses/did-the-tool-run.md) separates action from turn exit and check timing.
   [Overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md#cases-and-evidence)
   traces tool statuses that promised more than the next reader could check.
 - Evidence needed: matched checker evaluations with known faults, ambiguous
   requirements, false acceptances and rejections, version changes and unavailable
   owners; include source claims, actual escalation outcomes and independent
-  adjudication, with their scope and limitations.
-- Reopen if: new evidence or changed conditions materially challenge a
-  scoped answer.
+  adjudication, with their scope and limitations. In particular, on
+  repository-scale tasks where builders make real errors, compare the
+  builder's tests, a fresh-context verifier writing from the specification,
+  and a verifier from another model, both as a replacement and as an
+  addition, with the builder unable to see or edit the verifier's checks.
+  Count escaped defects, false blocks, all attempts and human review time
+  against accepted results.
+- Reopen if: such a comparison reverses the fresh-context or cross-provider
+  result, or a new model or harness changes how often builders game visible
+  checks.
 
 ## When does moving evidence help more than shortening the input?
 
@@ -202,6 +215,33 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: a new model or harness changes whether resets help, an adaptive
   trigger fires reliably and beats a fixed schedule, or a reset that carries
   constraints forward fails to preserve compliance.
+
+## When does reorganizing code or records lower cost per accepted result without losing correctness?
+
+- Topic: [Information organization](../TOPICS.md#information-organization),
+  [Cost and models](../TOPICS.md#cost-and-models)
+- Status: open.
+- Evidence: [synthesis](../syntheses/does-organizing-code-and-records-change-agent-cost-or-correctness.md).
+  Cleaner code left one agent's pass rate unchanged and cut pooled input
+  tokens by 7.1%, with mixed per-task results
+  ([Trivedi and Schmitt](../library/trivedi-2026-code-cleanliness-coding-agents.md#per-task-effects-varied-widely-and-11-of-27-tasks-reversed-the-pooled-saving));
+  page summaries and a retrieval tool cut wiki answer cost by 30% to 58%
+  across access conditions, with a small correctness and completeness loss
+  ([Cochran](../library/cochran-2026-progressive-disclosure-wiki.md#answer-quality-held-overall-but-was-not-shown-to-hold-when-the-catalog-was-preloaded));
+  generated documentation raised tokens and resolved issues in a fixed
+  pipeline ([Pan et al.](../library/pan-2026-reporepair.md#documentation-raised-localization-and-repair-tokens)).
+  None reports changes accepted by review or merge. Only RepoRepair reports
+  a cost for producing the aid: documentation generation averaged $0.12 of
+  $0.44 per issue on SWE-bench Lite and $0.20 of $0.56 on Multimodal,
+  amortized over each repository's issue sequence.
+- Evidence needed: the same tasks run by more than one model or harness on
+  matched variants (names, structure, per-unit summaries or documentation,
+  retrieval tool), counting every attempt, the cost of writing and
+  maintaining the aid, and accepted results defined as review or merge rather
+  than passing tests alone.
+- Reopen if: not applicable while open. Revisit when a replication with a
+  second model or a study of an agent's own output store reports accepted
+  results per unit cost.
 
 ## When does a structural boundary against untrusted content hold, and at what utility cost?
 
