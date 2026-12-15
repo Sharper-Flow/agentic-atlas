@@ -13,7 +13,7 @@ into a score.
 - **Source quality:** Strong when methods, data and provenance are accessible
   and suited to the claim; limited when key methods or data are missing, or
   the source has a material conflict of interest. An author assertion without
-  supporting method is a claim, not [independent verification](../concepts/glossary.md#independent-verification).
+  supporting method is a claim, not independent verification.
 - **Independent reproduction:** Record artifact status separately from
   reproduction. [Artifacts](../concepts/glossary.md#artifacts) are **available** when the code, data or environment
   can be retrieved; they are **functional** when someone has run them and they

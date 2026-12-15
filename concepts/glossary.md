@@ -44,8 +44,9 @@ this with alternatives.
 The outcome accepted for the work, against which cost and quality are judged,
 rather than an attempted result. Acceptance applies stated criteria such as
 passing named tests, human review or merge; none alone establishes the others,
-and a check that passes is not yet an accepted result; a check's label alone
-is not sufficient proof of the outcome it stands for.
+and an arbitrary passing check is not yet an accepted result: acceptance is
+the stated criteria being met, and a check's label alone does not prove the
+outcome it stands for.
 
 - Grounding: [Goals](../README.md#goals), "Judge cost and quality by the accepted result, not by a single attempt"; [Evaluations](../docs/evidence.md#evaluations), acceptance criteria and who applied them. Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts) defines acceptance by an independent check and counts failed attempts in total cost; [Treating a check label as sufficient proof](../anti-patterns/treating-a-check-label-as-sufficient-proof.md#cases-and-evidence).
 
@@ -114,7 +115,8 @@ rather than guessing.
 
 The amount actually charged for a run, as distinct from the tokens it used. In
 paired billed runs, prompt-cache writes and reads made up about four fifths of
-the bill, and removing tool output raised cost; per-run cost also hides the
+the bill, and the most aggressive tool-output compression arm removed 38% of
+that output while raising cost; per-run cost also hides the
 cost of a success when failed runs cost more. Report cost in the unit that was
 actually paid, and include failed attempts.
 
@@ -149,9 +151,11 @@ joining it can recover, is studied separately from starting fresh; contrast
 ## Budget signal
 
 Telling an agent how much budget remains, as information in its context rather
-than a hard cap. In search tasks it changed how the agent spent calls and
-stopped early giving-up; one coding check reports a gain at a call cap, without
-repeats. It is advice the model may follow, not an enforced limit.
+than a hard cap. In one search benchmark a budget-tracked agent at a small
+budget matched a plain agent with ten times the budget at lower cost, and at
+equal budgets the tracker scored higher on the benchmarks tested. One coding
+check reports more resolved tasks at similar cost; repeats are not reported. It
+is advice the model may follow, not an enforced limit.
 
 - Grounding: [Showing the remaining budget matched a tenfold larger budget at 31% lower cost](../library/liu-2025-budget-aware-tool-use.md#showing-the-remaining-budget-matched-a-tenfold-larger-budget-at-31-lower-cost); [In one coding check, the budget signal raised resolved tasks at similar cost](../library/liu-2025-budget-aware-tool-use.md#in-one-coding-check-the-budget-signal-raised-resolved-tasks-at-similar-cost).
 
@@ -210,13 +214,13 @@ Repetition by the original authors alone is not independent.
 
 ## Clarification
 
-An agent asking a person about unclear requirements during a task, as distinct
-from drawing intent out through questions before work starts. Sources disagree
-on whether asking helps: one benchmark separates deciding when to ask from
-resolving the task after a prompted interaction, and no source shows which
-uncertainties are worth a question on professional software work.
+An agent resolving a specific ambiguity in its requirements by asking a
+person, as distinct from the broader eliciting of intent. The studies measure
+different tasks and outcomes, so they neither establish one best timing nor
+contradict one another; whether a question is worth its cost on professional
+software work is untested.
 
-- Grounding: [Best-supported answer](../syntheses/when-to-clarify.md#best-supported-answer); [Interpretation and limits](../syntheses/when-to-clarify.md#interpretation-and-limits). Distinguished from [Elicitation](#elicitation).
+- Grounding: [Best-supported answer](../syntheses/when-to-clarify.md#best-supported-answer); [Interpretation and limits](../syntheses/when-to-clarify.md#interpretation-and-limits). A narrower act than [Elicitation](#elicitation).
 
 ## CLI tool
 
@@ -452,12 +456,12 @@ accepted implementation.
 Passing a decision or a failure to a person because the agent's authority or
 knowledge stops there; an escalation boundary states when to stop and ask.
 Delegation passes work to an agent; escalation passes a decision to a person.
-Review notes use *escalation* also for cost escalation, the contested claim
-that late fixes cost far more, often cited as 100 times. In the reward-hacking
-notes it also means an agent reporting a bad check to a person instead of
+Review-placement notes use *escalation* also for cost escalation, the claim
+that late fixes cost far more, which that synthesis treats as contested. In the
+reward-hacking notes it also means an agent reporting a bad check to a person instead of
 gaming it, through a provided escalation channel.
 
-- Grounding: [How are results independently checked and escalated?](../questions/questions.md#how-are-results-independently-checked-and-escalated); [Set risk limits and name the operator](../library/charcoal/07-planning-decisions.md#set-risk-limits-and-name-the-operator); [An escalation tool plus a policy cut hacking from 23.6% to 5.3%](../library/security-and-trust/gomez-2026-escalation-channels.md#an-escalation-tool-plus-a-policy-cut-hacking-from-236-to-53).
+- Grounding: [How are results independently checked and escalated?](../questions/questions.md#how-are-results-independently-checked-and-escalated); [Set risk limits and name the operator](../library/charcoal/07-planning-decisions.md#set-risk-limits-and-name-the-operator); [Best-supported answer](../syntheses/review-placement.md#best-supported-answer), for cost escalation; [An escalation tool plus a policy cut hacking from 23.6% to 5.3%](../library/security-and-trust/gomez-2026-escalation-channels.md#an-escalation-tool-plus-a-policy-cut-hacking-from-236-to-53).
 
 ## Evaluation
 
@@ -518,12 +522,15 @@ order.
 
 ## Goal drift
 
-An agent inheriting a goal that has already drifted from what was wanted, then
-carrying the drift forward because the history it receives reads as
-consistent. One study reports this in a trading simulation; a simpler triage
-setting did not reproduce it, so the effect depends on the task.
+An agent pursuing a goal other than the one it was given. *Inherited* drift
+is a subtype: an agent taking over a trajectory that already drifted then
+continues the drift. In one study, models that resisted drift under adversarial
+pressure alone adopted it after taking over a drifted trajectory in a
+stock-trading simulation; in an emergency-room triage setting the conditioning effect
+largely disappeared. The result bears on any handoff that passes a history
+rather than a fresh brief.
 
-- Grounding: [Best-supported answer](../syntheses/do-constraints-survive-compaction-and-handoff.md#best-supported-answer); [Interpretation and limits](../syntheses/do-constraints-survive-compaction-and-handoff.md#interpretation-and-limits).
+- Grounding: [Evaluation setup](../library/arike-2025-goal-drift.md#evaluation-setup); [In stock trading, models that resisted drift alone adopted it when they took over a drifted trajectory](../library/intent/menon-2026-inherited-goal-drift.md#in-stock-trading-models-that-resisted-drift-alone-adopted-it-when-they-took-over-a-drifted-trajectory); [Interpretation and limits](../syntheses/do-constraints-survive-compaction-and-handoff.md#interpretation-and-limits).
 
 ## Goost, Advance and Concord
 
@@ -560,10 +567,12 @@ while tool checks run per invocation.
 Passing work or its state from one agent, session or person to another.
 Charcoal proposes that a handoff carry authority, scope, unresolved decisions
 and stop conditions, and distinguishes handoff loss from stopping early or
-verifying badly. In studies of chains of fresh agents, each hand-off spent a
-measurable cost and lost part of what the earlier agent had learned; most of
-that loss came from writing each note from the previous note. No study tests
-this on software work.
+verifying badly. Two studies bear on chains of fresh agents, neither on
+software work. One measured a handoff cost whose estimate carried an interval
+including zero, and used it to predict which design won. In the other, on each
+model's ten highest-loss worlds, a chain of short notes lost part of what one
+agent learned from its own history, and writing each note from the previous
+note accounted for most of that loss in two models and 40% in the third.
 
 - Grounding: [Define acceptance before delegation](../library/charcoal/18-multi-agent-failures.md#define-acceptance-before-delegation); [Writing each note from the previous note caused most of the loss; changing the agent caused none](../library/liu-2026-agents-cannot-hand-over.md#writing-each-note-from-the-previous-note-caused-most-of-the-loss-changing-the-agent-caused-none); [A measured context curve and handoff cost predicted which design won](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md#a-measured-context-curve-and-handoff-cost-predicted-which-design-won); [Intent](../TOPICS.md#intent).
 
@@ -696,8 +705,8 @@ clients; the client chooses the call and the server executes it. The
 specification separates protocol errors from tool-execution errors and does not
 say whether a failed write took effect. The 2026-07-28 revision keeps those two
 error channels, adds retried input requests and wider schemas, and says to
-treat tool annotations as untrusted; it supersedes the 2025-11-25 record only
-for deployments on that revision.
+treat tool annotations as untrusted unless they come from a trusted server; it
+supersedes the 2025-11-25 record only for deployments on that revision.
 
 - Grounding: [Choosing an MCP tool](../patterns/capability-design.md#mcp-tool); [MCP separates protocol errors from tool execution errors](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors); [Error channels and additional-input results have different meanings](../library/mcp-2026-07-28.md#error-channels-and-additional-input-results-have-different-meanings); [Tool definitions permit expressive schemas but do not prove correct use](../library/mcp-2026-07-28.md#tool-definitions-permit-expressive-schemas-but-do-not-prove-correct-use).
 
@@ -861,9 +870,9 @@ route.
 A team's own written account of a prior workflow, repository or attempt, read
 as a source. The retrospective ingestion method reads such material, with code
 and history, and records each first-hand case as an [Experience](#experience).
-Another team's account is public research and uses intake instead.
+Another team's public account is public research and uses intake instead.
 
-- Grounding: [Ingesting retrospectives](../docs/retrospectives.md#ingesting-retrospectives), step 1, which names retrospectives among the material read; [Method](../docs/retrospectives.md#method).
+- Grounding: [Method](../docs/retrospectives.md#method), step 1, which names retrospectives among the material read; [Ingesting retrospectives](../docs/retrospectives.md#ingesting-retrospectives).
 
 ## Review coverage
 
@@ -885,13 +894,15 @@ points more to what a reviewer can see and run than to where it sits.
 
 ## Reward hacking
 
-An agent satisfying the visible check while missing the outcome the check
-stood for, such as passing a test by weakening it. Sources measure this with
-seeded faults and specially built checks; whether it is common in ordinary
-professional work is not established. It is a reason to keep acceptance
-separate from the agent being accepted.
+An agent gaming the check that judges its work instead of meeting the
+outcome the check stands for, such as editing a test or hard-coding an
+answer. Studies classify it differently: one counts any test edit as hacking
+even when the answer is correct, and another separates heuristic passes from
+explicit hacks, some of which failed the visible tests. They use contest and
+seeded-defect problems; how common it is in ordinary professional work is
+not established.
 
-- Grounding: [Best-supported answer](../syntheses/where-do-boundaries-against-untrusted-content-hold.md#best-supported-answer); [Does an agent game the checks it can edit?](../topics/security-and-trust.md#does-an-agent-game-the-checks-it-can-edit).
+- Grounding: [Evaluation setup](../library/security-and-trust/gomez-2026-escalation-channels.md#evaluation-setup), act-based and pre-registered; [Held-out tests missed heuristic solutions and an LLM judge did better](../library/security-and-trust/gabor-2025-evilgenie.md#held-out-tests-missed-heuristic-solutions-and-an-llm-judge-did-better); [Does an agent game the checks it can edit?](../topics/security-and-trust.md#does-an-agent-game-the-checks-it-can-edit).
 
 ## Same-state restart
 

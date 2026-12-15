@@ -4,7 +4,7 @@
 
 Start with [task briefs](../library/charcoal/01-task-briefs.md) for outcomes and proof, then follow [research and elicitation](../library/charcoal/08-research-and-elicitation-loops.md) for carrying answers into a specification.
 
-Terms: [Intent](../concepts/glossary.md#intent) · [Brief](../concepts/glossary.md#brief) · [Elicitation](../concepts/glossary.md#elicitation) · [Handoff](../concepts/glossary.md#handoff) · [Greenfield](../concepts/glossary.md#greenfield) · [Intent Contract](../concepts/glossary.md#intent-contract) · [Engineering Plan](../concepts/glossary.md#engineering-plan) · [Clarification](../concepts/glossary.md#clarification)
+Terms: [Intent](../concepts/glossary.md#intent) · [Brief](../concepts/glossary.md#brief) · [Elicitation](../concepts/glossary.md#elicitation) · [Handoff](../concepts/glossary.md#handoff) · [Greenfield](../concepts/glossary.md#greenfield) · [Intent Contract](../concepts/glossary.md#intent-contract) · [Engineering Plan](../concepts/glossary.md#engineering-plan) · [Clarification](../concepts/glossary.md#clarification) · [Constraint survival](../concepts/glossary.md#constraint-survival) · [Goal drift](../concepts/glossary.md#goal-drift)
 
 ## What should a brief communicate?
 

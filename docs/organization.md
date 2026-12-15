@@ -67,7 +67,7 @@ timestamp or other source locators, from interpretation. For each claim assess
 the strength of its sources and explain the rationale, limitations and whether
 it has been independently reproduced. Mark unknowns and evidence gaps rather
 than assuming reproduction. Use the [claim rubric](evidence.md#claim-rubric)
-and record temporal scope and stale triggers as described there.
+and record [temporal scope and stale triggers](../concepts/glossary.md#scope-and-currency) as described there.
 
 Keep [findings](../concepts/glossary.md#finding), hypotheses, proposals and attributed decisions distinct. When
 recording a decision from prior work, identify its evidence and approval by the

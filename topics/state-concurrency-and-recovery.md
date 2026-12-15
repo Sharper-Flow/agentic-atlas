@@ -4,7 +4,7 @@
 
 For an uncertain write, compare the [MCP 2026-07-28 error contract](../library/mcp-2026-07-28.md#error-channels-and-additional-input-results-have-different-meanings) with the [recovery proposal](../patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry). The [2025-11-25 contract](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors) remains relevant to older deployments. Neither contract's error channels establish whether a failed write took effect. The proposal, not an observed result, distinguishes a retained key for replay from receiver fencing of stale workers; even an accurate absence can precede a late commit.
 
-Terms: [Effect](../concepts/glossary.md#effect) · [Refusal](../concepts/glossary.md#refusal) · [Working state](../concepts/glossary.md#working-state) · [Evidence identity](../concepts/glossary.md#evidence-identity) · [Worker](../concepts/glossary.md#worker) · [Handoff](../concepts/glossary.md#handoff) · [Context reset](../concepts/glossary.md#context-reset) · [Same-state restart](../concepts/glossary.md#same-state-restart) · [Effect receipt](../concepts/glossary.md#effect-receipt) · [Merge interference](../concepts/glossary.md#merge-interference)
+Terms: [Effect](../concepts/glossary.md#effect) · [Refusal](../concepts/glossary.md#refusal) · [Working state](../concepts/glossary.md#working-state) · [Evidence identity](../concepts/glossary.md#evidence-identity) · [Worker](../concepts/glossary.md#worker) · [Handoff](../concepts/glossary.md#handoff) · [Context reset](../concepts/glossary.md#context-reset) · [Same-state restart](../concepts/glossary.md#same-state-restart) · [Effect receipt](../concepts/glossary.md#effect-receipt) · [Merge interference](../concepts/glossary.md#merge-interference) · [Concurrency](../concepts/glossary.md#concurrency)
 
 ## Preserve and coordinate state
 
@@ -35,8 +35,8 @@ Terms: [Effect](../concepts/glossary.md#effect) · [Refusal](../concepts/glossar
 Start with the [synthesis on keeping parallel agent work correct when merged](../syntheses/what-keeps-parallel-agent-work-correct-when-merged.md)
 and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
 
-- [Passes Alone, Fails Together](../library/xia-2026-passes-alone-fails-together.md): constructed interface changes failed together after clean merges in 105 of 108 runs; reviewed history showed almost none.
-- [Merge interference](../concepts/glossary.md#merge-interference): [MergeGym lineage](../library/subramanian-2026-mergegym-lineage.md), nearly half of sampled textual conflicts came from pull requests with disjoint authored files.
+- [Merge interference](../concepts/glossary.md#merge-interference): [Passes Alone, Fails Together](../library/xia-2026-passes-alone-fails-together.md): constructed interface changes failed together after clean merges in 105 of 108 runs; reviewed history showed almost none.
+- [MergeGym lineage](../library/subramanian-2026-mergegym-lineage.md): nearly half of sampled textual conflicts came from pull requests with disjoint authored files.
 - [NP-Bench](../library/muku-2026-np-bench-coordination-planner.md): exact contract changes given up front recovered a breaking change; disjoint scopes removed conflicts in simulation.
 - [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md): separate worktrees beat a shared workspace, at higher cost than one agent.
 - An Advance [parallel-merging survey](../library/advance/execution/parallel-merging.md) describes clean merges that break builds or tests; its reported share has an unclear denominator and is not an agent failure rate.
