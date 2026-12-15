@@ -43,6 +43,10 @@ Copy this form into the register; replace prompts with supported details.
 
 - Topic: [Verification](../TOPICS.md#verification)
 - Status: open.
+- Evidence: [Feedback and acceptance](../syntheses/feedback-and-acceptance.md)
+  compares checks that helped repair with checks that missed defects.
+  [Protected acceptance tests](../library/charcoal/15-test-strategy.md#separate-ownership-of-acceptance-from-implementation)
+  are a proposal, not a tested assignment of decision rights.
 - Evidence needed: source claims and practical evaluations of independent
   checking and escalation, including their scope and limitations.
 - Reopen if: new evidence or changed conditions materially challenge a
