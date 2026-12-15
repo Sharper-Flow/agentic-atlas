@@ -91,7 +91,14 @@ See also: [transferable proposals](../patterns/patterns.md) and
 After adding or moving records, stage them with `git add`, because the script
 counts only tracked files, then run `python3 scripts/collection_stats.py`; use
 `python3 scripts/collection_stats.py --check` to confirm the README counts and
-graphics are current.
+graphics are current. CI runs the same `--check` on pull requests and on
+`main`.
+
+Also read the generated topic chart. When one topic holds far more source
+records than any other, roughly one and a half times the next largest or more,
+split it into at least two narrower topics: add them to the
+[subject map](../TOPICS.md), give each a reading guide in `topics/`, and retag
+its records.
 
 Review source records manually: check required metadata, dates and topic slugs;
 compare IDs and citations across records for duplicates; and confirm every
