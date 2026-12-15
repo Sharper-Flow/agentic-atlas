@@ -5,7 +5,7 @@ Topics: [Context](../TOPICS.md#context), [State, concurrency and recovery](../TO
 ## Context
 
 An [August 10 issue](https://github.com/Sharper-Flow/Advance/issues/422)
-reported worker returns in one Advance session that exceeded a 24,000-character
+reported [worker](../concepts/glossary.md#worker) returns in one [Advance](../concepts/glossary.md#goost-advance-and-concord) session that exceeded a 24,000-character
 threshold. The model, environment and acceptance criteria are unknown.
 
 ## Choices and rationale
@@ -41,7 +41,7 @@ unknown.
 ## Uncertainty and follow-up
 
 The related [compaction issue](https://github.com/Sharper-Flow/Advance/issues/424)
-reports concern that compaction prioritizes the plan over working state. A
+reports concern that compaction prioritizes the plan over [working state](../concepts/glossary.md#working-state). A
 [pinned implementation](https://github.com/Sharper-Flow/Advance/blob/c10573e6d3ad771159ea1872f5b477f3c06934a2/plugin/src/utils/compaction-context.ts#L131-L172)
 combines a snapshot, a conditional stale-ledger hint and a specification
 summary under a byte budget; the code alone does not show an impact on success.

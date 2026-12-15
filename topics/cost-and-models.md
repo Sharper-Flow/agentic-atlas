@@ -4,6 +4,8 @@
 
 Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-acceptance.md#count-accepted-outcomes-not-just-passing-checks) and the [human-supervision synthesis](../syntheses/human-supervision.md). The latter does not establish a delegation threshold: the [question of human time per independently accepted change](../questions/questions.md#when-does-another-concurrent-coding-agent-stop-saving-human-time-per-independently-accepted-change-at-equal-quality) remains open.
 
+Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per accepted result](../concepts/glossary.md#cost-per-accepted-result) · [Binding meter](../concepts/glossary.md#binding-meter) · [Harness](../concepts/glossary.md#harness) · [Baseline](../concepts/glossary.md#baseline) · [Peak request context](../concepts/glossary.md#peak-request-context) · [Context reset](../concepts/glossary.md#context-reset)
+
 ## Delegation and operator effort
 
 - First-hand case: [delegation cutoff and coordination cost](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope). One workflow replaced a line-count rule with a scope test. The report does not say how much time, if any, that saved.

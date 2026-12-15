@@ -6,7 +6,7 @@ Topics: [Cost and models](../TOPICS.md#cost-and-models),
 
 ## Context
 
-From mid-2026 one developer ran many OpenCode sessions in parallel on one
+From mid-2026 one developer ran many [OpenCode](../concepts/glossary.md#opencode) sessions in parallel on one
 Linux host with about 16 CPUs. Typical counts were 5 to 10 or more sessions,
 and in December 2026 about 15. Most Anthropic model traffic counted against a
 usage-limited subscription plan, not per-token API billing. The goals were to

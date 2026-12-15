@@ -4,7 +4,7 @@ Topics: [Cost and models](../TOPICS.md#cost-and-models), [Information organizati
 
 ## Insight and context
 
-Measure the human work needed to produce an accepted result, not just the tidy
+Measure the human work needed to produce an [accepted result](../concepts/glossary.md#accepted-result), not just the tidy
 screen or fast command left afterward. A manual workaround can make a feature
 look unnecessary, while deferred computation can make one benchmark look fast.
 Both may be reasonable choices; neither eliminates the work by itself.
@@ -23,7 +23,7 @@ growth rate was available, and implementation is not established.
 The [Concord registry case](../experiences/concord-registry-cost.md#example-deferred-registries-reduce-initialization-but-not-every-workflow)
 qualifies a different apparent saving: [PR 1618](https://github.com/Sharper-Flow/concord/pull/1618)
 reports faster initialization and version checks, but a store-opening operation
-still built the workflow registry. Its timings do not measure operator effort or
+still built the workflow registry. Its timings do not measure [operator](../concepts/glossary.md#operator) effort or
 end-to-end delivery. Both cases warn that a chosen observation boundary can
 exclude necessary work; they do not measure the same outcome.
 

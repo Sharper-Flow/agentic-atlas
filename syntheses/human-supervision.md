@@ -2,7 +2,7 @@
 
 ## Best-supported answer
 
-The threshold for human time per independently accepted change at equal quality
+The threshold for human time per independently [accepted](../concepts/glossary.md#accepted-result) change at equal quality
 is unknown. [UNAGI](../library/human-supervision/savelieva-unagi.md#score-maximizing-session-counts-depended-on-the-scoring-objective)
 found different descriptive optima for total points and points per available
 task, not accepted changes. [Robot supervision models](../library/human-supervision/crandall-cummings-fan-out.md#fan-out-formulas-did-not-consistently-predict-observed-effectiveness)
@@ -26,12 +26,12 @@ outcomes, a revised source, or material model or harness changes. Topic:
 observed 16 developers in 20-minute task blocks; throughput rose from 0.272 to
 0.445 tickets/minute with bundled planning, logging and dashboard support,
 compared with a baseline that also permitted parallel sessions. Mean peak
-concurrency rose from 2.31 to 3.25.
+[concurrency](../concepts/glossary.md#concurrency) rose from 2.31 to 3.25.
 The authors checked completions only against recordings and resulting code;
 participants were not required to review code or merge, so independent
 acceptance and quality are unknown.
 The [tracking and intervention ratings](../library/human-supervision/long-parallelpilot.md#tracking-effort-fell-without-a-significant-intervention-success-improvement)
-were self-reported: tracking effort fell, while perceived intervention success
+were [self-reported](../concepts/glossary.md#self-report): tracking effort fell, while perceived intervention success
 did not significantly improve.
 
 [Wu et al. §§3, 4.4, 6](../library/human-supervision/wu-action-approval.md#reported-workload-reduction-coexisted-with-mental-demand)
@@ -50,11 +50,11 @@ accepted quality.
 observed response checking as the only recorded subsequent check for an average
 40% of retained prompts, not proof of inadequate validation. In one enterprise,
 [He et al.](../library/human-supervision/he-review-mandate.md#review-load-rose-as-the-company-increased-pull-request-throughput)
-observed rising review load and falling human review coverage; changes were not
+observed rising review load and falling human [review coverage](../concepts/glossary.md#review-coverage); changes were not
 randomized and concurrent agents were not measured.
 
 [Crandall and Cummings](../library/human-supervision/crandall-cummings-fan-out.md#fan-out-formulas-did-not-consistently-predict-observed-effectiveness)
-found that fan-out formulas did not consistently predict effectiveness in a
+found that [fan-out](../concepts/glossary.md#fan-out) formulas did not consistently predict effectiveness in a
 small simulated robot task, where effectiveness peaked between four and six
 robots. Their [conference report](../library/human-supervision/crandall-cummings-hri-2007.md#robot-waiting-grew-as-team-size-increased)
 of the same experiment, not a replication, reports average robot waiting

@@ -4,7 +4,7 @@ Topics: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-rec
 
 ## Context
 
-The [July 22, 2026 recovery summary](https://github.com/Sharper-Flow/Advance/blob/c10573e6d3ad771159ea1872f5b477f3c06934a2/.adv/archive/2026-07-22-replaceRecoveryToolSprawl/executive-summary.md#L3-L26) describes operators repeatedly wedged on reads, archives and Epic work. They then had to choose among ten overlapping repair tools. The original rationale for that tool set and the frequency of each failure are unknown.
+The [July 22, 2026 recovery summary](https://github.com/Sharper-Flow/Advance/blob/c10573e6d3ad771159ea1872f5b477f3c06934a2/.adv/archive/2026-07-22-replaceRecoveryToolSprawl/executive-summary.md#L3-L26) describes [operators](../concepts/glossary.md#operator) repeatedly wedged on reads, archives and Epic work. They then had to choose among ten overlapping repair tools. The original rationale for that tool set and the frequency of each failure are unknown.
 
 ## Choices and rationale
 
@@ -14,7 +14,7 @@ The reported replacement retired eight tools and aimed to make ordinary recovery
 
 ### Situation
 
-The [recovery summary](https://github.com/Sharper-Flow/Advance/blob/c10573e6d3ad771159ea1872f5b477f3c06934a2/.adv/archive/2026-07-22-replaceRecoveryToolSprawl/executive-summary.md#L3-L26) reports that ordinary Advance reads, archives and Epic work could become wedged. An operator had to decide which of ten overlapping repair tools applied.
+The [recovery summary](https://github.com/Sharper-Flow/Advance/blob/c10573e6d3ad771159ea1872f5b477f3c06934a2/.adv/archive/2026-07-22-replaceRecoveryToolSprawl/executive-summary.md#L3-L26) reports that ordinary [Advance](../concepts/glossary.md#goost-advance-and-concord) reads, archives and Epic work could become wedged. An operator had to decide which of ten overlapping repair tools applied.
 
 ### Action
 

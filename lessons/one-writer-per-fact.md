@@ -5,7 +5,7 @@ Topics: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-rec
 ## Insight and context
 
 Give each mutable fact an authoritative writer and make other views
-reconstructible, but treat authority, durability and knowledge of effect as
+reconstructible, but treat authority, durability and knowledge of [effect](../concepts/glossary.md#effect) as
 separate properties. A single authority resolves who decides a fact; it does
 not guarantee that a committed change is durable or that a caller knows
 whether a failed operation changed anything. These cases describe historical
@@ -43,11 +43,11 @@ each fact. During [parallel migration](../experiences/concord-parallel-migration
 [the importer](https://github.com/Sharper-Flow/concord/pull/700) treated an
 unchanged replay as a no-op and refused conflicting edits before writing. The
 importer's evidence is tests, not deployment, and it was retired on October 31.
-We infer that refusal protects ownership but requires reconciliation, while a
+We infer that [refusal](../concepts/glossary.md#refusal) protects ownership but requires reconciliation, while a
 freeze offers simpler ownership at the cost of interrupting predecessor writes.
 
 Two checks follow. Test a committed write whose acknowledgement fails: the next
-caller must reconcile a possible effect before retrying. Concord's durability
+caller must reconcile a possible effect before retrying. [Concord](../concepts/glossary.md#goost-advance-and-concord)'s durability
 repair reports such a test. Separately test a stale projection: rebuild it from
 the authority and check the terminal proof, not just the reply. Advance's
 August 6 change required a matching archive bundle as terminal proof, but no

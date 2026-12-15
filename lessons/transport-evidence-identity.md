@@ -27,7 +27,7 @@ In [Concord's report identity case](../experiences/concord-report-identity.md#ex
 reports rejected after copied IDs lost characters. The
 [adapter change](https://github.com/Sharper-Flow/concord/pull/975) validated
 content and attached dispatch-owned identity, while refusing supplied identity.
-The original three results remained unaccepted. On October 30, Concord
+The original three results remained unaccepted. On October 30, [Concord](../concepts/glossary.md#goost-advance-and-concord)
 [retired its worker launcher](https://github.com/Sharper-Flow/concord/pull/2168)
 because failed readback could strand finished work. The host took over
 delegation, so the September repair describes a historical interface, not a
@@ -46,7 +46,7 @@ have the consumer resolve the immutable subject and producer before judging
 content. In the negative path, reject conflicting identity or missing evidence
 without silently overwriting it; changing the subject requires new evidence.
 Concord's adapter change reports passing tests for omitted characters and
-supplied identity fields, but cites no live worker completion; the complete
+supplied identity fields, but cites no live [worker](../concepts/glossary.md#worker) completion; the complete
 path remains a proposed test. Exact binding adds integration and migration work
 and aims to prevent untraceable acceptance. It does not replace independent
 review of the test itself.

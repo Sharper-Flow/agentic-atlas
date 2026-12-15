@@ -4,7 +4,7 @@ Topics: [Intent](../TOPICS.md#intent), [Verification](../TOPICS.md#verification)
 
 ## Context
 
-Goost was an OpenCode plugin and instruction set. Its
+[Goost](../concepts/glossary.md#goost-advance-and-concord) was an [OpenCode](../concepts/glossary.md#opencode) plugin and instruction set. Its
 [README at revision ee02a5d](https://github.com/JRedeker/goost/blob/ee02a5dde9420b233e2298a8cbcfb8eb0668ee05/README.md#L28-L46)
 lists goal drift and completion without verification among agent failure
 modes, argues that todo lists cannot prevent them because the agent controls the

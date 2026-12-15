@@ -4,8 +4,8 @@ Topics: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-rec
 
 ## Context
 
-Concord stores workflow state in SQLite and must tell a caller whether a failed
-operation had an effect. In October 2026,
+[Concord](../concepts/glossary.md#goost-advance-and-concord) stores workflow state in SQLite and must tell a caller whether a failed
+operation had an [effect](../concepts/glossary.md#effect). In October 2026,
 [the worker abandonment repair](https://github.com/Sharper-Flow/concord/pull/1553)
 reported that one exit code, 1, covered both a refused abandonment and a
 durability failure after the abandonment had committed. The adapter reported no

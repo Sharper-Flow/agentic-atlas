@@ -4,7 +4,7 @@ Topics: [Orchestration](../TOPICS.md#orchestration)
 
 ## Context
 
-In February and March 2026, Advance changed how `/adv-apply` continued through
+In February and March 2026, [Advance](../concepts/glossary.md#goost-advance-and-concord) changed how `/adv-apply` continued through
 ready tasks. The model, environment, acceptance criteria and who applied them
 are unknown.
 

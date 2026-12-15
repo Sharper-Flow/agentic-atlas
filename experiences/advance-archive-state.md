@@ -4,7 +4,7 @@ Topics: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-rec
 
 ## Context
 
-Advance needed archive state to support release completion and worktree cleanup. On July 31, 2026, [issue 348](https://github.com/Sharper-Flow/Advance/issues/348) reported conflicting views of one archive attempt. The reporter ran an Advance build from that day with a Temporal development server. Acceptance criteria beyond consistent terminal state and worktree cleanup are unknown.
+[Advance](../concepts/glossary.md#goost-advance-and-concord) needed archive state to support release completion and worktree cleanup. On July 31, 2026, [issue 348](https://github.com/Sharper-Flow/Advance/issues/348) reported conflicting views of one archive attempt. The reporter ran an Advance build from that day with a Temporal development server. Acceptance criteria beyond consistent terminal state and worktree cleanup are unknown.
 
 ## Choices and rationale
 
@@ -24,7 +24,7 @@ The [August 4 cleanup report](https://github.com/Sharper-Flow/Advance/issues/348
 
 ### Observed consequence
 
-The reported views did not agree, and the operator could not complete cleanup through the attempted termination. The reporter states that the delivered work itself was merged and its archive bundle was valid. The later proof requirement is a reported adjustment, not evidence that the original changes recovered.
+The reported views did not agree, and the [operator](../concepts/glossary.md#operator) could not complete cleanup through the attempted termination. The reporter states that the delivered work itself was merged and its archive bundle was valid. The later proof requirement is a reported adjustment, not evidence that the original changes recovered.
 
 ## Outcome and cost
 

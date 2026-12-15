@@ -4,6 +4,8 @@
 
 Start with the [human-supervision comparison](../syntheses/human-supervision.md): the threshold for human time per independently accepted change at equal quality is unknown, and simulated robot models do not establish coding-agent capacity. The [human-judgment synthesis](../syntheses/human-judgment-with-agents.md) finds that human involvement alone does not guarantee better results. The [supervision pattern](../patterns/supervising-concurrent-agents.md) proposes, but does not validate, interventions and indicators. The [capacity question](../questions/questions.md#when-does-another-concurrent-coding-agent-stop-saving-human-time-per-independently-accepted-change-at-equal-quality) and [judgment question](../questions/questions.md#which-parts-of-agent-work-most-need-human-judgment-and-how-should-they-be-presented-to-avoid-over-reliance) describe the missing evidence.
 
+Terms: [Human supervision](../concepts/glossary.md#human-supervision) · [Concurrency](../concepts/glossary.md#concurrency) · [Fan-out](../concepts/glossary.md#fan-out) · [Neglect time](../concepts/glossary.md#neglect-time) · [Self-report](../concepts/glossary.md#self-report) · [Augmentation and synergy](../concepts/glossary.md#augmentation-and-synergy) · [Over-reliance](../concepts/glossary.md#over-reliance) · [Cognitive forcing](../concepts/glossary.md#cognitive-forcing) · [Jagged frontier](../concepts/glossary.md#jagged-frontier)
+
 ## How many agents can one person follow?
 
 - [ParallelPilot](../library/human-supervision/long-parallelpilot.md) examines bundled supervision support in short coding tasks.

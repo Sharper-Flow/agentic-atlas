@@ -4,6 +4,8 @@
 
 Start with [greenfield context for the first slice](../library/charcoal/03-greenfield-context.md) and [foundation order](../library/charcoal/04-foundation-order.md) for constraints that shape initial work.
 
+Terms: [Greenfield](../concepts/glossary.md#greenfield) · [Foundation order](../concepts/glossary.md#foundation-order) · [Implementation feedback](../concepts/glossary.md#implementation-feedback) · [Context file](../concepts/glossary.md#context-file)
+
 ## Feedback and existing context
 
 - [Static checks: when diagnostic feedback helps](../library/charcoal/13-static-checks.md)

@@ -4,7 +4,7 @@ Topics: [Intent](../TOPICS.md#intent), [State, concurrency and recovery](../TOPI
 
 ## Insight and context
 
-Repeatedly fighting a harness is a reason to examine its boundaries, not proof
+Repeatedly fighting a [harness](../concepts/glossary.md#harness) is a reason to examine its boundaries, not proof
 that a replacement will work. Compare a local repair with a new boundary around
 the actual failure: state ownership, proof attribution or concurrent edits.
 Keep useful safeguards and make cutover a separate decision.
@@ -12,7 +12,7 @@ Keep useful safeguards and make cutover a separate decision.
 ## Observations and explanation
 
 [Goost to Advance](../experiences/goost-to-advance.md#example-stale-proposals-prompted-a-refactor-command)
-shows a local repair followed by a broader redesign proposal. Goost added a
+shows a local repair followed by a broader redesign proposal. [Goost](../concepts/glossary.md#goost-advance-and-concord) added a
 refactor command for stale proposals; a subsequent
 [Advance proposal](https://github.com/JRedeker/goost/blob/61a334493baf8b06a589fe780b3284bd72f200e5/advance/proposal.md#L3-L24)
 proposed structured facts, a cache and prose for rationale. The record does not

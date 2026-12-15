@@ -4,6 +4,8 @@
 
 Start with [what an OpenCode before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md) and the [Python SDK’s per-tool checks](../library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation). These describe specific tool boundaries, not a general safety guarantee.
 
+Terms: [Enforcement](../concepts/glossary.md#enforcement) · [Guardrail](../concepts/glossary.md#guardrail) · [Compaction](../concepts/glossary.md#compaction) · [Context quality](../concepts/glossary.md#context-quality) · [Capability ceiling](../concepts/glossary.md#capability-ceiling)
+
 ## Instructions and context
 
 - Synthesis: [did the tool run?](../syntheses/did-the-tool-run.md) distinguishes action from turn exit and check timing.

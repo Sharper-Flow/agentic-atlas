@@ -5,7 +5,7 @@ Topics: [The landscape](../TOPICS.md#the-landscape),
 
 ## Insight and context
 
-After a major harness upgrade, recheck each tuning choice against the new
+After a major [harness](../concepts/glossary.md#harness) upgrade, recheck each tuning choice against the new
 version's source or behavior, not against the decision record that justified
 it. A setting the new version ignores, drops or no longer needs usually fails
 silently. The configuration still loads, and the decision record still reads
@@ -22,7 +22,7 @@ In [one OpenCode host's move from 1.x to 2.5.1](../experiences/opencode-host-tun
 
 - The launcher's Code Mode flag
   [no longer existed](../experiences/opencode-host-tuning-across-a-major-upgrade.md#example-a-code-mode-flag-the-new-version-ignored),
-  and Code Mode ran by default. The recorded rule that only MCP tools collapse
+  and Code Mode ran by default. The recorded rule that only [MCP tools](../concepts/glossary.md#mcp-tool) collapse
   into Code Mode was also out of date.
 - The prune setting, the language-server switch and the formatter rationale
   [described removed or changed behavior](../experiences/opencode-host-tuning-across-a-major-upgrade.md#example-settings-whose-subject-was-removed).
@@ -66,7 +66,7 @@ no error, so nothing prompts a recheck.
 
 Supports
 [host configuration changes what loads](../library/charcoal/charcoal-tool-surface.md#host-configuration-changes-what-loads):
-the Charcoal report asks for a host run before choosing a Code Mode setting,
+the [Charcoal](../concepts/glossary.md#charcoal) report asks for a host run before choosing a Code Mode setting,
 and this case shows why that run should be repeated after an upgrade.
 
 Extends

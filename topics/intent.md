@@ -4,6 +4,8 @@
 
 Start with [task briefs](../library/charcoal/01-task-briefs.md) for outcomes and proof, then follow [research and elicitation](../library/charcoal/08-research-and-elicitation-loops.md) for carrying answers into a specification.
 
+Terms: [Intent](../concepts/glossary.md#intent) · [Brief](../concepts/glossary.md#brief) · [Elicitation](../concepts/glossary.md#elicitation) · [Handoff](../concepts/glossary.md#handoff) · [Greenfield](../concepts/glossary.md#greenfield) · [Intent Contract](../concepts/glossary.md#intent-contract) · [Engineering Plan](../concepts/glossary.md#engineering-plan)
+
 ## What should a brief communicate?
 
 - [Outcomes, proof and what agents may not ask](../library/charcoal/02-communicating-with-agents.md)

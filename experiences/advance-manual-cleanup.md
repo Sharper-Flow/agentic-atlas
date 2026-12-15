@@ -4,7 +4,7 @@ Topics: [Information organization](../TOPICS.md#information-organization), [Deci
 
 ## Context
 
-The [August 5, 2026 workflow hibernation summary](https://github.com/Sharper-Flow/Advance/blob/c10573e6d3ad771159ea1872f5b477f3c06934a2/.adv/archive/2026-08-05-decideWorkflowHibernation/executive-summary.md#L3-L46) describes a decision about inactive Advance work. Advance kept a long-running background process alive for each work item until the item was properly finished. Ordinary work stayed tidy only because a person periodically noticed and cleaned it up; 40 Epics remained open because no closing step existed. The environment and cleanup effort are unknown.
+The [August 5, 2026 workflow hibernation summary](https://github.com/Sharper-Flow/Advance/blob/c10573e6d3ad771159ea1872f5b477f3c06934a2/.adv/archive/2026-08-05-decideWorkflowHibernation/executive-summary.md#L3-L46) describes a decision about inactive [Advance](../concepts/glossary.md#goost-advance-and-concord) work. Advance kept a long-running background process alive for each work item until the item was properly finished. Ordinary work stayed tidy only because a person periodically noticed and cleaned it up; 40 Epics remained open because no closing step existed. The environment and cleanup effort are unknown.
 
 ## Choices and rationale
 

@@ -12,7 +12,7 @@ and a safe agent count are unknown.
 
 Treat the supervisor as a queue server as a modeling proposal, not an
 established model of coding work. A wait-adjusted robot formula estimates
-fan-out as NT/(IT + WT) + 1: neglect time NT, interaction time IT, and waiting
+[fan-out](../concepts/glossary.md#fan-out) as NT/(IT + WT) + 1: [neglect time](../concepts/glossary.md#neglect-time) NT, interaction time IT, and waiting
 time WT from the supervisor's queue and lost situation awareness. In a
 simulated robot task,
 [Crandall and Cummings](../library/human-supervision/crandall-cummings-fan-out.md#fan-out-formulas-did-not-consistently-predict-observed-effectiveness)
@@ -44,7 +44,7 @@ Candidate indicators, not validated thresholds:
 Propose assigning people framing, evaluation where AI is unreliable and final
 selection; no cited study tests this allocation. The
 [2024 meta-analysis](../library/human-supervision/vaccaro-human-ai-combinations.md#combinations-beat-humans-alone-but-not-the-better-standalone-performer-on-average)
-reports negative average synergy against the better standalone performer, and
+reports negative average [synergy](../concepts/glossary.md#augmentation-and-synergy) against the better standalone performer, and
 [better synergy](../library/human-supervision/vaccaro-human-ai-combinations.md#task-and-standalone-performance-were-associated-with-different-synergy)
 where humans outperformed AI alone, an observational association.
 [Dell'Acqua et al.](../library/human-supervision/dellacqua-jagged-frontier.md#a-different-preselected-task-showed-lower-correctness-despite-more-persuasive-output)
@@ -77,14 +77,14 @@ transfer is inference.
 
 ## Alternatives
 
-Use fewer concurrent agents, a visible open queue, FIFO, or immediate service
+Use fewer [concurrent](../concepts/glossary.md#concurrency) agents, a visible open queue, FIFO, or immediate service
 for urgent requests. Compare on the same tasks and quality standard; no cited
 study establishes a general winner for coding agents.
 
 ## Trade-offs and cost per accepted result
 
 Waiting, batching and independent review consume time and may prevent or delay
-errors. Cost per independently accepted result is unknown: attempts, failures,
+errors. Cost per independently [accepted result](../concepts/glossary.md#accepted-result) is unknown: attempts, failures,
 review effort and acceptance are not measured together. Do not treat a
 milestone or merge as independently accepted quality.
 

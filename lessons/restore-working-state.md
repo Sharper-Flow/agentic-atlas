@@ -4,9 +4,9 @@ Topics: [Context](../TOPICS.md#context), [State, concurrency and recovery](../TO
 
 ## Insight and context
 
-A compact next-step list helps an agent resume, but a recovery handoff also
+A compact next-step list helps an agent resume, but a recovery [handoff](../concepts/glossary.md#handoff) also
 needs access to the facts, decisions and evidence behind that step. Bounded
-context and complete working state are different requirements.
+context and complete [working state](../concepts/glossary.md#working-state) are different requirements.
 
 ## Observations and explanation
 
@@ -15,11 +15,15 @@ three oversized worker returns lost their middle when the parent kept only
 their heads and tails. The [issue](https://github.com/Sharper-Flow/Advance/issues/422)
 reports hidden findings, not a measured effect on accepted work.
 
+<<<<<<< HEAD
 Concord's current decisions state that a model summary never carries workflow
 authority and specify a bounded boot packet derived from its store
 ([core-derived boot](../experiences/concord-resume-context.md#example-core-derived-boot-replaces-summary-carried-authority));
 these are decision requirements, not a measured resume success rate.
 Concord's [step-oriented resume](../experiences/concord-resume-context.md#example-one-resume-view-retires-overlapping-agent-reads)
+=======
+[Concord](../concepts/glossary.md#goost-advance-and-concord)'s [step-oriented resume](../experiences/concord-resume-context.md#example-one-resume-view-retires-overlapping-agent-reads)
+>>>>>>> ac9af2c (Ground the Atlas glossary and link its reading guides)
 deliberately retired several agent reads. Later, an
 [on-demand documents view](../experiences/concord-resume-context.md#example-authorized-readers-request-stored-documents-on-demand)
 returned stored plan, clarification and diagnosis documents while preserving

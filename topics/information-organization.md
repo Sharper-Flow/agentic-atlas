@@ -4,6 +4,8 @@
 
 Start with [repository structure](../library/charcoal/05-repository-structure.md) and the [comparison of repository context files](../syntheses/do-repository-context-files-help-coding-agents.md). The related [research question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost) remains under investigation.
 
+Terms: [Context file](../concepts/glossary.md#context-file) · [Skill](../concepts/glossary.md#skill) · [Source record](../concepts/glossary.md#source-record) · [Scope predicate](../concepts/glossary.md#scope-predicate) · [Working set](../concepts/glossary.md#working-set)
+
 ## Where should knowledge live?
 
 - [Architecture documentation](../library/charcoal/06-architecture-documentation.md)

@@ -4,11 +4,11 @@ Topics: [Verification](../TOPICS.md#verification), [State, concurrency and recov
 
 ## Context
 
-Advance needed a test result to be consumable by a report before acceptance and release. On July 25, 2026, [issue 325](https://github.com/Sharper-Flow/Advance/issues/325) reported a break between the producer of a test record and the report consumer. The reporter ran Advance built from its trunk that day. Acceptance was applied by Advance's own acceptance and release gates; other acceptance criteria are unknown.
+[Advance](../concepts/glossary.md#goost-advance-and-concord) needed a test result to be consumable by a report before acceptance and release. On July 25, 2026, [issue 325](https://github.com/Sharper-Flow/Advance/issues/325) reported a break between the producer of a test record and the report consumer. The reporter ran Advance built from its trunk that day. Acceptance was applied by Advance's own acceptance and release gates; other acceptance criteria are unknown.
 
 ## Choices and rationale
 
-The test tool returned a run ID with status `recorded`, intended to let a later task report cite durable test evidence that the gates could check. The original design rationale and alternatives are unknown. The reported workaround submitted an updated task report citing the run IDs, then recorded a verification-evidence disposition of `fixed` after that final report; recording it before a later report re-raised the concern. The reporter noted that this replaced registry-verified proof with operator attestation.
+The test tool returned a run ID with status `recorded`, intended to let a later task report cite durable test evidence that the gates could check. The original design rationale and alternatives are unknown. The reported workaround submitted an updated task report citing the run IDs, then recorded a verification-evidence disposition of `fixed` after that final report; recording it before a later report re-raised the concern. The reporter noted that this replaced registry-verified proof with [operator](../concepts/glossary.md#operator) attestation.
 
 ## Example: a recorded test ID could not be resolved by the report
 

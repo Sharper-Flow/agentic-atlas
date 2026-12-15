@@ -210,7 +210,7 @@ does not show that hooks alone protect them. If the owner cannot resolve the
 ambiguity or checking cannot establish the candidate's basis, do not count an
 accepted change.
 
-For each arm, record the largest actual provider request separately from total
+For each arm, record the [largest actual provider request](../concepts/glossary.md#peak-request-context) separately from total
 input and output, model and serving cost, investigator and checker calls,
 coordination, integration, retries, rejected attempts, elapsed time and human
 effort. Apply the same independent acceptance criteria, including constraint

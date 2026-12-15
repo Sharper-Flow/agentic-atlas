@@ -8,6 +8,8 @@ For the cost and limits of independent checking, see the [delegation and verific
 
 For reviewer choice and timing, see the [review placement synthesis](../syntheses/review-placement.md) and the narrower [open question on placement and independence](../questions/questions.md#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent). The synthesis identifies no direct comparison of review placements in its curated sources.
 
+Terms: [Independent verification](../concepts/glossary.md#independent-verification) · [Acceptance criteria](../concepts/glossary.md#acceptance-criteria) · [Implementation feedback](../concepts/glossary.md#implementation-feedback) · [Review placement](../concepts/glossary.md#review-placement) · [Self-correction](../concepts/glossary.md#self-correction) · [Review coverage](../concepts/glossary.md#review-coverage) · [Escalation](../concepts/glossary.md#escalation) · [Effect](../concepts/glossary.md#effect)
+
 ## Specify and check the result
 
 - [Task briefs: outcome and proof](../library/charcoal/01-task-briefs.md)

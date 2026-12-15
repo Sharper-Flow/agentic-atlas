@@ -4,6 +4,8 @@
 
 Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md), a synthesis of selected first-hand cases; [what the harness evolution selected for](../syntheses/what-the-harness-evolution-selected-for.md), which reads the same history for recurring pressures; and [multi-agent failures](../library/charcoal/18-multi-agent-failures.md) for handoff loss, stopping and verification.
 
+Terms: [Orchestration](../concepts/glossary.md#orchestration) · [Delegation](../concepts/glossary.md#delegation) · [Handoff](../concepts/glossary.md#handoff) · [Stop condition](../concepts/glossary.md#stop-condition) · [Review placement](../concepts/glossary.md#review-placement) · [Guardrail](../concepts/glossary.md#guardrail) · [Worker](../concepts/glossary.md#worker) · [Piece contract](../concepts/glossary.md#piece-contract) · [Current basis](../concepts/glossary.md#current-basis)
+
 ## When does work need an agent?
 
 - Anthropic's vendor guidance distinguishes [fixed workflows from model-directed agents](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents) and cautions that [framework abstraction can hide prompts and invite complexity](../library/anthropic-building-effective-agents.md#anthropic-cautions-that-framework-abstraction-can-hide-prompts-and-invite-complexity).

@@ -4,7 +4,7 @@ Topics: [Decision governance](../TOPICS.md#decision-governance), [Orchestration]
 
 ## Insight and context
 
-When a harness makes operators choose between overlapping controls, identify the
+When a [harness](../concepts/glossary.md#harness) makes [operators](../concepts/glossary.md#operator) choose between overlapping controls, identify the
 distinct risk each control handles before retiring any of them. Low observed
 usage can prompt investigation; it cannot prove that a rare protection is obsolete.
 
@@ -27,7 +27,7 @@ detection, while readback retained reviewer/implementer distinctness. During a
 separate [simplification period](../experiences/concord-coordination-scope.md#example-simplifying-coordination-without-removing-every-check),
 [PR 2191](https://github.com/Sharper-Flow/concord/pull/2191) restored a required
 Go dependency scan that had existed only in a disabled nightly; the record does
-not show that a simplification caused that gap. Concord also replaced a
+not show that a simplification caused that gap. [Concord](../concepts/glossary.md#goost-advance-and-concord) also replaced a
 line-count cutoff with a
 [scope test](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope),
 retaining independent review.

@@ -4,6 +4,8 @@
 
 For an uncertain write, compare the [MCP 2026-07-28 error contract](../library/mcp-2026-07-28.md#error-channels-and-additional-input-results-have-different-meanings) with the [recovery proposal](../patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry). The [2025-11-25 contract](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors) remains relevant to older deployments. Neither contract's error channels establish whether a failed write took effect. The proposal, not an observed result, distinguishes a retained key for replay from receiver fencing of stale workers; even an accurate absence can precede a late commit.
 
+Terms: [Effect](../concepts/glossary.md#effect) · [Refusal](../concepts/glossary.md#refusal) · [Working state](../concepts/glossary.md#working-state) · [Evidence identity](../concepts/glossary.md#evidence-identity) · [Worker](../concepts/glossary.md#worker) · [Handoff](../concepts/glossary.md#handoff) · [Context reset](../concepts/glossary.md#context-reset) · [Same-state restart](../concepts/glossary.md#same-state-restart) · [Effect receipt](../concepts/glossary.md#effect-receipt)
+
 ## Preserve and coordinate state
 
 - [Session compaction: preserve decisions that cannot be recovered](../library/charcoal/16-session-compaction.md)

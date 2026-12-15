@@ -6,6 +6,8 @@ Start with the [comparison of repository context files](../syntheses/do-reposito
 
 For peak context versus cost per accepted change, see the [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md).
 
+Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concepts/glossary.md#context-quality) · [Context file](../concepts/glossary.md#context-file) · [Compaction](../concepts/glossary.md#compaction) · [Working state](../concepts/glossary.md#working-state) · [Context rot](../concepts/glossary.md#context-rot) · [Lost in the middle](../concepts/glossary.md#lost-in-the-middle) · [Context failure modes](../concepts/glossary.md#context-failure-modes) · [Context reset](../concepts/glossary.md#context-reset) · [Peak request context](../concepts/glossary.md#peak-request-context)
+
 ## What should reach an agent?
 
 - [Communicate outcomes, proof and boundaries](../library/charcoal/02-communicating-with-agents.md)

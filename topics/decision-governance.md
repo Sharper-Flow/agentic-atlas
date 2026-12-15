@@ -4,6 +4,8 @@
 
 Start with [planning decisions](../library/charcoal/07-planning-decisions.md) for ownership of unanswered questions and [foundation order](../library/charcoal/04-foundation-order.md) for constraints that can invalidate later work.
 
+Terms: [Decision](../concepts/glossary.md#decision) · [Decision governance](../concepts/glossary.md#decision-governance) · [Enforcement](../concepts/glossary.md#enforcement) · [Promotion gate](../concepts/glossary.md#promotion-gate) · [Reserved decision](../concepts/glossary.md#reserved-decision) · [Invalidation](../concepts/glossary.md#invalidation)
+
 ## How do decisions become durable guidance?
 
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)

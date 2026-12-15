@@ -3,7 +3,7 @@
 Use this method to learn from first-hand experience: our own specified prior
 workflows, repositories or attempts. Public research, including a third-party
 repository or another team's account of its workflow, uses normal
-[intake](../inbox/intake.md) and a `library/` source record. A mixed batch
+[intake](../inbox/intake.md) and a `library/` [source record](../concepts/glossary.md#source-record). A mixed batch
 uses both routes; link an experience to the relevant source records instead of
 restating their content. An [experience](../experiences/experiences.md) describes
 one first-hand case or attempt. A [lesson](../lessons/lessons.md) draws a

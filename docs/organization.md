@@ -80,8 +80,10 @@ claims, approvals or relationships.
 When warranted, update a [synthesis](../syntheses/syntheses.md), an
 [open question](../questions/questions.md), or the
 [glossary](../concepts/glossary.md), and list a new synthesis in the matching
-reading guides. If the new source changes none, say so in the intake
-disposition rather than making a token edit.
+reading guides. After adding, renaming or removing a glossary term, update
+the `Terms:` line of each reading guide that should list it. If the new
+source changes none, say so in the intake disposition rather than making a
+token edit.
 
 See also: [transferable proposals](../patterns/patterns.md) and
 [manual retrieval checks](retrieval.md).

@@ -13,7 +13,7 @@ into a score.
 - **Source quality:** Strong when methods, data and provenance are accessible
   and suited to the claim; limited when key methods or data are missing, or
   the source has a material conflict of interest. An author assertion without
-  supporting method is a claim, not independent verification.
+  supporting method is a claim, not [independent verification](../concepts/glossary.md#independent-verification).
 - **Independent reproduction:** Record artifact status separately from
   reproduction. Artifacts are **available** when the code, data or environment
   can be retrieved; they are **functional** when someone has run them and they
@@ -77,7 +77,7 @@ controlled comparison.
 
 Question whether the test or benchmark measures the intended outcome: consider
 specification clarity, weak or unfair tests, leakage, environment and
-applicability. Flag selection bias or self-reporting when relevant. For
+applicability. Flag selection bias or [self-reporting](../concepts/glossary.md#self-report) when relevant. For
 methods examples, not evidence of a current result, see
 [METR's early developer productivity study](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)
 and [SWE-bench Verified](https://openai.com/index/introducing-swe-bench-verified/).

@@ -4,6 +4,8 @@
 
 Start with [Charcoal’s guide to agentic coding context](../library/charcoal/README.md) and its [source register and verification limits](../library/charcoal/sources.md).
 
+Terms: [Harness](../concepts/glossary.md#harness) · [Host](../concepts/glossary.md#host) · [Tool surface](../concepts/glossary.md#tool-surface) · [Capability design](../concepts/glossary.md#capability-design) · [Charcoal](../concepts/glossary.md#charcoal)
+
 ## Choose and examine tooling
 
 - [Agent tooling: selection, feedback and exposure cost](../library/charcoal/10-agent-tooling.md)
