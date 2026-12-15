@@ -34,3 +34,33 @@ introduces in the existing knowledge. Follow the
 [syntheses](../syntheses/syntheses.md), [questions](../questions/questions.md)
 or [terms](../concepts/glossary.md) only when warranted. If none needs a
 change, record that disposition; do not manufacture one.
+
+## Batch template
+
+Copy into a public inbox note. Include only publicly disclosable queries,
+provenance and locators; withhold uncleared first-hand details entirely.
+
+```markdown
+# [Public batch]
+
+- Origin: supplied, with public provenance if known; or search location and date.
+- Search, if applicable: exact public query, limits and exclusions with reasons;
+  mark unknown details.
+
+## Dispositions
+
+- [Public source and locator]: curated — link the source record; identify what
+  specific knowledge it confirms, challenges, qualifies or introduces.
+- [Public source and locator]: deferred, duplicate or rejected — [reason or
+  existing record link]; note unresolved duplicate ambiguity without overwriting.
+
+## Knowledge changes
+
+Link changed syntheses, questions or terms and explain the relationship, or say
+none needed a change. Report remaining public gaps.
+```
+
+Replace prompts with actual links and omit inapplicable dispositions. Do not
+mention withheld material in the note; report it to the requester outside the
+repository, as the [retrospective method](../docs/retrospectives.md#method)
+requires.

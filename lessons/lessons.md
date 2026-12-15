@@ -36,9 +36,10 @@ the choices or assumptions involved.
 
 ## Observations and explanation
 
-Link specific examples and counterexamples with public evidence locators.
-Separate what was observed from any proposed mechanism; do not infer that an
-idea is invalid from one implementation.
+Link specific examples and counterexamples with public evidence locators and
+conditions. Give comparable measures and baselines when known. Separate what
+was observed from any proposed mechanism; do not infer that an idea is invalid
+from one implementation or generalize beyond the evidence.
 
 ## Applying the lesson
 

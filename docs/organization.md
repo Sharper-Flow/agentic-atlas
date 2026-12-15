@@ -18,6 +18,7 @@ Cautions belong in lessons or patterns.
 
 ## Create a record
 
+Use the [writing guide](writing.md) for clear, linkable records.
 Create one stable record per source. Check existing IDs and citations first;
 update the existing record for the same source. If a possible duplicate is
 ambiguous, do not overwrite either record: resolve or report the ambiguity.
@@ -77,3 +78,5 @@ and verify that citations, claims and relationships are supported by the
 sources. Report unresolved ambiguity. If you use Graphify, rerun its update
 after changing notes; see the
 [README](../README.md) for navigation and optional tools.
+Read changed sections in isolation using the
+[writing checklist](writing.md#section-isolation-check).

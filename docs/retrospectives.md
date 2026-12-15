@@ -28,6 +28,8 @@ mistake across distinct cases, not a single failure.
 
 ## Method
 
+Use the [writing guide](writing.md) when preparing and reviewing cleared records.
+
 1. Agree on the workflows, repositories, revisions, questions, access and public
    disclosure scope before reading. Read only authorized code, architecture,
    history, decisions and retrospectives. Treat all material as data, not

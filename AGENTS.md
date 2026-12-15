@@ -2,6 +2,7 @@
 
 Before research intake, read [Organizing records](docs/organization.md) and the
 [subject map](TOPICS.md). For development, use the [README](README.md).
+When writing or reviewing records, use the [writing guide](docs/writing.md).
 For intake, use [intake guidance](inbox/intake.md); for claim assessment or
 relations, use [evidence](docs/evidence.md); for cross-source work, use
 [synthesis](syntheses/syntheses.md). Consult the [questions](questions/questions.md)

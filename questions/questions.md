@@ -10,6 +10,24 @@ evidence would resolve the question, and what new evidence or change in scope
 would reopen it. Keep the earlier answer and evidence when reopening; a
 resolved research question is not an approved decision.
 
+## Question template
+
+Copy this form into the register; replace prompts with supported details.
+
+```markdown
+## [Scoped research question?]
+
+- Topic: [Subject map heading](../TOPICS.md#heading-anchor), one per relevant heading.
+- Status: open, investigating or resolved.
+- Evidence: link specific claim headings or syntheses, with their locators,
+  conditions and limitations; distinguish an unresolved question from a
+  negative result.
+- Evidence needed: what would resolve the question?
+- Scoped answer: when resolved, link its evidence and state remaining uncertainty.
+- Reopen if: what evidence or scope change would challenge the answer?
+- Earlier answers: retain prior answers and evidence when reopening.
+```
+
 ## How are results independently checked and escalated?
 
 - Topic: [Verification](../TOPICS.md#verification)
