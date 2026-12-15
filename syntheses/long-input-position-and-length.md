@@ -5,9 +5,11 @@
 Test the model and task rather than assuming that moving evidence to an edge
 or shortening the input will help. Liu et al. report a position effect in
 older models on question answering and retrieval; Hong et al. report no notable
-position effect on one different needle task, but find effects of length and
-surrounding text. Neither result establishes the best arrangement for a coding
-agent. The observations and their limits are compared below.
+position effect on one needle-in-a-haystack task, but find effects of length
+and surrounding text. A needle-in-a-haystack task hides one relevant
+statement, the needle, in a long body of other text, the haystack, and asks
+the model to use it. Neither study establishes the best arrangement for a
+coding agent.
 
 Topics: [Context](../TOPICS.md#context) and
 [Cost and models](../TOPICS.md#cost-and-models).
@@ -22,11 +24,12 @@ record checked the abstract, not the full text; model-specific effect sizes
 and results for current agent harnesses remain unknown.
 
 [Hong et al.](../library/hong-2025-context-rot.md#needle-position-showed-no-notable-effect-on-one-needle-task)
-report no notable performance variation across 11 needle positions in their
-needle-question similarity experiment with 18 models. Position was not
-analysed in their other experiments. This qualifies a general position rule,
-not Liu's result: the tasks and models differ, so the result is neither a
-direct replication nor a comparable contradiction.
+report no notable performance variation across 11 positions of the hidden
+statement (the needle) in their needle-question similarity experiment with 18
+models. Position was not analysed in their other experiments. This qualifies
+any extension of Liu's result to newer models and this kind of task. Because
+both the tasks and the models differ, Hong's experiment neither replicates nor
+refutes Liu's finding.
 
 ## Length and surrounding text change the comparison
 
@@ -37,8 +40,9 @@ comparison changes the material as well as length, so it does not isolate
 length from task difficulty or establish a causal mechanism.
 
 In a separate [haystack structure experiment](../library/hong-2025-context-rot.md#shuffled-haystacks-outperformed-coherent-ones),
-Hong et al. report that shuffled surrounding text outperformed coherent text
-across the 18 tested models with the same needles. The report offers no
+Hong et al. placed the same needles in original, coherent surrounding text and
+in shuffled surrounding text; they report that the shuffled versions gave
+better results across the 18 tested models. The report offers no
 mechanism. This does not establish that shuffling code or specifications helps
 an agent, or that coherence is generally harmful.
 
@@ -51,8 +55,10 @@ reproduction is also unknown.
 ## Taxonomy is not an explanation or threshold
 
 [Breunig's practitioner taxonomy](../library/breunig-2026-state-of-context-engineering.md#breunig-proposes-four-context-failure-modes)
-names distraction and confusion among possible context failures, but does not
-measure those categories or show that distraction explains Hong's degradation.
+names distraction, where a long context draws the model's focus away from its
+base knowledge, and confusion, where extraneous facts influence the model in
+ways not well understood, among possible context failures. It does not measure
+those categories or show that distraction explains Hong's degradation.
 The library record links the Hong result as an illustration, not an independent
 test. Breunig's [rough 200,000-token warning](../library/breunig-2026-state-of-context-engineering.md#breunig-hypothesizes-context-inertia-in-long-running-agents)
 is personal practice, not a tested threshold for a single input.
@@ -85,5 +91,11 @@ requires a matched comparison of these interventions.
 Last checked: 2026-12-15 against the three linked library notes, not their
 original full texts. Liu's source record uses the abstract; Hong's uses the
 report; Breunig's uses the transcript without viewing slide images. Breunig's
-taxonomy is an interpretation, not another run of either experiment. New
-matched agent evaluations or newer model results could change the inference.
+taxonomy is an interpretation, not another run of either experiment.
+
+Liu tested models available in 2023; Hong tested 18 models, including GPT-4.1,
+Claude 4, Gemini 2.5 and Qwen3. Neither used an agent harness. This note covers
+the arrangement of one input. Clearing or replacing history during a
+long-running task is compared in
+[Do context resets help long-running agents?](do-context-resets-help-long-running-agents.md#best-supported-answer).
+New matched agent evaluations or newer model results could change the inference.

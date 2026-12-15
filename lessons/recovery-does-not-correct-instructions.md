@@ -5,7 +5,9 @@ Topics: [Decision governance](../TOPICS.md#decision-governance), [Context](../TO
 ## Insight and context
 
 An agent can finish a task after finding an instruction mismatch while leaving
-the instruction stale for the next task. Treat handling the mismatch, reporting
+the instruction stale for the next task. A stale instruction no longer
+matches the project it describes, for example by naming an outdated test
+command or code location. Treat handling the mismatch, reporting
 it and verifying correction at the authoritative source as separate outcomes.
 This is a practical caution, not a universal authority or approval policy.
 
@@ -14,20 +16,26 @@ This is a practical caution, not a universal authority or approval policy.
 An [Advance research note](../library/advance/governance/promotion-and-staleness.md#stale-instruction-use-did-not-necessarily-change-task-success)
 summarizes a preprint through a tool summary. In the reported stale conditions,
 agents used the stale test command in 78 of 80 runs and the stale procedure in
-55 of 80, but used the stale code location in 0 of 84. Agents searched to
-recover in 130 of 133 encounters; 21 of 133 final reports mentioned the
-mismatch. None of 732 runs edited the instruction file or proposed a fix.
+55 of 80, but used the stale code location in 0 of 84. Agents recovered by
+searching in 130 of 133 encounters with a stale instruction; 21 of 133 final
+reports mentioned the mismatch. None of 732 runs edited the instruction file
+or proposed a fix.
 Task success was essentially unchanged across stale, corrected and removed
 conditions (p = 1.0); that result does not establish equivalence.
 
 The [Advance foundation example](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror)
-documents a mirror that marked an earlier experiment clearance superseded, a
-proposal for replacement lines, and a resume record warning that live
-instructions still retained the older permission. The proposal named the
+documents an instruction mirror, a draft copy of the project instructions,
+that marked an earlier permission to run an experiment superseded. It also
+documents a proposal for replacement lines and a resume record warning that
+the live instructions still retained the older permission. The proposal named the
 settings owner as the actor needed to change the settings. This is a documented
 design conflict, not a measured recovery incident or proof of live correction.
 
 ## Applying the lesson
+
+Warning signs: a task succeeds after the agent searched around a wrong
+command, path or procedure, but its final report does not mention the
+mismatch; or a corrected copy exists while the live instructions still differ.
 
 When an instruction conflicts with observed conditions, identify the mismatch
 and its authority before choosing a response. A low-stakes discovery workaround
@@ -48,8 +56,9 @@ without treating that choice as permission to ignore a safety boundary.
 The [staleness result](../library/advance/governance/promotion-and-staleness.md#stale-instruction-use-did-not-necessarily-change-task-success)
 is secondhand: Advance read the study as a tool summary. The study covered 22
 tasks, three stale cases and two same-vendor models; its authors noted
-confounding and small seeded bugs. Semantic staleness was not tested. Artifact
-functionality and independent reproduction are unknown. The contrary code
+confounding and small seeded bugs. The Atlas note lists semantic staleness
+as untested without defining the term. Artifact functionality and independent
+reproduction are unknown. The contrary code
 location result limits any claim that agents always follow stale instructions.
 Applicability to consequential permissions and other systems is unknown.
 
@@ -61,7 +70,9 @@ practice prevents recurrence.
 
 ## Related research and revision
 
-This extends [recovery after refusal](recover-after-refusal.md#applying-the-lesson):
-restoring an ordinary operation and correcting a stale instruction are distinct
-checks. Revisit with primary study methods, independent replications, or
-settings history and observed outcomes for the foundation example.
+This extends [recovery after refusal](recover-after-refusal.md#applying-the-lesson),
+which checks that the next ordinary operation still works after a refusal.
+That check does not show that the instruction behind the failure was
+corrected; the cited sources involve stale instructions, not refusals.
+Revisit with primary study methods, independent replications, or settings
+history and observed outcomes for the foundation example.
