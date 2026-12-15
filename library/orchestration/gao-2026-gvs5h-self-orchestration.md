@@ -14,7 +14,8 @@ related = ["anchan-2026-attention-tax-handoff-tax"]
 
 - Source date: arXiv v2, 2026-09-21 (v1 2026-08-27). No venue is given, so
   refereeing is unknown. The title of the HTML full text differs slightly
-  from the arXiv listing ("... Improves Coding in Language Models").
+  from the arXiv listing ("... Improves Coding in Language Models"), and
+  its author list adds Ethan Tran, whom the listing omits.
 - Last checked: 2026-12-15, HTML full text of v2, main text and appendices A
   and B; appendix C tables were not all re-read.
 - Version, model, harness, task and environment: see
@@ -56,8 +57,10 @@ related = ["anchan-2026-attention-tax-handoff-tax"]
 - Source quality: limited. One benchmark of 100 problems, a combined
   intervention, and transcript analysis rather than an ablation for the
   mechanism. Strengths are five passes on pinned backends, paired tests,
-  disclosed evaluator fixes and released run outputs. Affiliations and
-  funding are not given in the text read; product interest is unknown.
+  disclosed evaluator fixes and released run outputs. The title-page notes
+  name Persis Capital Inc., and the corresponding author's address is at
+  persisholdings.com; funding is not stated, and no product interest is
+  stated.
 - Artifacts and reproduction: scaffold, corrected evaluator, analysis
   scripts and run outputs at github.com/slee-persis/GVS5H; functionality and
   independent reproduction are unknown.
@@ -88,7 +91,7 @@ related = ["anchan-2026-attention-tax-handoff-tax"]
   caps (abstract; §4). Fable 5's own scaffold arm was not run.
 - Relations: none.
 
-### The scaffold roughly tripled cost but some scaffolded cheaper models beat a frontier single call at lower cost
+### The scaffold roughly tripled cost but some scaffolded cheaper models matched a frontier single call at lower cost
 
 - Author's claim, source and locator: "the scaffold roughly triples the
   bill" on average (§3.2). Qwen3.8-Flash-Next with the scaffold scored 93.0

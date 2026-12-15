@@ -10,12 +10,23 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) compares what runs recover with what summaries actually contain.
 - [Multi-agent failures: handoffs, stopping and verification](../library/charcoal/18-multi-agent-failures.md)
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
+- [GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md) coordinates a manager and fresh-context workers only through a plan, task list, notes and solution on disk.
 - First-hand cases: [workflow store](../experiences/advance-workflow-store.md), [archive state disagreement](../experiences/advance-archive-state.md), [parallel migration](../experiences/concord-parallel-migration.md), [Advance to Concord](../experiences/advance-to-concord.md).
 - First-hand case: [OpenCode host tuning across a major upgrade](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lesson: [one writer per fact](../lessons/one-writer-per-fact.md).
 - Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
 - Anti-pattern: [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md).
 - Vendor rationale: [why OpenCode made the shared service the default](../library/opencode-2-0-announcement.md#make-the-shared-service-the-default) and [why the host replays plugin changes](../library/opencode-reloaded.md#rebuild-registries-by-replaying-registered-changes).
+- A [research note on staleness](../library/advance/governance/promotion-and-staleness.md) distinguishes undoing authority from invalidating dependent work; its proposed invalidation mechanisms are untested.
+- An Advance [research report](../library/advance/execution/piece-contracts.md) describes how a newly applicable rule can be absent from a prior read set. Its proposed agent-harness controls are untested analogies.
+- The [scope-change lesson](../lessons/advance-scope-changes.md) draws a design-review caution from paper walkthroughs, not a measured failure rate.
+
+## Integrate parallel work
+
+- An Advance [parallel-merging survey](../library/advance/execution/parallel-merging.md) describes clean merges that break builds or tests; its reported share has an unclear denominator and is not an agent failure rate.
+- Advance's [agreement history](../experiences/advance-agreements.md#example-bounded-authority-and-promotion) records a serialized, test-gated merge direction, not evidence of an implemented queue.
+- The [architecture design history](../experiences/advance-architecture-design.md#enforcement-and-parallel-integration) separates workspace isolation, integration and enforcement; it reports no measured comparison of the parallel-work model.
+- The [recovery and merge questions](../experiences/advance-questions.md#decision-id-retrieval-crosswalk) preserve a design-time crosswalk, not current operational results.
 
 ## Restart with a fresh context
 
@@ -29,18 +40,14 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - [Interruption timing](../library/human-supervision/bailey-iqbal-interruption-timing.md) reports shorter resumption lag at previously identified low-workload boundaries in prescribed tasks.
 - First-hand cases: [overlapping recovery tools](../experiences/advance-recovery-tools.md), [refusals that blocked recovery](../experiences/concord-refusal-replay.md), [post-commit checkpoint](../experiences/concord-durable-acknowledgement.md).
 - Lesson: [recover after refusal](../lessons/recover-after-refusal.md).
+- Advance's [recovery research](../library/advance/execution/recovery.md) summarizes receiver deduplication and fencing; applying these mechanisms to an agent harness was an untested inference.
+- The [recovery design history](../experiences/advance-execution-design.md#recovery-and-effect-uncertainty) distinguishes uncertain external effects from confirmed failures. Its recovery drills were proposed, not run.
+- A [crash-and-resume walkthrough](../experiences/advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment) explores liveness during a store outage; its token cost is an estimate in a paper scenario.
 
-## Advance v2 (December 2026)
+## Test joins between proposals
 
-Start the batch at [Advance v2 intake](../inbox/advance-v2.md).
-
-The research and first-hand design history describe Advance's work, not Atlas
-decisions. The walkthroughs are paper simulations, not observed failures.
-
-- Research: [clean merges that break integration](../library/advance/execution/parallel-merging.md); [retry safety and fencing](../library/advance/execution/recovery.md); [newly applicable rules](../library/advance/execution/piece-contracts.md); [undoing authority versus invalidating work](../library/advance/governance/promotion-and-staleness.md).
-- Paper simulations: [first-pass joins between intent and enforcement](../library/advance/checks/advance-checks-first-walks.md); [second-pass combined-proposal contradictions](../library/advance/checks/advance-checks-second-walks.md).
-- First-hand design history: [recovery and uncertain effects](../experiences/advance-execution-design.md#recovery-and-effect-uncertainty); [crash and resume walkthrough](../experiences/advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment); [recovery and amendment conflicts](../experiences/advance-checks-design-walks.md#example-combining-proposals-exposes-conflicts); [serialized merging of verified increments](../experiences/advance-agreements.md#example-bounded-authority-and-promotion); [recovery and merge decisions](../experiences/advance-questions.md#decision-id-retrieval-crosswalk); [architecture enforcement and parallel integration](../experiences/advance-architecture-design.md#enforcement-and-parallel-integration).
-- The [scope-change lesson](../lessons/advance-scope-changes.md) draws a design-review caution from paper walkthroughs, not a measured failure rate.
+- Advance's [first](../library/advance/checks/advance-checks-first-walks.md) and [second](../library/advance/checks/advance-checks-second-walks.md) paper walkthroughs explore intent, enforcement and recovery joins. The second reuses the first scenarios, so they are not independent replications; neither establishes working controls.
+- The [design-walk history](../experiences/advance-checks-design-walks.md#example-combining-proposals-exposes-conflicts) explains a simulated conflict between recovery and amendment proposals, not an observed operational failure.
 
 ## Adjacent guides
 

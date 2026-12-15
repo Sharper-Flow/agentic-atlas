@@ -128,7 +128,7 @@ Copy this form into the register; replace prompts with supported details.
   ([Anchan and Sen](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md#a-chain-of-fresh-agents-beat-one-long-context-agent-on-a-20--to-100-step-ledger-task)),
   and a code-run manager and worker loop raised coding pass rates at about
   three times the cost
-  ([GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#the-scaffold-roughly-tripled-cost-but-some-scaffolded-cheaper-models-beat-a-frontier-single-call-at-lower-cost));
+  ([GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#the-scaffold-roughly-tripled-cost-but-some-scaffolded-cheaper-models-matched-a-frontier-single-call-at-lower-cost));
   neither counts accepted changes. See the
   [orchestration structure synthesis](../syntheses/orchestration-structure.md#agreement-and-conflict).
 - Evidence needed: matched single-loop, parallel-reader and parallel-writer
@@ -223,6 +223,28 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: a new model or harness changes whether resets help, an adaptive
   trigger fires reliably and beats a fixed schedule, or a reset that carries
   constraints forward fails to preserve compliance.
+
+## Should agent adoption on an existing project start with an inventory or per change?
+
+- Topic: [Adoption](../TOPICS.md#adoption),
+  [Decision governance](../TOPICS.md#decision-governance)
+- Status: open.
+- Evidence: the [adoption synthesis](../syntheses/what-can-be-recovered-when-agents-join-an-existing-project.md).
+  Recovery from code is incomplete
+  ([UCRBench](../library/adoption/xiao-2025-ucrbench-use-case-recovery.md#models-left-44-to-65-of-user-goal-use-cases-unmatched));
+  owner files are rare and weakly followed
+  ([CODEOWNERS](../library/adoption/lulla-2025-codeowners-review-assignments.md#designated-owners-took-part-in-a-minority-of-pull-requests));
+  Google's static analysis
+  [adopts per change](../library/adoption/sadowski-2018-static-analysis-lessons.md#google-shows-findings-only-on-code-being-changed-and-enforces-a-check-only-after-cleanup).
+  No curated source compares the two orders for agents; that is missing
+  evidence, not a negative result.
+- Evidence needed: matched adoptions on existing repositories, one starting
+  with an inventory of rules, owners and conventions and one adopting per
+  area on first change, measuring owner hours, rejected or reworked agent
+  changes and accepted changes per unit cost; recovery studies that report
+  precision and recall on undocumented code.
+- Reopen if: a scoped answer is recorded and recovery recall, repository
+  size or the cost of owner review changes materially.
 
 ## When does reorganizing code or records lower cost per accepted result without losing correctness?
 

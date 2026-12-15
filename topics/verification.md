@@ -4,7 +4,7 @@
 
 Start with the [feedback and acceptance synthesis](../syntheses/feedback-and-acceptance.md), then the [open question on independent checking and escalation](../questions/questions.md#how-are-results-independently-checked-and-escalated).
 
-For Advance v2, also start with the [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md), which separates findings from open questions.
+For the cost and limits of independent checking, see the [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md), which separates findings from open questions.
 
 For reviewer choice and timing, see the [review placement synthesis](../syntheses/review-placement.md) and the narrower [open question on placement and independence](../questions/questions.md#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent). The synthesis identifies no direct comparison of review placements in its curated sources.
 
@@ -20,6 +20,10 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - Test provenance and exposure: [Investigating Test Overfitting](../library/ahmed-2026-test-overfitting.md), [NL2Repo-Bench](../library/ding-2026-nl2repo-bench.md) and [ExecCritic](../library/tao-2026-execcritic.md).
 - Feedback timing and repair: [Barber’s submission gate](../library/barber-2026-language-server-feedback.md), [Pyrefly’s vendor report](../library/nilsen-2026-pyrefly-feedback.md), [Type-Error Ablation](../library/krishnamurthi-2026-type-error-ablation.md) and [Generative Compilation](../library/mundler-sasahara-2026-generative-compilation.md).
 - [Jain’s Java experiment](../library/jain-2026-harness-cost.md) defines test acceptance separately from the bundled implementation feedback.
+- An Advance [research summary on verification](../library/advance/execution/verification.md) describes buggy test oracles and the limits of generated suites; its external studies were not checked directly by Atlas.
+- An Advance [gap-analysis report](../library/advance/intent/advance-intent-gap-analysis.md) summarizes omission detection and proposes an unrun comparison; its companion [design history](../experiences/advance-intent-gap-finding.md) explains why similarity needs a reference.
+- Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md) separates rule delivery from obedience and proposes counting all attempts against accepted outcomes.
+- The [constraint-delivery design note](../library/advance/governance/constraint-delivery.md) proposes testing the checker itself; a traceability link alone cannot prove a predicate is correct.
 
 ## Interpret checks and their limits
 
@@ -35,7 +39,15 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - Contracts: [GNU grep exit status](../library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception) and [MCP error channels](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors).
 - Proposal: [interpret a CLI nonzero exit](../patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation).
 - Practitioner guidance: [CLI output streams](../library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams), [exit codes](../library/cli-interface-guidelines.md#cli-guidelines-recommend-success-and-failure-exit-codes) and [noninteractive input](../library/cli-interface-guidelines.md#cli-guidelines-recommend-noninteractive-input-behavior). These recommendations are not universal command contracts.
+- [Continual harness evolution](../library/orchestration/zhao-2026-continual-harness-evolution.md#adding-one-evolved-submission-check-to-the-best-harness-dropped-its-score-from-96-to-0) found that one submission check evolved for test generation dropped a code-repair harness from 96% to 0%.
 - Capability-design proposals: [choosing a CLI tool](../patterns/capability-design.md#cli-tool) and [choosing an MCP tool](../patterns/capability-design.md#mcp-tool).
+- An Advance [context-file review](../library/advance/briefs/context-files.md) reports underpowered correctness comparisons; no significant difference does not establish equivalence.
+- An Advance [retrieval survey](../library/advance/briefs/retrieval-errors.md) distinguishes retrieval recall from downstream correctness; the reported association is benchmark-specific and correlational.
+- A [source-verification review](../library/advance/briefs/source-verification.md) finds incompatible evidence-grade scales; its common-rubric regrading was not performed.
+- An Advance [survey of trace replay](../library/advance/briefs/observability-and-evaluation.md) reports that local responsibility does not establish global causation, and gives inconsistent denominators for one process criterion.
+- A [result-synthesis brief](../library/advance/briefs/result-synthesis.md) summarizes synthetic evidence that similar text does not identify independent sources. Reliable provenance remains open.
+- A [decision-controller survey](../library/advance/briefs/controller-cost.md) reports higher cost without a pass-rate gain in one benchmark; accepted engineering outcomes were not measured.
+- A [budget survey](../library/advance/briefs/budgets-and-stopping.md) describes thresholds that may overshoot and stopping costs that depend on serving conditions; the reported systems were not run by the brief's author.
 
 ## Review size and timing
 
@@ -65,28 +77,28 @@ The [independent verification synthesis](../syntheses/independent-verification.m
 - [Jagged frontier](../library/human-supervision/dellacqua-jagged-frontier.md) reports lower assisted correctness but greater persuasiveness on one preselected consultant task.
 - Human review: [Microsoft](../library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google](../library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](../library/code-review/rigby-bird-2013-convergent-review-practices.md) and [coverage, discussion and expertise](../library/code-review/mcintosh-2016-review-practices-software-quality.md).
 - Self-review and independence: [intrinsic self-correction](../library/code-review/huang-2024-llms-cannot-self-correct.md), [self-correction survey](../library/code-review/kamoi-2024-when-llms-self-correct.md), [self-preference](../library/code-review/panickssery-2024-self-preference.md), [cross-model review](../library/code-review/xiang-2026-cross-model-code-review.md) and [MapCoder debugging](../library/code-review/islam-2024-mapcoder.md).
+- Orchestrated review: Cognition's [clean-context review loop](../library/orchestration/cognition-2026-multi-agents-working.md) and Anthropic's [adversarial-verification workflows](../library/orchestration/anthropic-2026-dynamic-workflows.md) are vendor accounts without controlled measurements.
 - AI review at the pull request: [AutoCommenter](../library/code-review/vijayvergiya-2024-autocommenter.md), [CodeRabbit feedback](../library/code-review/lin-2026-coderabbit-reviews-in-the-wild.md) and [Claude Code reviewer placement](../library/code-review/claude-code-best-practices-review.md).
+- Advance's [evidence-correction note](../library/advance/governance/transfer-screen.md) corrects a comparison of fresh-context and different-provider verifiers: model capability was confounded, and on raw evidence a release gate blocked a correct program in 14 of 15 units. The note summarizes one small study, not an independent replication.
+- An Advance [survey of model judges](../library/advance/briefs/decision-ready-evidence.md) reports false rejection of correct code under one model and study setup; running tests reduced but did not eliminate it.
+- A [source reading of review records](../library/advance/harness/concord-review.md) distinguishes recorded reviewer identity from verified independence; it did not test the system at runtime.
+- Advance's [independent-acceptance hypothesis](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) and [validation questions](../experiences/advance-questions.md#foundational-questions-crosswalk) record design concerns, not validated controls.
+
+## Protect tests and check combined changes
+
+- Advance's [threat-model research](../library/advance/checks/advance-checks-threat-evidence.md) summarizes read-only tests that did not prevent special-casing; the benchmark deliberately used adversarial tests and does not establish ordinary development outcomes.
+- The [hidden-test decision history](../experiences/advance-agreements.md#later-answers-and-working-proposals) records a protection choice, not proof that the tests were protected.
+- A [parallel-integration survey](../library/advance/execution/parallel-merging.md) reports clean text merges that failed builds or tests in human-team research; its quoted failure share has an unclear denominator.
+- The [scope-change lesson](../lessons/advance-scope-changes.md) uses paper scenarios to show how old dependency sets can miss newly applicable rules or consumers, not how often this happens.
+- The proposed [current-basis design](../experiences/advance-execution-design.md#piece-contracts-and-current-basis) and its [distributed-systems research](../library/advance/execution/piece-contracts.md) consider newly matching rules; their agent-harness application is untested.
+- Advance's [first](../library/advance/checks/advance-checks-first-walks.md) and [second](../library/advance/checks/advance-checks-second-walks.md) paper walkthroughs expose intent-to-enforcement joins and conflicts between proposals. The second reuses the first scenarios; neither demonstrates a working control, and context sizes are estimates.
+- The [design-walk history](../experiences/advance-checks-design-walks.md) and [individual scenarios](../experiences/advance-checks-walkthrough-cases.md) trace those simulated joins, including local-gate assumptions and acceptance-check gaming.
+- Advance's [governance design](../experiences/advance-governance-design.md#example-joins-and-invalidation-remained-proposals) and [architecture composition](../experiences/advance-architecture-design.md#joins-exposed-by-composition) identify untested invalidation and scope joins; they do not document an implemented system.
 
 ## First-hand cases and lessons
 
 - Cases: [unresolvable test ID](../experiences/advance-evidence-handoff.md), [review baseline digest](../experiences/concord-review-baseline.md), [inferred check results](../experiences/goost-contract-checks.md), [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [check the grader](../lessons/check-the-grader.md) and [transport evidence identity](../lessons/transport-evidence-identity.md).
-
-## Advance v2 (December 2026)
-
-Start the batch at [Advance v2 intake](../inbox/advance-v2.md).
-
-These research reports and first-hand design histories are not Atlas decisions.
-Advance decisions are Advance's own. The walkthroughs are paper simulations,
-not observed production failures.
-
-- Research: [review records versus independent review](../library/advance/harness/concord-review.md); [fresh verification context and buggy oracles](../library/advance/execution/verification.md); [clean merges that break integration](../library/advance/execution/parallel-merging.md); [newly applicable rules](../library/advance/execution/piece-contracts.md).
-- Research: [controller cost without a pass-rate gain](../library/advance/briefs/controller-cost.md); [underpowered correctness tests](../library/advance/briefs/context-files.md); [retrieval recall versus correctness](../library/advance/briefs/retrieval-errors.md); [similar text versus independent evidence](../library/advance/briefs/result-synthesis.md); [model-judge false rejection](../library/advance/briefs/decision-ready-evidence.md); [budget thresholds and stopping](../library/advance/briefs/budgets-and-stopping.md).
-- Research: [unrun rule-delivery evaluation](../library/advance/briefs/seeded-constraint-evaluation.md); [trace replay and process criteria](../library/advance/briefs/observability-and-evaluation.md); [incompatible evidence grades](../library/advance/briefs/source-verification.md); [read-only checks and semantic correctness](../library/advance/checks/advance-checks-threat-evidence.md); [protected tests and verifier independence](../library/advance/governance/transfer-screen.md); [testing a constraint checker](../library/advance/governance/constraint-delivery.md); [seeded omissions](../library/advance/intent/advance-intent-gap-analysis.md).
-- Paper simulations: [first-pass joins between intent and enforcement](../library/advance/checks/advance-checks-first-walks.md); [second-pass combined-proposal contradictions](../library/advance/checks/advance-checks-second-walks.md).
-- First-hand design history: [design walks and a local gate](../experiences/advance-checks-design-walks.md); [fourteen walkthrough cases](../experiences/advance-checks-walkthrough-cases.md); [gap finding](../experiences/advance-intent-gap-finding.md); [piece contracts and current basis](../experiences/advance-execution-design.md#piece-contracts-and-current-basis); [governance joins remained proposals](../experiences/advance-governance-design.md#example-joins-and-invalidation-remained-proposals).
-- First-hand design history: [independent-acceptance hypothesis (H09)](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers); [hidden-test protection question](../experiences/advance-agreements.md#later-answers-and-working-proposals); [independent-validation questions](../experiences/advance-questions.md#foundational-questions-crosswalk); [architecture joins exposed by composition](../experiences/advance-architecture-design.md#joins-exposed-by-composition).
-- Lesson: [scope changes](../lessons/advance-scope-changes.md).
 
 ## Do agents game the checks they can edit?
 

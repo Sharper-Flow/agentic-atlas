@@ -1,7 +1,7 @@
 +++
 id = "anthropic-2026-dynamic-workflows"
 title = "A harness for every task: dynamic workflows in Claude Code"
-source = "Shihipar, T., with Bidasaria, S. A harness for every task: dynamic workflows in Claude Code. Claude blog, Anthropic, 2026. https://claude.com/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code"
+source = "Shihipar, T., Bidasaria, S. A harness for every task: dynamic workflows in Claude Code. Claude blog, Anthropic, 2026. https://claude.com/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code"
 kind = "vendor guidance"
 date = "2026-06-02"
 topics = ["orchestration", "verification", "cost-and-models"]
@@ -12,14 +12,15 @@ related = ["anthropic-building-effective-agents", "advance-execution-dynamic-orc
 
 ## Scope and currency
 
-- Source date: 2026-06-02; by Thariq Shihipar, with Sid Bidasaria named in
-  the footer.
-- Last checked: 2026-12-15. The page could not be fetched directly from this
-  environment; it was read through a page-fetch tool that returned a summary
-  of a stored copy from 2026-09-20, so wording here is paraphrased except
-  for short quoted phrases, and later revisions are unknown.
-- Version, model, harness, task and environment: Claude Code; no model
-  version or task set is given.
+- Source date: 2026-06-02; by Thariq Shihipar and Sid Bidasaria of
+  Anthropic's Claude Code team.
+- Last checked: 2026-12-15. First read through a page-fetch tool that
+  returned a summary of a stored copy from 2026-09-20; later the same day the
+  page was read in full by direct fetch and the claims below checked against
+  it.
+- Version, model, harness, task and environment: Claude Code; the post
+  credits Claude Opus 4.8 with being able to write custom harnesses. No task
+  set is given.
 - Stale triggers: product changes; any published measurement of workflows
   against the default harness.
 - Topics: [Orchestration](../../TOPICS.md#orchestration),

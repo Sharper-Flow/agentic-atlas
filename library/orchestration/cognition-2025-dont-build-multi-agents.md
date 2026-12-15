@@ -14,9 +14,10 @@ related = ["cognition-2026-multi-agents-working"]
 
 - Source date: 2025-06-12; by Walden Yan of Cognition, which sells the
   coding agent Devin.
-- Last checked: 2026-12-15, through a page-fetch tool that returned a
-  summary of a stored copy from 2026-12-14; wording is paraphrased except for
-  quoted phrases.
+- Last checked: 2026-12-15. First read through a page-fetch tool that
+  returned a summary of a stored copy from 2026-12-14; later the same day
+  the page was read in full by direct fetch and the quoted phrases checked
+  against it.
 - Version, model, harness, task and environment: Cognition's experience
   building agents; no models or tasks are specified.
 - Stale triggers: superseded in part by the same author's
@@ -36,7 +37,7 @@ related = ["cognition-2026-multi-agents-working"]
   compressing history for very long tasks, which the author calls "hard to
   get right".
 - Evidence and conditions: an illustrative Flappy Bird example and the
-  author's "trial & error" experience; no measurements.
+  author's experience building agents at Cognition; no measurements.
 - Source quality and rationale: limited; a practitioner position from a
   vendor, without data.
 - Independent reproduction: unknown.

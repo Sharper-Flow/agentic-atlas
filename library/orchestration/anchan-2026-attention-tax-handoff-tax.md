@@ -72,8 +72,8 @@ Shared by the two measured claims below.
   fixed after the runs, and all tested depths lie past the predicted
   crossover. Strengths are paired ledgers, exact McNemar tests, a stated
   split of proved, assumed and measured claims, and kept call-level logs.
-  Affiliations and funding are not given in the text read; product interest
-  is unknown.
+  The authors list the University of Amsterdam and Northeastern University;
+  funding is not stated, and no product interest is stated.
 - Artifacts and reproduction: code and data at
   github.com/akshitanchan/attention-handoff-tax; functionality and
   independent reproduction are unknown.
