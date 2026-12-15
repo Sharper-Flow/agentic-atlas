@@ -23,13 +23,11 @@ the old result no longer proves the new combination: construct and check the
 new landing state before accepting it. A serialized, test-gated queue is one
 possible implementation, not a prerequisite for this proposal.
 
-The landing-state result decides acceptance: a failing check blocks it,
-including a newly discovered requirement or test, whether or not its cause is
-known. Diagnosing that failure as an interaction between the changes requires
-more: the same check must pass for each change alone on the same base and fail
-for the combination. A check that cannot run against one change alone is not a
-pass for that change; without comparable results, the cause remains
-unestablished.
+If a required check fails on the proposed landing state, hold the change
+even if the cause is unknown. This also applies to a newly discovered
+requirement. To attribute the failure to an interaction, run the same check
+on each change alone against the same base. Both must pass. A check that
+cannot run against one change alone is not a pass for that change.
 
 For example, suppose a page shows unescaped user names, and two parallel edits
 each fix this in a different file. One edit HTML-escapes names where the
@@ -59,8 +57,8 @@ checked.
 counted interference as a test that passes with each patch alone but fails
 on the merge, using the same combined test set in every condition. They
 [corrected an earlier grader](../library/xia-2026-passes-alone-fails-together.md#grading-patches-on-different-test-sets-produced-false-interference)
-whose differing test sets and included agents' test edits produced false
-interference. They report interference in
+that used different test sets and allowed agents' test edits, inflating
+the apparent interference. They report interference in
 [105 of 108 runs on constructed interface changes to Django helpers](../library/xia-2026-passes-alone-fails-together.md#constructed-interface-changes-on-real-django-helpers-caused-interference-in-97-of-runs),
 versus [one in 834 runs on 417 mined, reviewed pull-request pairs](../library/xia-2026-passes-alone-fails-together.md#mined-reviewed-pull-request-pairs-showed-almost-no-interference).
 The constructed rate does not estimate practice; review may hide collisions in the mined sample. Neither estimates interference
