@@ -21,7 +21,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: |
-          python3 scripts/collection_stats.py --check || {
+          if ! check_output="$(python3 scripts/collection_stats.py --check 2>&1)"; then
+            printf '%s\n' "$check_output"
             echo "::error::Collection stats check failed. If generated files are stale, run python3 scripts/collection_stats.py and commit the regenerated files."
             exit 1
-          }
+          fi
