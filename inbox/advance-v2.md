@@ -1,0 +1,84 @@
+# Advance v2: research and engineering history
+
+- Origin: supplied public [core](https://github.com/Sharper-Flow/Advance/tree/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core) and [research](https://github.com/Sharper-Flow/Advance/tree/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research) folders, pinned to `1b9ad6b937ebe029b6e14bfd380ba45185abfd21`. This was not a search.
+- Scope: selective curation of research and public engineering-history summaries. The supplied inventory counted 58 core files, including indexes and three HTML views, and 205 research files. These counts are not independent verification of coverage.
+- Limits: Advance v2 describes a theoretical design, not an accepted implementation outcome. Research reports often summarize other studies; shared sources and runs are not independent replication. See each record for source access, conditions and uncertainty.
+
+## Where should I start?
+
+- **How should intent become usable work?** Start with [contract elicitation](../experiences/advance-intent-contract-elicitation.md), [finding gaps](../experiences/advance-intent-gap-finding.md), [question flow and readiness](../experiences/advance-intent-question-flow.md), [ownership and silence](../experiences/advance-intent-ownership-and-silence.md), and [brownfield starting points](../experiences/advance-intent-brownfield-start.md). The intent research dispositions below cover the corresponding investigations.
+- **What was the proposed system and why?** Read the [foundation](../experiences/advance-foundation.md), [architecture](../experiences/advance-architecture-design.md), [questions and design decisions](../experiences/advance-questions.md), [hypotheses](../experiences/advance-hypotheses.md), and [agreement and orchestration design](../experiences/advance-agreements.md). These are historical design cases, not current operating rules.
+- **How did the design handle authority and stale knowledge?** Read the [governance design case](../experiences/advance-governance-design.md), then the governance dispositions below. The mechanisms and their joins remained unverified.
+- **How might work be delegated, integrated and recovered?** Read the [execution design](../experiences/advance-execution-design.md), then the [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md). The execution and briefs dispositions distinguish proposals from measured evidence.
+- **What could invalidate a check?** Read the [verification and trust design walks](../experiences/advance-checks-design-walks.md), [walkthrough cases](../experiences/advance-checks-walkthrough-cases.md), and [scope-change lesson](../lessons/advance-scope-changes.md). The walks are simulated, not observed production failures.
+- **What should an agent retrieve or load?** Read the [information organization and code-map case](../experiences/advance-retrieval-organization-and-code-map.md), [restricted-tool baseline case](../experiences/advance-harness-baseline.md), and retrieval and harness dispositions below. The baseline measured constructed request characters, not task outcomes.
+
+## Research dispositions
+
+Each entry links the pinned public report or report collection and its curated Atlas record. The stated contribution is a navigation cue, not a claim of independent validation.
+
+### Intent
+
+- [Charcoal intent elicitation](https://github.com/Sharper-Flow/Advance/tree/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/charcoal-intent-elicitation) — curated: [record](../library/advance/intent/advance-intent-charcoal.md); introduces research on eliciting intent.
+- [Elicitation gap analysis](https://github.com/Sharper-Flow/Advance/tree/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/elicitation-gap-analysis) — curated: [record](../library/advance/intent/advance-intent-gap-analysis.md); examines gaps in elicited intent.
+- [Question flow and reports](https://github.com/Sharper-Flow/Advance/tree/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/grill-me-flow-and-reports) — curated: [record](../library/advance/intent/advance-intent-question-research.md); examines questioning and readiness.
+- [Brownfield and cold start](https://github.com/Sharper-Flow/Advance/tree/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/brownfield-and-cold-start) — curated: [record](../library/advance/intent/advance-intent-brownfield-research.md); qualifies intent discovery for existing systems.
+
+### Verification and design walks
+
+- [First walkthroughs](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/end-to-end-walkthroughs/README.md) — curated: [record](../library/advance/checks/advance-checks-first-walks.md); tests proposed joins through simulated scenarios.
+- [Second walkthroughs](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/end-to-end-walkthroughs-second-pass/README.md) — curated: [record](../library/advance/checks/advance-checks-second-walks.md); revisits cases and exposes interactions between proposals, not an independent replication.
+- [Threat model](https://github.com/Sharper-Flow/Advance/tree/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/threat-model) — curated: [record](../library/advance/checks/advance-checks-threat-evidence.md); examines trust and evidence boundaries.
+
+### Execution
+
+- [Orchestration and model slots](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/orchestration-and-model-slots/01-code-as-orchestration-evidence.md) — curated: [record](../library/advance/execution/model-slots.md); examines code as an orchestration mechanism.
+- [Verification decision models](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/orchestration-verification/orchestration-verification-decision-models.md) — curated: [record](../library/advance/execution/verification.md); qualifies assumptions about independent checking.
+- [Parallel agents and merging](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/parallel-agents-merging/01-findings.md) — curated: [record](../library/advance/execution/parallel-merging.md); distinguishes clean text merges from working integration.
+- [Dynamic orchestration](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/dynamic-orchestration/01-dynamic-orchestration-evidence.md) — curated: [record](../library/advance/execution/dynamic-orchestration.md); separates executing a plan from choosing one.
+- [Recovery and safe concurrency](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/recovery-and-safe-concurrency/01-external-evidence.md) — curated: [record](../library/advance/execution/recovery.md); examines recovery and concurrency evidence.
+- [Piece contracts](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/piece-contracts/01-prior-art-contracts-integration-consistency.md) — curated: [record](../library/advance/execution/piece-contracts.md); surveys contracts and integration consistency.
+
+### Briefs and evaluation
+
+- [Result synthesis](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/briefs/topics/09-result-synthesis.md) — curated: [record](../library/advance/briefs/result-synthesis.md); distinguishes selecting whole answers from merging partial results.
+- [Decision-ready evidence](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-filling/02-decision-ready-evidence-2026-12-14.md) — curated: [record](../library/advance/briefs/decision-ready-evidence.md); qualifies model-judge evidence and error tradeoffs.
+- [Budgets and stopping](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/briefs/topics/12-budgets-and-stopping.md) — curated: [record](../library/advance/briefs/budgets-and-stopping.md); shows why serving conditions matter to reported savings.
+- [Seeded constraint evaluation](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-research/round3-c-eval-spec-and-concord-lessons.md) — curated: [record](../library/advance/briefs/seeded-constraint-evaluation.md); proposes separating constraint delivery from obedience.
+- [Observability and evaluation](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/briefs/topics/13-observability-and-evaluation.md) — curated: [record](../library/advance/briefs/observability-and-evaluation.md); surveys measurement and evaluation limits.
+- [Tensions and source verification](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-research/round2-c-tensions-and-source-verification.md) — curated: [record](../library/advance/briefs/source-verification.md); identifies source and comparison gaps.
+- [Controller cost and transfer](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-research/05-transfer-evolution-comparators.md) — curated: [record](../library/advance/briefs/controller-cost.md); qualifies controller value with cost and task-specific outcomes.
+- [Context and enforcement deep read](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-research/round2-a-context-and-enforcement-deep-read.md) — curated: [record](../library/advance/briefs/context-files.md); distinguishes runtime, token use and correctness in context-file studies.
+- [Enforcement and retrieval measurement](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-research/03-enforcement-measurement-routing-validation.md) — curated: [record](../library/advance/briefs/retrieval-errors.md); distinguishes missed source files and retrieval recall from accepted outcomes.
+
+### Governance
+
+- [Record-schema precedents](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/record-schema-precedents/01-precedents.md) — curated: [record](../library/advance/governance/schema-precedents.md); distinguishes loading formats from effective rule delivery.
+- [Promotion, rollback and stale records](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/governance-mechanics/02-promotion-rollback-and-stale-records.md) — curated: [record](../library/advance/governance/promotion-and-staleness.md); separates undoing authority from invalidating dependent work.
+- [Evidence corrections and transfer screen](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-closure-round8/R8-E-full-text-reads-and-transfer-screen.md) — curated: [record](../library/advance/governance/transfer-screen.md); corrects earlier interpretations and limits transfer from summarized studies.
+- [Mandatory constraint delivery](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-designs/g2-verifying-mandatory-constraint-delivery.md) — curated: [record](../library/advance/governance/constraint-delivery.md); separates delivery, scope correctness and obedience in an untested proposal.
+
+### Retrieval and information organization
+
+- [Graphify run and solution types](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/naming-hierarchy-and-code-maps/03-graphify-run-and-solution-types-2026-12-12.md) — curated: [record](../library/advance/retrieval/code-map-measurement.md); examines code-map measurement.
+- [Folder versus agent responsibility](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/folder-vs-agent-responsibility/folder-vs-agent-responsibility.md) — curated: [record](../library/advance/retrieval/folder-responsibility.md); compares organizational boundaries.
+- [CAFEs review](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/context-quality-and-context-engineering/01-cafes-acm-queue.md) — curated: [record](../library/advance/retrieval/cafes-review.md); examines context engineering claims.
+- [Context inertia discussion](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/context-quality-and-context-engineering/02-breunig-talk-and-hn-discussion.md) — curated: [record](../library/advance/retrieval/context-inertia.md); introduces context-inertia discussion and its limits.
+- [Naming, grouping and hierarchy](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/naming-hierarchy-and-code-maps/02-naming-grouping-and-hierarchy-evidence.md) — curated: [record](../library/advance/retrieval/naming.md); surveys naming and hierarchy evidence.
+- [Model-free folder demo](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/semantic-organization-measures-and-pilot/02-model-free-demo-on-project-folder.md) — curated: [record](../library/advance/retrieval/static-organization.md); examines a static organization pilot.
+- [Context quality implications](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/context-quality-and-context-engineering/03-implications-for-turbogoost.md) — curated: [record](../library/advance/retrieval/context-quality.md); relates context-quality research to a proposed system.
+- [Semantic organization and graph retrieval](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/semantic-graph-retrieval/semantic-organization-and-graph-retrieval.md) — curated: [record](../library/advance/retrieval/graph-retrieval.md); surveys graph-based retrieval.
+
+### Harness
+
+- [Base harness capability comparison](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/concord-and-base-harness/02-base-harness-capability-vs-requirement.md) — curated: [record](../library/advance/harness/comparison.md); compares capabilities against requirements.
+- [Concord review](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/concord-best-parts/concord-best-parts-ranked.md) — curated: [record](../library/advance/harness/concord-review.md); surveys candidate harness features.
+- [Hook orchestration windows](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/omp-capability-inventory/03-hooks-orchestration-windows.md) — curated: [record](../library/advance/harness/hooks.md); examines hook boundaries.
+- [Package audit](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/pi-package-audit/01-batch-1-2026-12-12.md) — curated: [record](../library/advance/harness/package-audit.md); qualifies extension value with loading and prompt-cost observations.
+- [Restricted-tool measurement](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/base-harness-field-comparison/05-omp-restricted-tool-set-measurement.md) — curated: [record](../library/advance/harness/baseline.md); measures constructed request size without testing task acceptance.
+
+## Knowledge changes and deferred depth
+
+The [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md) compares checking, coordination and cost evidence without claiming a demonstrated Advance saving. The [scope-change lesson](../lessons/advance-scope-changes.md) connects simulated applicability and consumer-discovery gaps. The [glossary](../concepts/glossary.md) and [open questions](../questions/questions.md) retain terms and unresolved questions rather than treating proposals as decisions.
+
+The remaining material in the supplied folders is deferred, not rejected or exhaustively assessed. Selection favored reports that illuminate intent, governance, checks, execution, retrieval, harness constraints, or evaluation, and core design cases that explain those questions. Indexes and HTML views are navigation aids rather than independent results. Further depth should be selected when it supplies a distinct claim, a missing primary-source check, a contradictory case, or a relevant implementation outcome; retain the pinned provenance and avoid counting repeated accounts as replications.
