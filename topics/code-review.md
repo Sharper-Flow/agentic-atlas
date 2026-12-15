@@ -4,7 +4,7 @@
 
 Start with the [review placement synthesis](../syntheses/review-placement.md) and its [open question](../questions/questions.md#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent). No curated source directly compares review inside the development loop with pull-request review under matched conditions.
 
-Terms: [Review placement](../concepts/glossary.md#review-placement) · [Review coverage](../concepts/glossary.md#review-coverage) · [Independent verification](../concepts/glossary.md#independent-verification) · [Self-correction](../concepts/glossary.md#self-correction) · [Self-preference](../concepts/glossary.md#self-preference)
+Terms: [Review placement](../concepts/glossary.md#review-placement) · [Review coverage](../concepts/glossary.md#review-coverage) · [Cross-model review](../concepts/glossary.md#cross-model-review) · [Independent verification](../concepts/glossary.md#independent-verification) · [Self-correction](../concepts/glossary.md#self-correction) · [Self-preference](../concepts/glossary.md#self-preference)
 
 ## Who reviews, and what does review do?
 
@@ -19,7 +19,7 @@ Terms: [Review placement](../concepts/glossary.md#review-placement) · [Review c
 - An experiment found greater detection of seeded defects on [small changes](../library/code-review/baum-2019-working-memory-change-ordering.md), but complexity also differed; a [different experiment](../library/code-review/di-biase-2019-change-decomposition.md) found fewer false positives but no increase in detected defects when splitting one change. The null result does not prove equal detection.
 - The [defect reduction list](../library/code-review/boehm-basili-2001-defect-reduction-top-10.md) claims large late-fix costs; the [delayed issue study](../library/code-review/menzies-2017-delayed-issue-effect.md), read at abstract level, finds later resolution did not consistently take more effort. Measures differ.
 
-## Which model reviewer and feedback?
+## Which model should review, and with what feedback?
 
 - [Cross-model code review](../library/code-review/xiang-2026-cross-model-code-review.md) reports differing effects by writer and reviewer on single-file contest tasks without reviewer test execution; review also regressed some passing drafts and added cost.
 - [Intrinsic self-correction](../library/code-review/huang-2024-llms-cannot-self-correct.md) tests reasoning; the [self-correction survey](../library/code-review/kamoi-2024-when-llms-self-correct.md) summarizes broader feedback research, with only its abstract checked. Both are indirect evidence for repository review. [Self-preference](../library/code-review/panickssery-2024-self-preference.md) measures model preference in summarization without controlling for ground-truth human quality; it is indirect evidence for review independence.

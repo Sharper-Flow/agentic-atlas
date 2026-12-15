@@ -79,6 +79,8 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 
 See [what evidence says about review size and timing](code-review.md#what-does-evidence-say-about-review-size-and-timing).
 
+- On when to find issues, [Boehm and Basili](../library/code-review/boehm-basili-2001-defect-reduction-top-10.md#the-column-claims-post-delivery-fixes-often-cost-100-times-as-much) summarize a large late-fix cost claim without its underlying datasets; [Menzies et al.](../library/code-review/menzies-2017-delayed-issue-effect.md#later-issue-resolution-did-not-consistently-require-more-effort) report no consistent increase in resolution effort, at abstract level. Measures differ.
+
 ## Does a check made apart from the builder catch more?
 
 The [independent verification synthesis](../syntheses/independent-verification.md) compares the builder's own tests with separately made checks.
@@ -93,7 +95,6 @@ The [independent verification synthesis](../syntheses/independent-verification.m
 - [Summarization evaluators](../library/code-review/panickssery-2024-self-preference.md#summarization-evaluators-favored-their-own-generations) favored their own output, without controlling for ground-truth human quality; transfer to code is unknown.
 - Concord's [typed-worker report](../library/concord/typed-workers-and-model-routing.md#cross-model-review-benefits-remain-unmeasured-in-the-report) proposes seeded-defect comparisons but reports no Concord comparison.
 - Anthropic's [dynamic workflows](../library/orchestration/anthropic-2026-dynamic-workflows.md) include adversarial verification; the vendor reports no measured improvement.
-- On when to find issues, [Boehm and Basili](../library/code-review/boehm-basili-2001-defect-reduction-top-10.md#the-column-claims-post-delivery-fixes-often-cost-100-times-as-much) summarize a large late-fix cost claim without its underlying datasets; [Menzies et al.](../library/code-review/menzies-2017-delayed-issue-effect.md#later-issue-resolution-did-not-consistently-require-more-effort) report no consistent increase in resolution effort, at abstract level. Measures differ.
 
 ## Human and model reviewers
 
