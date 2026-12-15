@@ -10,22 +10,22 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 - [Plans versus durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
 - Lesson: [retire duplicate controls](../lessons/retire-duplicate-controls.md).
+- [Schema precedents](../library/advance/governance/schema-precedents.md) compare provenance and verification formats from summaries, not a validated integrated schema.
+- A [promotion and staleness review](../library/advance/governance/promotion-and-staleness.md) distinguishes revoking authority from invalidating dependent work; its proposed mechanisms remain untested.
+- A historical [stale instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror) shows conflicting permission and a proposed correction, not proof of correction.
+- [Stale architecture views](../experiences/advance-architecture-design.md#contradictions-and-stale-views) show why dated snapshots and later decisions need reconciliation.
 
-## Advance v2 (December 2026)
+## Who decides, and how is authority bounded?
 
-The [Advance v2 batch](../inbox/advance-v2.md) brings together research and first-hand design history. Its Advance decisions are not Atlas decisions.
+- A [design history of bounded authority and promotion](../experiences/advance-agreements.md#example-bounded-authority-and-promotion) records owner-approved directions and provisional mechanisms, not an operational result.
+- A separate [ownership and silent intent proposal](../experiences/advance-intent-ownership-and-silence.md) leaves ambiguous ownership unresolved; its proposed narrowing of the reservation was not approved.
+- The [governance design case](../experiences/advance-governance-design.md) examines authority, schema inconsistencies and untested joins. Its examples are design artifacts, not implementation evidence.
+- [Decision rounds and status](../experiences/advance-questions.md#decision-rounds-and-status) distinguish approved working proposals from validation and a later proposed reclassification.
 
-Research: [review records versus independent review](../library/advance/harness/concord-review.md);
-[provenance-link precedents](../library/advance/governance/schema-precedents.md);
-[promotion and stale instructions](../library/advance/governance/promotion-and-staleness.md);
-[constraint delivery and checking](../library/advance/governance/constraint-delivery.md).
+## How can guidance and review be checked?
 
-First-hand design history: [authority and schema inconsistency](../experiences/advance-governance-design.md);
-[bounded authority and promotion](../experiences/advance-agreements.md#example-bounded-authority-and-promotion);
-[ownership and silence](../experiences/advance-intent-ownership-and-silence.md);
-[decision rounds and status](../experiences/advance-questions.md#decision-rounds-and-status);
-[stale permission in the instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror);
-[architecture contradictions and stale views](../experiences/advance-architecture-design.md#contradictions-and-stale-views).
+- A [source-based review of Concord](../library/advance/harness/concord-review.md) distinguishes review records from independent review; the assessment was not a runtime test and may not describe current Concord.
+- [Constraint-delivery research](../library/advance/governance/constraint-delivery.md) separates delivery, correct scope and obedience. Its checks are proposals, not implemented guarantees; most adjacent evidence came from summaries.
 
 ## Adjacent guides
 
