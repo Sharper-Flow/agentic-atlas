@@ -54,17 +54,19 @@ A finished framework, a product recommendation or settled answers. The research 
 ## Browse and contribute
 
 This collection does not yet substantiate the recurring themes above; check
-them against incoming evidence. The index is linked Markdown, and reading it
-needs no Python. Each topic above links to its entry in the
+them against incoming evidence. The index is linked Markdown. Each topic above
+links to its entry in the
 [subject map](TOPICS.md).
 
-Incoming public links and notes belong in `inbox/`; curated records belong in
-`library/`. These directories may be empty until material arrives. Follow
-[Organizing records](docs/organization.md) to add research: cite the source
-evidence, grade its strength, state whether it has been reproduced, and name
-the owner who approves any decision. Do not put secrets or private material in
-this public repository, or publish third-party full texts without the
-necessary rights.
+Start with [intake](inbox/intake.md) for public links, then use the
+[source record template](library/record-template.md) for curated research.
+[Organizing records](docs/organization.md) connects the
+[evidence rubric](docs/evidence.md), [synthesis index](syntheses/syntheses.md),
+[open questions](questions/questions.md) and [glossary](concepts/glossary.md).
+These starter files are guides, not research findings. Cite and assess evidence,
+and name the owner who approves any decision. Do not put secrets or private
+material in this public repository, or publish third-party full texts without
+the necessary rights.
 
 ## Navigate with Graphify
 
@@ -94,22 +96,12 @@ Embeddings may be useful as rebuildable aids through existing tooling when
 appropriate; this collection does not depend on them or assume Graphify
 provides them.
 
-## Optional helpers
+## Validate contributions
 
-The standard-library helpers need Python 3.11 or later. From the repository root:
-
-```sh
-python3 -m atlas init
-python3 -m atlas check
-python3 -m atlas list
-python3 -m unittest discover -s tests
-```
-
-`init` creates `inbox/` and `library/` without replacing files. `check`
-validates the library. `list` emits metadata as JSON, newest dated records
-first, then undated records, with IDs breaking ties. Use `--topic` for a
-case-insensitive exact topic and `--limit` for a positive result count.
-Agents should also follow [AGENTS.md](AGENTS.md).
+Manually check record metadata, duplicate IDs and citations, related targets,
+links and the underlying claims as described in
+[Organizing records](docs/organization.md#check-the-collection). Agents should
+also follow [AGENTS.md](AGENTS.md).
 
 ## License
 
