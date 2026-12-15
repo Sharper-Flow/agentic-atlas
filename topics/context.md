@@ -16,12 +16,15 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - [Separate plans from durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [Charcoal's guide to coding context](../library/charcoal/README.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
+- Advance's [elicitation proposal](../experiences/advance-intent-contract-elicitation.md) considers scoped clauses and questions; its combined workflow was not evaluated. The [Charcoal source read](../library/advance/intent/advance-intent-charcoal.md) describes dispositions and question ordering, but did not run the system.
+- Advance's [foundational questions](../experiences/advance-questions.md#foundational-questions-crosswalk) include mandatory constraints and context expiry; they record design history, not validated answers.
 
 ## Where does longer context stop helping?
 
 - [Lost in the Middle](../library/liu-2024-lost-in-the-middle.md) reports lower performance when relevant information sits in the middle of a long input.
 - [Context Rot](../library/hong-2025-context-rot.md) reports uneven degradation as input length grows, but no notable needle-position effect on one task.
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md) proposes context failure modes and hypothesizes context inertia in long-running agents.
+- Advance's [transfer screen](../library/advance/governance/transfer-screen.md) distinguishes synthetic instruction-count effects from a coding study of file length; its readings are secondary, not a universal size limit.
 
 ## How should context be judged and loaded?
 
@@ -31,6 +34,17 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - [Tool server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - Source reading: [OpenCode v2.5.1 tool placement and compaction](../library/opencode-v2-5-1-source.md).
 - Lesson: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md).
+- Advance's [context-file review](../library/advance/briefs/context-files.md) reports runtime and token measures separately from correctness. It summarizes studies also cited elsewhere here, not independent replications.
+- The [CAFE(S) review](../library/advance/retrieval/cafes-review.md) describes a conceptual lens, not a validated score; its [application to sufficient and faithful context](../library/advance/retrieval/context-quality.md) is an interpretation, not an experiment.
+- Loading formats describe routes, not compliance: Advance compares [rule-loading formats](../library/advance/governance/schema-precedents.md), separates [scope, delivery and obedience](../library/advance/governance/constraint-delivery.md), and proposes an [unrun evaluation](../library/advance/briefs/seeded-constraint-evaluation.md).
+- A [static index demonstration](../library/advance/retrieval/static-organization.md) estimates reading paths in one snapshot, not agent lookup. A separate [unrun pilot design](../experiences/advance-retrieval-organization-and-code-map.md#example-a-pilot-design-not-a-pilot-result) proposes measuring retrieval and estimates its token cost.
+- Advance's design history distinguishes [peak context from completeness and total tokens](../experiences/advance-agreements.md#example-context-cost-and-elicitation). Its [context budget](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness) includes a configuration comparison with estimated tokens, not accepted outcomes. Its [selection hypotheses](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) remain unvalidated.
+
+## Can retrieval find enough context?
+
+- Advance's [retrieval survey](../library/advance/briefs/retrieval-errors.md) reports missed benchmark-relevant files and distinguishes recall from downstream correctness; its evidence is secondary.
+- Its [graph retrieval review](../library/advance/retrieval/graph-retrieval.md) reports task-dependent failure modes, mostly from summaries. A separate [small graph-search comparison](../library/advance/briefs/decision-ready-evidence.md) compares exploration costs, not accepted edits.
+- A [code-map measurement](../library/advance/retrieval/code-map-measurement.md) found output and resolution limits on three symbols in one repository, without agent tasks.
 
 ## What survives a handoff or compaction?
 
@@ -38,6 +52,7 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - Original studies: [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) separates score stability from missed constraints; [Governance Decay](../library/chen-2026-governance-decay.md) measures rule survival and behavior in synthetic cases.
 - First-hand cases: [instruction budget](../experiences/goost-instruction-budget.md), [truncated report](../experiences/advance-report-truncation.md), [resume context](../experiences/concord-resume-context.md), and [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [preserve executable instructions](../lessons/preserve-executable-instructions.md) and [restore working state](../lessons/restore-working-state.md).
+- Advance's [stale instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror) documents conflicting historical guidance and a proposed correction, not proof of correction.
 
 ## Does clearing context help a long-running agent?
 
@@ -48,34 +63,7 @@ The [context resets synthesis](../syntheses/do-context-resets-help-long-running-
 - [Do as I Say, Not as I Do](../library/camassa-2026-instruction-induction-conflict.md) shows contrary examples in chat history overriding an instruction in at least some conditions for every model tested.
 - [Evaluating Goal Drift](../library/arike-2025-goal-drift.md) measures drift through actions and through inaction in a simulated trading agent.
 - Vendor guidance: [Anthropic on compaction, notes and sub-agents](../library/rajasekaran-2025-effective-context-engineering.md), without measurements.
-
-## Advance v2 (December 2026)
-
-The [Advance v2 batch](../inbox/advance-v2.md) brings together research and first-hand design history, not Atlas decisions.
-
-Research: [context files: runtime versus total tokens](../library/advance/briefs/context-files.md);
-[missed gold files](../library/advance/briefs/retrieval-errors.md);
-[graph search cost and edit outcomes](../library/advance/briefs/decision-ready-evidence.md);
-[unrun rule-delivery evaluation](../library/advance/briefs/seeded-constraint-evaluation.md);
-[rule-loading formats](../library/advance/governance/schema-precedents.md);
-[instruction count versus file size](../library/advance/governance/transfer-screen.md);
-[delivery, scope and obedience](../library/advance/governance/constraint-delivery.md);
-[Charcoal intent elicitation](../library/advance/intent/advance-intent-charcoal.md).
-
-Retrieval research: [one-repository code-map limits](../library/advance/retrieval/code-map-measurement.md);
-[context fitness beyond brevity](../library/advance/retrieval/cafes-review.md);
-[context reset hypothesis](../library/advance/retrieval/context-inertia.md);
-[static index paths](../library/advance/retrieval/static-organization.md);
-[sufficient and faithful context](../library/advance/retrieval/context-quality.md);
-[retrieval failure modes](../library/advance/retrieval/graph-retrieval.md).
-
-First-hand design history: [stale permission in the instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror);
-[code-map pilot design, not result](../experiences/advance-retrieval-organization-and-code-map.md#example-a-pilot-design-not-a-pilot-result);
-[Intent Contract elicitation](../experiences/advance-intent-contract-elicitation.md);
-[leading context measure and elicitation](../experiences/advance-agreements.md#example-context-cost-and-elicitation);
-[architecture context budget](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness);
-[context-selection hypotheses (H06, H07)](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers);
-[foundational questions](../experiences/advance-questions.md#foundational-questions-crosswalk).
+- Advance's [review of Breunig's reset hypothesis](../library/advance/retrieval/context-inertia.md) describes the same talk, not an independent test or validated threshold.
 
 ## Adjacent guides
 
