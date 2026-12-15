@@ -23,14 +23,15 @@ Choose delegation provisionally if the second repair has a clear outcome,
 write boundary and check, and enough independent work remains to offset the
 brief and integration. Give the delegate the target evidence and require a
 report of uncertainty. The owner integrates and checks both changes; a
-delegate's report is not acceptance.
+delegate's report is not acceptance. Switch to direct work if handoffs
+routinely omit context, the review queue grows, or the measured cost per
+accepted repair of the delegated route, including briefing and integration,
+exceeds the direct route's at equal acceptance quality.
 
 Counterexample: both references require the same unresolved product decision.
 Parallel workers could make incompatible assumptions and increase review.
-Work directly or resolve the decision first. Reverse the choice if the repair
-expands into independent investigations or measured briefing and integration
-cost is lower than the direct alternative at equal acceptance quality. Reverse
-back if handoffs routinely omit context or independent review queues grow.
+Work directly or resolve the decision first. Revisit delegation once that
+decision is settled and the repairs become independent investigations.
 
 **Check:** Compare matched repairs under the same target-identity review and
 link check. Record all attempts, human briefing, switching, integration,

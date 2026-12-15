@@ -15,9 +15,10 @@ Topic: [Cost and models](../TOPICS.md#cost-and-models).
 
 **Synthetic arithmetic, not evidence:** A reviewer independently accepts a
 repair only after the same requirements review and regression check for both
-workflows. Assume accepted repairs meet the same quality standard and later
-defect observation window; this is an assumption to verify, not a consequence
-of acceptance. Each workflow attempts four comparable repairs.
+workflows. Assume accepted repairs from both workflows meet the same quality
+standard over the same later defect-observation window; this is an assumption
+to verify, not a consequence of acceptance. Each workflow attempts four
+comparable repairs.
 
 | Workflow | Attempts and outcomes | Machine cost | Human work at $1/minute | Total | Per accepted repair |
 | --- | --- | ---: | ---: | ---: | ---: |

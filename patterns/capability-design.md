@@ -219,25 +219,26 @@ against a published format and classify free-text incident descriptions for
 human triage. A fixed parser can reject invalid dates against an explicit
 contract; a model could interpret them but might silently accept an invalid
 date. Choose code for the date boundary and test valid dates, invalid dates and
-ambiguous inputs. Do not let a model override a rejection.
+ambiguous inputs. Do not let a model override a rejection. Revisit the date
+boundary only if the published format itself admits interpretation.
 
 For incident classification, compare a fixed keyword baseline with model
 judgment against the same labeled, independently reviewed cases. Choose the
 simpler baseline if it meets the required coverage and error costs; otherwise
 consider a model with abstention and human review. A misleading confident label
 or a missed urgent case is a failure, not evidence that judgment is working.
-Reverse the choice if a stable, tested rule set meets the same standard, or if
-model errors exceed the agreed risk. Conversely, new ambiguous descriptions
-that break the rules can justify revisiting model judgment. Check held-out
-cases, error categories and actual routing effects, not just output format.
+If you chose the model, switch to rules when a stable, tested rule set meets
+the same standard or model errors exceed the agreed risk. If you chose rules,
+revisit model judgment when new ambiguous descriptions break them. Check
+held-out cases, error categories and actual routing effects, not just output format.
 The [feedback comparison](../syntheses/feedback-and-acceptance.md#best-supported-answer)
 explains why a passing check need not establish the requirement.
 
 ### Worked decision: does a tool or skill earn its complexity?
 
 **Synthetic scenario, not evidence:** A team repeats incident triage. A
-checklist already tells a person how to classify each report; a local function
-already records the decision. Compare that baseline with a skill that packages
+repository checklist already describes how to classify each report; a local
+function already records the decision. Compare that baseline with a skill that packages
 the judgment method, and a tool that exposes the existing recording function
 to a client that cannot call it directly. These solve different problems.
 
