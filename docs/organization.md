@@ -51,11 +51,11 @@ surrounding whitespace. IDs and source citations must each be unique across
 the collection. Give `source` a canonical citation or provenance sufficient to
 locate the original. The H1 is the human-readable title.
 
-Choose `topics` from the canonical [subject map](../TOPICS.md). Link each note to the appropriate map heading
-using a relative Markdown link; add links from the map to real records as they
-arrive. Use `related` for existing record IDs with supported relationships.
-Also link those records in the body using meaningful relative Markdown links
-and explain the relationship; IDs alone do not provide navigable context.
+Choose `topics` from the canonical [subject map](../TOPICS.md). Link each note
+to the appropriate map heading using a relative Markdown link; add links from
+the map to real records as they arrive. Use `related` for existing record IDs
+with supported relationships. Also link those records in the body using
+meaningful relative Markdown links and explain the relationship; IDs alone do not provide navigable context.
 
 Separate quotations and observations in **Evidence**, with page, section,
 timestamp or other source locators, from interpretation. For each claim assess
@@ -76,5 +76,6 @@ Run `python3 -m atlas init` if the directories do not exist, then
 `python3 -m atlas check` after preparing records. The check validates metadata,
 unique IDs and citations, and related IDs; it does not establish that a citation,
 link, claim or relationship is correct. Review those manually. The helper does
-not traverse symlinks. Use `python3 -m atlas list` to inspect metadata; see the
+not traverse symlinks. Use `python3 -m atlas list` to inspect metadata. If you
+use Graphify, rerun its update after changing notes; see the
 [README](../README.md) for navigation and optional tools.

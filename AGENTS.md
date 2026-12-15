@@ -19,4 +19,5 @@ operator approval before sending content to an external or paid service.
 
 After preparing records, run `python3 -m atlas check` and inspect the relevant
 Markdown links and topic headings. Use `python3 -m atlas list` to confirm
-metadata coverage. Report unresolved items.
+metadata coverage. If you use Graphify, rerun its update so the graph matches
+the notes. Report unresolved items.

@@ -15,17 +15,17 @@ Research on how AI agents can do professional software engineering well, and on 
 
 ## Topics
 
-- Context: what an agent should know, when, and how much, and what makes context correct rather than merely small.
-- Intent: drawing out what a person wants early, finding the gaps, and keeping goals and constraints intact as work changes hands.
-- Decision governance: who decides what, how rules carry strength and are enforced, and how knowledge is promoted, revised or rolled back.
-- Orchestration: how work is split, delegated, coordinated and adapted, including coordination written as code rather than fixed sequences.
-- Verification: how results are checked independently of the agent that produced them, and when to escalate.
-- Information organization: naming, grouping and hierarchy that make code and records easy for agents to navigate.
-- State, concurrency and recovery: memory that outlasts a run, parallel agents and merging, and resuming after failure.
-- Cost and models: budgets, stopping, model choice, and how the model and the system around it interact.
-- Security and trust: boundaries that hold whether or not a model complies, and outside content treated as data rather than instructions.
-- Adoption: working on a fresh project versus an existing codebase with its own conventions.
-- The landscape: existing harnesses, methods and tools, studied as sources of ideas and evidence.
+- [Context](TOPICS.md#context): what an agent should know, when, and how much, and what makes context correct rather than merely small.
+- [Intent](TOPICS.md#intent): drawing out what a person wants early, finding the gaps, and keeping goals and constraints intact as work changes hands.
+- [Decision governance](TOPICS.md#decision-governance): who decides what, how rules carry strength and are enforced, and how knowledge is promoted, revised or rolled back.
+- [Orchestration](TOPICS.md#orchestration): how work is split, delegated, coordinated and adapted, including coordination written as code rather than fixed sequences.
+- [Verification](TOPICS.md#verification): how results are checked independently of the agent that produced them, and when to escalate.
+- [Information organization](TOPICS.md#information-organization): naming, grouping and hierarchy that make code and records easy for agents to navigate.
+- [State, concurrency and recovery](TOPICS.md#state-concurrency-and-recovery): memory that outlasts a run, parallel agents and merging, and resuming after failure.
+- [Cost and models](TOPICS.md#cost-and-models): budgets, stopping, model choice, and how the model and the system around it interact.
+- [Security and trust](TOPICS.md#security-and-trust): boundaries that hold whether or not a model complies, and outside content treated as data rather than instructions.
+- [Adoption](TOPICS.md#adoption): working on a fresh project versus an existing codebase with its own conventions.
+- [The landscape](TOPICS.md#the-landscape): existing harnesses, methods and tools, studied as sources of ideas and evidence.
 
 ## North stars
 
@@ -53,25 +53,18 @@ A finished framework, a product recommendation or settled answers. The research 
 
 ## Browse and contribute
 
-The recurring themes above were supplied with the project charter; this
-collection does not yet substantiate them. Check them against incoming evidence.
-The authoritative index is Git-tracked, linked Markdown; reading needs no
-Python. Browse the [subject map](TOPICS.md):
-
-[Context](TOPICS.md#context) · [Intent](TOPICS.md#intent) ·
-[Decision governance](TOPICS.md#decision-governance) ·
-[Orchestration](TOPICS.md#orchestration) · [Verification](TOPICS.md#verification) ·
-[Information organization](TOPICS.md#information-organization) ·
-[State, concurrency and recovery](TOPICS.md#state-concurrency-and-recovery) ·
-[Cost and models](TOPICS.md#cost-and-models) ·
-[Security and trust](TOPICS.md#security-and-trust) ·
-[Adoption](TOPICS.md#adoption) · [The landscape](TOPICS.md#the-landscape).
+This collection does not yet substantiate the recurring themes above; check
+them against incoming evidence. The index is linked Markdown, and reading it
+needs no Python. Each topic above links to its entry in the
+[subject map](TOPICS.md).
 
 Incoming public links and notes belong in `inbox/`; curated records belong in
 `library/`. These directories may be empty until material arrives. Follow
-[Organizing records](docs/organization.md) to add research. Do not put secrets
-or private material in this public repository, or publish third-party full
-texts without the necessary rights.
+[Organizing records](docs/organization.md) to add research: cite the source
+evidence, grade its strength, state whether it has been reproduced, and name
+the owner who approves any decision. Do not put secrets or private material in
+this public repository, or publish third-party full texts without the
+necessary rights.
 
 ## Navigate with Graphify
 
@@ -84,13 +77,16 @@ documents:
 uv tool install 'graphifyy==0.9.130'
 graphify --version
 GRAPHIFY_BACKEND=none graphify update . --no-cluster
+graphify explain 'README.md'
+graphify path 'README.md' 'organization.md'
 ```
 
-Run the update from the repository root. It writes `graphify-out/graph.json`;
-the graph contains document heading nodes and Markdown reference edges, not
-inferred semantic links. Use Graphify's `explain` or `path` commands to explore
-the graph, and return to the source notes to assess evidence. Rebuild generated
-graphs after the notes change.
+Run these from the repository root. The update writes the Git-ignored
+`graphify-out/graph.json`; the graph contains document heading nodes and
+Markdown reference edges, not inferred semantic links. `explain` describes one
+node's links and `path` traces a route between two nodes. Return to the source
+notes to assess evidence. Rerun the update whenever notes change so the graph
+matches them.
 
 Do not enable automatic external or paid extraction. Before sending content to
 any service, identify and pin the backend and obtain operator approval.
