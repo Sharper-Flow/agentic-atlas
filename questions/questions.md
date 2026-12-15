@@ -132,11 +132,13 @@ Copy this form into the register; replace prompts with supported details.
 - Evidence: the [rule text and enforcement synthesis](../syntheses/rule-text-and-enforcement.md)
   compares test passes under written guidance, voluntary escalation and
   prevention at direct tool calls; these are different outcomes, not a settled ranking.
-  [Charcoal found no same-rule comparison](../library/charcoal/09-agent-rules.md#enforcement-and-wording-have-not-been-compared-directly);
-  ImpossibleBench's read-only ablation comes closest, with the
-  [limits the synthesis states](../syntheses/rule-text-and-enforcement.md#what-would-settle-the-comparison).
+  [TellOnce compared the same rules as text and with checks](../syntheses/rule-text-and-enforcement.md#what-changes-when-the-rules-stay-the-same)
+  for simulated preferences, not repository edits. [ImpossibleBench varied
+  file access](../syntheses/rule-text-and-enforcement.md#what-would-settle-the-comparison)
+  but measured more than forbidden edits.
 - Evidence needed: matched tests of the same rule and tasks with written
-  guidance and enforcement; measure violations, false blocks, recovery, task
+  guidance and enforcement, including exceptions and tasks outside the rule's
+  scope; measure violations, false blocks, recovery, task
   utility and total cost across attempts.
 - Reopen if: models, rules, tool boundaries or task conditions change.
 
