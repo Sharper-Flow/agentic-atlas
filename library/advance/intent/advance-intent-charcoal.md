@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/Advance/tree/1b9ad6b937ebe029b6e14bfd3
 kind = "research report"
 date = "2026-12-11"
 topics = ["intent", "context"]
-related = ["charcoal-research-and-elicitation-loops", "charcoal-greenfield-context"]
+related = ["charcoal-research-and-elicitation-loops", "charcoal-greenfield-context", "chen-2026-reqclarifybench"]
 +++
 
 # Advance research: Charcoal and intent elicitation
@@ -26,7 +26,9 @@ The Advance [summary of Charcoal's research](https://github.com/Sharper-Flow/Adv
 
 supports: [Question quality and final alignment can diverge](../../charcoal/08-research-and-elicitation-loops.md#question-quality-and-final-alignment-can-diverge) — Advance synthesis, lines 5–18; both accounts report the same Chen et al. ReqClarifyBench study, not independent evidence. Both give 0.196 and 0.727; Charcoal also names the models and reports that a model judge scored alignment.
 
-supports: [Drafting helped before the first answer](../../charcoal/08-research-and-elicitation-loops.md#drafting-helped-before-the-first-answer) — Advance synthesis, lines 5–18; both accounts report the same ReqClarifyBench study, not independent evidence. Both give the per-benchmark scores; Advance adds the one-coding-model limit beside them.
+supports: [Better questions did not guarantee a better requirements document](../../chen-2026-reqclarifybench.md#better-questions-did-not-guarantee-a-better-requirements-document) — Advance synthesis, lines 5–18; Advance is a secondary read via Charcoal of the same study, not independent evidence. Both report 0.196 and 0.727.
+
+supports: [Drafting helped before the first answer](../../charcoal/08-research-and-elicitation-loops.md#drafting-helped-before-the-first-answer) — Advance synthesis, lines 5–18; both accounts report the same ReqClarifyBench study, not independent evidence. Charcoal's record gives the per-benchmark scores and notes the one-coding-model limit.
 
 supports: [A requirements draft helped before clarification](../../charcoal/03-greenfield-context.md#a-requirements-draft-helped-before-clarification) — Advance synthesis, lines 5–18; both accounts summarize the same ReqClarifyBench result, not independent evidence. Charcoal also cautions that the result does not establish an optimal specification length.
 
