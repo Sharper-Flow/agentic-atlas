@@ -51,3 +51,24 @@ Copy this form into the register; replace prompts with supported details.
   checking and escalation, including their scope and limitations.
 - Reopen if: new evidence or changed conditions materially challenge a
   scoped answer.
+
+## When do repository context files improve accepted results per unit cost?
+
+- Topic: [Context](../TOPICS.md#context),
+  [Information organization](../TOPICS.md#information-organization)
+- Status: investigating.
+- Evidence: [synthesis](../syntheses/do-repository-context-files-help-coding-agents.md).
+  With documentation in place on Python benchmarks, files did not
+  significantly improve success and raised inference USD per instance
+  ([Gloaguen et al.](../library/gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison));
+  with other documentation removed, generated files improved average success
+  ([appendix B](../library/gloaguen-2026-evaluating-agents-md.md#generated-files-improved-success-when-other-documentation-was-removed)).
+  Meta reports fewer tool calls and tokens per task on six tasks, with no
+  success counts
+  ([Ganeriwal et al.](../library/ganeriwal-2026-meta-precomputed-context-files.md#meta-reports-about-40-fewer-tool-calls-and-tokens-on-six-tasks)).
+- Evidence needed: matched tasks comparing no file, always-loaded and opt-in
+  files while varying how much other documentation is available; count all
+  attempts and their cost, and state what qualifies as an accepted result
+  (passing tests, human review or merge).
+- Reopen if: a new model, loading policy or level of existing documentation
+  changes the success and cost trade-off.

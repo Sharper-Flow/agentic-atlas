@@ -19,6 +19,13 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Charcoal’s guide to agentic coding context](library/charcoal/README.md)
 - [Charcoal’s tool surface: server payload versus loaded context](library/charcoal/charcoal-tool-surface.md)
 - [How a cited finding can miss the decision it should inform](library/charcoal/concern-and-evidence-linkage.md)
+- [CAFE(S)](library/houck-2026-cafes-context-quality.md)
+- [Lost in the Middle](library/liu-2024-lost-in-the-middle.md)
+- [Context Rot](library/hong-2025-context-rot.md)
+- [Meta precomputed context files](library/ganeriwal-2026-meta-precomputed-context-files.md)
+- [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
+- [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
+- [Do repository context files help coding agents?](syntheses/do-repository-context-files-help-coding-agents.md)
 
 ## Intent
 
@@ -32,6 +39,7 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Elicitation methods: turn an interview into checkable obligations](library/charcoal/11-elicitation-methods.md)
 - [Constraints by role: design choices and local obligations](library/charcoal/12-constraints-by-role.md)
 - [Charcoal’s guide to agentic coding context](library/charcoal/README.md)
+- [CAFE(S)](library/houck-2026-cafes-context-quality.md)
 
 ## Decision governance
 
@@ -55,6 +63,7 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Python SDK parallel input checks](library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - [Agent pitfall and recovery proposal](patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call)
+- [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
 
 ## Human supervision
 
@@ -95,6 +104,8 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 - [Charcoal’s source register and verification limits](library/charcoal/sources.md)
 - [Skill metadata](library/agent-skills-specification.md#skill-metadata-precedes-body-instructions)
 - [Skill discovery pitfall proposal](patterns/agent-pitfalls.md#skill-the-relevant-instruction-is-never-loaded)
+- [Meta precomputed context files](library/ganeriwal-2026-meta-precomputed-context-files.md)
+- [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
 
 ## State, concurrency and recovery
 
@@ -104,6 +115,7 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 - [Multi-agent failures: distinguish handoff loss, stopping and bad verification](library/charcoal/18-multi-agent-failures.md)
 - [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
 - [MCP recovery proposal](patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry)
+- [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
 
 ## Cost and models
 
@@ -113,6 +125,9 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 - [Greenfield context: what to specify before the first slice](library/charcoal/03-greenfield-context.md)
 - [Agent tooling: selection, feedback and the cost of exposure](library/charcoal/10-agent-tooling.md)
 - [Charcoal’s tool surface: server payload versus loaded context](library/charcoal/charcoal-tool-surface.md)
+- [Lost in the Middle](library/liu-2024-lost-in-the-middle.md)
+- [Context Rot](library/hong-2025-context-rot.md)
+- [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
 
 ## Security and trust
 
@@ -123,6 +138,7 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 - [Context quality: judge what an agent receives](library/charcoal/17-context-quality-cafes.md)
 - [OpenCode 2.4.1: what a before-tool hook actually stopped](library/charcoal/opencode-v2-tool-hook.md)
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
+- [CAFE(S)](library/houck-2026-cafes-context-quality.md)
 
 ## Adoption
 
@@ -131,6 +147,7 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 - [Greenfield context: what to specify before the first slice](library/charcoal/03-greenfield-context.md)
 - [Foundation order: settle constraints before they invalidate work](library/charcoal/04-foundation-order.md)
 - [Static checks: when diagnostic feedback helps](library/charcoal/13-static-checks.md)
+- [Meta precomputed context files](library/ganeriwal-2026-meta-precomputed-context-files.md)
 
 ## The landscape
 
