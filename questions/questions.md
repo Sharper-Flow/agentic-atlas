@@ -78,3 +78,21 @@ Copy this form into the register; replace prompts with supported details.
   (passing tests, human review or merge).
 - Reopen if: a new model, loading policy or level of existing documentation
   changes the success and cost trade-off.
+
+## Where should review sit in an agentic development workflow, and what makes it independent?
+
+- Topic: [Verification](../TOPICS.md#verification),
+  [Orchestration](../TOPICS.md#orchestration)
+- Status: investigating.
+- Scope: compares review inside the development loop, after each step and
+  before integration, with a separate review of the pull request. Covers
+  human-authored and agent-authored changes, and reviews by humans, the same
+  model or a different agent.
+- Evidence: none curated yet. An Exa search for public sources ran on
+  2026-12-14.
+- Evidence needed: comparisons of defect detection and rework cost by review
+  timing and change size. Evaluations of whether a model catches its own
+  errors, compared with a separate reviewer. Measured outcomes of reviewer
+  roles in agent frameworks and of pull-request review by AI tools.
+- Reopen if: new evidence or changed conditions materially challenge a
+  scoped answer.
