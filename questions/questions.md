@@ -46,7 +46,9 @@ Copy this form into the register; replace prompts with supported details.
 - Status: investigating.
 - Evidence: the [judgment synthesis](../syntheses/human-judgment-with-agents.md)
   compares mixed collaboration results, incorrect persuasive output and
-  interventions that did not eliminate over-reliance.
+  interventions that did not eliminate over-reliance. Expert debugging of
+  human-written Pascal and a conceptual account of intuition do not directly
+  measure experts judging agent output.
 - Evidence needed: matched studies of expert and novice judgment, presentation,
   verification, independent outcomes and all human effort in agent work.
 - Reopen if: models, tasks, expertise or presentation change, or new evidence
