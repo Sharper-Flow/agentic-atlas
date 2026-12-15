@@ -54,12 +54,14 @@ and the glossary's [context](concepts/glossary.md#context) and [peak request con
 - [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
 - [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
 - [Do repository context files help coding agents?](syntheses/do-repository-context-files-help-coding-agents.md)
+- [OpenCode v2.5.1 source: Code Mode placement, compaction and file edits](library/opencode-v2-5-1-source.md)
 - Cases: [instruction budget](experiences/goost-instruction-budget.md),
   [truncated report](experiences/advance-report-truncation.md),
   [resume context](experiences/concord-resume-context.md),
   [missing screenshot requirement](experiences/concord-instruction-pilot.md).
 - Lessons: [preserve executable instructions](lessons/preserve-executable-instructions.md),
-  [restore working state](lessons/restore-working-state.md).
+  [restore working state](lessons/restore-working-state.md),
+  [judge prompt-cache savings by the binding meter](lessons/judge-prompt-cache-savings-by-the-binding-meter.md).
 
 ## Intent
 
@@ -141,6 +143,9 @@ First-hand: [dynamic route and protected fence](experiences/advance-execution-de
 [architecture enforcement and parallel integration](experiences/advance-architecture-design.md#enforcement-and-parallel-integration).
 The [delegation and verification synthesis](syntheses/advance-delegation-and-verification.md) separates findings from open questions.
 
+- [Anthropic on workflows and agents](library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents)
+- [Anthropic on framework abstraction](library/anthropic-building-effective-agents.md#anthropic-cautions-that-framework-abstraction-can-hide-prompts-and-invite-complexity)
+- [Choosing an agent](patterns/capability-design.md#agent)
 - [Foundation order: settle constraints before they invalidate work](library/charcoal/04-foundation-order.md)
 - [Research and elicitation: carry answers into the specification](library/charcoal/08-research-and-elicitation-loops.md)
 - [Constraints by role: design choices and local obligations](library/charcoal/12-constraints-by-role.md)
@@ -208,6 +213,11 @@ See the [open verification question](questions/questions.md#how-are-results-inde
 [delegation and verification synthesis](syntheses/advance-delegation-and-verification.md)
 and the [scope-change lesson](lessons/advance-scope-changes.md).
 
+- [CLI output guidance](library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams)
+- [CLI exit-code guidance](library/cli-interface-guidelines.md#cli-guidelines-recommend-success-and-failure-exit-codes)
+- [CLI interactivity guidance](library/cli-interface-guidelines.md#cli-guidelines-recommend-noninteractive-input-behavior)
+- [Choosing a CLI tool](patterns/capability-design.md#cli-tool)
+- [Choosing an MCP tool](patterns/capability-design.md#mcp-tool)
 - [Task briefs: name the outcome and its proof](library/charcoal/01-task-briefs.md)
 - [Architecture documentation: explain where to change and what must remain true](library/charcoal/06-architecture-documentation.md)
 - [Research and elicitation: carry answers into the specification](library/charcoal/08-research-and-elicitation-loops.md)
@@ -257,6 +267,7 @@ First-hand: [code-map selection and unrun pilot](experiences/advance-retrieval-o
 [governance schema inconsistency](experiences/advance-governance-design.md#example-a-schema-developed-an-internal-inconsistency);
 [architecture components and stores](experiences/advance-architecture-design.md#components-stores-and-boundaries).
 
+- [Choosing a skill](patterns/capability-design.md#skill)
 - [Repository structure: make the root a map, not a manual](library/charcoal/05-repository-structure.md)
 - [Architecture documentation: explain where to change and what must remain true](library/charcoal/06-architecture-documentation.md)
 - [Plans versus durable docs: keep knowledge with a continuing use](library/charcoal/14-plans-versus-durable-docs.md)
@@ -300,7 +311,8 @@ The [scope-change lesson](lessons/advance-scope-changes.md) draws a design-revie
   [Advance to Concord](experiences/advance-to-concord.md),
   [parallel migration](experiences/concord-parallel-migration.md),
   [refusals that blocked recovery](experiences/concord-refusal-replay.md),
-  [post-commit checkpoint](experiences/concord-durable-acknowledgement.md).
+  [post-commit checkpoint](experiences/concord-durable-acknowledgement.md),
+  [OpenCode host tuning across a major upgrade](experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lessons: [one writer per fact](lessons/one-writer-per-fact.md),
   [recover after refusal](lessons/recover-after-refusal.md).
 
@@ -341,10 +353,18 @@ and the [scope-change lesson](lessons/advance-scope-changes.md).
 - [Lost in the Middle](library/liu-2024-lost-in-the-middle.md)
 - [Context Rot](library/hong-2025-context-rot.md)
 - [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
-- Cases: [registry cost](experiences/concord-registry-cost.md),
-  [delegation cutoff and coordination cost](experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope).
-- Lesson: [count operator work](lessons/count-operator-work.md).
+- [Anthropic on agent cost and stopping](library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents)
+- [Capability design costs](patterns/capability-design.md#trade-offs-and-cost-per-accepted-result)
 - [Cross-model review cost and regressions](library/code-review/xiang-2026-cross-model-code-review.md)
+- [Anthropic API rate limits: cache-aware input token limits](library/anthropic-api-rate-limits.md)
+- [Anthropic help: usage limit best practices](library/anthropic-usage-limit-best-practices.md)
+- [OpenCode v2.5.1 source: Code Mode placement, compaction and file edits](library/opencode-v2-5-1-source.md)
+- Cases: [registry cost](experiences/concord-registry-cost.md),
+  [delegation cutoff and coordination cost](experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope),
+  [OpenCode host tuning across a major upgrade](experiences/opencode-host-tuning-across-a-major-upgrade.md).
+- Lessons: [count operator work](lessons/count-operator-work.md),
+  [judge prompt-cache savings by the binding meter](lessons/judge-prompt-cache-savings-by-the-binding-meter.md),
+  [recheck harness tuning after a major upgrade](lessons/recheck-harness-tuning-after-a-major-upgrade.md).
 
 ## Security and trust
 
@@ -402,3 +422,6 @@ See the glossary's [agent](concepts/glossary.md#agent), [harness](concepts/gloss
 - [Charcoal’s tool surface: server payload versus loaded context](library/charcoal/charcoal-tool-surface.md)
 - [OpenCode 2.4.1: what a before-tool hook actually stopped](library/charcoal/opencode-v2-tool-hook.md)
 - [Charcoal’s source register and verification limits](library/charcoal/sources.md)
+- [OpenCode v2.5.1 source: Code Mode placement, compaction and file edits](library/opencode-v2-5-1-source.md)
+- Case: [OpenCode host tuning across a major upgrade](experiences/opencode-host-tuning-across-a-major-upgrade.md).
+- Lesson: [recheck harness tuning after a major upgrade](lessons/recheck-harness-tuning-after-a-major-upgrade.md).
