@@ -5,7 +5,7 @@ source = "Laban, P., Hayashi, H., Zhou, Y., Neville, J. LLMs Get Lost In Multi-T
 kind = "preprint"
 date = "2025-05-09"
 topics = ["intent", "context"]
-related = []
+related = ["charcoal-greenfield-context"]
 +++
 
 # LLMs Get Lost In Multi-Turn Conversation
@@ -18,6 +18,10 @@ related = []
 - Stale triggers: newer models; tests with real users rather than a simulator;
   agent harnesses that consolidate requirements before acting.
 - Topics: [Intent](../../TOPICS.md#intent), [Context](../../TOPICS.md#context).
+- Secondary account: Charcoal's
+  [greenfield context chapter](../charcoal/03-greenfield-context.md#defer-speculative-detail-not-binding-constraints)
+  cites this study, through a reviewer report, as indirect support for
+  deferring speculative detail. Same study, not independent evidence.
 
 ## Evaluation setup
 

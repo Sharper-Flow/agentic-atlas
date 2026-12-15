@@ -58,6 +58,9 @@
 - [Liu, Agents Cannot Hand Over What They Have Not Yet Understood, arXiv 2611.18642](https://arxiv.org/abs/2611.18642):
   deferred; measures loss of learned knowledge through handoff notes, which
   bears more on state and recovery than on constraints.
+  Update: curated in the
+  [State, concurrency and recovery batch](2026-12-state-concurrency-recovery-batch-1.md)
+  as [liu-2026-agents-cannot-hand-over](../library/liu-2026-agents-cannot-hand-over.md).
 - [Dongre et al., Drift No More? Context Equilibria in Multi-Turn LLM Interactions, arXiv 2510.07777](https://arxiv.org/abs/2510.07777):
   deferred; goal drift in conversation, to assess against Arike and Menon in a
   follow-up.
@@ -69,23 +72,47 @@
   and [Zhang et al., MemoSync, arXiv 2611.24165](https://arxiv.org/abs/2611.24165):
   deferred to decision governance; they turn user corrections into lasting
   rules. The earlier notes call TellOnce's method "TRACE".
+  Update: all three curated in the
+  [Decision governance batch](2026-12-decision-governance-batch-1.md) as
+  [zhou-2026-tellonce](../library/decision-governance/zhou-2026-tellonce.md),
+  [vahdat-2026-decision-context](../library/decision-governance/vahdat-2026-decision-context.md)
+  and [zhang-2026-memosync](../library/decision-governance/zhang-2026-memosync.md).
 - [Zhang et al., PatchBoard, arXiv 2605.29313](https://arxiv.org/abs/2605.29313),
   [Margalit et al., Governed Shared Memory, arXiv 2606.24535](https://arxiv.org/abs/2606.24535),
   [Gao et al., GVS5H ledger-based control, arXiv 2608.26480](https://arxiv.org/abs/2608.26480)
   and [Li et al., Self-Compacting Language Model Agents, arXiv 2606.23525](https://arxiv.org/abs/2606.23525):
   deferred to orchestration and to state and recovery; shared-state and
   compaction mechanisms rather than measurements of intent.
+  Update: GVS5H curated in the
+  [Orchestration batch](2026-12-orchestration-batch-1.md) as
+  [gao-2026-gvs5h-self-orchestration](../library/orchestration/gao-2026-gvs5h-self-orchestration.md);
+  the other three remain uncurated.
 - [Cemri et al., Why Do Multi-Agent LLM Systems Fail?, arXiv 2503.13657](https://arxiv.org/abs/2503.13657),
   [Anchan et al., Attention Tax, Handoff Tax, arXiv 2610.06069](https://arxiv.org/abs/2610.06069),
   [Barbaste et al., Harness Engineering, arXiv 2609.00006](https://arxiv.org/abs/2609.00006)
   and [Zhang et al., Agentic Context Engineering, arXiv 2510.04618](https://arxiv.org/abs/2510.04618):
   deferred to orchestration, the landscape and context.
+  Update: Attention Tax curated in the
+  [Orchestration batch](2026-12-orchestration-batch-1.md) as
+  [anchan-2026-attention-tax-handoff-tax](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md),
+  and Harness Engineering in the
+  [landscape batch](2026-12-the-landscape-batch-1.md) as
+  [barbaste-2026-harness-engineering-eleven-systems](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md);
+  Cemri et al. and Agentic Context Engineering remain uncurated.
 - [Cognition, Don't Build Multi-Agents](https://cognition.com/blog/dont-build-multi-agents)
   and [Cognition, Multi-agents working](https://cognition.com/blog/multi-agents-working):
   deferred to orchestration; practitioner positions.
+  Update: both curated in the
+  [Orchestration batch](2026-12-orchestration-batch-1.md) as
+  [cognition-2025-dont-build-multi-agents](../library/orchestration/cognition-2025-dont-build-multi-agents.md)
+  and [cognition-2026-multi-agents-working](../library/orchestration/cognition-2026-multi-agents-working.md).
 - Anthropic engineering posts on [harnesses for long-running agents](https://anthropic.com/engineering/effective-harnesses-for-long-running-agents)
   and [harness design for long-running apps](https://anthropic.com/engineering/harness-design-long-running-apps):
   deferred to orchestration and state; vendor guidance.
+  Update: the first post is curated in the
+  [State, concurrency and recovery batch](2026-12-state-concurrency-recovery-batch-1.md) as
+  [young-2025-anthropic-long-running-agent-harnesses](../library/young-2025-anthropic-long-running-agent-harnesses.md);
+  the second remains uncurated.
 
 ## Knowledge changes
 

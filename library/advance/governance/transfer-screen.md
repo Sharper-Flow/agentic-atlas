@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd3
 kind = "research note"
 date = "2026-12-11"
 topics = ["verification", "orchestration", "context"]
-related = ["advance-execution-verification", "advance-checks-threat-evidence", "charcoal-test-strategy", "charcoal-agent-rules", "charcoal-communicating-with-agents"]
+related = ["advance-execution-verification", "advance-checks-threat-evidence", "charcoal-test-strategy", "charcoal-agent-rules", "charcoal-communicating-with-agents", "sion-2026-who-verifies-the-builder"]
 +++
 
 # Evidence corrections and transfer screen
@@ -46,6 +46,12 @@ evidence the release gate blocked a correct program in 14 of 15 units, against
 none for builder-only checking, so a fresh-context approver can over-reject.
 The author grades the evidence L-M from a summary read of one preprint;
 artifact functionality and independent reproduction are unknown.
+
+Atlas reads the full text in
+[Sion and April](../../verification/sion-2026-who-verifies-the-builder.md#a-verifier-from-another-provider-detected-fewer-faults-than-the-same-model-verifier);
+same study, not independent evidence. It confirms the replacement design and
+the provider-capability confound. The harness bug affected 282 of the 323
+tests counted as invalid, not 282 of all 323 verifier tests (§VI-E).
 
 ### Protected tests and parallelism have bounded evidence
 

@@ -70,8 +70,13 @@ related = ["gloaguen-2026-evaluating-agents-md"]
   Django and matplotlib that models already know from pretraining, unlike
   Meta's proprietary code (discussion of related work).
 - Evidence and conditions: a hypothesis offered by Meta's authors, not tested
-  in the post. Neither source establishes how familiar the models were with
-  the repositories.
+  in the post. Gloaguen et al. report a
+  [contamination check](gloaguen-2026-evaluating-agents-md.md#success-did-not-differ-consistently-before-and-after-model-knowledge-cutoffs)
+  that split CTXbench by whether each pull request predates the model's
+  knowledge cutoff and found no significant or consistent difference (appendix
+  B, figure 14). That check uses issue timing as a proxy; it does not measure
+  how familiar the models were with the repositories, so the hypothesis
+  remains untested.
 - Source quality and rationale: limited; a plausible scope distinction without
   a test.
 - Independent reproduction: not applicable.

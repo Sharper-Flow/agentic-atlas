@@ -53,6 +53,8 @@
   it as small and underpowered.
 - ["When Instruction Files Go Stale", arXiv 2611.09802](https://arxiv.org/abs/2611.09802):
   duplicate avoided; being curated in the parallel Verification batch.
+  Update: curated in the Decision governance batch as
+  [mehtiyev-2026-stale-instruction-files](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md).
 - ["Reverse Engineering User Stories from Code using Large Language Models", arXiv 2509.19587](https://arxiv.org/abs/2509.19587):
   deferred; competitive-programming snippets scored by text similarity.
 - [CodeWiki, arXiv 2510.24428](https://arxiv.org/abs/2510.24428):

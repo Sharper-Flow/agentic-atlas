@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd3
 kind = "research note"
 date = "2026-12-11"
 topics = ["decision-governance", "state-concurrency-and-recovery"]
-related = []
+related = ["mehtiyev-2026-stale-instruction-files"]
 +++
 
 # Promotion, rollback and stale records
@@ -39,6 +39,15 @@ three cases and small seeded bugs as limits. Semantic staleness was not
 tested. The note grades this M but narrow; independent reproduction and
 artifact functionality are unknown. It does not establish that all stale
 rules are followed or that success never changes.
+
+Atlas reads the paper directly in
+[Mehtiyev et al.](../../decision-governance/mehtiyev-2026-stale-instruction-files.md#agents-worked-around-stale-lines-but-none-repaired-the-file);
+same study, not independent evidence. Two figures above differ from the
+paper. Of the 133 encounters, 130 reached the current target, 98 after a
+repository search and 32 directly (table III), so "recovered by searching"
+covers 98, not 130. The paper codes suggested repairs only for the 133
+encounters (0 of 133); "none of 732 runs" applies to edits of the
+instruction file, not to proposed fixes.
 
 ### Undoing authority differs from invalidating dependent work
 

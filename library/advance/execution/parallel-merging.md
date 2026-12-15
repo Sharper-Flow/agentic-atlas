@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd3
 kind = "research report"
 date = "2026-12-11"
 topics = ["orchestration", "state-concurrency-and-recovery", "verification"]
-related = []
+related = ["xia-2026-passes-alone-fails-together", "subramanian-2026-mergegym-lineage"]
 +++
 
 # Advance research on parallel agents and merging
@@ -24,4 +24,4 @@ The [report](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14b
 
 ### Semantic interference rates cannot be transferred between samples
 
-The [report](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/parallel-agents-merging/01-findings.md#L27) summarizes *Passes Alone, Fails Together* (arXiv 2609.25396). Constructed tasks on 12 Django helpers showed interference in 105 of 108 runs; mined Django pull-request pairs showed 1 event in 834 runs on 417 pairs. The authors say the constructed rate does not estimate practice and that review may hide collisions. Neither sample measures unreviewed parallel agent work. Separately, [MergeGym](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/parallel-agents-merging/01-findings.md#L22) (arXiv 2610.04779, abstract only) found that 47.3% of the textual conflicts among 715 real pull-request pairs occurred although the authored file sets were disjoint. The report grades both M to L; independent reproduction is unknown.
+The [report](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/parallel-agents-merging/01-findings.md#L27) summarizes *Passes Alone, Fails Together* (arXiv 2609.25396). Constructed tasks on 12 Django helpers showed interference in 105 of 108 runs; mined Django pull-request pairs showed 1 event in 834 runs on 417 pairs. The authors say the constructed rate does not estimate practice and that review may hide collisions. Neither sample measures unreviewed parallel agent work. Separately, [MergeGym](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/parallel-agents-merging/01-findings.md#L22) (arXiv 2610.04779, abstract only) found that 47.3% of the textual conflicts among 715 real pull-request pairs occurred although the authored file sets were disjoint. The report grades both M to L; independent reproduction is unknown. Atlas reads both papers directly: [Xia et al.](../../xia-2026-passes-alone-fails-together.md#constructed-interface-changes-on-real-django-helpers-caused-interference-in-97-of-runs), whose figures match this summary, and [MergeGym](../../subramanian-2026-mergegym-lineage.md#nearly-half-of-textual-conflicts-occurred-between-pull-requests-with-disjoint-authored-files), from the full text. Each is the same study as summarized here, not independent evidence.

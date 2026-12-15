@@ -43,8 +43,8 @@ related = ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "ganeriwal-20
   authors name measurement as future work.
 - Evidence and conditions: a definition and position paper. Its support is
   cited cases, incidents and prior literature (32 references), not a new study.
-- Source quality and rationale: authoritative for what the authors define,
-  since the definition is theirs; limited as evidence that using the framework
+- Source quality and rationale: not graded as evidence for the definition,
+  which is the authors' own; limited as evidence that using the framework
   improves outcomes, because no method or data is reported. The authors'
   reputation does not supply that evidence.
 - Independent reproduction: not applicable; there is no result to reproduce.
@@ -66,8 +66,9 @@ related = ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "ganeriwal-20
   the others miss.
 - Evidence and conditions: conceptual argument; each property is illustrated
   with cited failures.
-- Source quality and rationale: authoritative as the authors' definition;
-  limited as evidence, because the taxonomy is argued, not tested.
+- Source quality and rationale: not graded as evidence for the taxonomy,
+  which is the authors' own definition; limited as evidence that using it
+  improves outcomes, because the taxonomy is argued, not tested.
 - Independent reproduction: unknown; no study of the taxonomy's validity was found.
 - Applicability: the "translation from intent into context" layer; the
   authors exclude model evaluation and harness design.
