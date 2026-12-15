@@ -24,7 +24,10 @@ unverified claims of completion or a second copy of authority were removed.
 
 1. **Proof moved from documents to behaviour.** Checks that a document was
    cited, hashed or registered were removed after they cost upkeep without
-   proving behaviour. Surviving checks bind proof to what ran.
+   proving behaviour. Surviving checks bind proof to what ran. One removal
+   ran the other way: retiring Concord's worker launcher gave up mechanical
+   attestation of which subagent produced a result
+   ([report identity](../experiences/concord-report-identity.md#uncertainty-and-follow-up)).
 2. **Autonomy and human checkpoints changed together.** Agents gained room to
    work between checkpoints. Removing the last checkpoint, or requiring a
    separate approval for every item, each drew a correction.
