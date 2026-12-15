@@ -20,4 +20,8 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - run: python3 scripts/collection_stats.py --check || { echo "::error::README counts or graphics are stale. Run python3 scripts/collection_stats.py and commit the regenerated files."; exit 1; }
+      - run: |
+          python3 scripts/collection_stats.py --check || {
+            echo "::error::Collection stats check failed. If generated files are stale, run python3 scripts/collection_stats.py and commit the regenerated files."
+            exit 1
+          }
