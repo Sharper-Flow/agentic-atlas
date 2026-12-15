@@ -25,9 +25,11 @@ possible implementation, not a prerequisite for this proposal.
 
 If a required check fails on the proposed landing state, hold the change
 even if the cause is unknown. This also applies to a newly discovered
-requirement. To attribute the failure to an interaction, run the same check
-on each change alone against the same base. Both must pass. A check that
-cannot run against one change alone is not a pass for that change.
+requirement. To test whether the changes interact, use the same check, base,
+test inputs and environment for each change alone and for the combination.
+Both changes must pass alone, and the combined-only failure must be
+reproducible. A check that cannot run against one change alone is not a pass
+for that change.
 
 For example, suppose a page shows unescaped user names, and two parallel edits
 each fix this in a different file. One edit HTML-escapes names where the
@@ -38,11 +40,12 @@ the page shows `Tom &amp; Jerry`. A combined-state test that saves
 `Tom & Jerry` through the service, renders the page and asserts the visible
 text is `Tom & Jerry` fails on the landing state. Keep the raw name in storage,
 escape it in the HTML template and rerun the check on the combined change.
-If the same end-to-end check passes with either edit alone on the same base,
-its failure together identifies an interaction. If the check is new and has
-only been run on the combination, the failure still blocks acceptance, but
-does not yet establish an interaction. This is a hypothetical illustration,
-not a reported incident; neither edit's own tests would catch it.
+If the same end-to-end check passes with either edit alone and consistently
+fails with both under the same conditions, the result identifies an
+interaction. If the check has only been run on the combination, the failure
+still blocks acceptance but does not yet establish an interaction. This is a
+hypothetical illustration, not a reported incident; neither edit's own tests
+would catch it.
 
 ## Evidence and counterevidence
 

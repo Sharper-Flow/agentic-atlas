@@ -132,8 +132,9 @@ Copy this form into the register; replace prompts with supported details.
 - Scope: coding agents making repository changes, starting with restrictions
   on which files they may edit.
 - Evidence: the [rule text and enforcement synthesis](../syntheses/rule-text-and-enforcement.md)
-  compares test passes under written guidance, voluntary escalation and
-  prevention at direct tool calls; these are different outcomes, not a settled ranking.
+  distinguishes test passes under written guidance from changes in hacking
+  rates with voluntary escalation and prevention of direct calls in a mock
+  tool-veto test. These outcomes do not rank the controls.
   [TellOnce compared the same rules as text and with run-time checks](../syntheses/rule-text-and-enforcement.md#what-changes-when-the-rules-stay-the-same)
   for simulated preferences, not repository edits, and the checks used more
   computation. [ImpossibleBench varied
