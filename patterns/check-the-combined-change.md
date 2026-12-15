@@ -23,24 +23,26 @@ the old result no longer proves the new combination: construct and check the
 new landing state before accepting it. A serialized, test-gated queue is one
 possible implementation, not a prerequisite for this proposal.
 
-For example, suppose a price producer and display consumer are in different
-files. Both currently use integer dollars. One edit changes the producer to
-emit integer cents, and its unit tests check cents. Independently, another edit
-formats the consumer's integer input as dollars; its unit tests use dollar
-fixtures. Each edit passes its own tests and the files merge cleanly. Together,
-a $10 price is emitted as 1000 and displayed as $1,000. A combined-state
-integration test that sends a $10 price through the producer and consumer and
-asserts `$10` catches this interaction. This is a hypothetical illustration,
-not a reported incident; a test that only repeats the unit fixtures would miss
-it.
+For example, suppose a page shows unescaped user names, and two parallel edits
+each fix this in a different file. One edit HTML-escapes names where the
+profile service stores them; the other escapes names where the page template
+renders them. Either edit alone renders `Tom & Jerry` correctly and passes its
+own tests, and the files merge cleanly. Together, the name is escaped twice and
+the page shows `Tom &amp; Jerry`. A combined-state test that saves
+`Tom & Jerry` through the service, renders the page and asserts the visible
+text is `Tom & Jerry` fails on the landing state. Keep the raw name in storage,
+escape it in the HTML template and rerun the check on the combined change.
+This is a hypothetical illustration, not a reported incident; neither edit's
+own tests would catch it.
 
 ## Evidence and counterevidence
 
 [Advance's secondary research summary](../library/advance/execution/parallel-merging.md#clean-text-merges-do-not-establish-a-working-integration)
-reports a human-developer study across nine open-source systems. Its claim that
-a third of clean merges broke build or tests has an unclear denominator: a
-breakdown of 5,355 merges in three systems gives 76% clean, 1% build failures
-and 6% test failures. Methods and data were not independently checked.
+reports a human-developer study across nine open-source systems. The summary's
+claim that a third of clean merges broke build or tests has an unclear
+denominator: a breakdown of 5,355 merges in three systems gives 76% clean, 1%
+build failures and 6% test failures. Methods and data were not independently
+checked.
 
 The same [summary of semantic interference](../library/advance/execution/parallel-merging.md#semantic-interference-rates-cannot-be-transferred-between-samples)
 reports 105 of 108 runs with interference in constructed tasks on 12 Django
