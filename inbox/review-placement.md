@@ -138,6 +138,8 @@ Model self-review and agent review:
 - [Ram et al. 2018](https://doi.org/10.1145/3236024.3236080): the preprint
   returned HTTP 403. [Google small CLs guide](https://google.github.io/eng-practices/review/developer/small-cls.html):
   practice guidance, not evidence.
+- Not located through the search: Foka et al. 2013 and 2016,
+  Kalliamvakou et al. 2014 and Krohn et al. 2019. A later search could retry.
 - [Practitioner proposal, anthropics/claude-code#72206](https://github.com/anthropics/claude-code/issues/72206):
   a user report without measurement.
 - [Bossavit, The Leprechauns of Software Engineering](https://leanpub.com/leprechauns):
@@ -145,13 +147,14 @@ Model self-review and agent review:
 
 ### Rejected
 
-- Madeyski 2008 on pair programming: measures test-suite quality, not review.
-- An IEEE Access paper on automated review in DevOps pipelines: not fetched,
-  and its developer sample is small.
-- MetaGPT: its role ablation does not isolate the QA role, so it cannot speak
-  to a reviewer's contribution.
-- Not located: Foka et al. 2013 and 2016, Kalliamvakou et al. 2014,
-  Krohn et al. 2019.
+- Madeyski 2008, "Impact of pair programming on thoroughness and fault
+  detection effectiveness of unit test suites": measures test-suite quality,
+  not review. Seen in search results only; not fetched.
+- Nawnit Kumar, "Automated Code Review in DevOps Pipelines using Artificial
+  Intelligence", IEEE Access: seen in search results only; not fetched, and
+  its reported developer sample is small.
+- [MetaGPT](https://arxiv.org/abs/2308.00352): its role ablation does not
+  isolate the QA role, so it cannot speak to a reviewer's contribution.
 
 ## Knowledge changes
 

@@ -33,11 +33,11 @@ independent reproduction are unknown. Applicability to code review depends
 on the task, model and feedback; individual underlying studies were not
 verified for this record.
 
-**Supports and qualifies**
+**Qualifies**
 [Huang et al.'s intrinsic correction result](huang-2024-llms-cannot-self-correct.md#intrinsic-correction-lowered-final-accuracy-in-the-tested-reasoning-tasks):
 the survey abstract reports similar limits on prompted feedback, but allows
-task-specific exceptions and reviews broader work rather than independently
-reproducing Huang's experiments.
+exceptions for tasks exceptionally suited to self-correction. It reviews
+broader work and does not independently reproduce Huang's experiments.
 
 ### Reliable external feedback and fine-tuning can enable correction
 
