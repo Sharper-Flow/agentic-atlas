@@ -25,11 +25,10 @@ relations, and [Organizing records](organization.md) for record requirements.
 In a synthesis, lead with the best scoped answer to the question, even when
 the answer is unresolved. Explain agreement, conflicting evidence and scope
 differences before drawing an inference; distinguish the inference from the
-source claims. Call results conflicting only when they measure the same outcome
-in an overlapping scope, as for a
-[contradicts relation](evidence.md#claim-relations). When tasks, conditions or
-measures differ or are unknown, say the results differ and cannot yet be
-compared. State what remains unknown and what evidence could change the
+source claims. Call results [contradictory](evidence.md#claim-relations) only
+when they disagree about the same outcome in an overlapping scope. If missing
+details or differences in tasks, conditions or measures prevent a fair
+comparison, explain why. State what remains unknown and what could change the
 answer. Do not imply independent confirmation when reports share a study or run.
 
 Use plain, active technical prose. Name the actor and the thing acted on; define
@@ -43,7 +42,7 @@ Remove padding, not qualifications or context needed to interpret a claim.
 The following passages are **synthetic illustrations, not evidence**. They do
 not describe real studies or records; they show wording, not citations.
 
-### Source passage
+### Source passage (fictional)
 
 Before: “The tool doubled productivity and proves agents save time.”
 
@@ -52,7 +51,7 @@ tool and 4 of 10 without it. Completion is not elapsed time; the passage reports
 no time measurement and no study design that would support a causal claim.”
 In a real record, link the claim to the source and its locator.
 
-### Synthesis
+### Synthesis (fictional)
 
 Before: “The evidence agrees that the tool improves productivity.”
 
@@ -83,7 +82,8 @@ Read each changed section on its own, then follow its links:
 
 ## Choose a form
 
-For public research start with [intake](../inbox/intake.md) and the
+For public research start with [intake](../inbox/intake.md), the
+[batch form](../inbox/intake.md#batch-template) and the
 [source record template](../library/record-template.md). For first-hand work,
 follow [retrospective ingestion](retrospectives.md), including disclosure
 clearance before any write, then use the
@@ -92,5 +92,6 @@ clearance before any write, then use the
 [anti-pattern](../anti-patterns/anti-patterns.md#template) form as warranted.
 For cross-source work use the [synthesis form](../syntheses/syntheses.md#compact-template);
 for proposals use the [pattern form](../patterns/patterns.md#template).
-The [question register](../questions/questions.md) and
-[glossary](../concepts/glossary.md) hold questions and terms, not findings.
+Use the [question form](../questions/questions.md#question-template) for a
+research question and the [term form](../concepts/glossary.md#term-template)
+for a working definition.
