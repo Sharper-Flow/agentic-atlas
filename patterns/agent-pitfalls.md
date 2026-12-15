@@ -109,10 +109,10 @@ not guarantee duplicate writes will be suppressed.
 invalid request only when authorized. After a timeout or uncertain write,
 reconcile authoritative state before retrying. A stale or incomplete negative
 read does not disprove an effect; even an accurate absence now is inconclusive
-if the original write could still commit. Retry only if the original ended
-without effect or the receiver still guarantees deduplication for this
-action's key. Otherwise stop and report uncertainty. A confirmed effect
-needs no replay.
+if the original write could still commit. Retry only after confirming that
+the original ended without effect. Otherwise, replay only with the original
+key while the receiver still guarantees deduplication for it, or stop and
+report uncertainty. A confirmed effect needs no replay.
 
 **When building.** Surface both error channels, preserve actionable details,
 and document effect state, safe reconciliation and idempotency for writes.
@@ -125,8 +125,9 @@ For a distinct action by an old worker, a retained key for the first action is
 not fencing. Advance's [fencing summary](../library/advance/execution/recovery.md#lease-expiry-alone-cannot-fence-an-old-writer)
 describes a receiver rejecting an older token after seeing a newer one;
 [Concord's comparison](../library/concord/mechanism-hardening.md#checkpoint-recovery-does-not-restore-every-external-effect)
-describes a log filtering stale leader epochs, not an implementation of
-Concord's proposed attempt fencing. These are secondary or vendor accounts, not
+cites Restate's log ignoring appends from a superseded partition leader's
+lower epoch, which is not an implementation of Concord's proposed attempt
+fencing. These are secondary or vendor accounts, not
 evidence that MCP provides fencing; independent reproduction is unknown.
 Validate structured results when the tool provides an
 [output schema](../library/mcp-2026-07-28.md#tool-definitions-permit-expressive-schemas-but-do-not-prove-correct-use).
@@ -143,13 +144,13 @@ distinct error handling, not success. Simulate four lost responses:
   and read before the effect becomes visible. Expect the caller to report
   uncertainty and stop, not replay with the expired key.
 
-Try two races. Worker A's write remains in flight while an
-accurate read finds no effect. A replay of the same action with a retained key
-should produce at most one effect. Separately, after the receiver sees worker B's
-newer authority token, paused worker A issues a distinct action with an older
-token: expect the receiver to reject it. If the receiver cannot deduplicate the
-replay or check that token, the recovering caller should stop issuing writes and
-report uncertainty; stopping that caller does not fence worker A. These are
+Try two races. Worker A's write remains in flight while recovering worker B's
+accurate read finds no effect. Worker B's replay of the same action with the
+retained key should produce at most one effect. Separately, after the receiver
+sees worker B's newer authority token, paused worker A issues a distinct action
+with an older token: expect the receiver to reject it. If the receiver cannot
+deduplicate the replay or check that token, worker B should stop issuing writes
+and report uncertainty; stopping worker B does not fence worker A. These are
 proposed checks, not observed results.
 
 ## Check: apparent success does not establish a pass

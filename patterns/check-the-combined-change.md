@@ -23,12 +23,13 @@ the old result no longer proves the new combination: construct and check the
 new landing state before accepting it. A serialized, test-gated queue is one
 possible implementation, not a prerequisite for this proposal.
 
-Use the landing-state result to decide whether the change meets acceptance,
-even when a newly discovered requirement or test fails. Diagnosing that
-failure as an interaction between the changes requires more: equivalent,
-comparable checks must pass for each change alone on the same base and fail
-for the combination. A probe that cannot apply to one parent is not a pass;
-without comparable results, the cause remains unestablished.
+The landing-state result decides acceptance: a failing check blocks it,
+including a newly discovered requirement or test, whether or not its cause is
+known. Diagnosing that failure as an interaction between the changes requires
+more: the same check must pass for each change alone on the same base and fail
+for the combination. A check that cannot run against one change alone is not a
+pass for that change; without comparable results, the cause remains
+unestablished.
 
 For example, suppose a page shows unescaped user names, and two parallel edits
 each fix this in a different file. One edit HTML-escapes names where the
@@ -42,7 +43,7 @@ escape it in the HTML template and rerun the check on the combined change.
 If the same end-to-end check passes with either edit alone on the same base,
 its failure together identifies an interaction. If the check is new and has
 only been run on the combination, the failure still blocks acceptance, but
-does not yet establish interference. This is a hypothetical illustration,
+does not yet establish an interaction. This is a hypothetical illustration,
 not a reported incident; neither edit's own tests would catch it.
 
 ## Evidence and counterevidence
@@ -55,12 +56,14 @@ build failures and 6% test failures. Methods and data were not independently
 checked.
 
 [Xia et al.](../library/xia-2026-passes-alone-fails-together.md#evaluation-setup)
-used the same combined test set on each patch alone and on the merge, after
-correcting a grader that produced false interference from differing test sets
-and agent test edits. They report 105 of 108 runs with interference on
-constructed Django helper changes, versus one in 834 runs on 417 mined,
-reviewed pull-request pairs. The constructed rate does not estimate practice;
-review may hide collisions in the mined sample. Neither estimates interference
+counted interference as a test that passes with each patch alone but fails
+on the merge, using the same combined test set in every condition. They
+[corrected an earlier grader](../library/xia-2026-passes-alone-fails-together.md#grading-patches-on-different-test-sets-produced-false-interference)
+whose differing test sets and included agents' test edits produced false
+interference. They report interference in
+[105 of 108 runs on constructed interface changes to Django helpers](../library/xia-2026-passes-alone-fails-together.md#constructed-interface-changes-on-real-django-helpers-caused-interference-in-97-of-runs),
+versus [one in 834 runs on 417 mined, reviewed pull-request pairs](../library/xia-2026-passes-alone-fails-together.md#mined-reviewed-pull-request-pairs-showed-almost-no-interference).
+The constructed rate does not estimate practice; review may hide collisions in the mined sample. Neither estimates interference
 in unreviewed parallel agent work; independent reproduction is unknown.
 Advance's [summary](../library/advance/execution/parallel-merging.md#semantic-interference-rates-cannot-be-transferred-between-samples)
 reports the same study, not independent evidence. The
