@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad
 kind = "research synthesis"
 date = ""
 topics = ["the-landscape", "verification", "cost-and-models"]
-related = ["charcoal-communicating-with-agents"]
+related = ["charcoal-communicating-with-agents", "vijayvargiya-2026-ambig-swe", "barber-2026-language-server-feedback"]
 +++
 
 # Agent tooling: selection, feedback and the cost of exposure
@@ -14,7 +14,9 @@ related = ["charcoal-communicating-with-agents"]
 
 Source: [Charcoal report](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md). Last checked: 2026-12-14.
 
-The evidence below comes from the published Charcoal report. Atlas checked the report, not the underlying studies or runs. Independent reproduction is unknown. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
+Atlas checked the Charcoal report and the original Ambig-SWE and Barber
+comparisons linked below. Other results retain their stated check depth.
+Atlas did not rerun the studies.
 
 Topics: [The landscape](../../TOPICS.md#the-landscape), [Verification](../../TOPICS.md#verification), [Cost and models](../../TOPICS.md#cost-and-models).
 
@@ -30,7 +32,7 @@ Zhao et al. report differences of up to 44 percentage points in resolution for t
 
 ### An ask tool does not ensure clarification
 
-In Ambig-SWE, Qwen 3 Coder never asked across the prompts and scored 0.50, at chance. With interaction, Deepseek-v2 and Llama 3.1 70B recovered 59% and 54% of full-information performance versus 89% for Sonnet 4. Charcoal checked this study and recommends pausing for consequential ambiguity rather than relying on tool availability.
+In [Ambig-SWE's detection test](../vijayvargiya-2026-ambig-swe.md#strong-prompting-reduced-missed-clarification-for-some-models-and-worsened-it-for-others), Qwen 3 Coder missed every necessary interaction across the tested prompts. In the separate [test-resolution comparison](../vijayvargiya-2026-ambig-swe.md#interaction-recovered-some-task-performance-without-saving-steps), Deepseek-v2 and Llama 3.1 70B recovered 59% and 54% of full-information performance when the prompt required interaction with a GPT-4o user proxy, versus 89% for Sonnet 4. These fractions are not percentage-point gains. Charcoal recommends pausing for consequential ambiguity rather than relying on tool availability.
 
 [Charcoal, lines 9–11](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L9-L11); [Ambig-SWE](https://arxiv.org/abs/2502.13069); [AskUserQuestion](https://code.claude.com/docs/en/tools-reference).
 
@@ -59,9 +61,16 @@ SWE-agent reported GPT-4 Turbo resolving 18% of 300 SWE-bench Lite issues with i
 
 ### A required check differed from unsolicited diagnostics
 
-In a small practitioner experiment, language-server tools went mostly unused without instructions; a turn-end type-checker gate raised accepted outcomes from 1 to 11 of 12 seeded defects, while automatic diagnostic delivery did not help. Separately, a Qwen2.5-Coder-32B agent ran validation in only 52.3% of failing cases, and a patch-validation study reports patches that passed agent-run validation but failed developer tests. These reviewer reports illustrate skipped or insufficient feedback, not a general gain from blocking every turn.
+[Barber’s checker grid](../barber-2026-language-server-feedback.md#a-submission-gate-caught-defects-that-edit-triggered-feedback-missed)
+reports bad completions accepted on 11 of 12 seeded defects without checking
+or with edit-triggered diagnostics, versus 1 of 12 with a submission gate.
+The edit trigger rarely fired. Two comparisons still inherited from Charcoal
+secondhand are a Qwen2.5-Coder-32B agent that ran validation in only 52.3% of
+failing cases, and patches that passed agent-run validation but failed developer
+tests. These illustrate skipped or insufficient feedback, not a general gain
+from blocking every turn.
 
-[Charcoal, lines 27–29](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L27-L29); [To Run or Not to Run](https://arxiv.org/abs/2606.26978); [LSP-for-LLMs experiment](https://github.com/ianbarber/lsps-for-llms/blob/main/REPORT.md); [A patch validation study](https://arxiv.org/abs/2503.15223).
+[Charcoal, lines 27–29](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L27-L29); [To Run or Not to Run](https://arxiv.org/abs/2606.26978); [A patch validation study](https://arxiv.org/abs/2503.15223).
 
 ### Tool selection and valid output are different failure points
 
