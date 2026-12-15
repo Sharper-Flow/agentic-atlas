@@ -312,10 +312,11 @@ Copy this form into the register; replace prompts with supported details.
   most of that loss
   ([Liu](../library/liu-2026-agents-cannot-hand-over.md#writing-each-note-from-the-previous-note-caused-most-of-the-loss-changing-the-agent-caused-none)),
   which bears on what a carried-over note is written from.
-  On the carrier, the omp maintainer reports that history rendered as text
-  images kept most passage facts in an extractive QA test while two
-  providers' compaction kept almost none
-  ([Snapcompact](../library/boluk-2026-snapcompact.md#prose-compaction-lost-facts-that-a-text-bitmap-carried-in-an-extractive-qa-test));
+  On the carrier, the omp maintainer reports that in an extractive QA test
+  history rendered as text images scored 0.601 to 0.882 answer F1 across four
+  models, while model-written compaction summaries scored 0.000 to 0.406 and
+  OpenAI's remote compaction 0.896
+  ([Snapcompact](../library/boluk-2026-snapcompact.md#summary-based-compaction-scored-far-below-a-text-bitmap-for-three-of-four-models-in-an-extractive-qa-test));
   the test is unreproduced and measures recall, not task outcome.
   No source covers human-accepted
   engineering work.

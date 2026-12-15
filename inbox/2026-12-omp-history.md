@@ -12,13 +12,14 @@
   READMEs and GitHub releases through v19.6.1: curated as new sections of
   the existing [Oh My Pi record](../library/oh-my-pi.md#omp-began-as-a-fork-that-added-the-features-pi-declined),
   which already held the same repository's memory and subagent
-  documentation. Introduces the fork's timeline, its stated motivation
-  against Pi's minimal design, divergence from upstream, release and
+  documentation. Introduces the fork's timeline, later design
+  rationale set against Pi's minimal design (no statement of the founding
+  motive was found), divergence from upstream, release and
   contributor progression, and a triage bot built on omp.
 - [Pi coding-agent README at v0.31.1](https://github.com/earendil-works/pi/blob/e32667781bcbcd726152e65d508049866141a543/packages/coding-agent/README.md#L951-L966)
   and the [current Pi README](https://github.com/earendil-works/pi/blob/5b64100ad9036e633a1f74c9e843482ce9007723/README.md):
-  cited in the Oh My Pi record as Pi's stated position; no separate record,
-  because they are used only for that comparison.
+  deferred as source records, because they are used only as Pi's stated
+  position in the Oh My Pi record.
 - [We improved 15 LLMs at coding in one afternoon](https://blog.can.ac/2026/02/12/the-harness-problem/):
   curated, [record](../library/boluk-2026-harness-problem.md). Supports the
   existing claim that the same model performs differently across harnesses,
@@ -26,11 +27,13 @@
 - [Snapcompact](https://blog.can.ac/2026/06/10/snapcompact/): curated,
   [record](../library/boluk-2026-snapcompact.md). Supports the existing
   finding that summarization drops most incidental facts, and introduces a
-  carrier comparison that keeps facts at lower input cost in one QA test.
+  carrier comparison in one QA test: text images used fewer input tokens and
+  scored higher answer F1 than the compaction condition for three of four
+  models.
 - [The Minutiae of Tool-calling](https://blog.can.ac/2026/08/03/the-minutiae-of-tool-calling/):
-  deferred as a source record; its results appear only in an interactive
-  scoreboard whose values the prose does not state. Its statements on Pi's
-  edit tool and minimal harnesses are cited as motivation in the Oh My Pi
+  deferred as a source record; most of its results appear only in an
+  interactive scoreboard, and the prose states only a few values. Its
+  statements on Pi's edit tool and minimal harnesses are cited in the Oh My Pi
   record.
 
 ## Knowledge changes

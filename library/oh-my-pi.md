@@ -14,7 +14,7 @@ related = ["advance-harness-baseline", "advance-harness-comparison", "boluk-2026
 
 ### Memory and subagent documentation
 
-Pinned to commit `64445e5f4f0457d94d2914cedc18b214aed7e8a9`, dated 2026-09-30 and first included in v18.10.0. Last checked 2026-12-15. Recheck when memory backends, agent discovery or prompt construction change. Topics: [The landscape](../TOPICS.md#the-landscape), [Context](../TOPICS.md#context), [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery), [Human supervision](../TOPICS.md#human-supervision).
+Pinned to commit `64445e5f4f0457d94d2914cedc18b214aed7e8a9`, dated 2026-09-30. Last checked 2026-12-15. Recheck when memory backends, agent discovery or prompt construction change. Topics: [The landscape](../TOPICS.md#the-landscape), [Context](../TOPICS.md#context), [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery), [Human supervision](../TOPICS.md#human-supervision).
 
 The repository documentation and prompt templates describe product design, not an evaluation. Artifacts are available; functionality and independent reproduction are unknown.
 
@@ -33,16 +33,17 @@ The repository documentation and prompt templates describe product design, not a
   GitHub API. One analyst ran these counts once; the scripts are not
   published, so the counts below are Atlas observations that anyone can
   recompute from the public repository, not reproduced results.
-- Counting conventions: commit counts use committer dates. The history
-  includes 1,364 non-merge Pi commits from before 2026, merge commits (about 22% of all
-  commits) and a separately rooted bot project added as a subtree, so raw
-  totals overstate omp's own work; author shares below use non-merge commits
-  since 2026-01-01 on the v19.6.1 lineage. An author email is not a person,
-  and commit metadata cannot show how much of a human-attributed commit an
-  agent wrote.
-- The maintainer's motivation comes from READMEs and three essays by the
-  maintainer; Atlas found no statement explaining why the project forked Pi
-  rather than extending it with packages.
+- Counting conventions: GitHub releases use publication dates. The
+  v19.6.1 history includes inherited Pi commits, merge commits (about 22%
+  of the total) and a separately rooted bot project added as a subtree.
+  For contributor figures, group non-merge commits reachable from v19.6.1
+  by the calendar month of their Git author date, starting 2026-01-01.
+  An author email is not a person, and Git metadata does not show how much
+  of a human-attributed commit an agent wrote.
+- Motivation: the January README lists what the fork added; the December
+  README and three later essays give the project's design rationale. Atlas
+  found no statement of what motivated the January decision to fork, or of
+  why the project forked Pi rather than extending it with packages.
 - Stale triggers: later omp releases, changes to Pi's stated philosophy, or a
   published statement of fork rationale. Topic:
   [the landscape](../TOPICS.md#the-landscape).
@@ -55,7 +56,7 @@ The [memory guide](https://github.com/can1357/oh-my-pi/blob/64445e5f4f0457d94d29
 
 The cited local pipeline describes no human approval step before writing or injection; absence of a described step is not proof no other control exists. Other backends have different scope and recall. The guide instructs agents to treat memory as heuristic rather than current repository authority. The product documentation establishes neither correctness of generated memories nor independent reproduction.
 
-This claim qualifies the [restricted omp tool-set measurement](../experiences/advance-harness-baseline.md#example-restricting-the-omp-tool-set) and its [source record](advance/harness/baseline.md#restricting-tools-reduced-constructed-first-request-characters): those first-request counts excluded project context and memory, while the guide says that, once the local backend has a summary or lesson, session start injects it into the system prompt as a Memory Guidance block. The measurement used omp 19.4.11; this commit is first included in v18.10.0, and the added size was not measured.
+This claim qualifies the [restricted omp tool-set measurement](../experiences/advance-harness-baseline.md#example-restricting-the-omp-tool-set) and its [source record](advance/harness/baseline.md#restricting-tools-reduced-constructed-first-request-characters): those first-request counts excluded project context and memory, while the guide says that, once the local backend has a summary or lesson, session start injects it into the system prompt as a Memory Guidance block. The measurement used omp 19.4.11; the release matching this commit is unknown, and the added size was not measured.
 
 ### Subagent templates combine role, supplied context and assignment
 
@@ -68,7 +69,8 @@ These templates are source evidence of intended prompt text, not proof of model 
 - Pi's position: the Pi coding-agent README at the release omp first merged
   lists what Pi "won't do" to "minimize context bloat and avoid
   anti-patterns": no MCP, no sub-agents, no permission popups, no plan mode,
-  no built-in to-dos and no background bash
+  no built-in to-dos and no background bash. For sub-agents and to-dos it
+  points users to tmux, files or their own custom tools
   ([Pi v0.31.1 README, lines 951–966](https://github.com/earendil-works/pi/blob/e32667781bcbcd726152e65d508049866141a543/packages/coding-agent/README.md#L951-L966)).
   Pi's current README keeps that stance: Pi "skips features like sub-agents
   and plan mode. Ask Pi to build what you want, or install a package that does
@@ -95,7 +97,7 @@ These templates are source evidence of intended prompt text, not proof of model 
 - Source quality: primary repository records with exact dates. They show what
   changed, not why.
 
-### The maintainer justified the fork by harness engineering, not model choice
+### Later READMEs and essays framed omp as a batteries-included Pi tuned through harness engineering
 
 - README framing at v19.6.1: "The Pi _you love_, with **batteries
   included**. … omp adds everything you're missing"
@@ -110,30 +112,33 @@ These templates are source evidence of intended prompt text, not proof of model 
   model-agnostic harness can tune for every model
   ([harness-problem record](boluk-2026-harness-problem.md#the-author-argues-that-an-open-model-agnostic-harness-tunes-for-every-model)).
   In August the maintainer credited Pi's edit tool as "designed by someone who
-  cares", then argued that reliable tool calling needs the harness to absorb
-  each model's failure modes, "as well as why the minimal harness is not what
-  you want"
+  cares" while using it as an example of an array-argument design. He
+  argued that reliable tool calling needs the harness to absorb each
+  model's failure modes, and called that a reason to go beyond a minimal
+  harness
   ([The minutiae of tool-calling, OK: Batch | Exec](https://blog.can.ac/2026/08/03/the-minutiae-of-tool-calling/#ok-batch--exec);
   [#wontfix](https://blog.can.ac/2026/08/03/the-minutiae-of-tool-calling/#0x4-wontfix)).
-- Interpretation: the stated motivation is completeness out of the box plus
-  continual harness tuning across models, set against Pi's minimal core that
-  users extend. Some changes would be hard to deliver as add-on packages: the
+- Interpretation: these are later design rationale, not a record of the
+  January decision. They describe completeness out of the box plus continual
+  harness tuning across models, set against Pi's minimal core that users
+  extend. Atlas infers, without testing Pi's extension interfaces, that some
+  changes would be hard to deliver as add-on packages: the
   runtime switch to Bun on the second day and, later, an in-process Rust
   search and shell stack. That is consistent with forking rather than
   packaging, but it is an Atlas inference; the maintainer does not state it.
 - Source quality: the maintainer's own statements, with a product interest.
 
-### Upstream Pi stopped flowing in by merge after the first sync
+### omp merged early Pi history and later ported selected changes
 
-- Observation: Pi v0.31.1 is an ancestor of omp v19.6.1. Later Pi release
-  tags present in the repository, through v0.50.1 of 2026-01-27, are not.
+- Observation: Pi v0.31.1 is an ancestor of omp v19.6.1. Three sampled
+  later Pi tags present in the clone (v0.40.0, v0.45.0 and v0.50.1) are not.
   Later upstream work arrived as ported commits that name upstream ranges,
   on 2026-01-12
   ([741ab06](https://github.com/can1357/oh-my-pi/commit/741ab06ed2d257457fa258280ce8c708525f0b8b))
   and 2026-03-22
   ([7fb18fa](https://github.com/can1357/oh-my-pi/commit/7fb18faf4c65d6f01ed478be6a67ad947a09db8d)).
-  No commit subject after 2026-03-23 mentions `pi-mono`, `badlogic` or
-  `earendil`. On 2026-01-06 omp briefly switched to the published upstream
+  A search of non-merge commit subjects after 2026-03-23 found no mention
+  of `pi-mono`, `badlogic` or `earendil`. On 2026-01-06 omp switched to the published upstream
   `@mariozechner/pi-ai` package
   ([5919b0d](https://github.com/can1357/oh-my-pi/commit/5919b0df9491f4e18691b49dcd54b38e971a63ed));
   by v19.6.1 it ships its own `@oh-my-pi/pi-ai`.
@@ -144,7 +149,8 @@ These templates are source evidence of intended prompt text, not proof of model 
 
 ### Releases were most frequent at the start, and major versions slowed
 
-- Observation: GitHub lists 722 releases from 2026-01-02 to 2026-12-14, with a
+- Observation: the [GitHub release list](https://github.com/can1357/oh-my-pi/releases)
+  had 722 releases from 2026-01-02 to 2026-12-14, with a
   median of 6.6 hours between releases. There were 125 in January and 126 in
   February, then between 30 and 86 a month, and 16 in December up to the
   14th. Majors v1 to v9 all appeared in January; v16 to v19 appeared on
@@ -156,11 +162,10 @@ These templates are source evidence of intended prompt text, not proof of model 
   From then to 2026-12-14 those sections hold 9,278 "Fixed", 3,086 "Added",
   391 "Breaking Changes" and 234 "Removed" bullets; one change can appear
   under several packages, so these are bullet counts, not change counts.
-  Across all commit subjects, 39.6% start with `fix` and 9.1% with `feat`.
-- Interpretation: early version numbers tracked rapid feature drops; later
-  releases carried large, fix-dominated batches and frequent breaking
-  changes. The counts do not separate defects from polish or show how many
-  users each fix affected.
+- Interpretation: the numbered releases slowed while their notes grew.
+  Later notes have many more fixes than additions, alongside breaking-change
+  entries. The counts do not separate defects from polish, and the change
+  in note format prevents comparing the size of early and late releases.
 
 ### The codebase grew from a TypeScript fork into a TypeScript and Rust platform
 
@@ -183,15 +188,16 @@ These templates are source evidence of intended prompt text, not proof of model 
   ([README, line 219](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L219));
   the same README's crate table says 67 utilities
   ([line 707](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L707)).
-- Relation to existing evidence: Advance measured omp's static system
-  template at 17,591 bytes for coding-agent 19.4.11
+- Background, not a measurement of omp against Pi: Advance read omp's static
+  system template as 17,591 bytes for coding-agent 19.4.11
   ([source comparison](advance/harness/comparison.md#static-source-reading-did-not-measure-a-live-request))
-  and restricted omp's tools to shrink first requests
+  and counted fewer constructed first-request characters after restricting
+  omp's tools
   ([baseline](advance/harness/baseline.md#restricting-tools-reduced-constructed-first-request-characters)).
-  Atlas has no matched measurement of Pi, so the context cost of omp's
-  additions over Pi, the cost Pi's philosophy cites, is unmeasured.
+  Neither measured Pi, so omp's added context over Pi, the cost Pi's
+  philosophy cites, is unmeasured.
 
-### Contribution shifted from the maintainer to hundreds of authors and a bot
+### The maintainer's share fell as more author identities and a bot appeared
 
 - Observation: of 37,007 non-merge commits since 2026-01-01 on the v19.6.1
   lineage, the maintainer's main email authored 31.4% and the `roboomp` bot
@@ -205,13 +211,13 @@ These templates are source evidence of intended prompt text, not proof of model 
   in a per-issue worktree, labels issues, and opens fix pull requests for
   bugs
   ([roboomp README](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/python/robomp/README.md)).
-  Its share of non-merge commits peaked at 33% in July 2026; its most common
-  subject prefixes are `fix(coding-agent)`, `fix(tui)` and `fix(ai)`.
+  Its share of non-merge commits peaked at 33% in July 2026.
 - Contribution gating: a pull-request vouching system arrived on 2026-06-19
   ([aca5d5f](https://github.com/can1357/oh-my-pi/commit/aca5d5f48aef55809bd0983937156dd9f7baf241)).
   From v17.0.9 (2026-07-23) the README says pull requests are "temporarily
   open to everyone" as a trial and that the vouch requirement "may return"
-  ([v19.6.1 README, lines 34–37](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L34-L37)).
+  ([v17.0.9 README, lines 30–33](https://github.com/can1357/oh-my-pi/blob/639bac596d94b5993349f3f6696176cb2bf9b5d3/README.md#L30-L33);
+  [v19.6.1 README, lines 34–37](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L34-L37)).
   Pi's current README says new contributors' issues and pull requests are
   auto-closed by default
   ([Pi README, line 11](https://github.com/earendil-works/pi/blob/5b64100ad9036e633a1f74c9e843482ce9007723/README.md#L11)).
@@ -229,12 +235,15 @@ These templates are source evidence of intended prompt text, not proof of model 
   ([611e24f](https://github.com/can1357/oh-my-pi/commit/611e24fea04f2691513139260bd38a16e7d0aca5)),
   and the essay reporting its benchmark on 2026-02-12
   ([record](boluk-2026-harness-problem.md#hashline-beat-patch-for-14-of-16-models-on-mutation-reversal-tasks)).
-  The `@oh-my-pi/snapcompact` package was first released on 2026-06-10, the
-  day of the essay reporting its evaluation
-  ([record](boluk-2026-snapcompact.md#prose-compaction-lost-facts-that-a-text-bitmap-carried-in-an-extractive-qa-test)).
+  The `@oh-my-pi/snapcompact` package was added on 2026-06-10
+  ([08a941a](https://github.com/can1357/oh-my-pi/commit/08a941a14e0fe281853deee197b3eae1029ab695)),
+  the day of the essay reporting its evaluation
+  ([record](boluk-2026-snapcompact.md#summary-based-compaction-scored-far-below-a-text-bitmap-for-three-of-four-models-in-an-extractive-qa-test)).
   Both techniques reached defaults: hashline was the documented default edit
-  mode until 2026-12-10, and snapcompact is second in the default compaction
-  order at v19.6.1.
+  mode until 2026-12-10
+  ([f45b353](https://github.com/can1357/oh-my-pi/commit/f45b353eba5f3495cdae6432191456860ca32706)),
+  and snapcompact is second in the default compaction order at v19.6.1
+  ([settings, line 937](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/docs/settings.md#L937)).
 - Company backing: a 2026-08-20 license commit added Stencil Labs, Inc. to the
   MIT copyright alongside Mario Zechner and Can Bölük
   ([b330362](https://github.com/can1357/oh-my-pi/commit/b3303620949c5d35403f2ad724123de6942e5beb);
@@ -243,7 +252,7 @@ These templates are source evidence of intended prompt text, not proof of model 
   ([line 26](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L26)).
 - Interpretation: the project paired some changes with a public benchmark and
   its artifacts in the repository. The evaluations are the maintainer's own
-  and remain unreproduced; Atlas has not checked whether other changes had
+  and no independent reproduction was found; Atlas has not checked whether other changes had
   comparable evidence.
 
 ## Findings
@@ -257,10 +266,10 @@ These templates are source evidence of intended prompt text, not proof of model 
   core that users extend, or a complete surface tuned by its maintainers and
   contributors. Atlas has no evidence comparing their outcomes, costs or
   maintenance burden.
-- The fork's stated motivation is completeness and harness tuning across
-  models. Why forking was preferred to extending Pi is not stated; the
-  depth of later changes is consistent with a fork but does not prove that
-  this was the reason.
+- The project's later design rationale is completeness and harness tuning
+  across models. What motivated the January fork, and why forking was
+  preferred to extending Pi, are not stated; the depth of later changes is
+  consistent with a fork but does not prove that this was the reason.
 
 ## Hypotheses
 

@@ -44,9 +44,11 @@ related = ["oh-my-pi", "charcoal-agent-tooling"]
   the headline reports a 15-point average gain over patch and up to 61% fewer
   output tokens
   ([opening chart](https://blog.can.ac/2026/02/12/the-harness-problem/)).
-  Grok Code Fast 1 rose from 6.7% to 68.3%, and GPT-5.1 Codex Mini from
-  60.0% to 77.5%
-  ([The benchmark](https://blog.can.ac/2026/02/12/the-harness-problem/#the-benchmark)).
+  The chart's markers show GPT-5.1 Codex Mini rising from 60.0% with the
+  original hashline to 77.5% with the revision, and Grok Code Fast 1 from
+  6.7% with patch to 68.3% with the original hashline
+  ([opening chart](https://blog.can.ac/2026/02/12/the-harness-problem/);
+  [The benchmark](https://blog.can.ac/2026/02/12/the-harness-problem/#the-benchmark)).
   The author attributes much of patch's loss to malformed patches, citing
   patch failure rates of 50.7% for Grok 4 and 46.2% for GLM-4.7
   ([Edit tool](https://blog.can.ac/2026/02/12/the-harness-problem/#edit-tool)).
@@ -68,7 +70,8 @@ related = ["oh-my-pi", "charcoal-agent-tooling"]
 - Limitations: omp's settings reference listed `hashline` as the default
   `edit.mode` until a
   [2026-12-10 commit](https://github.com/can1357/oh-my-pi/commit/f45b353eba5f3495cdae6432191456860ca32706)
-  made `sloppy`, an anchor-based mode added in August, the default. Built-in
+  made `sloppy`, an [anchor-based mode added in August](https://github.com/can1357/oh-my-pi/commit/e70d547bb39155b198629b22ce37325a38559a41),
+  the default. Built-in
   model-specific fallbacks can override the default
   ([settings, line 883](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/docs/settings.md#L883);
   [environment variables, line 549](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/docs/environment-variables.md#L549)).
@@ -98,15 +101,16 @@ related = ["oh-my-pi", "charcoal-agent-tooling"]
   the benchmark.
 - Source quality: opinion and first-person report; the account events are
   unverified by Atlas.
-- Applicability: this is the author's stated rationale for investing in
-  harness engineering, used in the
-  [Oh My Pi record](oh-my-pi.md#the-maintainer-justified-the-fork-by-harness-engineering-not-model-choice).
+- Applicability: this is the author's rationale for harness engineering,
+  published six weeks after the fork, used in the
+  [Oh My Pi record](oh-my-pi.md#later-readmes-and-essays-framed-omp-as-a-batteries-included-pi-tuned-through-harness-engineering).
 
 ## Findings
 
 - In this benchmark the edit format's effect varied with the model: the
-  weakest patch performers gained most, and two models did not improve over
-  patch. A format that suits one model family can hide another's ability.
+  author reports that the weakest models gained most, and the caption reports
+  that hashline did not beat patch for two of the 16 models. A format that
+  suits one model family can hide another's ability.
 
 ## Hypotheses
 
