@@ -22,6 +22,7 @@ harmful mechanisms. A lesson is not an owner-approved decision.
 
 - [Instructions lose executable steps](preserve-executable-instructions.md)
 - [Resume restores status but not working context](restore-working-state.md)
+- [Task recovery does not correct stale instructions](recovery-does-not-correct-instructions.md)
 - [Judge prompt-cache savings by the meter that limits you](judge-prompt-cache-savings-by-the-binding-meter.md)
 
 ### Intent
@@ -31,6 +32,7 @@ harmful mechanisms. A lesson is not an owner-approved decision.
 ### Decision governance
 
 - [Check what a control protects before retiring it](retire-duplicate-controls.md)
+- [Task recovery does not correct stale instructions](recovery-does-not-correct-instructions.md)
 
 ### Verification
 

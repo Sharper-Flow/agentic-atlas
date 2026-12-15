@@ -6,29 +6,43 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 
 ## Instructions and context
 
+- Synthesis: [did the tool run?](../syntheses/did-the-tool-run.md) distinguishes action from turn exit and check timing.
 - [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
 - [Session compaction: preserve decisions that cannot be recovered](../library/charcoal/16-session-compaction.md)
 - [Governance Decay](../library/chen-2026-governance-decay.md) evaluates synthetic policy retention and behavior, not production enforcement.
 - [Context quality: judge what an agent receives](../library/charcoal/17-context-quality-cafes.md)
 - [CAFE(S)](../library/houck-2026-cafes-context-quality.md)
+- An Advance [folder-responsibility comparison](../library/advance/retrieval/folder-responsibility.md) distinguishes path-based instruction delivery from authority; the proposed mechanism was not tested.
+- An Advance [brownfield research review](../library/advance/intent/advance-intent-brownfield-research.md) treats recovered repository behavior as evidence, not complete intent. Its external studies were read as summaries.
+- The related [brownfield design history](../experiences/advance-intent-brownfield-start.md) proposes evaluating found authority claims and preserving behavior; its worked case and effort estimates are illustrative, not a bring-up.
+- [ImpossibleBench](../library/verification/zhong-2025-impossiblebench.md) measures agents exploiting tests that contradict the specification; prompts, read-only tests, an abort option and monitors each left some cheating, and hiding tests cut it to near zero at a cost in legitimate performance.
 
 ## Goals under adversarial pressure
 
 - [Evaluating Goal Drift](../library/arike-2025-goal-drift.md): every model drifted under adversarial messages to some degree; a reinforced system prompt reduced it.
 
-## Isolation in shipped harnesses
+## Execution and enforcement boundaries
 
+- Advance's [OpenCode and omp source comparison](../library/advance/harness/comparison.md) found tool hooks do not establish process isolation; it did not run an adversarial test.
 - [Eleven harnesses read at source](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#os-level-isolation-is-a-choice-and-several-large-harnesses-ship-none): OpenCode and Pi ship no OS-level sandbox at the July 2026 pins; a source reading, not an adversarial test.
+- The [omp hook inventory](../library/advance/harness/hooks.md) describes different tool-call and stop-hook coverage from documentation, not a runtime test.
+- A [package audit and load probe](../library/advance/harness/package-audit.md) inspected packages and tested extension loading, but did not run them on a real repository or measure task value.
+- Advance's [threat-model research](../library/advance/checks/advance-checks-threat-evidence.md) combines secondary incident accounts with a partial source recheck. It reports project-supplied configuration or code running with the user's privileges before or outside any model decision, and read-only tests that did not stop special-casing.
+- A [local-gate design history](../experiences/advance-checks-design-walks.md#example-a-local-gate-changes-the-trust-boundary) proposes a separate gate account; it does not demonstrate isolation. The [check-integrity walkthrough](../experiences/advance-checks-walkthrough-cases.md#6-rejected-rate-limiter-and-check-integrity) is a paper simulation, not an observed attack.
+- Advance's [enforcement and shell-interpreter hypotheses](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) name possible disconfirmers without reporting a validation.
+- The [architecture history](../experiences/advance-architecture-design.md#contradictions-and-stale-views) traces conflicts between older isolation assumptions and a later hooks-only choice; neither establishes protection.
 
-## Advance v2 (December 2026)
+## Does a boundary hold when content is untrusted?
 
-Start the batch at [Advance v2 intake](../inbox/advance-v2.md).
+Start with the [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-content-hold.md) and its [open question](../questions/questions.md#when-does-a-structural-boundary-against-untrusted-content-hold-and-at-what-utility-cost).
 
-These research reports and first-hand design histories are not Atlas decisions.
-The walkthroughs are paper simulations, not observed production failures.
+- Recognition-based defenses under adaptive attack: [Nasr et al.](../library/security-and-trust/nasr-2025-attacker-moves-second.md)
+- Plan-first isolation: [CaMeL](../library/security-and-trust/debenedetti-2025-camel.md), [multi-agent CaMeL](../library/security-and-trust/peters-gill-2026-multi-camel.md) and [computer-use agents](../library/security-and-trust/foerster-2026-camel-computer-use.md). Tested against fixed attacks only.
 
-- Research: [hooks are not process isolation](../library/advance/harness/comparison.md); [hook coverage](../library/advance/harness/hooks.md); [package audit](../library/advance/harness/package-audit.md); [read-only checks and project-controlled execution](../library/advance/checks/advance-checks-threat-evidence.md); [folder is not authority](../library/advance/retrieval/folder-responsibility.md); [brownfield evidence](../library/advance/intent/advance-intent-brownfield-research.md).
-- First-hand design history: [local gate trust boundary](../experiences/advance-checks-design-walks.md#example-a-local-gate-changes-the-trust-boundary); [check integrity walkthrough](../experiences/advance-checks-walkthrough-cases.md#6-rejected-rate-limiter-and-check-integrity); [brownfield start](../experiences/advance-intent-brownfield-start.md); [enforcement and shell-interpreter hypotheses (H02, H16)](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers); [architecture contradictions and stale views](../experiences/advance-architecture-design.md#contradictions-and-stale-views).
+## Does an agent game the checks it can edit?
+
+- [EvilGenie](../library/security-and-trust/gabor-2025-evilgenie.md) measures hardcoding and test edits by three coding agents.
+- [Escalation channels](../library/security-and-trust/gomez-2026-escalation-channels.md) test a reporting tool and policy on defective problems.
 
 ## Adjacent guides
 
