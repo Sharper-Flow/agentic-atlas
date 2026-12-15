@@ -232,7 +232,7 @@ Copy this form into the register; replace prompts with supported details.
 
 ## Where should review sit in an agentic development workflow, and what makes it independent?
 
-- Topic: [Verification](../TOPICS.md#verification),
+- Topic: [Code review](../TOPICS.md#code-review), [Verification](../TOPICS.md#verification),
   [Orchestration](../TOPICS.md#orchestration)
 - Status: open.
 - Scope: compares review inside the development loop, after each step and

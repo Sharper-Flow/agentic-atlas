@@ -4,7 +4,7 @@ title = "Large Language Models Cannot Self-Correct Reasoning Yet"
 source = "https://arxiv.org/abs/2310.01798"
 kind = "peer-reviewed paper"
 date = ""
-topics = ["verification"]
+topics = ["verification", "code-review"]
 related = []
 +++
 
@@ -15,7 +15,7 @@ related = []
 Huang et al., ICLR 2024; arXiv v2, 14 March 2024. Last checked: 2026-12-14.
 The experiments use 2023 GPT and Llama models on reasoning benchmarks, not
 code review. New models, prompts, feedback or benchmark revisions can change
-the results. Topic: [verification](../../TOPICS.md#verification).
+the results. Topics: [verification](../../TOPICS.md#verification), [code review](../../TOPICS.md#code-review).
 
 ## Evidence
 

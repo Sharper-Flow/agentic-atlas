@@ -6,7 +6,7 @@ Start with the [feedback and acceptance synthesis](../syntheses/feedback-and-acc
 
 For the cost and limits of independent checking, see the [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md), which separates findings from open questions.
 
-For reviewer choice and timing, see the [review placement synthesis](../syntheses/review-placement.md) and the narrower [open question on placement and independence](../questions/questions.md#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent). The synthesis identifies no direct comparison of review placements in its curated sources.
+For reviewer choice, size and timing, see the [code review guide](code-review.md). The [review placement synthesis](../syntheses/review-placement.md) identifies no direct comparison of review placements in its curated sources.
 
 Terms: [Independent verification](../concepts/glossary.md#independent-verification) · [Acceptance criteria](../concepts/glossary.md#acceptance-criteria) · [Implementation feedback](../concepts/glossary.md#implementation-feedback) · [Review placement](../concepts/glossary.md#review-placement) · [Self-correction](../concepts/glossary.md#self-correction) · [Review coverage](../concepts/glossary.md#review-coverage) · [Escalation](../concepts/glossary.md#escalation) · [Effect](../concepts/glossary.md#effect) · [Accepted result](../concepts/glossary.md#accepted-result)
 
@@ -23,6 +23,8 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 - Test provenance and exposure: [Investigating Test Overfitting](../library/ahmed-2026-test-overfitting.md), [NL2Repo-Bench](../library/ding-2026-nl2repo-bench.md) and [ExecCritic](../library/tao-2026-execcritic.md).
 - Feedback timing and repair: [Barber’s submission gate](../library/barber-2026-language-server-feedback.md), [Pyrefly’s vendor report](../library/nilsen-2026-pyrefly-feedback.md), [Type-Error Ablation](../library/krishnamurthi-2026-type-error-ablation.md) and [Generative Compilation](../library/mundler-sasahara-2026-generative-compilation.md).
 - [Jain’s Java experiment](../library/jain-2026-harness-cost.md) defines test acceptance separately from the bundled implementation feedback.
+- Anthropic's [check guidance](../library/code-review/claude-code-best-practices-review.md#anthropic-recommends-runnable-checks-and-evidence-of-their-results) recommends runnable checks and their evidence; it does not establish specification coverage.
+- Concord's [instruction-effectiveness report](../library/concord/instruction-effectiveness.md#proposed-edits-require-outcome-and-safety-evaluation) proposes paired outcome and safety experiments; its smoke design cannot validate every rule or skill.
 - An Advance [research summary on verification](../library/advance/execution/verification.md) describes buggy test oracles and the limits of generated suites; its external studies were not checked directly by Atlas.
 - An Advance [gap-analysis report](../library/advance/intent/advance-intent-gap-analysis.md) summarizes omission detection and proposes an unrun comparison; its companion [design history](../experiences/advance-intent-gap-finding.md) explains why similarity needs a reference.
 - Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md) separates rule delivery from obedience and proposes counting all attempts against accepted outcomes.
@@ -53,6 +55,7 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 - [MergeGym lineage](../library/subramanian-2026-mergegym-lineage.md): an exact `git merge-tree` check decides only textual mergeability; at a median 0.02 seconds the authors recommend running it on every pair rather than predicting conflicts.
 - [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)
 - [Charcoal’s source register and verification limits](../library/charcoal/sources.md)
+- An Advance [reading of Concord](../library/advance/harness/concord-review.md#a-reported-durable-state-failure-motivated-a-repository-check) describes a repository check motivated by reported state growth; it does not establish improved outcomes.
 - Contracts: [GNU grep exit status](../library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception) and [MCP error channels](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors).
 - Contract revision: [MCP 2026-07-28](../library/mcp-2026-07-28.md#tool-definitions-permit-expressive-schemas-but-do-not-prove-correct-use) keeps output-schema validation guidance and broadens schemas; it supersedes the 2025-11-25 record for that revision.
 - Proposal: [interpret a CLI nonzero exit](../patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation).
@@ -74,9 +77,7 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 
 ## Review size and timing
 
-- Cisco: [report](../library/code-review/cohen-2006-cisco-largest-case-study.md), [study chapter](../library/code-review/cohen-cisco-case-study-chapter.md) and [critique](../library/code-review/aptekar-cassels-2017-bogus-code-review-study.md).
-- Experiments: [small changes](../library/code-review/baum-2019-working-memory-change-ordering.md) and [change decomposition](../library/code-review/di-biase-2019-change-decomposition.md).
-- Late-fix costs: [defect reduction list](../library/code-review/boehm-basili-2001-defect-reduction-top-10.md) and [delayed issue effect](../library/code-review/menzies-2017-delayed-issue-effect.md).
+See [what evidence says about review size and timing](code-review.md#what-does-evidence-say-about-review-size-and-timing).
 
 ## Does a check made apart from the builder catch more?
 
@@ -88,23 +89,24 @@ The [independent verification synthesis](../syntheses/independent-verification.m
 - [TestSuiteBench](../library/verification/egashira-2026-testsuitebench.md): suites written from specifications were valid but weak.
 - [Correlated errors](../library/verification/kim-2025-correlated-errors.md): different models shared wrong answers well above chance, outside code.
 - [Mutation-guided tests at Meta](../library/verification/foster-2025-ach-mutation-guided-test-generation.md) guard regressions, with current behaviour as the oracle.
+- In reasoning benchmarks, [intrinsic correction](../library/code-review/huang-2024-llms-cannot-self-correct.md#intrinsic-correction-lowered-final-accuracy-in-the-tested-reasoning-tasks) without external feedback lowered final accuracy; an abstract-level [survey](../library/code-review/kamoi-2024-when-llms-self-correct.md#reliable-external-feedback-and-fine-tuning-can-enable-correction) reports that reliable external feedback can enable correction. Neither directly tests repository verification.
+- [Summarization evaluators](../library/code-review/panickssery-2024-self-preference.md#summarization-evaluators-favored-their-own-generations) favored their own output, without controlling for ground-truth human quality; transfer to code is unknown.
+- Concord's [typed-worker report](../library/concord/typed-workers-and-model-routing.md#cross-model-review-benefits-remain-unmeasured-in-the-report) proposes seeded-defect comparisons but reports no Concord comparison.
+- Anthropic's [dynamic workflows](../library/orchestration/anthropic-2026-dynamic-workflows.md) include adversarial verification; the vendor reports no measured improvement.
+- On when to find issues, [Boehm and Basili](../library/code-review/boehm-basili-2001-defect-reduction-top-10.md#the-column-claims-post-delivery-fixes-often-cost-100-times-as-much) summarize a large late-fix cost claim without its underlying datasets; [Menzies et al.](../library/code-review/menzies-2017-delayed-issue-effect.md#later-issue-resolution-did-not-consistently-require-more-effort) report no consistent increase in resolution effort, at abstract level. Measures differ.
 
 ## Human and model reviewers
 
 - [Developers as managers](../library/human-supervision/chou-developers-as-managers.md) observes prompt-linked checking in workplace sessions, but cannot establish correctness or later checks.
-- [Review mandate](../library/human-supervision/he-review-mandate.md) reports falling human review coverage and rising reviewer load at one enterprise, not review quality.
 - [Cognitive forcing](../library/human-supervision/bucinca-cognitive-forcing.md) reports less agreement with wrong suggestions in a simulated decision aid, without restoring unaided accuracy on those items.
 - [Beginners and generated code](../library/human-supervision/zi-beginners-llm-code.md) compares students' prompt and generated-code output predictions, not expert review.
 - [Expert and novice debugging](../library/human-supervision/jeffries-expert-novice-debugging.md) compares ten programmers debugging human-written Pascal, not agent output.
 - [AutoAnalysis](../library/human-supervision/vaccaro-autoanalysis.md) synthesizes generative-AI collaboration studies; its AI-alone subset may not represent the full corpus.
 - [Jagged frontier](../library/human-supervision/dellacqua-jagged-frontier.md) reports lower assisted correctness but greater persuasiveness on one preselected consultant task.
-- Human review: [Microsoft](../library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google](../library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](../library/code-review/rigby-bird-2013-convergent-review-practices.md) and [coverage, discussion and expertise](../library/code-review/mcintosh-2016-review-practices-software-quality.md).
-- Self-review and independence: [intrinsic self-correction](../library/code-review/huang-2024-llms-cannot-self-correct.md), [self-correction survey](../library/code-review/kamoi-2024-when-llms-self-correct.md), [self-preference](../library/code-review/panickssery-2024-self-preference.md), [cross-model review](../library/code-review/xiang-2026-cross-model-code-review.md) and [MapCoder debugging](../library/code-review/islam-2024-mapcoder.md).
-- Orchestrated review: Cognition's [clean-context review loop](../library/orchestration/cognition-2026-multi-agents-working.md) and Anthropic's [adversarial-verification workflows](../library/orchestration/anthropic-2026-dynamic-workflows.md) are vendor accounts without controlled measurements.
-- AI review at the pull request: [AutoCommenter](../library/code-review/vijayvergiya-2024-autocommenter.md), [CodeRabbit feedback](../library/code-review/lin-2026-coderabbit-reviews-in-the-wild.md) and [Claude Code reviewer placement](../library/code-review/claude-code-best-practices-review.md).
+- [MapCoder debugging](../library/code-review/islam-2024-mapcoder.md) uses execution feedback on sample cases; it is a contrast to review without execution, not a review-placement comparison.
 - Advance's [evidence-correction note](../library/advance/governance/transfer-screen.md) corrects a comparison of fresh-context and different-provider verifiers: model capability was confounded, and on raw evidence a release gate blocked a correct program in 14 of 15 units. The note summarizes one small study, not an independent replication.
 - An Advance [survey of model judges](../library/advance/briefs/decision-ready-evidence.md) reports false rejection of correct code under one model and study setup; running tests reduced but did not eliminate it.
-- A [source reading of review records](../library/advance/harness/concord-review.md) distinguishes recorded reviewer identity from verified independence; it did not test the system at runtime.
+- For human and model review, including reviewer independence and vendor workflow accounts, see the [code review guide](code-review.md).
 - Advance's [independent-acceptance hypothesis](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) and [validation questions](../experiences/advance-questions.md#foundational-questions-crosswalk) record design concerns, not validated controls.
 - Monitoring automation: [Ironies of Automation](../library/human-supervision/bainbridge-1983-ironies-of-automation.md) and [complacency and bias](../library/human-supervision/parasuraman-manzey-2010-complacency-and-bias.md) describe why people miss failures of reliable automation; [pop-up fatigue](../library/human-supervision/bravo-lillo-2014-pop-up-fatigue.md) measures habituation to repeated dialogs.
 
@@ -134,4 +136,4 @@ The [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-co
 
 ## Adjacent guides
 
-[Intent](intent.md) · [Orchestration](orchestration.md) · [Human supervision](human-supervision.md) · [Cost and models](cost-and-models.md)
+[Code review](code-review.md) · [Intent](intent.md) · [Orchestration](orchestration.md) · [Human supervision](human-supervision.md) · [Cost and models](cost-and-models.md)

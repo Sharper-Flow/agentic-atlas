@@ -4,7 +4,7 @@ title = "Are delayed issues harder to resolve?"
 source = "Tim Menzies, William Nichols, Forrest Shull and Lucas Layman, Are delayed issues harder to resolve? Revisiting cost-to-fix of defects throughout the lifecycle, Empirical Software Engineering 22, 1903–1935 (2017), https://doi.org/10.1007/s10664-016-9469-x"
 kind = "peer-reviewed paper"
 date = ""
-topics = ["verification"]
+topics = ["verification", "code-review"]
 related = ["boehm-basili-2001-defect-reduction-top-10"]
 +++
 
@@ -12,7 +12,7 @@ related = ["boehm-basili-2001-defect-reduction-top-10"]
 
 ## Scope and currency
 
-The [journal paper](https://doi.org/10.1007/s10664-016-9469-x) is represented here by its [accepted preprint abstract](https://arxiv.org/abs/1609.04886), submitted 2016-09-16; the exact journal publication date is unknown. Last checked: 2026-12-14. The abstract reports 171 software projects from 2006–2014. Reassess against full-text methods, independent reproduction and newer project populations. Topic: [verification](../../TOPICS.md#verification).
+The [journal paper](https://doi.org/10.1007/s10664-016-9469-x) is represented here by its [accepted preprint abstract](https://arxiv.org/abs/1609.04886), submitted 2016-09-16; the exact journal publication date is unknown. Last checked: 2026-12-14. The abstract reports 171 software projects from 2006–2014. Reassess against full-text methods, independent reproduction and newer project populations. Topics: [verification](../../TOPICS.md#verification), [code review](../../TOPICS.md#code-review).
 
 ## Evidence
 

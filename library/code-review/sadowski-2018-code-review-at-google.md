@@ -4,7 +4,7 @@ title = "Modern code review: a case study at Google"
 source = "Sadowski, Söderberg, Church, Sipko and Bacchelli, ICSE-SEIP 2018, https://doi.org/10.1145/3183519.3183525"
 kind = "peer-reviewed paper"
 date = ""
-topics = ["verification", "orchestration"]
+topics = ["code-review", "orchestration"]
 related = ["rigby-bird-2013-convergent-review-practices", "bacchelli-bird-2013-modern-code-review"]
 +++
 
@@ -12,7 +12,7 @@ related = ["rigby-bird-2013-convergent-review-practices", "bacchelli-bird-2013-m
 
 ## Scope and currency
 
-[Author copy](https://www.ifi.uzh.ch/dam/jcr:d3de75f7-1464-4463-a539-dde7714f0035/icse2018seip.pdf). Last checked: 2026-12-14. Google human review logs cover approximately nine million eligible committed changes from January 2014 to July 2016; the authors also conducted 12 interviews and surveyed 44 respondents. AI models and harnesses were not studied. A source revision or changes in tooling and work practices may change applicability. Topics: [verification](../../TOPICS.md#verification), [orchestration](../../TOPICS.md#orchestration).
+[Author copy](https://www.ifi.uzh.ch/dam/jcr:d3de75f7-1464-4463-a539-dde7714f0035/icse2018seip.pdf). Last checked: 2026-12-14. Google human review logs cover approximately nine million eligible committed changes from January 2014 to July 2016; the authors also conducted 12 interviews and surveyed 44 respondents. AI models and harnesses were not studied. A source revision or changes in tooling and work practices may change applicability. Topics: [code review](../../TOPICS.md#code-review), [orchestration](../../TOPICS.md#orchestration).
 
 ## Evidence
 

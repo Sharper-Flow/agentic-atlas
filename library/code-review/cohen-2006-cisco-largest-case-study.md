@@ -4,7 +4,7 @@ title = "The largest case study of code review"
 source = "Jason Cohen, Lightweight Code Review Episode 4: The Largest Case Study of Code Review, Ever, SmartBear Software, https://static1.smartbear.co/support/media/resources/cc/episode_4_thelargestcasestudyofcodereviewever.pdf"
 kind = "vendor report"
 date = ""
-topics = ["verification"]
+topics = ["code-review"]
 related = ["cohen-cisco-case-study-chapter", "aptekar-cassels-2017-bogus-code-review-study"]
 +++
 
@@ -12,7 +12,7 @@ related = ["cohen-cisco-case-study-chapter", "aptekar-cassels-2017-bogus-code-re
 
 ## Scope and currency
 
-The [report](https://static1.smartbear.co/support/media/resources/cc/episode_4_thelargestcasestudyofcodereviewever.pdf) describes a study ending in May 2006; publication date is unknown and the fetched document says copyright 2010. Last checked: 2026-12-14. It covers Cisco MeetingPlace, 50 developers, 2,500 reviews and 3.2 million lines over ten months, using SmartBear CodeCollaborator before check-in. The [book chapter](cohen-cisco-case-study-chapter.md) describes the same study, not an independent replication. Reassess against corrections, independent analyses or different review settings. Topic: [verification](../../TOPICS.md#verification).
+The [report](https://static1.smartbear.co/support/media/resources/cc/episode_4_thelargestcasestudyofcodereviewever.pdf) describes a study ending in May 2006; publication date is unknown and the fetched document says copyright 2010. Last checked: 2026-12-14. It covers Cisco MeetingPlace, 50 developers, 2,500 reviews and 3.2 million lines over ten months, using SmartBear CodeCollaborator before check-in. The [book chapter](cohen-cisco-case-study-chapter.md) describes the same study, not an independent replication. Reassess against corrections, independent analyses or different review settings. Topic: [code review](../../TOPICS.md#code-review).
 
 ## Evidence
 

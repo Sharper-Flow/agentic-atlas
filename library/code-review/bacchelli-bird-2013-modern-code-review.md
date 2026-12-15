@@ -4,7 +4,7 @@ title = "Expectations, outcomes, and challenges of modern code review"
 source = "Bacchelli and Bird, ICSE 2013, https://doi.org/10.1109/ICSE.2013.6606617"
 kind = "peer-reviewed paper"
 date = ""
-topics = ["verification", "orchestration"]
+topics = ["code-review", "orchestration"]
 related = []
 +++
 
@@ -12,7 +12,7 @@ related = []
 
 ## Scope and currency
 
-[Author copy](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ICSE202013-codereview.pdf). Last checked: 2026-12-14. Microsoft CodeFlow teams, around 2012; human review, not an AI model or harness. Recheck with a new source revision or materially different review tools and workflows. Topics: [verification](../../TOPICS.md#verification), [orchestration](../../TOPICS.md#orchestration).
+[Author copy](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ICSE202013-codereview.pdf). Last checked: 2026-12-14. Microsoft CodeFlow teams, around 2012; human review, not an AI model or harness. Recheck with a new source revision or materially different review tools and workflows. Topics: [code review](../../TOPICS.md#code-review), [orchestration](../../TOPICS.md#orchestration).
 
 ## Evidence
 

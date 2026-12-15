@@ -4,7 +4,7 @@ title = "Claude Code: local reviewer and pull-request review"
 source = "Anthropic, Claude Code best practices, https://code.claude.com/docs/en/best-practices"
 kind = "documentation"
 date = ""
-topics = ["verification", "orchestration"]
+topics = ["verification", "orchestration", "code-review"]
 related = []
 +++
 
@@ -12,7 +12,7 @@ related = []
 
 ## Scope and currency
 
-Anthropic's [best practices](https://code.claude.com/docs/en/best-practices) and related [Code Review](https://code.claude.com/docs/en/code-review) page have no stated publication date. Last checked: 2026-12-14. These are vendor descriptions of Claude Code and its GitHub review service, not outcome evidence. Version and exact model are not pinned; changes to the pages, model, tools, permissions or service could make this record stale. Topics: [verification](../../TOPICS.md#verification), [orchestration](../../TOPICS.md#orchestration).
+Anthropic's [best practices](https://code.claude.com/docs/en/best-practices) and related [Code Review](https://code.claude.com/docs/en/code-review) page have no stated publication date. Last checked: 2026-12-14. These are vendor descriptions of Claude Code and its GitHub review service, not outcome evidence. Version and exact model are not pinned; changes to the pages, model, tools, permissions or service could make this record stale. Topics: [verification](../../TOPICS.md#verification), [orchestration](../../TOPICS.md#orchestration), [code review](../../TOPICS.md#code-review).
 
 ## Evidence
 

@@ -4,7 +4,7 @@ title = "CodeRabbit review comments and developer feedback in the wild"
 source = "Hong Yi Lin, Mingzhao Liang, Patanamon Thongtanunam, Kla Tantithamthavorn, Is Agentic Code Review Helpful? Mining Developers' Feedback to CodeRabbit Reviews in the Wild, https://arxiv.org/abs/2607.03316"
 kind = "preprint"
 date = "2026-07-03"
-topics = ["verification"]
+topics = ["code-review"]
 related = []
 +++
 
@@ -12,7 +12,7 @@ related = []
 
 ## Scope and currency
 
-The [preprint](https://arxiv.org/html/2607.03316v2) was submitted on 2026-07-03; this record uses version 2, revised 2026-07-23. Last checked: 2026-12-14. The study examines one commercial review product on public GitHub pull requests from September 2023 through September 2025. CodeRabbit's exact model versions are unknown. Changes to the product, its models, repositories or developer practices could make results stale. Topic: [verification](../../TOPICS.md#verification).
+The [preprint](https://arxiv.org/html/2607.03316v2) was submitted on 2026-07-03; this record uses version 2, revised 2026-07-23. Last checked: 2026-12-14. The study examines one commercial review product on public GitHub pull requests from September 2023 through September 2025. CodeRabbit's exact model versions are unknown. Changes to the product, its models, repositories or developer practices could make results stale. Topic: [code review](../../TOPICS.md#code-review).
 
 The authors list a [replication package](https://doi.org/10.5281/zenodo.21095394) containing data and scripts; its availability and functionality were not independently checked. Independent reproduction is unknown. The preprint reports observational associations, not a controlled comparison of review placement or proof of final engineering quality.
 

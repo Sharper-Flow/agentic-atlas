@@ -1,0 +1,36 @@
+# Code review
+
+[Subject map](../TOPICS.md#code-review) — Who reviews a change, when, and with what information?
+
+Start with the [review placement synthesis](../syntheses/review-placement.md) and its [open question](../questions/questions.md#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent). No curated source directly compares review inside the development loop with pull-request review under matched conditions.
+
+## Who reviews, and what does review do?
+
+- Human review has several purposes. [Microsoft](../library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google](../library/code-review/sadowski-2018-code-review-at-google.md) and [convergent practices](../library/code-review/rigby-bird-2013-convergent-review-practices.md) describe review practices and expectations; reviewer counts do not establish an optimal count.
+- [Coverage, discussion and expertise](../library/code-review/mcintosh-2016-review-practices-software-quality.md) examines associations with post-release defects, not a causal effect of review.
+- A [review mandate](../library/human-supervision/he-review-mandate.md) reports falling human review coverage and rising reviewer load at one enterprise, not review quality.
+- [CODEOWNERS assignments](../library/adoption/lulla-2025-codeowners-review-assignments.md) measure owner participation in popular public repositories; hidden team membership can understate participation, and review requirements are unknown.
+
+## What does evidence say about review size and timing?
+
+- The Cisco [report](../library/code-review/cohen-2006-cisco-largest-case-study.md) recommends a line limit; its [study chapter](../library/code-review/cohen-cisco-case-study-chapter.md) relies on a defect-density assumption and an independent [critique](../library/code-review/aptekar-cassels-2017-bogus-code-review-study.md) challenges the interpretation.
+- An experiment found greater detection of seeded defects on [small changes](../library/code-review/baum-2019-working-memory-change-ordering.md), but complexity also differed; a [different experiment](../library/code-review/di-biase-2019-change-decomposition.md) found fewer false positives but no increase in detected defects when splitting one change. The null result does not prove equal detection.
+- The [defect reduction list](../library/code-review/boehm-basili-2001-defect-reduction-top-10.md) claims large late-fix costs; the [delayed issue study](../library/code-review/menzies-2017-delayed-issue-effect.md), read at abstract level, finds later resolution did not consistently take more effort. Measures differ.
+
+## Which model reviewer and feedback?
+
+- [Cross-model code review](../library/code-review/xiang-2026-cross-model-code-review.md) reports differing effects by writer and reviewer on single-file contest tasks without reviewer test execution; review also regressed some passing drafts and added cost.
+- [Intrinsic self-correction](../library/code-review/huang-2024-llms-cannot-self-correct.md) tests reasoning; the [self-correction survey](../library/code-review/kamoi-2024-when-llms-self-correct.md) summarizes broader feedback research, with only its abstract checked. Both are indirect evidence for repository review. [Self-preference](../library/code-review/panickssery-2024-self-preference.md) measures model preference in summarization without controlling for ground-truth human quality; it is indirect evidence for review independence.
+- As a contrast to static review, [MapCoder debugging](../library/code-review/islam-2024-mapcoder.md) runs sample cases. See [independent checking](verification.md#does-a-check-made-apart-from-the-builder-catch-more) for test-based verification.
+- Anthropic's [Claude Code guidance](../library/code-review/claude-code-best-practices-review.md) distinguishes fresh context from a stronger model. Cognition's [review loop](../library/orchestration/cognition-2026-multi-agents-working.md) and Anthropic's [adversarial workflows](../library/orchestration/anthropic-2026-dynamic-workflows.md) are vendor accounts without controlled measurements.
+- A [reading of Concord review records](../library/advance/harness/concord-review.md) distinguishes recorded identity from verified independence; it did not test the system at runtime.
+
+## What happens in pull-request review?
+
+- Google's [AutoCommenter rollout](../library/code-review/vijayvergiya-2024-autocommenter.md) found no significant change in review time or iterations in the randomized comparison.
+- In [CodeRabbit feedback](../library/code-review/lin-2026-coderabbit-reviews-in-the-wild.md), developers rejected over half of comments they replied to; selected replies are not all comments and rejection is not a defect ground truth.
+- Neither pull-request study measures defects caught or missed against a baseline. See the [review placement synthesis](../syntheses/review-placement.md#best-supported-answer) for the comparison and limits.
+
+## Adjacent guides
+
+[Verification](verification.md) · [Human supervision](human-supervision.md) · [Orchestration](orchestration.md) · [Adoption](adoption.md)

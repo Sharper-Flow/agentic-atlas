@@ -4,7 +4,7 @@ title = "The effects of change decomposition on code review"
 source = "Marco di Biase, Magiel Bruntink, Arie van Deursen and Alberto Bacchelli, The effects of change decomposition on code review—a controlled experiment, PeerJ Computer Science 5:e193 (2019), https://doi.org/10.7717/peerj-cs.193"
 kind = "peer-reviewed paper"
 date = "2019-05-13"
-topics = ["verification"]
+topics = ["code-review"]
 related = ["baum-2019-working-memory-change-ordering"]
 +++
 
@@ -12,7 +12,7 @@ related = ["baum-2019-working-memory-change-ordering"]
 
 ## Scope and currency
 
-The [paper](https://peerj.com/articles/cs-193/) reports an asynchronous controlled review experiment with 28 volunteer professionals and graduate students, using a Java game system and a refactoring plus feature change. Last checked: 2026-12-14. Reconsider with replication on other codebases, changes or agent workflows. Topic: [verification](../../TOPICS.md#verification).
+The [paper](https://peerj.com/articles/cs-193/) reports an asynchronous controlled review experiment with 28 volunteer professionals and graduate students, using a Java game system and a refactoring plus feature change. Last checked: 2026-12-14. Reconsider with replication on other codebases, changes or agent workflows. Topic: [code review](../../TOPICS.md#code-review).
 
 ## Evidence
 

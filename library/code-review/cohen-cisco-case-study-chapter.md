@@ -4,7 +4,7 @@ title = "Code review at Cisco Systems"
 source = "Jason Cohen, Best Kept Secrets of Peer Code Review, chapter 5, Code Review at Cisco Systems, SmartBear, https://static1.smartbear.co/support/media/resources/cc/book/code-review-cisco-case-study.pdf"
 kind = "book chapter"
 date = ""
-topics = ["verification"]
+topics = ["code-review"]
 related = ["cohen-2006-cisco-largest-case-study"]
 +++
 
@@ -12,7 +12,7 @@ related = ["cohen-2006-cisco-largest-case-study"]
 
 ## Scope and currency
 
-The [chapter](https://static1.smartbear.co/support/media/resources/cc/book/code-review-cisco-case-study.pdf) describes the same 2005–2006 Cisco MeetingPlace study as the [vendor report](cohen-2006-cisco-largest-case-study.md), not an independent replication. Publication date is unknown. Last checked: 2026-12-14. SmartBear's Code Collaborator supported human reviews before check-in. New analyses or corrections would warrant reassessment. Topic: [verification](../../TOPICS.md#verification).
+The [chapter](https://static1.smartbear.co/support/media/resources/cc/book/code-review-cisco-case-study.pdf) describes the same 2005–2006 Cisco MeetingPlace study as the [vendor report](cohen-2006-cisco-largest-case-study.md), not an independent replication. Publication date is unknown. Last checked: 2026-12-14. SmartBear's Code Collaborator supported human reviews before check-in. New analyses or corrections would warrant reassessment. Topic: [code review](../../TOPICS.md#code-review).
 
 ## Evidence
 

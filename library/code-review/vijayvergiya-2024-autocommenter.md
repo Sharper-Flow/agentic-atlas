@@ -4,7 +4,7 @@ title = "AutoCommenter: best-practice feedback in code review"
 source = "Vijayvergiya, Salawa, Budiselić, Zheng, Lamblin, Ivanković et al., AI-Assisted Assessment of Coding Practices in Modern Code Review, AIware 2024, https://doi.org/10.1145/3664646.3665664"
 kind = "peer-reviewed paper"
 date = "2024-05-22"
-topics = ["verification", "adoption"]
+topics = ["code-review", "adoption"]
 related = []
 +++
 
@@ -14,7 +14,7 @@ related = []
 
 The [paper](https://arxiv.org/html/2405.13565) appeared in the Proceedings of the 1st ACM International Conference on AI-Powered Software (AIware '24). The date above is the arXiv submission date; the conference was in July 2024. Last checked: 2026-12-14.
 
-AutoCommenter uses a T5-based model trained on Google code-review comments and best-practice links, with separate IDE and code-review integrations for C++, Java, Python and Go. The setting is Google's internal codebase and review process, not a study of autonomous coding agents. Model, workflow, practice documents or deployment changes could make the results stale. Topics: [verification](../../TOPICS.md#verification), [adoption](../../TOPICS.md#adoption).
+AutoCommenter uses a T5-based model trained on Google code-review comments and best-practice links, with separate IDE and code-review integrations for C++, Java, Python and Go. The setting is Google's internal codebase and review process, not a study of autonomous coding agents. Model, workflow, practice documents or deployment changes could make the results stale. Topics: [code review](../../TOPICS.md#code-review), [adoption](../../TOPICS.md#adoption).
 
 ## Evidence
 

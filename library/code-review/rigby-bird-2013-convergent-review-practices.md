@@ -4,7 +4,7 @@ title = "Convergent contemporary software peer review practices"
 source = "Rigby and Bird, ESEC/FSE 2013, https://doi.org/10.1145/2491411.2491444"
 kind = "peer-reviewed paper"
 date = ""
-topics = ["verification", "orchestration"]
+topics = ["code-review", "orchestration"]
 related = []
 +++
 
@@ -12,7 +12,7 @@ related = []
 
 ## Scope and currency
 
-[Author copy](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rigby2013convergent.pdf). Last checked: 2026-12-14. The study examines Android, Chromium OS, Bing, Office, SQL and AMD, with earlier Lucent inspection and six open-source projects as comparison data. It studies human review, not AI models or harnesses. New processes or a source revision may change applicability. Topics: [verification](../../TOPICS.md#verification), [orchestration](../../TOPICS.md#orchestration).
+[Author copy](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/rigby2013convergent.pdf). Last checked: 2026-12-14. The study examines Android, Chromium OS, Bing, Office, SQL and AMD, with earlier Lucent inspection and six open-source projects as comparison data. It studies human review, not AI models or harnesses. New processes or a source revision may change applicability. Topics: [code review](../../TOPICS.md#code-review), [orchestration](../../TOPICS.md#orchestration).
 
 ## Evidence
 
