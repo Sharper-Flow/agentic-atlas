@@ -28,8 +28,9 @@ manual method, not software or an automation requirement.
 
 ## Fresh-reader exercise
 
-Give the reader only the prompts below, not the scorer's key. Start at
-[AGENTS.md](../AGENTS.md) and follow linked Markdown. For each prompt, record
+Give the reader the prompts below with these directions: start at
+[AGENTS.md](../AGENTS.md) and follow linked Markdown without opening
+`docs/retrieval.md`, which contains the answers. For each prompt, record
 the route, claim-level evidence and counterevidence, conditions and unknowns,
 and the time or effort spent. State what conclusion the evidence permits.
 Compare the response with the key only after the reader finishes.
@@ -77,15 +78,16 @@ Check a reader's claims against their cited notes, not just their links.
    denominators are passing subsets of Python benchmark patches, not all
    tasks, and neither test pass is human acceptance. Counterevidence to a
    blanket claim that more checking is always beneficial: a
-   [summary of a seeded-fault comparison](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence)
+   [seeded-fault comparison](../library/verification/sion-2026-who-verifies-the-builder.md#a-fresh-context-verifier-detected-more-seeded-faults-than-the-builders-own-tests)
    reports 85.1% detection by the builder's tests, 95.4% by a fresh-context
-   verifier using the same model and 85.1% with another provider's model
-   **instead**, not in addition. The replacement model was weaker, so the
-   study does not isolate a provider effect. The two-phase release gate
-   blocked a correct program in 14 of 15 units. The
-   [two accounts](../syntheses/advance-delegation-and-verification.md#best-supported-answer)
-   describe one small study, not independent replications, and the synthesis
-   warns that a separate checker can share wrong requirements. The
+   verifier using the same model and 85.1% when another provider's model
+   [replaced that verifier](../library/verification/sion-2026-who-verifies-the-builder.md#a-verifier-from-another-provider-detected-fewer-faults-than-the-same-model-verifier).
+   The study did not isolate a provider effect. On raw evidence the same-model
+   two-phase gate [blocked correct programs in 14 of 15 units](../library/verification/sion-2026-who-verifies-the-builder.md#raw-independent-evidence-blocked-correct-programs-mostly-through-invalid-tests),
+   mostly because of a harness defect. The
+   [two Advance accounts](../syntheses/advance-delegation-and-verification.md#best-supported-answer)
+   describe this same study. The synthesis warns that a separate checker can
+   share wrong requirements; the study did not observe that failure. The
    [feedback synthesis](../syntheses/feedback-and-acceptance.md#count-accepted-outcomes-not-just-passing-checks)
    counts attempts, review and repair effort against independently accepted
    work, not passing checks alone.

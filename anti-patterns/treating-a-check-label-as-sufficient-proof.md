@@ -40,8 +40,9 @@ is static code, not an observed incident, and is not counted as another case.
 Two cases show the converse harm: rejecting real results rather than crediting
 an invalid pass. In
 [Advance's handoff](../experiences/advance-evidence-handoff.md#example-a-recorded-test-id-could-not-be-resolved-by-the-report),
-the report consumer could not resolve test run IDs marked `recorded`; the
-mechanism is unconfirmed. In
+the report consumer could not resolve test run IDs marked
+[`recorded`](overclaiming-an-acknowledgement.md#a-recorded-test-run-was-invisible-to-its-consumer);
+the mechanism is unconfirmed. In
 [Concord's report identity case](../experiences/concord-report-identity.md#example-copied-identity-rejected-substantive-results),
 three substantive results were rejected after model-copied IDs lost characters.
 No common cause between these two is proven. Neither is a case of this
