@@ -1,6 +1,7 @@
 /inbox/
 /library/
 /.atlas/
+/graphify-out/
 .venv/
 __pycache__/
 *.py[cod]
