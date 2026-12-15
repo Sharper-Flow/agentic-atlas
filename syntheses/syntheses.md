@@ -10,7 +10,8 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 
 ## Index
 
-No syntheses yet. Add links here when supported work exists.
+- [When does feedback help, and when does a pass mislead?](feedback-and-acceptance.md) —
+  [verification](../TOPICS.md#verification) and [cost per accepted result](../TOPICS.md#cost-and-models).
 
 ## Compact template
 
