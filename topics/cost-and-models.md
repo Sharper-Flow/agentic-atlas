@@ -27,6 +27,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - [Greenfield context: the first slice](../library/charcoal/03-greenfield-context.md)
 - [Jain’s Java experiment](../library/jain-2026-harness-cost.md) reports API-equivalent estimates, not billed cost; [Specify First, Code Later](../library/sacouto-2026-spec-driven-coding.md) compares tokens and elapsed time with a single-call baseline.
 - [Agent tooling: selection, feedback and exposure cost](../library/charcoal/10-agent-tooling.md)
+- The omp maintainer reports that [changing only the edit format](../library/boluk-2026-harness-problem.md) from patch-style diffs to hash-anchored lines moved one model's pass rate from 6.7% to 68.3% on single-file fixes, and that [text images cut compaction input tokens](../library/boluk-2026-snapcompact.md#image-carriers-cut-input-tokens-while-decoding-output-rose-for-some-models), while output tokens rose for one model and fell slightly for another; both are unreproduced author experiments.
 - [Charcoal’s tool surface: server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - [Lost in the Middle](../library/liu-2024-lost-in-the-middle.md)
 - [Context Rot](../library/hong-2025-context-rot.md)

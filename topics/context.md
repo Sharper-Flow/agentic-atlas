@@ -75,6 +75,7 @@ For peak context versus cost per accepted change, see the [delegation and verifi
 - Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).
 - [Oh My Pi](../library/oh-my-pi.md) documents project memory and subagent prompt construction; effectiveness is untested.
 - [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md): in one benchmark, handoffs carrying context cut a successor's rediscovery work, while raw traces solved more tasks than notes.
+- [Snapcompact](../library/boluk-2026-snapcompact.md): in the omp maintainer's extractive QA test, summaries written from a compaction prompt scored far lower answer F1 than history rendered as text images for three of four models; for GPT-5.5, OpenAI's remote compaction scored 0.896 against 0.822 for the image. Unreproduced, and passage questions are not rules or task outcomes.
 
 ## Which rules survive compaction?
 

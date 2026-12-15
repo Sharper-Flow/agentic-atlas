@@ -46,6 +46,7 @@ and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
 ## What a summary keeps
 
 - [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md): work kept on disk survives compaction; rules stated only in conversation erode with each compaction.
+- [Snapcompact](../library/boluk-2026-snapcompact.md#summary-based-compaction-scored-far-below-a-text-bitmap-for-three-of-four-models-in-an-extractive-qa-test): in the omp maintainer's extractive QA test, model-written compaction summaries scored lower answer F1 than history rendered as text images for three of four models; unreproduced, and answer F1 is not task outcome.
 
 ## Restart with a fresh context
 
