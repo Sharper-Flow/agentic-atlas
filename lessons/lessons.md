@@ -22,6 +22,7 @@ harmful mechanisms. A lesson is not an owner-approved decision.
 
 - [Instructions lose executable steps](preserve-executable-instructions.md)
 - [Resume restores status but not working context](restore-working-state.md)
+- [Judge prompt-cache savings by the meter that limits you](judge-prompt-cache-savings-by-the-binding-meter.md)
 
 ### Intent
 
@@ -44,6 +45,12 @@ harmful mechanisms. A lesson is not an owner-approved decision.
 ### Cost and models
 
 - [Human cleanup hides the cost](count-operator-work.md)
+- [Judge prompt-cache savings by the meter that limits you](judge-prompt-cache-savings-by-the-binding-meter.md)
+- [Recheck harness tuning after a major upgrade](recheck-harness-tuning-after-a-major-upgrade.md)
+
+### The landscape
+
+- [Recheck harness tuning after a major upgrade](recheck-harness-tuning-after-a-major-upgrade.md)
 
 ## Template
 
