@@ -1,5 +1,6 @@
 import importlib.util
 from pathlib import Path
+from types import SimpleNamespace
 import unittest
 
 
@@ -44,6 +45,13 @@ class VerificationTests(unittest.TestCase):
                         [{k: v for k, v in good.items() if k != "review_accept"}]):
             with self.subTest(invalid=invalid), self.assertRaises(ValueError):
                 replay.score(invalid)
+
+    def test_builder_rejects_failed_example_or_error(self):
+        def raises(value):
+            raise ValueError()
+        for function in (lambda value: [], raises):
+            with self.subTest(function=function):
+                self.assertFalse(replay.builder_accepts(SimpleNamespace(merge_intervals=function)))
 
     def test_reference_catches_mutation_even_on_exception(self):
         def mutates_then_raises(value):

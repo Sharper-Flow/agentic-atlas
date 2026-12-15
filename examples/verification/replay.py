@@ -5,7 +5,6 @@ import importlib.util
 import json
 from pathlib import Path
 import unittest
-from unittest.mock import patch
 
 PUBLIC = Path(__file__).resolve().parent / "public"
 
@@ -70,15 +69,16 @@ def reference_failures(function):
     return failures
 
 
+BUILDER = load_module(PUBLIC / "test_builder.py", "verification_builder")
+
+
 def builder_accepts(candidate):
-    builder = load_module(PUBLIC / "test_builder.py", "verification_builder")
-    suite = unittest.defaultTestLoader.loadTestsFromTestCase(builder.BuilderCheck)
-    result = unittest.TestResult()
-    # The builder test loops over four names. Bind each to this one candidate,
-    # so the original test body is applied separately to each candidate.
-    with patch.object(builder.importlib, "import_module", return_value=candidate):
-        suite.run(result)
-    return result.wasSuccessful()
+    """Apply the builder's shared check; any exception is a rejection, as in unittest."""
+    try:
+        BUILDER.check_examples(unittest.TestCase(), candidate)
+    except Exception:
+        return False
+    return True
 
 
 def score(rows):
