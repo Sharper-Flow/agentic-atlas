@@ -24,27 +24,27 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 ### One negative constraint stood out in one configuration
 
-Zhang et al. tested Claude Code with Opus 4.6 on 58 Python SWE-bench Verified tasks. Removing the prohibition on unrelated refactoring cut pass rates by 20 points (p = 0.016), not significant under strict multiple-comparison correction. Random and curated rules both helped by 13.8 points. Charcoal checked this study. Attention priming rather than rule meaning remains a possible explanation.
+Zhang et al. tested Claude Code with Opus 4.6 on 58 Python SWE-bench Verified tasks. Removing the prohibition on unrelated refactoring cut pass rates by 20 points (p = 0.016). It was the only individually significant rule in their ablation and would not survive strict multiple-comparison correction. Random and curated rules both helped by 13.8 points, which the authors read as context priming rather than rule content. Charcoal checked this study's primary text.
 
 [Charcoal, lines 9–9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L9-L9); [Zhang et al.](https://arxiv.org/abs/2604.11088).
 
 ### Commands should lead to observed results
 
-Charcoal recommends giving agents runnable checks and requiring observed outcomes. Put repeated controls in CI, permissions or hooks and name unusual project boundaries. Vendor guidance illustrates command-shaped instructions but does not establish that prompts prevent false completion claims. Guard against skipping, deleting or weakening failing tests rather than counting a green suite alone.
+Charcoal recommends naming actual check commands and requiring observed results before a completion claim. It would put repeatable controls in CI or hooks and tell agents not to skip, delete or weaken failing tests; review and CI cannot prove a test stays meaningful. Codex guidance recommends command-shaped instructions, and Aider reports less capable models failing an edit protocol despite returning code. Neither shows that prompts prevent false completion claims.
 
-[Charcoal, lines 10–12](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L10-L12); [Codex](https://developers.openai.com/codex/agent-configuration/agents-md); [Aider](https://aider.chat/docs/llms.html); [Claude memory](https://code.claude.com/docs/en/memory).
+[Charcoal, lines 10–11](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L10-L11); [Codex](https://developers.openai.com/codex/agent-configuration/agents-md); [Aider](https://aider.chat/docs/llms.html).
 
 extends: [Give a runnable check](01-task-briefs.md#give-a-runnable-check) — Standing controls can require evidence even when the brief already supplies a command.
 
 ### Instruction counts do not define a safe budget
 
-Zhang et al. saw no degradation up to 50 rules in their Opus configuration. Reviewer-reported VeyraBench results put perfect responses at zero by 80 instructions across tested models on synthetic tasks. Different tasks, models and measures preclude a common threshold. Charcoal would omit generic style advice, duplicated checks and aspirational architecture.
+Zhang et al. saw no degradation up to 50 rules in their Opus configuration. Reviewer-reported VeyraBench results put perfect responses at zero by 80 instructions across tested models on synthetic tasks. Different tasks, models and measures preclude a common threshold. Charcoal would omit generic best-practice advice, rules tooling already enforces, aspirational architecture and repeated emphasis. Anthropic warns that all-caps emphasis may cause over-application in current Claude models; Charcoal does not generalize that across vendors.
 
 [Charcoal, lines 19–22](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L19-L22); [Zhang et al.](https://arxiv.org/abs/2604.11088); [VeyraBench](https://arxiv.org/abs/2607.19257); [Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/system-prompts).
 
 ### Keep weaker models focused on local constraints
 
-Charcoal proposes shorter priorities, a canonical example and automatic checks for smaller models. IFScale used synthetic tasks, and vendor comparisons of Devstral with larger models do not isolate instruction volume. Treat this as a starting point, not a measured recipe for local coding models.
+For local 7–35B coding models, Charcoal proposes fewer, higher-priority rules, a short checklist, one canonical example and scripts or hooks for mechanical work. It would load subsystem procedures on demand through scoped instruction mechanisms that Anthropic and Codex document, with client-dependent behavior. IFScale reports faster instruction-count degradation for Llama 4 Scout but did not test coding agents. Mistral's report that 24B Devstral beat much larger models under one scaffold does not isolate instruction volume. Treat this as a starting point, not a measured recipe for local coding models.
 
 [Charcoal, lines 28–34](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L28-L34); [IFScale](https://arxiv.org/abs/2507.11538); [Mistral](https://mistral.ai/news/devstral); [Anthropic](https://code.claude.com/docs/en/memory); [Codex](https://developers.openai.com/codex/agent-configuration/agents-md).
 

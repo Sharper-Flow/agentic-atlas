@@ -38,21 +38,21 @@ extends: [Coding performance does not predict asking for clarification](02-commu
 
 ### Locating a file is not resolving an issue
 
-On SWE-bench Lite, Agentless reported correct localization of 20.7% at line level, 50.3% at function level and 69.7% at file level. AutoCodeRover reported 19% resolution with syntax-aware search. RepoGraph sometimes lost accuracy with flattened multi-hop information. These reviewer reports do not compare like outcomes. Charcoal recommends targeted symbol search and a compact map.
+On SWE-bench Lite, Agentless reported correct localization of 20.7% at line level, 50.3% at function level and 69.7% at file level. AutoCodeRover reported 19% resolution with syntax-aware search. RepoGraph reported modest gains, with flattened multi-hop information sometimes worse. These reviewer reports do not compare like outcomes. Charcoal recommends targeted symbol and reference search and a compact map over a sprawling graph or repository dump.
 
-[Charcoal, lines 15–17](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L15-L17); [Agentless](https://arxiv.org/abs/2407.01489); [AutoCodeRover](https://arxiv.org/abs/2404.05427); [RepoGraph](https://arxiv.org/abs/2410.14684); [Fan et al.](https://arxiv.org/abs/2609.20804).
+[Charcoal, lines 15–17](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L15-L17); [Agentless](https://arxiv.org/abs/2407.01489); [AutoCodeRover](https://arxiv.org/abs/2404.05427); [RepoGraph](https://arxiv.org/abs/2410.14684).
 
 ### Editing interfaces helped but one search design hurt
 
-SWE-agent reported GPT-4 Turbo resolving 18% of 300 SWE-bench Lite issues with its interface versus 11% with shell alone. One iterative search tool did worse than no search. At least one lint rejection occurred in 51.7% of trajectories; eventual edit success fell from 90.5% to 57.2% after a failed edit. These reviewer-reported ablations and associations do not isolate general effects.
+SWE-agent reported GPT-4 Turbo resolving 18% of 300 SWE-bench Lite issues with its interface versus 11% with shell alone. Its iterative search tool did worse than no search tool in one ablation. At least one lint rejection occurred in 51.7% of trajectories; eventual edit success fell from 90.5% to 57.2% after a failed edit. These reviewer-reported single-run ablations and associations do not isolate general effects. The Codex prompting guide recommends its trained `apply_patch` format and shell, and says custom tools such as semantic search need more tuning.
 
-[Charcoal, lines 21–27](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L21-L27); [SWE-agent](https://arxiv.org/html/2405.15793); [Codex prompting guide](https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide); [To Run or Not to Run](https://arxiv.org/abs/2606.26978).
+[Charcoal, lines 21–27](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L21-L27); [SWE-agent](https://arxiv.org/html/2405.15793); [Codex prompting guide](https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide).
 
 ### A required check differed from unsolicited diagnostics
 
-A practitioner reports that a turn-end type-checker gate raised accepted outcomes from 1 to 11 of 12 seeded defects, while automatic diagnostic delivery did not help. Separately, a Qwen2.5-Coder-32B agent ran validation in only 52.3% of failing cases. These reviewer reports illustrate skipped or ineffective feedback, not a general gain from blocking every turn.
+In a small practitioner experiment, language-server tools went mostly unused without instructions; a turn-end type-checker gate raised accepted outcomes from 1 to 11 of 12 seeded defects, while automatic diagnostic delivery did not help. Separately, a Qwen2.5-Coder-32B agent ran validation in only 52.3% of failing cases, and a patch-validation study reports patches that passed agent-run validation but failed developer tests. These reviewer reports illustrate skipped or insufficient feedback, not a general gain from blocking every turn.
 
-[Charcoal, lines 27–29](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L27-L29); [SWE-agent](https://arxiv.org/html/2405.15793); [To Run or Not to Run](https://arxiv.org/abs/2606.26978); [LSP-for-LLMs experiment](https://github.com/ianbarber/lsps-for-llms/blob/main/REPORT.md); [A patch validation study](https://arxiv.org/abs/2503.15223).
+[Charcoal, lines 27–29](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L27-L29); [To Run or Not to Run](https://arxiv.org/abs/2606.26978); [LSP-for-LLMs experiment](https://github.com/ianbarber/lsps-for-llms/blob/main/REPORT.md); [A patch validation study](https://arxiv.org/abs/2503.15223).
 
 ### Expose a small task-shaped surface
 

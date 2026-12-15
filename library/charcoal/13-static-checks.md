@@ -24,15 +24,15 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 ### Separate edit feedback from completion checks
 
-Charcoal proposes silent formatting and safe fixes, fast advisory diagnostics while editing, then an authoritative check covering the affected package before handoff. Run broader contract and dependency checks with their full inputs in CI. A changed file can break callers elsewhere. This timing balances speed and coverage by judgment, not a comparative trial.
+Charcoal proposes silent formatting and safe fixes, fast advisory diagnostics while editing, then an authoritative check covering the affected package before handoff. It would run graph-wide architecture and compatibility checks in CI, where their full inputs are available, because a changed file can break callers elsewhere. Charcoal labels this timing judgment, not an evaluated bundle.
 
 [Charcoal, lines 9–17](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L9-L17).
 
 ### Diagnostics depend on repository quality and actual use
 
-Krishnamurthi and Flatt report improved repair with richer diagnostics, including for a 14B model, on a small set of seeded errors in one language. Pyrefly reports type feedback helped in well-typed repositories but distracted agents in poorly typed ones. A TypeScript comparison with little checker use found no reliable gain. Charcoal reports these secondhand; attribution of the latter post is uncertain.
+Krishnamurthi and Flatt report improved repair with richer diagnostics, including for a 14B model, on a small set of seeded errors in one language. Pyrefly's vendor blog reports type feedback helped in well-typed repositories but distracted agents in poorly typed ones, and that end-only feedback was not acted on. A TypeScript/JavaScript benchmark found typing did not reliably improve success when agents seldom ran the checker; Charcoal notes confounding by task labels, checker use and sample size, and unverified attribution. Charcoal reports all three secondhand.
 
-[Charcoal, lines 23–23](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L23-L23); [Krishnamurthi and Flatt](https://arxiv.org/abs/2606.01522); [Pyrefly](https://pyrefly.org/blog/type-checking-agentic-workflows/); [TypeScript/JavaScript benchmark](https://www.worldprogramming.org/posts/type-errors-cost-our-coding-agents-under-1-of-their-time-xe5han).
+[Charcoal, lines 23–23](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L23-L23); [Charcoal, lines 73–73](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L73-L73); [Krishnamurthi and Flatt](https://arxiv.org/abs/2606.01522); [Pyrefly](https://pyrefly.org/blog/type-checking-agentic-workflows/); [TypeScript/JavaScript benchmark](https://www.worldprogramming.org/posts/type-errors-cost-our-coding-agents-under-1-of-their-time-xe5han).
 
 qualifies: [A required check differed from unsolicited diagnostics](10-agent-tooling.md#a-required-check-differed-from-unsolicited-diagnostics) — The seeded-defect gate result does not predict how useful noisy diagnostics will be elsewhere.
 
@@ -52,6 +52,6 @@ extends: [Some documented dependency rules were already broken](06-architecture-
 
 ### More compiler feedback did not always help
 
-Generative Compilation reports fewer Rust errors overall but a regression on one task for a 9B model. Incomplete type constraints can also change results. These reviewer-reported studies and confounded comparisons do not establish an optimal strictness level or diagnostic cap. Charcoal did not verify the Go and .NET options.
+Generative Compilation reports that compiler-guided Rust generation reduced errors overall, but its 9B model regressed on one task. Charcoal cites opposing results for type-constrained generation when the constrainer is incomplete. These reviewer-reported studies do not establish an optimal strictness level, diagnostic cap or check timing for small agents.
 
 [Charcoal, lines 69–73](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L69-L73); [Generative Compilation](https://arxiv.org/abs/2607.13921); [PLDI 2025](https://arxiv.org/abs/2504.09246); [2026 analysis](https://arxiv.org/abs/2606.21619).
