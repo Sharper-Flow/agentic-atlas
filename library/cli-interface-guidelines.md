@@ -31,8 +31,11 @@ compatible with usability, and suggest `--plain` when human formatting breaks
 line-based scripting. They also recommend formatted JSON when `--json` is passed.
 
 These are practitioner recommendations for CLI interfaces, not a demonstrated
-universal contract. Applicability depends on the command and callers. The guide
-is available; a tested implementation, comparative method and independent
+universal contract. The guide calls The Basics essential and later sections
+nice-to-haves, and accepts departures a program's authors judge justified. Its
+[philosophy](https://clig.dev/#human-first-design) is human-first and it does
+not address model or agent callers, so applicability to them is unknown. The
+guide is available; a tested implementation, comparative method and independent
 reproduction of these recommendations are unknown.
 
 ### CLI guidelines recommend success and failure exit codes
@@ -51,8 +54,9 @@ a `-q` exception.
 ### CLI guidelines recommend noninteractive input behavior
 
 In [Interactivity](https://clig.dev/#interactivity), the authors recommend
-prompting only when stdin is a terminal, disabling prompts with `--no-input`,
-and failing with the required flag when input is missing.
+prompting only when stdin is a terminal and disabling prompts with
+`--no-input`; when required input is then missing, the command should fail and
+tell the user how to pass it as a flag.
 
 This is practitioner guidance, not proof that existing commands comply.
 Applicability depends on the command's interface and callers. The guide is

@@ -34,7 +34,7 @@ Behavior can live in more than one place; the entries name its primary home.
 | Agent | Model chooses the next action; the host or selected tool executes it | Instructions, model loop and host | Walk a variable task against a fixed baseline |
 | Skill | Agent chooses the next action using the guidance; the agent or its selected tool executes it | Loadable instructions and optional resources | Try a relevant and an irrelevant request |
 | CLI tool | Caller chooses the command and arguments; the program executes them | Executable command | Run a valid and invalid invocation |
-| MCP tool | Client chooses the tool and arguments; the server executes the operation | Protocol-facing server and underlying operation | Call with valid input and inspect the result |
+| MCP tool | Client chooses the tool and arguments; the server executes the operation | Protocol-facing server and underlying operation | Call with valid and invalid input and inspect the result |
 
 ### Agent
 
@@ -42,12 +42,13 @@ Behavior can live in more than one place; the entries name its primary home.
   task and feedback; this follows Anthropic's
   [distinction](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents).
 - **Reach for it:** Propose an agent when step count or next action varies with
-  findings and a fixed path cannot meet the acceptance criteria.
+  findings, a fixed path cannot meet the acceptance criteria, and the model's
+  decisions can be trusted within enforced boundaries.
 - **Choose another shape:** Use a fixed program, workflow or single model call
   when that simpler baseline meets the same criteria.
 - **Shape:** Give the agent a goal, observable feedback, stopping limits and
   escalation conditions; put permission enforcement at the actual effect
-  boundary. Anthropic discusses [feedback and stopping](../library/anthropic-building-effective-agents.md#anthropic-recommends-feedback-and-stopping-conditions-for-open-ended-agents);
+  boundary. Anthropic discusses [feedback and stopping](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents);
   the OpenAI Python SDK documents [limits of parallel input checks](../library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
   and [per-tool checks](../library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation).
 - **Working:** Compare accepted outcomes, failures, human effort and total cost
@@ -90,7 +91,9 @@ Behavior can live in more than one place; the entries name its primary home.
   covers TTY prompts and missing input. Their [exit-code recommendation](../library/cli-interface-guidelines.md#cli-guidelines-recommend-success-and-failure-exit-codes)
   is general; document each command's actual statuses.
   [GNU grep](../library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception)
-  shows why nonzero does not always mean an error.
+  shows why nonzero does not always mean an error. The CLI guidelines address
+  human users and scripts; when a model forms the invocation, also apply Anthropic's
+  [tool-interface guidance](../library/anthropic-building-effective-agents.md#anthropic-recommends-understandable-tool-interfaces).
 - **Working:** Exercise valid input, invalid input and noninteractive use;
   inspect streams and distinguish each documented outcome.
 - **Way it goes wrong:** A caller treats every nonzero status as failure; use the
@@ -105,8 +108,10 @@ Behavior can live in more than one place; the entries name its primary home.
 - **Choose another shape:** Use a CLI or library when the actual caller already
   has suitable local access and a protocol server adds no needed capability;
   use a skill when only instructions are missing.
-- **Shape:** Describe input, output, effects and boundaries clearly. For MCP
-  2025-11-25, distinguish [protocol and execution errors](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
+- **Shape:** Describe input, output, effects and boundaries clearly, and choose
+  arguments that are hard to misuse; Anthropic recommends this for
+  [agent tool interfaces](../library/anthropic-building-effective-agents.md#anthropic-recommends-understandable-tool-interfaces).
+  For MCP 2025-11-25, distinguish [protocol and execution errors](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
   and apply its [output-schema contract](../library/mcp-tools-2025-11-25.md#mcp-clients-should-validate-structured-results-against-an-output-schema).
   Document reconciliation and idempotency for writes instead of assuming an
   error means no effect.
@@ -139,11 +144,15 @@ fixed sequence before adopting the extra parts.
 
 Anthropic's [agent choice](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents)
 and [tool-interface guidance](../library/anthropic-building-effective-agents.md#anthropic-recommends-understandable-tool-interfaces)
-are vendor recommendations from 2024, not controlled comparisons. The
+are vendor recommendations first published in 2024, not controlled
+comparisons. The
 [CLI guidance](../library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams)
 is practitioner advice. The skill, MCP, SDK and GNU grep records linked above
-describe particular contracts, not observed universal behavior. Comparative
-counterevidence and independent reproduction for this proposal are unknown.
+describe particular contracts, not observed universal behavior. No linked
+source compares skills, CLI tools and MCP servers with each other or with
+documentation; the reach-for-it and choose-another-shape criteria for those
+three are this proposal's reasoning. Comparative counterevidence and
+independent reproduction for this proposal are unknown.
 
 ## Alternatives
 

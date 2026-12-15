@@ -67,8 +67,9 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 
 `cost-and-models` — How do budgets, model choice and system design interact?
 
-- [Anthropic on agent cost and stopping](library/anthropic-building-effective-agents.md#anthropic-recommends-feedback-and-stopping-conditions-for-open-ended-agents)
+- [Anthropic on agent cost and stopping](library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents)
 - [Capability design costs](patterns/capability-design.md#trade-offs-and-cost-per-accepted-result)
+
 ## Security and trust
 
 `security-and-trust` — How do boundaries hold when outside content is untrusted?
