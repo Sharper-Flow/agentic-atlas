@@ -59,6 +59,26 @@ requirements the grader actually tested. This extends
 [Advance's proposed delivery and obedience measures](../library/advance/briefs/seeded-constraint-evaluation.md#a-rule-being-delivered-and-a-rule-being-obeyed-are-different-measurements)
 to the grader itself. Advance did not run that evaluation.
 
+### Did the check apply, and did it run?
+
+In [Mehtiyev et al.'s stale-command case](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#the-stale-test-command-failed-silently-and-task-success-did-not-show-the-cost),
+64 of 80 runs included at least one call that ran no tests. The command
+failed, but Claude Code did not flag the error after the output passed
+through a pipeline. Agents still fixed nearly every bug. A working patch
+does not show that the documented check ran.
+
+[Voria et al.](../library/decision-governance/voria-2026-context-file-adherence.md#the-measuring-scripts-were-permissive-by-default-and-about-seven-in-ten-were-faithful)
+found that 2,569 of 4,123 accepted scripts returned true when no relevant
+file changed. That can inflate compliance if the applicability filter misses
+such cases. Errors also ran the other way: one reviewer judged 67 of 94
+sampled scripts faithful, and the most common error was enforcing an
+example as a literal requirement.
+
+Try a rule requiring tests for changed parsers. A prose-only edit is outside
+scope. A parser edit with no tests collected lacks verification. A passing
+test under a different name from the example can still satisfy the rule.
+Check which cases actually ran before counting a pass or rejecting a result.
+
 ## Evidence and confidence
 
 Primary code and project reports support the scoped failure modes, not a

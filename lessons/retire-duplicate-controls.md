@@ -73,6 +73,24 @@ test for [independent checks](../questions/questions.md#how-are-results-independ
 not a measured saving. No Atlas record establishes how few unique catches, or
 how much cost, justifies removing a check.
 
+### Did the replay give the check a chance to matter?
+
+In [Aliabadi's replay](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md#in-replay-three-of-four-finished-past-failures-did-not-recur-with-or-without-their-fixes)
+on Sonnet 5.5, three past failures did not recur in three runs per condition.
+Only the superseded-decision case both removed a prose rule and reached its
+trigger. The punctuation case kept the prose ban in both conditions. No
+reset run reached the destructive command.
+
+In the same personal repository, a stale skill count recurred in three of
+three runs without a lint check and zero of two completed runs with it.
+The agent declined the task in one other run with the check. The contrast is suggestive
+only (one-sided p = 0.10); independent reproduction is unknown.
+
+Before interpreting a clean replay, record which protection actually changed
+and whether the task reached the point where it could intervene. Count
+declined tasks separately. Otherwise a missing trigger can look like a
+[rule that has outlived its use](../syntheses/rule-lifecycle.md#best-supported-answer).
+
 ## Evidence and confidence
 
 These project-authored cases show local reports and changes, not independently
