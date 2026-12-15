@@ -17,8 +17,8 @@ the acknowledgement establishes, not a shared storage defect.
 
 In [Advance's archive case](../experiences/advance-archive-state.md#example-archive-success-conflicted-with-show-and-list),
 the [reporter](https://github.com/Sharper-Flow/Advance/issues/348) saw archive
-return shipped and release done, while `show` reported open and `list`
-reported draft. Workflow termination refused because the change was archived;
+return shipped and release done, while `show` reported archived, open and
+release pending, and `list` reported draft. Workflow termination refused because the change was archived;
 worktree deletion refused because it was not terminal.
 
 The [August 4 cleanup](https://github.com/Sharper-Flow/Advance/issues/348#issuecomment-5180650883)
