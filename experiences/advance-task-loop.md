@@ -19,7 +19,7 @@ for consolidation beyond the change itself is unknown.
 
 ### Situation
 
-The [March 13 change](https://github.com/Sharper-Flow/Advance/commit/3a5f473a3200e0c49dc8c93c1eeb33707c58d9bc)
+The [March 14 (UTC) change](https://github.com/Sharper-Flow/Advance/commit/3a5f473a3200e0c49dc8c93c1eeb33707c58d9bc)
 reported agents stopping after one or two tasks when continuation had been
 softened to “continue with next ready task.”
 

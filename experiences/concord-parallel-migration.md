@@ -4,11 +4,11 @@ Topics: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-rec
 
 ## Context
 
-In September 2026, [issue 667](https://github.com/Sharper-Flow/concord/issues/667) requested migration from Advance while Advance remained writable. That request conflicted with the freeze runbook. Registering the target alone was not sufficient to give clients access. The deployment environment and acceptance criteria are unknown.
+In September 2026, [issue 667](https://github.com/Sharper-Flow/concord/issues/667) requested migration from Advance while Advance remained writable. That request conflicted with the freeze runbook. The target Project was registered but still outside the trusted client policy. The issue's acceptance boundary included a preflight inventory, idempotent replay, visible conflict refusal and a separate cutover decision; whether a deployment met it is unknown.
 
 ## Choices and rationale
 
-Parallel migration addressed the need to import work without first freezing the predecessor. [Pull request 700](https://github.com/Sharper-Flow/concord/pull/700) inventoried five surfaces, but active work was available only through that import. Cutover remained separate from import.
+Parallel migration addressed the need to import work without first freezing the predecessor. [Pull request 700](https://github.com/Sharper-Flow/concord/pull/700) inventoried five Advance surfaces, but only active work imported through that route; other surfaces were refused or left to their own migration routes. Cutover remained separate from import.
 
 ## Example: replay and ownership conflict
 

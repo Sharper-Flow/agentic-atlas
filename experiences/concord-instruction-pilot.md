@@ -4,7 +4,7 @@ Topics: [Context](../TOPICS.md#context), [Verification](../TOPICS.md#verificatio
 
 ## Context
 
-In November 2026, Concord evaluated an instruction consolidation alongside other changes. The REC pilot compared a baseline with a candidate. The full task environment, model, budget and acceptance process are unknown.
+In November 2026, Concord ran a capped instruction pilot on `openai/gpt-6.1-sol`. The [pilot report](https://github.com/Sharper-Flow/concord/blob/47bdfc832a2cb50231efc27e628fb0294e991a87/.concord/docs/research/instruction-pilot-result.md#L14-L92) compared a pre-merge baseline with a candidate that combined a Concord instruction consolidation and a host instruction change. A blind semantic reviewer graded 94 session packets before the arms were unmasked; blindness was attested, not proven. Of 96 planned sessions, 94 finished; attempt 95 failed and row 96 was never claimed.
 
 ## Choices and rationale
 
@@ -14,15 +14,15 @@ The team reverted the consolidation after the pilot, then restored it after revi
 
 ### Situation
 
-[Pull request 2462](https://github.com/Sharper-Flow/concord/pull/2462) reported REC baseline 4/4 versus candidate 2/4 and reverted consolidation on November 17. Ticket comments were withheld pending screenshots.
+[Pull request 2462](https://github.com/Sharper-Flow/concord/pull/2462) reported REC baseline 4/4 versus candidate 2/4 and reverted the Concord consolidation on November 17. The REC family had four pairs: two cases, each repeated twice. Both candidate failures were the same case, S09, a UI/UX color question; in both, the candidate withheld the requested ticket comment because screenshots were unavailable.
 
 ### Action
 
-The same day, [pull request 2463](https://github.com/Sharper-Flow/concord/pull/2463) restored consolidation after review found that the S09 rubric omitted a shared screenshot requirement. The candidate combined changes, so the result could not attribute the loss to consolidation alone.
+The same day, [pull request 2463](https://github.com/Sharper-Flow/concord/pull/2463) restored consolidation after review found that the S09 rubric omitted a screenshot requirement both arms carried. The pilot report states that the baseline posted without the required screenshots and the rubric graded it as passing.
 
 ### Observed consequence
 
-The rubric omission and combined candidate qualify the REC comparison. Neither a consolidation regression nor consolidation safety was proven. A controlled comparison with a corrected rubric would be needed to distinguish the effects.
+The rubric omission and combined candidate qualify the REC comparison. The candidate's failures followed a rule the baseline broke, and the combined arms cannot separate the Concord change from the host change. Neither a consolidation regression nor consolidation safety was proven. A controlled comparison with a corrected rubric would be needed to distinguish the effects.
 
 ## Example: separate high-severity event judgment
 
@@ -40,11 +40,11 @@ The judgments describe that review, not independent experimental confirmation. T
 
 ## Outcome and cost
 
-The consolidation was restored. The REC comparison had four cases per arm; effort, total cost and accepted-result cost are unknown. The reported comparison is too small and confounded to establish a general effect.
+The consolidation was restored. The pilot report gives USD 5.4230924 settled plus USD 3.905 held for the failed attempt, against a USD 10 cap; these are normalized API-equivalent estimates, not provider billing. Human effort and cost per accepted result are unknown. REC had two cases with two repetitions each, too few and too confounded to establish a general effect.
 
 ## Uncertainty and follow-up
 
-The linked reports provide the pilot result and review judgments, but the disclosed summary does not establish independent reproduction. Revisit after a controlled rerun with the corrected rubric and separately varied changes.
+The linked reports provide the pilot result and review judgments, but the disclosed summary does not establish independent reproduction. Results apply to one model. Revisit after a controlled rerun with the corrected rubric and separately varied changes.
 
 ## Derived lessons
 

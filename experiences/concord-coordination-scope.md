@@ -8,7 +8,7 @@ During August–December 2026, Concord changed model routing and reduced coordin
 
 ## Choices and rationale
 
-The replacements moved model selection to the host, removed unused or costly workflow machinery, and judged delegation by scope and risk rather than a fixed edit-size cutoff. Independent review and selected coordination observations remained.
+The replacements moved model selection to the host, removed unused or costly workflow machinery, and judged inline edits by scope rather than a fixed edit-size cutoff. Independent review and selected coordination observations remained.
 
 ## Example: host routing replaces named providers
 
@@ -28,29 +28,29 @@ The change addressed dispatch in single-model installations but lost detection o
 
 ### Situation
 
-[Pull request 1672](https://github.com/Sharper-Flow/concord/pull/1672) merged a 54-PR simplification including a planning mirror, launcher TUI and four workflow families.
+[Pull request 1672](https://github.com/Sharper-Flow/concord/pull/1672) described a 54-PR simplification that landed on main on October 12. It removed the planning mirror, the terminal launcher TUI and four live workflow families, among other breaking changes.
 
 ### Action
 
-The published comparison against v13.4.0 reported request schema size falling from 379,059 to 107,488 bytes, packages from 24 to 19, and median `--version` startup from 458 to 13 ms. The comparison covers the combined work, not one change.
+The pull request's comparison against v13.4.0 reported published request schema size falling from 379,059 to 107,488 bytes, Go packages from 24 to 19, and median `--version` startup from 458 to 13 ms. The comparison covers the combined work, not one change.
 
 ### Observed consequence
 
-On October 29, [pull request 2163](https://github.com/Sharper-Flow/concord/pull/2163) removed features including resource claims and external conditions, reporting no live rows for removed features. Successor links and publication observations remained in use. [Pull request 2159](https://github.com/Sharper-Flow/concord/pull/2159) retired six paperwork checks including readiness ledgers. As a boundary on removal, [pull request 2191](https://github.com/Sharper-Flow/concord/pull/2191) restored a required Go dependency scan that had existed only in a disabled nightly. The record does not establish that pull request 2159 caused the scan gap.
+On October 29, [pull request 2163](https://github.com/Sharper-Flow/concord/pull/2163) removed features including resource claims and external conditions, reporting no live rows for removed features. Successor links and publication observations remained in use. [Pull request 2159](https://github.com/Sharper-Flow/concord/pull/2159) retired six paperwork checks and the readiness ledgers. As a boundary on removal, [pull request 2191](https://github.com/Sharper-Flow/concord/pull/2191) restored a required Go dependency scan that had existed only in a disabled nightly. The record does not establish that pull request 2159 caused the scan gap.
 
 ## Example: delegation cutoff replaced by scope and risk
 
 ### Situation
 
-[Pull request 2528](https://github.com/Sharper-Flow/concord/pull/2528) described a cutoff of five lines and three edits; a 10–30-line correction required a full brief, helper and report.
+[Pull request 2528](https://github.com/Sharper-Flow/concord/pull/2528) described the earlier inline-edit exception: a single-file fix of at most five changed lines, at most three per session. A 10–30-line correction therefore required a full brief, helper and report.
 
 ### Action
 
-The December 9 change replaced that cutoff with a scope-and-risk judgment while retaining independent review.
+The December 9 change let the driving agent edit inline only when the change adds no behavior, obligation, file, public contract or schema and restructures no code. Changes outside that test, and any change needing investigation the driving agent has not already done, still go to a helper. Independent review remained required. The stated reason was that line count measures size, not risk.
 
 ### Observed consequence
 
-The fixed coordination overhead no longer followed solely from that edit-size cutoff. The report does not measure universal time savings or establish that every small change is low risk.
+Line and edit counts no longer decided whether a small correction needed a helper. The report does not measure universal time savings or establish that every small change is low risk.
 
 ## Outcome and cost
 
