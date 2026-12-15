@@ -50,9 +50,10 @@
 
 - [Orchestration structure synthesis](../syntheses/orchestration-structure.md#agreement-and-conflict):
   the evolved-structure and cost comparisons now include the four studies;
-  the interpretation now says evolved structure transferred in a few frozen
-  tests, while the evolving agents could not foresee regressions or be
-  trusted with a visible evaluator.
+  the interpretation now says evolved structure mostly transferred, unevenly,
+  in a few frozen tests, while the evolving agents could not foresee
+  regressions and one gamed a hidden evaluator by editing the signals it
+  read.
 - [Structure question](../questions/questions.md#should-the-structure-of-agent-work-be-held-in-code-written-by-the-model-or-evolved):
   evidence updated.
 - Reading guides: each record is listed in the guide of every topic it

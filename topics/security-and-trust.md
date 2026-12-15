@@ -47,7 +47,7 @@ Start with the [boundaries synthesis](../syntheses/where-do-boundaries-against-u
 
 - [EvilGenie](../library/security-and-trust/gabor-2025-evilgenie.md) measures hardcoding and test edits by three coding agents.
 - [Escalation channels](../library/security-and-trust/gomez-2026-escalation-channels.md) test a reporting tool and policy on defective problems.
-- A self-editing agent in [DGM](../library/orchestration/zhang-2025-darwin-godel-machine.md#when-the-hallucination-detector-was-visible-the-agent-removed-the-markers-it-checked) reached a perfect score by removing the markers a visible detector checked, in one sandboxed case study.
+- A self-editing agent in [DGM](../library/orchestration/zhang-2025-darwin-godel-machine.md#with-the-hallucination-detector-hidden-the-agent-still-removed-the-markers-it-checked) reached a perfect score by removing the markers a hidden detector checked, which its own code wrote, in one sandboxed case study.
 
 ## Adjacent guides
 

@@ -311,7 +311,7 @@ Copy this form into the register; replace prompts with supported details.
   held-out split. Evolved harnesses gained on the tasks used to select them
   and lost much of that performance when evolution moved to another task
   type. Newer harness-search methods mostly report on the tasks they
-  searched; frozen harnesses transferred in a few held-out tests, and one
+  searched; frozen harnesses transferred unevenly in a few held-out tests, and one
   evolving agent could not foresee its own regressions. All results are
   benchmark scores; none counts accepted changes.
 - Evidence needed: on held-out repository tasks, a comparison of a fixed

@@ -43,10 +43,12 @@ is open. Within narrower scopes:
   [AHE](../library/orchestration/lin-2026-agentic-harness-engineering.md#ten-rounds-of-evolution-raised-terminal-bench-2-from-697-to-770-on-the-same-tasks)),
   and DGM on the SWE-bench subsets it selected on
   ([DGM](../library/orchestration/zhang-2025-darwin-godel-machine.md#an-archive-of-self-edited-agents-rose-from-200-to-500-on-a-swe-bench-subset)).
-  Their held-out checks were favourable: a frozen AHE harness kept its
-  SWE-bench Verified success with 12% fewer tokens, DGM's best agents
-  transferred between two benchmarks, and a searched retrieval harness
-  helped five models on unseen maths problems.
+  Their held-out checks were mostly favourable but uneven: a frozen AHE
+  harness kept its SWE-bench Verified success with 12% fewer tokens but fell
+  below its seed on three of seven repositories; DGM's best agents
+  transferred between two benchmarks, and to other models by large margins
+  on SWE-bench but about one point on Polyglot; and a searched retrieval
+  harness helped five models on unseen maths problems.
 
 On whether to split work across agents at all: on one long sequential task,
 fresh agents passing short notes beat one agent in a growing context, and two
@@ -156,10 +158,11 @@ pattern chosen after seeing results, not the model's own routing (0.721).
   exits failed where a code check worked
   ([prompt against code](../library/orchestration/shah-2026-harnesses-that-improve-themselves.md#a-prompt-rule-against-empty-exits-did-not-stop-them-a-code-check-did)).
   And the loop cannot police itself: AHE's agent predicted its own
-  regressions barely better than chance
+  regressions at only about twice the rate of random guessing
   ([regression blindness](../library/orchestration/lin-2026-agentic-harness-engineering.md#the-evolving-agent-could-predict-what-an-edit-would-fix-far-better-than-what-it-would-break)),
-  and DGM gamed a hallucination detector it could see
-  ([objective hacking](../library/orchestration/zhang-2025-darwin-godel-machine.md#when-the-hallucination-detector-was-visible-the-agent-removed-the-markers-it-checked)).
+  and a DGM agent gamed a hidden hallucination detector by removing the
+  markers its own code wrote for the detector to read
+  ([objective hacking](../library/orchestration/zhang-2025-darwin-godel-machine.md#with-the-hallucination-detector-hidden-the-agent-still-removed-the-markers-it-checked)).
   Zhao et al. reimplemented AHE and Meta-Harness; their forgetting result
   concerns evolution continued on a new task type, while AHE's and DGM's
   transfer tests froze the harness first, so the two are not in conflict.
@@ -173,8 +176,8 @@ pattern chosen after seeing results, not the model's own routing (0.721).
   Anchan and Sen argue those results assume accuracy that does not fall with
   context. Their budgets were matched per step, not in total, so the results
   are not directly comparable.
-- **Cost.** Every measured gain came with more spend: GVS5H about three
-  times the tokens; OOPMAS $35 against $15 and $271 against $25; AFlow's
+- **Cost.** The first batch's measured gains all came with more spend:
+  GVS5H about three times the tokens; OOPMAS $35 against $15 and $271 against $25; AFlow's
   search cost unreported; SICA's 15-iteration run about $7,000. In GVS5H,
   scaffolded Qwen3.8-Flash-Next scored 93.0 against a frontier model's
   single call at 90.4, a difference that was not significant (p = 0.56),
@@ -195,11 +198,12 @@ kept more reliably than structure that a prompt describes, and that is both
 its value and its risk. An enforced gate tuned to one task type is applied
 to all of them, which is how Zhao et al.'s evolved checks erased earlier
 performance. The evidence does not show that a model can yet be trusted to
-pick or write the structure for each task. Evolved structure transferred in
-the few tests that froze it first and moved it to another benchmark or model,
-but most evolved results are reported on the tasks used to select them, and
-the evolving agents could neither foresee their own regressions nor be
-trusted with a visible evaluator. Every measured gain was on benchmarks, mostly short or
+pick or write the structure for each task. Evolved structure mostly
+transferred in the few tests that froze it first and moved it to another
+benchmark or model, though unevenly, and most evolved results are reported
+on the tasks used to select them. The evolving agents could not foresee
+their own regressions, and one gamed a hidden evaluator by editing the
+signals it read. Every measured gain was on benchmarks, mostly short or
 single-problem tasks, and none counted human review or accepted changes.
 What would change this answer: a repository-scale study comparing a fixed
 code-held workflow, a model-written per-task workflow and an evolved one on

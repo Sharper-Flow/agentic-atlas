@@ -69,7 +69,8 @@ Shared by the claims below.
   held-out tasks; best of three also 2 of 40 at about twice the tokens;
   prompt-only reflection, whose first rule forbids finishing with an empty or
   untested diff, solved 1 of 40, and "unverified cross-repository stops
-  double from 15.0% to 30.0%" (§VII, table IV).
+  double from 15.0% to 30.0%" (§VII, table IV), shares of runs on the 20
+  held-out django tasks (3 and 6 of 20 if each task ran once).
 - Evidence and conditions: gated evolution's accepted stop hook blocks exit
   unless the diff is non-empty, edited files compile and a post-edit test
   run succeeds; it had no unverified exits.
