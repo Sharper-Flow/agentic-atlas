@@ -11,6 +11,8 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 ## Index
 
 - [Delegation, context cost and independent checking](advance-delegation-and-verification.md) — conditions for a cheaper accepted change, checker limits and a proposed escalation example.
+- [Human supervision and concurrent coding agents](human-supervision.md) —
+  throughput, self-reported burden and the missing accepted-change cost.
 
 ## Compact template
 

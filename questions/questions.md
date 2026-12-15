@@ -28,6 +28,17 @@ Copy this form into the register; replace prompts with supported details.
 - Earlier answers: retain prior answers and evidence when reopening.
 ```
 
+## When does another concurrent coding agent stop saving human time per independently accepted change at equal quality?
+
+- Topic: [Human supervision](../TOPICS.md#human-supervision)
+- Status: open.
+- Evidence: the [comparison](../syntheses/human-supervision.md) covers a
+  bundled-tool experiment and a self-report survey, neither measuring this cost.
+- Evidence needed: vary concurrency in the same harness; measure switching,
+  intervention, review, rework and failures through independent acceptance and
+  quality follow-up, including all human time.
+- Reopen if: task, harness, model or quality standards materially change.
+
 ## How are results independently checked and escalated?
 
 - Topic: [Verification](../TOPICS.md#verification), [Decision governance](../TOPICS.md#decision-governance).
@@ -49,6 +60,8 @@ Copy this form into the register; replace prompts with supported details.
 - Evidence: the [Advance synthesis](../syntheses/advance-delegation-and-verification.md#sources-dependencies-and-competing-evidence)
   contrasts a model-free prompt-size probe with mixed orchestration and serving
   results. None measures the complete accepted-change cost for Advance.
+  The [human supervision comparison](../syntheses/human-supervision.md#best-supported-answer)
+  examines the human-time component separately.
 - Evidence needed: matched single-loop, parallel-reader and parallel-writer
   comparisons with equal acceptance criteria, actual request sizes and serving
   costs, all attempts, integration, verification, rework and human effort.
