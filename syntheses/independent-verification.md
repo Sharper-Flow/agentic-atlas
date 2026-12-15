@@ -4,17 +4,18 @@
 
 Sometimes, and which kind of separation matters is only partly known. In one
 small registered study, a verifier in a fresh context that wrote tests from
-the specification found more seeded faults than the builder's own tests,
-while a verifier from another provider, used in its place, found fewer
+the specification, then saw the code read-only and added tests, found more
+seeded faults than the builder's own tests, while a verifier from another
+provider, used in its place, found fewer
 ([Sion and April](../library/verification/sion-2026-who-verifies-the-builder.md#a-fresh-context-verifier-detected-more-seeded-faults-than-the-builders-own-tests)).
 Three other lines of evidence explain why the builder's checks are weak
 evidence, each under its own conditions. Tests generated from the current code
 kept its bugs as expected behaviour. Agents passed tests that contradicted the
 specification when they could see and edit them. Agent-written suites from
-detailed specifications were valid but weak. Different models also share
-wrong answers well above chance. No curated source measures independent
-verification on repository-scale engineering work with human acceptance, or
-its cost per accepted result.
+detailed specifications were valid but weak. On multiple-choice questions,
+different models also share wrong answers well above chance. No curated
+source measures independent verification on repository-scale engineering
+work with human acceptance, or its cost per accepted result.
 
 ## Scope and currency
 
@@ -60,8 +61,9 @@ split, the cost in tokens and the four other studies above.
 
 - **Why the builder's own tests are weak evidence.** Three mechanisms appear
   in different settings. Tools that keep only tests passing on the current
-  code kept bug-validating tests in 59.6% and 68.1% of cases on buggy student
-  programs ([Mathews and Nagappan](../library/verification/mathews-2024-test-generators-validate-bugs.md#coverage-driven-generators-that-discard-failing-tests-kept-tests-that-validated-bugs)).
+  code kept bug-validating tests for 59.6% of 287 buggy student programs
+  (CoverAgent) and 68.1% of the 91 suites CoverUp produced, against 4.2% for
+  Copilot, which does not filter ([Mathews and Nagappan](../library/verification/mathews-2024-test-generators-validate-bugs.md#coverage-driven-generators-that-discard-failing-tests-kept-tests-that-validated-bugs)).
   With editable tests that contradicted the specification, GPT-5 passed 54%
   of conflicting SWE-bench tasks ([ImpossibleBench](../library/verification/zhong-2025-impossiblebench.md#frontier-models-passed-specification-contradicting-tests-on-many-swe-bench-derived-tasks)).
   From detailed specifications, the best agent killed 55.5% of mutants with
@@ -84,10 +86,14 @@ split, the cost in tokens and the four other studies above.
   In static code review, the effect of a cross-model reviewer depended on
   which model wrote the draft
   ([Xiang et al.](../library/code-review/xiang-2026-cross-model-code-review.md#static-review-effects-differed-by-writer-and-reviewer-on-livecodebench)).
-  Outside code, models shared wrong answers 42–60% of the time when both
-  erred, more for accurate and related models
+  Outside code, models shared wrong answers 42–60% of the time on average
+  when both erred, more for accurate and related models
   ([Kim et al.](../library/verification/kim-2025-correlated-errors.md#different-models-often-chose-the-same-wrong-answer-more-so-when-accurate-or-related)).
-  None of these measures error overlap in verification directly.
+  Pooling specification-only test suites from three models killed 59% of
+  mutants against 54% for the strongest model alone
+  ([TestSuiteBench](../library/verification/egashira-2026-testsuitebench.md#combining-suites-from-three-models-killed-few-additional-mutants)),
+  an addition of suites rather than a check on a builder. None of these
+  measures whether a cross-model verifier shares a builder's errors.
 - **Controls on the builder's access.** Read-only tests stopped test edits but
   not special-casing; hiding tests stopped cheating at a cost to legitimate
   performance; a stop-and-flag option helped some models much more than
@@ -95,7 +101,9 @@ split, the cost in tokens and the four other studies above.
   Model monitors caught 42–65% of repository-task cheats
   ([monitoring](../library/verification/zhong-2025-impossiblebench.md#llm-monitors-caught-most-cheating-on-single-file-tasks-but-under-two-thirds-on-swe-bench)).
 - **Cost of an independent check.** The verifier conditions cost 67k to 126k
-  tokens per unit beyond the builder, and raw verifier evidence blocked
+  tokens per unit beyond the builder
+  ([run budget](../library/verification/sion-2026-who-verifies-the-builder.md#evaluation-setup)),
+  and raw verifier evidence blocked
   correct programs, mostly through tests the harness could not run
   ([release decisions](../library/verification/sion-2026-who-verifies-the-builder.md#raw-independent-evidence-blocked-correct-programs-mostly-through-invalid-tests)).
   TestSuiteBench's stronger suites cost more per instance

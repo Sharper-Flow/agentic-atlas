@@ -25,7 +25,8 @@ line below is Atlas inference from the linked claims beneath it.
     Atlas inference: a separate context alone is therefore a weaker form of
     independence than external feedback.
   - A same-model verifier in a fresh context that wrote and ran its own
-    tests from the specification detected more seeded faults than the
+    tests, first from the specification and then with read-only access to
+    the code, detected more seeded faults than the
     builder's tests in one small registered study
     ([Sion and April](../library/verification/sion-2026-who-verifies-the-builder.md#a-fresh-context-verifier-detected-more-seeded-faults-than-the-builders-own-tests)).
     That verifier had both a separate context and executable checks, so it

@@ -20,8 +20,9 @@
 - [Sion and April, Who Verifies the Builder?, arXiv 2610.28667](https://arxiv.org/abs/2610.28667):
   curated as [sion-2026-who-verifies-the-builder](../library/verification/sion-2026-who-verifies-the-builder.md).
   Introduces the only direct comparison of builder tests with fresh-context
-  and other-provider verifiers; challenges an Atlas inference in the review
-  placement synthesis (see below).
+  and other-provider verifiers; bears on an Atlas inference in the review
+  placement synthesis without testing it, because its verifier combined a
+  separate context with executable checks (see below).
 - [Zhong et al., ImpossibleBench, arXiv 2510.20270](https://arxiv.org/abs/2510.20270):
   curated as [zhong-2025-impossiblebench](../library/verification/zhong-2025-impossiblebench.md).
   Extends Charcoal's abstract-based summary with full-text rates and the
@@ -33,7 +34,7 @@
 - [Egashira et al., TestSuiteBench, arXiv 2610.13065](https://arxiv.org/abs/2610.13065):
   curated as [egashira-2026-testsuitebench](../library/verification/egashira-2026-testsuitebench.md).
   Introduces repository-scale evidence that specification-only suites are
-  valid but weak.
+  valid but weak, and that pooling suites from three models added few kills.
 - [Kim et al., Correlated Errors in Large Language Models, arXiv 2506.07962 (ICML 2025)](https://arxiv.org/abs/2506.07962):
   curated as [kim-2025-correlated-errors](../library/verification/kim-2025-correlated-errors.md).
   Qualifies cross-model checking as a source of independence; outside code.

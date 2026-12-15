@@ -27,7 +27,7 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
   placement remains unresolved.
 - [Does a check made apart from the builder catch what the builder's own checks miss?](independent-verification.md) —
   [verification](../TOPICS.md#verification); one small study favours context
-  separation over model separation.
+  separation over model separation, with provider confounded by capability.
 
 ## Compact template
 

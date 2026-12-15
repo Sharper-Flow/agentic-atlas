@@ -69,8 +69,8 @@ Shared by every claim below; each claim links here rather than restating it.
   disclosed deviation log are strengths; the sample is small, the faults are
   seeded, one service was revised with knowledge of a pilot, ground truth for
   two services was written and reviewed by models, and the harness had the
-  defect above. No product interest is stated; affiliations are not given in
-  the text read.
+  defect above. Both authors are at École de technologie supérieure,
+  Montréal; no product interest or funding is stated.
 - Artifacts and reproduction: the paper links github.com/besionisrael/assure-harness
   with the harness, prompts, services and analysis scripts; functionality and
   independent reproduction are unknown.
@@ -120,8 +120,10 @@ Shared by every claim below; each claim links here rather than restating it.
   untested.
 - Relations: qualifies [Xiang et al.'s cross-model review result](../code-review/xiang-2026-cross-model-code-review.md#static-review-effects-differed-by-writer-and-reviewer-on-livecodebench)
   — §VI-C; a different task (test-based verification of services, not
-  static code review) and model pair, where the other-provider check also
-  did not help; neither study separates provider from capability.
+  static code review) and model pair. Xiang et al. found that a cross-model
+  reviewer helped one writer and hurt the other; here the one other-provider
+  verifier tested did worse than the same-model one. Neither study separates
+  provider from capability.
 
 ### Specification-first verification carried most detection and raised the open questions
 

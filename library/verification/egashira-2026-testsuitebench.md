@@ -58,13 +58,15 @@ Shared by every claim below; each claim links here rather than restating it.
 - Source quality: limited. The method is public and large, but the
   benchmark's specifications, mutants and ground truth all derive from each
   reference implementation, mutants are a proxy for real faults, and it is a
-  recent preprint. The text read lists no affiliations. The repository is
-  under eth-sri (ETH Zurich's SRI lab), and the paper cites a LogicStar
-  dashboard co-authored by Müller; whether any author has a product interest
-  is not stated, so it is unknown.
+  recent preprint. Three authors are at ETH Zurich; Müller is at
+  LogicStar.ai, a company, and the paper cites a LogicStar dashboard he
+  co-authored. No conflict-of-interest statement was found, so any product
+  interest is unknown.
 - Artifacts and reproduction: the paper names testsuitebench.com and the
-  eth-sri/testsuitebench repository; functionality and independent
-  reproduction are unknown.
+  eth-sri/testsuitebench repository, but its reproducibility statement says
+  the full data and code "will be released upon publication"; whether they
+  are available was not checked. Functionality and independent reproduction
+  are unknown.
 
 ## Evidence
 
@@ -91,8 +93,8 @@ Shared by every claim below; each claim links here rather than restating it.
 
 - Author's claim, source and locator: every model generated fewer tests than
   the reference on average, from 8.9% fewer for Opus to 79.9% fewer for
-  GPT-5.6 Sol; mutation score fell as specifications grew (Spearman
-  ρ = −0.16 for Opus, −0.42 for Sol) (§3.2, figure 6). The authors' error
+  GPT-5.6 Sol; mutation score fell as specifications grew (ρ = −0.16
+  for Opus, −0.42 for Sol; the correlation measure is not named) (§3.2, figure 6). The authors' error
   analysis describes core behaviour tested while input combinations and edge
   cases were omitted (§3.2, figure 7; appendix A.6).
 - Evidence and conditions: the [evaluation setup](#evaluation-setup).
@@ -135,6 +137,25 @@ Shared by every claim below; each claim links here rather than restating it.
 - Independent reproduction: unknown.
 - Applicability: partial; dollars per instance, not per accepted result.
 - Limitations and unknowns: none beyond the setup.
+- Relations: none.
+
+### Combining suites from three models killed few additional mutants
+
+- Author's claim, source and locator: of 12,130 mutants, suites from Claude
+  Opus 5, GPT-5.6 Sol and Gemini 3.8 Flash all killed 3,080 (25%). Pooling
+  the three suites raised the mutants killed from 6,584 (54%) for Opus alone
+  to 7,134 (59%), leaving 4,996 (41%) killed by none; each of the two weaker
+  models killed over 200 mutants the others missed. The authors call the
+  gain "only modest" (appendix A.5, figure 12).
+- Evidence and conditions: the [evaluation setup](#evaluation-setup); suites
+  written independently by each model from the same specification.
+- Source quality and rationale: limited; an appendix analysis of three
+  models, without a statistical test.
+- Independent reproduction: unknown.
+- Applicability: partial. It measures adding test suites from other models
+  to the strongest one, not a cross-model verifier of a builder's program.
+- Limitations and unknowns: the pooled suite was not compared with a larger
+  suite from one model at the same cost.
 - Relations: none.
 
 ## Findings
