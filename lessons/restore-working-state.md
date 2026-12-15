@@ -24,7 +24,10 @@ absent. Separately,
 an [over-limit context path](../experiences/concord-resume-context.md#example-an-over-limit-resume-refuses-a-dispatch-packet)
 marked context unavailable and refused dispatch rather than silently treating
 it as absent. The [documents PR](https://github.com/Sharper-Flow/concord/pull/2498)
-reports regression tests, not user adoption or why access was restored.
+reports regression tests, not user adoption. A
+[private planning record](../experiences/concord-planning-store-choice.md#example-retain-the-authority-and-repair-the-planning-path)
+names plans unavailable to implementers and reviewers as one gap that
+motivated restoring access.
 
 ## Applying the lesson
 

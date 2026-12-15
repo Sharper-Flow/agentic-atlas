@@ -54,6 +54,8 @@ research finding nor an owner-approved decision.
 - [Naming, graph and static-measure hypotheses (H08, H12–H14)](advance-hypotheses.md#hypotheses-and-disconfirmers)
 - [Governance schema inconsistency](advance-governance-design.md#example-a-schema-developed-an-internal-inconsistency)
 - [Architecture components and stores](advance-architecture-design.md#components-stores-and-boundaries)
+- [Planning store choice](concord-planning-store-choice.md)
+- [Law-lookup measurement](concord-law-lookup-measurement.md)
 
 ### Decision governance
 
@@ -63,6 +65,7 @@ research finding nor an owner-approved decision.
 - [Decision rounds and status](advance-questions.md#decision-rounds-and-status)
 - [Stale permission in the instruction mirror](advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror)
 - [Architecture contradictions and stale views](advance-architecture-design.md#contradictions-and-stale-views)
+- [Kept the planning authority and made plan review insertable](concord-planning-store-choice.md#example-retain-the-authority-and-repair-the-planning-path)
 
 ### Orchestration
 
@@ -71,6 +74,7 @@ research finding nor an owner-approved decision.
 - [Compressed templates blocked research delegation](advance-research-templates.md)
 - [Copied identity rejected worker results](concord-report-identity.md)
 - [Coordination scope and cost](concord-coordination-scope.md)
+- [Dispatch timeout replayed a native subtask](concord-dispatch-timeout-replay.md)
 - [Proposed dynamic route and protected fence](advance-execution-design.md#dynamic-route-and-protected-fence)
 - [Question flow](advance-intent-question-flow.md)
 - [Coordination hypotheses (H01, H03, H15)](advance-hypotheses.md#hypotheses-and-disconfirmers)
@@ -109,6 +113,8 @@ research finding nor an owner-approved decision.
 - [Parallel migration and state](concord-parallel-migration.md)
 - [Refusals blocked recovery](concord-refusal-replay.md)
 - [Checkpoint failed after commit](concord-durable-acknowledgement.md)
+- [Dispatch timeout replayed a native subtask](concord-dispatch-timeout-replay.md)
+- [Effect-aware retries and the exhausted research limit](concord-effect-aware-retry.md)
 - [OpenCode host tuning across a major upgrade](opencode-host-tuning-across-a-major-upgrade.md)
 - [Proposed recovery and uncertain effects](advance-execution-design.md#recovery-and-effect-uncertainty)
 - [Crash and resume walkthrough](advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment)
@@ -120,6 +126,7 @@ research finding nor an owner-approved decision.
 ### Cost and models
 
 - [Registry cost and state](concord-registry-cost.md)
+- [Law-lookup token and cache costs](concord-law-lookup-measurement.md#example-free-choice-exposed-incomplete-search-and-its-cost)
 - [Delegation cutoff and coordination cost](concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope)
 - [OpenCode host tuning across a major upgrade](opencode-host-tuning-across-a-major-upgrade.md)
 - [Restricted omp tool set](advance-harness-baseline.md#example-restricting-the-omp-tool-set)

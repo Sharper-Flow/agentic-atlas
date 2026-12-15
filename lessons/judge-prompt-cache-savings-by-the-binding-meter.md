@@ -40,6 +40,11 @@ smaller stable prefix saves mainly on the calls that write it: first calls,
 invalidations and compactions. An 88% cut in tool-schema tokens is therefore not
 an 88% cut in what the meter counts.
 
+A budget needs the same definition. Concord's
+[law-lookup evaluation](../experiences/concord-law-lookup-measurement.md#outcome-and-cost)
+exceeded its approximate token cap only if cache reads counted, and the report
+did not establish which meter the cap meant.
+
 ## Applying the lesson
 
 - Before enabling a context-saving feature, ask whether it edits content
