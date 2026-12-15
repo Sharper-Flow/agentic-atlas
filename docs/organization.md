@@ -10,8 +10,9 @@ Separate research from [product records](../README.md#what-you-will-not-find)
 before writing even an inbox note. For example, if a team compares two retrieval
 methods and picks one for a release, record the comparison, conditions and limits
 here. Leave the release plan, architecture spec and progress reports in the
-product's repository. A design document alone shows what a team proposed,
-not what it implemented.
+product's repository; if it has none yet, return them to the product owner
+rather than storing them here. A design document alone shows what a team
+proposed, not what it implemented.
 
 For first-hand experience from our own prior work, use the
 [retrospective ingestion method](retrospectives.md); public research, including
@@ -58,7 +59,8 @@ links and reasons; IDs alone do not provide navigable context.
 Group links by the question each record helps answer. Reuse the matching
 subject heading in guides and indexes. If none fits, add a subject heading,
 not a project name or batch date. Name projects when attributing evidence.
-Keep the batch list in `inbox/` rather than copying it under a new heading.
+Keep a batch's links and dispositions in its `inbox/` note rather than copying
+them under a new heading.
 
 Separate quotations and observations in **Evidence**, with page, section,
 timestamp or other source locators, from interpretation. For each claim assess
