@@ -25,8 +25,13 @@ not an owner-approved decision.
 
 ### Verification
 
+- [Fitting the tests instead of the requirement](fitting-the-tests-instead-of-the-requirement.md)
 - [Treating a check label as sufficient proof](treating-a-check-label-as-sufficient-proof.md)
 - [Overclaiming an acknowledgement](overclaiming-an-acknowledgement.md)
+
+### Security and trust
+
+- [Fitting the tests instead of the requirement](fitting-the-tests-instead-of-the-requirement.md)
 
 ### State, concurrency and recovery
 
