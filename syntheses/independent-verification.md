@@ -5,7 +5,7 @@
 Sometimes, and which kind of separation matters is only partly known. In one
 small registered study, a verifier in a fresh context that wrote tests from
 the specification found more seeded faults than the builder's own tests,
-while a verifier from another provider found fewer
+while a verifier from another provider, used in its place, found fewer
 ([Sion and April](../library/verification/sion-2026-who-verifies-the-builder.md#a-fresh-context-verifier-detected-more-seeded-faults-than-the-builders-own-tests)).
 Three other lines of evidence explain why the builder's checks are weak
 evidence, each under its own conditions. Tests generated from the current code
@@ -43,9 +43,18 @@ its cost per accepted result.
   error overlap across models, outside code.
 - [Foster et al., 2025 (ACH)](../library/verification/foster-2025-ach-mutation-guided-test-generation.md):
   mutation-guided tests in production, as regression guards.
-- Secondary accounts already on main summarize ImpossibleBench and ACH from
-  their abstracts in [Charcoal's test-strategy chapter](../library/charcoal/15-test-strategy.md);
-  they are the same studies, not independent support.
+- Secondary accounts: [Charcoal's test-strategy chapter](../library/charcoal/15-test-strategy.md)
+  summarizes ImpossibleBench and ACH from their abstracts, and
+  [Advance's verification report](../library/advance/execution/verification.md)
+  summarizes five of the six studies. They report the same studies and are
+  not independent support. This synthesis uses the primary records.
+
+Relation to another synthesis: this one **extends** the independent-checking
+part of [When do delegation and independent checking improve an accepted change?](advance-delegation-and-verification.md#best-supported-answer),
+which reports Sion and April through Advance's two accounts. The primary
+read agrees with Advance's correction that the other-provider model was a
+replacement, not an addition, and adds the per-fault results, the phase
+split, the cost in tokens and the four other studies above.
 
 ## Agreement and conflict
 
@@ -68,8 +77,9 @@ its cost per accepted result.
   Writing tests from the specification before seeing the code carried most of
   the detection and raised the deliberately open points
   ([phases](../library/verification/sion-2026-who-verifies-the-builder.md#specification-first-verification-carried-most-detection-and-raised-the-open-questions)).
-- **Model separation.** The other-provider verifier detected fewer faults
-  than the same-model one, with provider confounded by capability
+- **Model separation.** The other-provider verifier, which replaced rather
+  than joined the same-model one, detected fewer faults, with provider
+  confounded by capability
   ([Sion and April](../library/verification/sion-2026-who-verifies-the-builder.md#a-verifier-from-another-provider-detected-fewer-faults-than-the-same-model-verifier)).
   In static code review, the effect of a cross-model reviewer depended on
   which model wrote the draft

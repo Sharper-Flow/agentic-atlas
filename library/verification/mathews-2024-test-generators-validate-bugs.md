@@ -20,6 +20,11 @@ related = ["charcoal-test-strategy"]
 - Stale triggers: changes to these tools' filtering design; other languages
   or repository-scale code.
 - Topics: [Verification](../../TOPICS.md#verification).
+- Secondary account: Advance's
+  [verification report](../advance/execution/verification.md#filtering-against-buggy-code-can-preserve-the-bug)
+  summarizes this study and says it "does not map the two figures to tools".
+  Table I does: 59.6% is CoverAgent and 68.1% is CoverUp. Same study, not
+  independent evidence.
 
 ## Evidence
 

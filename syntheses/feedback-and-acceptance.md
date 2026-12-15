@@ -5,29 +5,31 @@
 Feedback can help an agent repair a defect without establishing that the
 result meets the requirement. A useful check must reach the agent, distinguish
 the right behavior from the wrong one and cover the risk that matters.
-Those are three different claims. The evidence comes through one collection,
-mostly from small single-setup comparisons, and much of it is reviewer-reported.
-It shows that each failure can occur, not how often it occurs.
+Those are three different claims. The studies below use different tasks,
+models and definitions of a pass. They show that each failure can occur,
+not how often it occurs in other projects.
 
 ## What changed with feedback
 
-- **Delivery:** A [turn-end type check](../library/charcoal/10-agent-tooling.md#a-required-check-differed-from-unsolicited-diagnostics)
-  raised accepted outcomes from 1 to 11 of 12 seeded defects in one
-  reviewer-reported practitioner experiment. Sending diagnostics automatically
-  did not help there. [Other reports](../library/charcoal/13-static-checks.md#diagnostics-depend-on-repository-quality-and-actual-use)
-  differ in kind: a study reports better repair of seeded errors with richer
-  diagnostics, while a vendor account reports distraction in poorly typed
-  repositories. In one compiler-guided study,
-  a [9B model regressed on one Rust task](../library/charcoal/13-static-checks.md#more-compiler-feedback-did-not-always-help).
-- **Correctness:** [Revealing upstream tests](../library/charcoal/03-greenfield-context.md#revealing-reliable-tests-helped-one-library-benchmark)
-  helped one model building Python libraries; in a reviewer-reported repair
-  experiment, reliable tests helped a smaller model while its own generated
-  tests hurt it. On SWE-bench,
-  [patches passing issue-generated tests](../library/charcoal/15-test-strategy.md#passing-visible-tests-can-hide-acceptance-failures)
-  still failed hidden tests. The fraction rose after refinement against the
-  generated tests for both models. Different test authors, tasks and measures
-  prevent a direct comparison. A stronger optimization loop can still target
-  the wrong behavior.
+- **Delivery:** In one [practitioner experiment](../library/barber-2026-language-server-feedback.md#a-submission-gate-caught-defects-that-edit-triggered-feedback-missed),
+  11 of 12 bad completions passed without a check or with edit-triggered
+  diagnostics, versus 1 of 12 with a submission gate. The edit trigger rarely
+  fired. A [seeded type-error study](../library/krishnamurthi-2026-type-error-ablation.md#richer-diagnostics-improved-aggregate-repair-in-a-seeded-corpus)
+  found better repair with richer diagnostics, while a [vendor report](../library/nilsen-2026-pyrefly-feedback.md#type-coverage-and-feedback-delivery-affected-the-reported-agent-behavior)
+  described distraction in repositories with little type coverage. Earlier
+  [compiler feedback](../library/mundler-sasahara-2026-generative-compilation.md#earlier-compiler-feedback-did-not-improve-every-model-task-result)
+  reduced errors on average but did not consistently improve functional scores.
+- **Correctness:** [Revealing upstream tests](../library/ding-2026-nl2repo-bench.md#exposing-upstream-tests-improved-the-exposed-suite-score)
+  improved one model’s score on the same suite it saw during generation.
+  In [ExecCritic](../library/tao-2026-execcritic.md#generated-test-source-changed-the-fixed-repair-agents-result),
+  tests from a stronger model helped a fixed repair agent and tests from the
+  smaller model hurt it, compared with the no-test baseline.
+  In TDD-bench Verified, [some patches that passed generated tests](../library/ahmed-2026-test-overfitting.md#generated-test-passes-included-hidden-test-failures)
+  failed hidden gold or regression tests. Such failures accounted for a
+  larger share of generated-test passes after refinement in both models;
+  the passing subset changed. Even [revealed gold tests](../library/ahmed-2026-test-overfitting.md#revealed-gold-tests-still-left-regression-failures)
+  left some regression failures. A test can help an agent repair a patch
+  without proving the repair meets the whole requirement.
 - **Enforcement:** In [OpenCode 2.4.1](../library/charcoal/opencode-v2-tool-hook.md#a-veto-stopped-the-action-but-not-the-turn),
   denied calls and successful calls both left the CLI with exit code zero.
   Checking the intended effect distinguished them. That experiment did not
@@ -36,24 +38,29 @@ It shows that each failure can occur, not how often it occurs.
 
 ## Count accepted outcomes, not just passing checks
 
-[Jain’s Java experiment](../library/charcoal/01-task-briefs.md#a-bundled-harness-helped-one-model-but-not-both)
+[Jain’s Java experiment](../library/jain-2026-harness-cost.md#a-bundled-harness-improved-observed-luna-acceptance-but-not-sol-acceptance)
 reports 3/10 to 10/10 accepted runs for a cost-optimized model; a frontier
 model scored 10/10 with or without the harness. Contracts, examples and
-feedback changed together, and Charcoal reports the experiment secondhand. In a
-[separate exercise benchmark](../library/charcoal/03-greenfield-context.md#partial-credit-can-hide-fewer-completions),
-weighted pass scores improved at 28 times the tokens and 15 times the elapsed
-time, while one model completed fewer tasks. Neither comparison establishes
-savings per accepted engineering result. Count all attempts, review and repair effort against independently accepted work.
+feedback changed together. Acceptance required startup and all 178 external
+tests. Jain’s [estimated API cost per attempt](../library/jain-2026-harness-cost.md#per-attempt-estimates-rose-with-the-harness)
+excludes the work to build, review and maintain the harness.
+
+In [Sacouto et al.’s exercise benchmark](../library/sacouto-2026-spec-driven-coding.md#staged-specifications-improved-average-exercise-scores-at-substantial-resource-cost),
+weighted test scores improved at 28 times the tokens and 14.9 times the elapsed
+time of a single-call baseline. GPT-5.4 mini passed fewer complete suites on
+the hard tasks despite gaining partial credit. Neither comparison measures
+savings per accepted engineering result. Count all attempts, review and
+repair effort against independently accepted work.
 
 ## Scope and open question
 
 Topics: [Verification](../TOPICS.md#verification), [Cost and models](../TOPICS.md#cost-and-models).
 
-Checked 2026-12-14 against the [Charcoal collection](../library/charcoal/README.md).
-Several chapters interpret the same studies. In particular, the discussion
-of Java harnesses in the greenfield and brief chapters describes one experiment.
-The [register](../library/charcoal/sources.md) distinguishes reviewer accounts
-from primary-text checks. Neither is independent reproduction.
+The [original-source follow-up](../inbox/charcoal.md#original-source-follow-up)
+records what Atlas checked directly. Charcoal’s chapters interpret some of the
+same studies: two accounts of the Java harness comparison still describe one
+experiment. The [Charcoal register](../library/charcoal/sources.md) records
+Charcoal’s own check depth. Reading either account is not reproduction.
 
 [Who should check and escalate?](../questions/questions.md#how-are-results-independently-checked-and-escalated)
 remains open. Revisit with matched tasks, versions and budgets that vary test

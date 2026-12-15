@@ -22,7 +22,10 @@ related = ["charcoal-test-strategy"]
   with changed figures.
 - Topics: [Verification](../../TOPICS.md#verification).
 - Secondary account: Charcoal summarizes the acceptance figure from the
-  abstract ([acceptance of generated tests is not a production defect rate](../charcoal/15-test-strategy.md#acceptance-of-generated-tests-is-not-a-production-defect-rate)).
+  abstract ([acceptance of generated tests is not a production defect rate](../charcoal/15-test-strategy.md#acceptance-of-generated-tests-is-not-a-production-defect-rate)),
+  and Advance's [verification report](../advance/execution/verification.md#current-behavior-as-oracle-targets-regressions-not-present-defects)
+  summarizes the oracle limit. Both describe this study; neither is
+  independent evidence.
 
 ## Evidence
 

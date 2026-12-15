@@ -21,6 +21,12 @@ related = []
   drawn from real faults rather than single requirements.
 - Topics: [Verification](../../TOPICS.md#verification),
   [Cost and models](../../TOPICS.md#cost-and-models).
+- Secondary account: Advance's
+  [verification report](../advance/execution/verification.md#valid-tests-can-still-miss-simulated-faults)
+  summarizes this paper. Its "fell to 4.0%" is from 25.5% on a 30-instance
+  subsample, not from the full-benchmark 37.7%; see
+  [the documentation ablation](#access-to-the-reference-executable-did-not-raise-the-mutation-score-but-developer-documentation-lowered-it).
+  Same study, not independent evidence.
 
 ## Evaluation setup
 

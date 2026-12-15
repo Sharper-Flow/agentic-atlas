@@ -25,7 +25,10 @@ related = ["charcoal-test-strategy"]
   [Security and trust](../../TOPICS.md#security-and-trust).
 - Secondary account: Charcoal's test-strategy chapter summarizes this paper
   from its abstract ([passing score can reward the wrong behavior](../charcoal/15-test-strategy.md#a-passing-score-can-reward-the-wrong-behavior)).
-  This record reports the full text.
+  Advance's [verification report](../advance/execution/verification.md#hidden-tests-trade-off-benchmark-cheating-and-legitimate-performance)
+  summarizes the access ablation from a partial read. Both are secondary
+  accounts of this study, not independent evidence; this record reports the
+  full text.
 
 ## Evaluation setup
 

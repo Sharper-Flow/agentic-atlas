@@ -8,8 +8,19 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 
 - [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
 - [Session compaction: preserve decisions that cannot be recovered](../library/charcoal/16-session-compaction.md)
+- [Governance Decay](../library/chen-2026-governance-decay.md) evaluates synthetic policy retention and behavior, not production enforcement.
 - [Context quality: judge what an agent receives](../library/charcoal/17-context-quality-cafes.md)
 - [CAFE(S)](../library/houck-2026-cafes-context-quality.md)
+
+## Advance v2 (December 2026)
+
+Start the batch at [Advance v2 intake](../inbox/advance-v2.md).
+
+These research reports and first-hand design histories are not Atlas decisions.
+The walkthroughs are paper simulations, not observed production failures.
+
+- Research: [hooks are not process isolation](../library/advance/harness/comparison.md); [hook coverage](../library/advance/harness/hooks.md); [package audit](../library/advance/harness/package-audit.md); [read-only checks and project-controlled execution](../library/advance/checks/advance-checks-threat-evidence.md); [folder is not authority](../library/advance/retrieval/folder-responsibility.md); [brownfield evidence](../library/advance/intent/advance-intent-brownfield-research.md).
+- First-hand design history: [local gate trust boundary](../experiences/advance-checks-design-walks.md#example-a-local-gate-changes-the-trust-boundary); [check integrity walkthrough](../experiences/advance-checks-walkthrough-cases.md#6-rejected-rate-limiter-and-check-integrity); [brownfield start](../experiences/advance-intent-brownfield-start.md); [enforcement and shell-interpreter hypotheses (H02, H16)](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers); [architecture contradictions and stale views](../experiences/advance-architecture-design.md#contradictions-and-stale-views).
 
 ## Adjacent guides
 

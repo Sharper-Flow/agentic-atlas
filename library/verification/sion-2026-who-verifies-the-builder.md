@@ -23,6 +23,11 @@ related = ["zhong-2025-impossiblebench", "xiang-2026-cross-model-code-review"]
 - Topics: [Verification](../../TOPICS.md#verification),
   [Decision governance](../../TOPICS.md#decision-governance),
   [Human supervision](../../TOPICS.md#human-supervision).
+- Secondary accounts: Advance summarizes this study twice, in its
+  [verification report](../advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider)
+  and a [later correction](../advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence).
+  They re-read the same study; they are not independent evidence. This record
+  is the primary read.
 
 ## Evaluation setup
 
@@ -102,7 +107,8 @@ Shared by every claim below; each claim links here rather than restating it.
   verifier): 13 faults favoured AB, none AB′, 33 tied (Holm-corrected
   p = 0.0005); pooled 85.1% against 95.4% (§VI-C, table IV). "Provider
   diversity did not add detection here." The authors note that one model pair
-  confounds provider with capability.
+  confounds provider with capability. The other-provider model replaced the
+  same-model verifier; it was never added alongside it (table II).
 - Evidence and conditions: the [evaluation setup](#evaluation-setup); one
   shared prompt template written for all roles.
 - Source quality and rationale: limited; registered, but a single model pair

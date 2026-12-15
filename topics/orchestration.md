@@ -4,6 +4,8 @@
 
 Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md), a synthesis of selected first-hand cases, and [multi-agent failures](../library/charcoal/18-multi-agent-failures.md) for handoff loss, stopping and verification.
 
+Also start with the [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md), which separates findings from open questions.
+
 ## When does work need an agent?
 
 - Anthropic's vendor guidance distinguishes [fixed workflows from model-directed agents](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents) and cautions that [framework abstraction can hide prompts and invite complexity](../library/anthropic-building-effective-agents.md#anthropic-cautions-that-framework-abstraction-can-hide-prompts-and-invite-complexity).
@@ -14,6 +16,7 @@ Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harn
 - [Operator attention scheduling](../library/human-supervision/chien-operator-attention-scheduling.md) compares queue designs in simulated robot rescue; missed victims and false positives differed in opposite directions.
 - [Foundation order](../library/charcoal/04-foundation-order.md)
 - [Research and elicitation loops](../library/charcoal/08-research-and-elicitation-loops.md)
+- [Ambig-SWE](../library/vijayvargiya-2026-ambig-swe.md) distinguishes deciding when to ask from resolving a task after a prompted interaction.
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
@@ -36,6 +39,16 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 ## What does delegation cost?
 
 The first-hand [coordination scope case](../experiences/concord-coordination-scope.md) includes a [delegation cutoff](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope). The case does not measure universal time savings or cost per accepted result. The [human-supervision comparison](../syntheses/human-supervision.md) likewise leaves the accepted-change cost threshold unknown; its [open question](../questions/questions.md#when-does-another-concurrent-coding-agent-stop-saving-human-time-per-independently-accepted-change-at-equal-quality) describes the missing measurement.
+
+## Advance v2 (December 2026)
+
+[Advance v2 batch entry point](../inbox/advance-v2.md).
+
+Advance v2 decisions and proposals are first-hand design history, not Atlas decisions or evidence of an implemented system.
+
+- Research: [hooks and stop coverage](../library/advance/harness/hooks.md); [model slots and compliance](../library/advance/execution/model-slots.md); [fresh verification context](../library/advance/execution/verification.md); [parallel integration](../library/advance/execution/parallel-merging.md); [plan execution versus plan choice](../library/advance/execution/dynamic-orchestration.md); [retry safety and fencing](../library/advance/execution/recovery.md).
+- Research: [controller cost](../library/advance/briefs/controller-cost.md); [partial-result synthesis](../library/advance/briefs/result-synthesis.md); [equal-budget agent comparisons](../library/advance/briefs/budgets-and-stopping.md); [trace replay and process criteria](../library/advance/briefs/observability-and-evaluation.md); [missing writer-strategy comparison](../library/advance/briefs/source-verification.md); [bounded parallelism evidence](../library/advance/governance/transfer-screen.md); [question presentation](../library/advance/intent/advance-intent-question-research.md).
+- First-hand: [dynamic route and protected fence](../experiences/advance-execution-design.md#dynamic-route-and-protected-fence); [question flow](../experiences/advance-intent-question-flow.md); [coordination hypotheses (H01, H03, H15)](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers); [orchestration working proposals](../experiences/advance-agreements.md#later-answers-and-working-proposals); [dynamic orchestration options](../experiences/advance-questions.md#options-and-changing-design); [architecture enforcement and parallel integration](../experiences/advance-architecture-design.md#enforcement-and-parallel-integration).
 
 ## Adjacent guides
 

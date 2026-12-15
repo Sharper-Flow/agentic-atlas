@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad
 kind = "research synthesis"
 date = ""
 topics = ["context", "information-organization"]
-related = ["charcoal-architecture-documentation", "charcoal-context-quality-cafes"]
+related = ["charcoal-architecture-documentation", "charcoal-context-quality-cafes", "gloaguen-2026-evaluating-agents-md"]
 +++
 
 # Repository structure: make the root a map, not a manual
@@ -14,7 +14,7 @@ related = ["charcoal-architecture-documentation", "charcoal-context-quality-cafe
 
 Charcoal's publication date is unknown; this pinned revision was checked on 2026-12-14. The subject is repository knowledge for coding agents, not runtime data. Client releases, loading rules, or a revised source could change the guidance. Topics: [context](../../TOPICS.md#context) and [information organization](../../TOPICS.md#information-organization).
 
-Charcoal's [register](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/sources.md) distinguishes primary-text checks from reviewer reports; neither implies reproduction. Atlas has not independently checked underlying sources, artifacts, or results.
+Charcoal's [register](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/sources.md) distinguishes primary-text checks from reviewer reports; neither implies reproduction. Apart from Gloaguen et al., which has its own [Atlas record](../gloaguen-2026-evaluating-agents-md.md) from the primary text, Atlas has not independently checked underlying sources, artifacts, or results.
 
 ## Evidence
 
@@ -30,4 +30,4 @@ This **extends** [Charcoal's architecture-documentation recommendation](06-archi
 
 ### Existing-repository evidence does not isolate nested files or skills
 
-[Maintain the knowledge](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/05-repository-structure.md#maintain-the-knowledge) cites [Gloaguen et al.](https://arxiv.org/html/2602.11988v3) for no earlier discovery of eventual patch files from always-loaded overviews. Charcoal labels the finding measured and its register says the relevant primary text was read; Atlas has not checked or reproduced it. The tasks concern existing Python repositories, not an isolated test of monorepo nested files or skills. This **qualifies** [the location-sensitive context proposal](17-context-quality-cafes.md#evaluate-context-in-the-location-where-it-is-received): the only measured evidence cited concerns always-loaded overviews, so the claimed benefit of placing a fact near its subject remains untested.
+[Maintain the knowledge](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/05-repository-structure.md#maintain-the-knowledge) cites [Gloaguen et al., v3](https://arxiv.org/html/2602.11988v3) for no earlier discovery of eventual patch files from always-loaded overviews. Charcoal labels the finding measured and its register says the relevant primary text was read. Atlas records the same result from the primary text as [overviews do not speed up finding files](../gloaguen-2026-evaluating-agents-md.md#agents-follow-context-file-instructions-but-overviews-do-not-speed-up-finding-files) (section 4.3): a navigation trace, not a task-success outcome. Independent reproduction is unknown. The tasks concern existing Python repositories, not an isolated test of monorepo nested files or skills. This **qualifies** [the location-sensitive context proposal](17-context-quality-cafes.md#evaluate-context-in-the-location-where-it-is-received): the only measured evidence cited concerns always-loaded overviews, so the claimed benefit of placing a fact near its subject remains untested.

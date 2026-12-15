@@ -14,7 +14,10 @@ related = ["charcoal-context-index"]
 
 Source: [Charcoal report](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/sources.md). Last checked: 2026-12-14.
 
-The evidence below comes from the published Charcoal report. Atlas checked the report, not the underlying studies or runs. Independent reproduction is unknown. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
+Atlas checked the published Charcoal register for its labels and counts.
+The [follow-up intake](../../inbox/charcoal.md#original-source-follow-up) links
+the specific originals Atlas checked separately. That work does not change
+what Charcoal checked or reproduce any of the studies.
 
 Topics: [Verification](../../TOPICS.md#verification), [Information organization](../../TOPICS.md#information-organization), [The landscape](../../TOPICS.md#the-landscape).
 
