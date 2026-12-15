@@ -36,4 +36,4 @@ The project-authored summary is direct evidence of its reported experience and d
 
 ## Derived lessons
 
-None linked yet; comparison with other recorded cases is pending.
+The reported overlapping tools support [tracing the protections retained when simplifying controls](../lessons/retire-duplicate-controls.md#observations-and-explanation) and [making ordinary recovery usable](../lessons/recover-after-refusal.md#observations-and-explanation). Deployment and reduced operator effort were not established.

@@ -82,5 +82,4 @@ empty output, or a change to the inference code.
 
 ## Derived lessons
 
-No lesson is linked yet. Compare inferred check results with cases that
-preserve explicit exit status and independently verified acceptance.
+The static fallback path supports [checking the grader's treatment of missing status](../lessons/check-the-grader.md#observations-and-explanation): empty output can yield green without an exit code. Runtime frequency and any accepted misclassification are unknown.

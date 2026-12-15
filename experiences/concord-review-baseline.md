@@ -72,5 +72,4 @@ warrant reassessment.
 
 ## Derived lessons
 
-No lesson is linked yet. Compare baseline provenance with other evaluation
-corrections before linking a lesson.
+Digest-only updates relabeled historical runs without a new measurement, supporting both [checking the grader's tested version](../lessons/check-the-grader.md#observations-and-explanation) and [binding evidence identity to its actual subject](../lessons/transport-evidence-identity.md#observations-and-explanation). The correction still did not restore the original run's digest.

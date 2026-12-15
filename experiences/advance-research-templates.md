@@ -51,4 +51,4 @@ reproducible delegation attempts and actual token measurements across versions.
 
 ## Derived lessons
 
-None linked yet; comparison with other recorded cases is pending.
+The reported failure to spawn research workers supports [preserving executable instructions](../lessons/preserve-executable-instructions.md#observations-and-explanation) and illustrates [compressed-away control flow](../anti-patterns/compressing-away-control-flow.md#cases-and-evidence). The reported cause and post-restoration success were not independently established.

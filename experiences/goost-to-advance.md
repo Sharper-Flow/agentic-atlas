@@ -48,4 +48,4 @@ The project owner's recollection is direct but not independently documented here
 
 ## Derived lessons
 
-None linked yet: comparison with other recorded experiences is needed before selecting a transferable lesson.
+The stale-proposal command and later structured-storage proposal illustrate [comparing local repair with boundary replacement](../lessons/replace-the-boundary.md#observations-and-explanation). The artifacts do not establish that the command prompted the proposal or that replacement improved accepted work.

@@ -48,4 +48,4 @@ The reports and postmortem are project-authored and share underlying incidents; 
 
 ## Derived lessons
 
-None linked yet: comparison with other recorded experiences is needed before selecting a transferable lesson.
+The postmortem's interpretation of conflicting archive views and unresolvable proof illustrates [reconsidering the boundary around state and attribution](../lessons/replace-the-boundary.md#observations-and-explanation). The reports do not establish that the successor fixed those incidents or triggered its initial design.

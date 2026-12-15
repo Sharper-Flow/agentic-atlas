@@ -69,5 +69,4 @@ September repair describes a historical interface, not a current guarantee.
 
 ## Derived lessons
 
-No lesson is linked yet. Compare this case with other identity and
-authorization boundaries before linking a lesson.
+The rejected copied IDs support [transporting dispatch-owned evidence identity without model transcription](../lessons/transport-evidence-identity.md#observations-and-explanation). The three original results remained unaccepted, and later acceptance rates are unknown.

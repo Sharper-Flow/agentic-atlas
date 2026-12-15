@@ -36,4 +36,4 @@ These project-authored documents report local observations and rationale, not in
 
 ## Derived lessons
 
-None linked yet; comparison with other recorded cases is pending.
+The post-cleanup measurement supports [counting the human work behind a tidy result](../lessons/count-operator-work.md#observations-and-explanation); the normal growth rate and cleanup effort remain unknown. The separate governance assessment supports [tracing surviving protections before retiring controls](../lessons/retire-duplicate-controls.md#observations-and-explanation), not treating low observed use as proof of redundancy.

@@ -48,4 +48,4 @@ comparable runs after further instruction, harness or model changes.
 
 ## Derived lessons
 
-None linked yet; comparison with other recorded cases is pending.
+The reported early stops after softened continuation support [preserving executable instructions](../lessons/preserve-executable-instructions.md#observations-and-explanation) and illustrate [compressed-away control flow](../anti-patterns/compressing-away-control-flow.md#cases-and-evidence). The restoration's success was not measured.

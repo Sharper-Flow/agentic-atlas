@@ -75,5 +75,4 @@ changes, or when the `fsync` gap is resolved.
 
 ## Derived lessons
 
-No lesson is linked yet. Compare the checkpoint and rollback cases with other
-uncertain-effect boundaries before linking a lesson.
+The post-commit checkpoint failure supports [separating a fact's authority, durability and known effect](../lessons/one-writer-per-fact.md#observations-and-explanation). The repair report still identifies an uncertain-effect gap for failed durable commits.

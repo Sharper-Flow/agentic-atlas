@@ -65,5 +65,4 @@ available; later revisions of the file may differ.
 
 ## Derived lessons
 
-No lesson is linked yet. Compare this reduction with cases that measure
-instruction coverage, token use and accepted outcomes.
+The reduction illustrates why [instruction length alone cannot establish preserved behavior](../lessons/preserve-executable-instructions.md#observations-and-explanation). It also qualifies [compressed-away control flow](../anti-patterns/compressing-away-control-flow.md#cases-and-evidence): the record identifies no corresponding failure, but gives no behavioral equivalence test.

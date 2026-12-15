@@ -34,4 +34,4 @@ The July 31 [archive-state report](advance-archive-state.md#example-archive-succ
 
 ## Derived lessons
 
-None linked yet: the case needs comparison with other recorded experiences before a transferable lesson is selected.
+The recovery path that queried the poisoned workflow supports [recovery independent of the failed component](../lessons/recover-after-refusal.md#observations-and-explanation). The disk-first read and verified-write change also informs [separating authority from observable effect](../lessons/one-writer-per-fact.md#observations-and-explanation), but its applicability to the archive incident is unestablished.

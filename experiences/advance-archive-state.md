@@ -36,4 +36,4 @@ An August 3 comment on issue 348 reports a convergence fix accepted on July 29 b
 
 ## Derived lessons
 
-None linked yet: this case needs comparison with other recorded experiences before a transferable lesson is selected.
+The conflicting archive views support [distinguishing authority from durable, observable effect](../lessons/one-writer-per-fact.md#observations-and-explanation); the original items' eventual convergence remains unknown.

@@ -72,4 +72,4 @@ Review usage evidence before inferring a causal failure or user rate.
 
 ## Derived lessons
 
-No lesson is linked yet; cross-case synthesis is pending.
+The step view, explicit over-limit refusal and later documents view illustrate [the distinction between bounded next steps and accessible working state](../lessons/restore-working-state.md#observations-and-explanation). The reports do not establish why document access was restored or whether its absence caused a user-visible failure.

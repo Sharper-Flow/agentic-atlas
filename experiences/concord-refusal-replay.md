@@ -1,4 +1,4 @@
-# Concord native subtask refusal replay
+# Concord refusals that blocked recovery
 
 Topics: [Orchestration](../TOPICS.md#orchestration), [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
 
@@ -17,7 +17,8 @@ start a worker that no authorization covers. Evidence was checked on
 
 The refusal kept unauthorized workers from starting. Its interaction with
 subtasks the user queued directly in OpenCode was not handled until the repair
-below; the original alternatives are unknown.
+below; the original alternatives are unknown. A separate stale-registry
+refusal also obstructed recovery, prompting a narrowly scoped repair.
 
 ## Example: Refusal left a replayable pending task
 
@@ -51,20 +52,52 @@ test that reported had passed, and the full suite was left to CI. The repair
 leaves the old assistant message without a `finish` field, which no longer
 causes a replay once nothing remains to collect.
 
+## Example: A stale registry blocked its own recovery
+
+### Situation
+
+In September 2026, a [Concord issue](https://github.com/Sharper-Flow/concord/issues/1408)
+reported that a registry rebuild left a work item pointing to an outdated
+version. The check blocked both the work and the only way to update that
+reference.
+
+### Action
+
+The [repair](https://github.com/Sharper-Flow/concord/pull/1411) introduced a
+single recovery predicate for the same item's stale pin. It did not extend that
+recovery to a peer, a missing registry or a stale successor.
+
+### Observed consequence
+
+The [closing report](https://github.com/Sharper-Flow/concord/issues/1408#issuecomment-5859809905)
+says the fix shipped in v11.35.2. The list of next actions still omitted the
+repair. Callers had to know to ask for it directly.
+
+A [later retrospective](https://github.com/Sharper-Flow/concord/blob/e18e7b6be0693652dbc08c572fcf4161bd92e61c/.concord/docs/lessons/2026-10-01-a-recurring-defect-shape-needs-root-cause-analys.md#L3-L22)
+describes about 17 reports from September 28 to October 1 in which unfinished
+work could neither proceed nor recover. An operator asked
+about a common cause; the authors identified hand-maintained admission rules in
+four or more places and a skipped inconclusive check. They reported that about
+12 of 23 commits touching five files since September 24 added or widened a
+guard. The retrospective does not establish that the stale-registry issue was
+among those dead ends, or that the subtask replay shared their cause.
+
 ## Outcome and cost
 
-The project reports the probe passing in both conditions. This note does not
-establish the CI result, operational acceptance, total attempts, human effort
-or cost; they are unknown.
+The project reports the replay probe passing in both conditions. The
+stale-registry repair limits recovery to a specific case; this note does not
+establish its operational outcome. CI results, operational acceptance, total
+attempts, human effort and cost are unknown.
 
 ## Uncertainty and follow-up
 
 The probe and tests are project evidence, not independent reproduction. A
 synthetic provider on one OpenCode version does not establish behavior for
 every provider, host version or session history. Revisit if OpenCode changes
-how it replays pending subtasks or Concord changes refusal handling.
+how it replays pending subtasks or Concord changes refusal handling. The later
+retrospective is an authors' account, not independent evidence of a shared
+cause across the two examples.
 
 ## Derived lessons
 
-No lesson is linked yet. Compare refusal cleanup with other replay and session
-recovery cases before linking a lesson.
+The repair retained the refusal while clearing replayable pending parts, supporting [recovery that leaves the next ordinary operation usable](../lessons/recover-after-refusal.md#observations-and-explanation). The reported probe covers one host version and a synthetic provider.

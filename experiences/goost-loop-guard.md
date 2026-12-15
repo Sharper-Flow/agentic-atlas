@@ -7,7 +7,7 @@ Topics: [Orchestration](../TOPICS.md#orchestration), [State, concurrency and rec
 In January 2026, Goost, an OpenCode plugin and instruction set, tried two
 responses to agents that repeated themselves: an automatic guard that aborted
 repetitive responses, and instructions for multi-phase commands. Commit dates
-are UTC. The environment, acceptance criteria and who applied them are unknown.
+are UTC. The environment and who applied the instructions are unknown.
 Evidence was checked on 2026-12-15 UTC.
 
 ## Choices and rationale
@@ -51,17 +51,36 @@ hook for every tool, not only task tools, and that this interfered with Bash
 execution. It removed the detector and convergence tracking with their tests,
 deleting 1,532 lines, and kept simple sub-agent failure tracking for
 repeated-failure warnings. The commit does not describe the interference
-mechanism or cite a reproduction. About two hours later, a
-[workflow change](https://github.com/JRedeker/goost/commit/c33a53efd11242a806b58e7da5a118c84c1ce4c3)
+mechanism or cite a reproduction.
+
+## Example: Strict apply instructions lost human confirmation
+
+### Situation
+
+The January 14 [proposal](https://github.com/JRedeker/goost/blob/ee02a5dde9420b233e2298a8cbcfb8eb0668ee05/openspec/changes/archive/2026-01-14-soften-apply-enforcement/proposal.md#L5-L24)
+described apply instructions that lost final criteria confirmation, forbade
+explanation in the name of avoiding loops, and required red/green evidence even
+for typos. The authors identified a mechanical tone alongside the risk of
+reintroducing loops.
+
+### Action
+
+A [workflow change](https://github.com/JRedeker/goost/commit/c33a53efd11242a806b58e7da5a118c84c1ce4c3)
 replaced the mandatory tool call after a contract with a user confirmation
 question and an optional one-line statement of intent.
+
+### Observed consequence
+
+The change restored an explicit confirmation step in the instructions. The
+proposal describes the friction and loop risk, but does not establish whether
+the revised workflow reduced either in use.
 
 ## Outcome and cost
 
 The guard existed for about 33 hours. The cited evidence does not record how
 often it aborted a response, how often planning loops occurred, or whether the
-instructions alone stopped them. Acceptance, attempts, human effort and cost
-are unknown.
+instructions alone stopped them. The proposal records human-facing friction,
+but acceptance, attempts, human effort and cost are unknown.
 
 ## Uncertainty and follow-up
 
@@ -74,6 +93,4 @@ interference mechanism or loop outcomes.
 
 ## Derived lessons
 
-No lesson is linked yet. Compare the guard's interference and the narrower
-tracking with other documented loop-control cases before drawing a
-transferable lesson.
+The reported Bash interference qualifies [guard and recovery design](../lessons/recover-after-refusal.md#observations-and-explanation): a control can obstruct ordinary work. The evidence does not distinguish an unsuitable guard idea from a faulty hook scope.

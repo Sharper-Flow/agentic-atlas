@@ -34,4 +34,4 @@ The mechanism is unconfirmed. The original report asked whether producer and con
 
 ## Derived lessons
 
-None linked yet: comparison with other recorded experiences is needed before selecting a transferable lesson.
+The unresolvable recorded test IDs support [binding evidence to a subject and producer at the consumer](../lessons/transport-evidence-identity.md#observations-and-explanation), though the handoff failure's mechanism remains unconfirmed.

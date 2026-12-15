@@ -63,4 +63,4 @@ command that opens a store, before PR 1618 and after PR 1967.
 
 ## Derived lessons
 
-No lesson is linked yet; cross-case synthesis is pending.
+The initialization improvement supports [tracing work beyond the measured boundary](../lessons/count-operator-work.md#observations-and-explanation): store-opening commands still built the workflow registry. The timings do not measure operator effort or end-to-end delivery.

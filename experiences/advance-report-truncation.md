@@ -55,4 +55,4 @@ Revisit with observable end-to-end loss and accepted-result evidence.
 
 ## Derived lessons
 
-None linked yet; comparison with other recorded cases is pending.
+The three truncated worker returns support [restoring working state, not just a bounded summary](../lessons/restore-working-state.md#observations-and-explanation): findings were hidden, but the effect on accepted work is unknown.

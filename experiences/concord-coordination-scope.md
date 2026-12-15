@@ -62,4 +62,4 @@ The engineering reports describe the changes and reported measurements; independ
 
 ## Derived lessons
 
-None linked yet; cross-case assessment remains for the derived lessons.
+Host routing lost silent substitution detection while retaining a distinctness check, supporting [tracing what each control protects before retiring it](../lessons/retire-duplicate-controls.md#observations-and-explanation). The dependency-scan gap is another boundary on simplification, not a proven consequence of a particular removal.

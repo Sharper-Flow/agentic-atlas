@@ -34,4 +34,4 @@ The linked engineering reports and tests support the described implementation an
 
 ## Derived lessons
 
-None linked yet; cross-case assessment remains for the derived lessons.
+Unchanged replay and conflict refusal illustrate [explicit ownership and reconciliation](../lessons/one-writer-per-fact.md#applying-the-lesson) during [boundary replacement](../lessons/replace-the-boundary.md#observations-and-explanation). The tests do not establish deployment or successful cutover.
