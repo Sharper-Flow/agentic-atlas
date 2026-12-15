@@ -43,16 +43,25 @@ high-impact event; keeping it has maintenance and cognitive costs.
 
 ### Test what the second check adds
 
-Suppose a replacement reviewer is different from the implementer but is not
-the reviewer requested. In a replay of the [routing example](../experiences/concord-coordination-scope.md#example-host-routing-replaces-named-providers),
-a distinctness check can pass that case while a substitution check flags it.
-The checks agree on routine assignments but protect different properties.
+Suppose a host silently runs the reviewer on a model other than the one
+requested, and that model still differs from the implementer's. In a replay of
+the [routing example](../experiences/concord-coordination-scope.md#example-host-routing-replaces-named-providers),
+the retained check of reviewer and implementer model distinctness passes; the
+removed check comparing requested and executed models would flag it. PR 348
+accepted that loss because, once Concord stopped requesting a model, the
+substitution check had nothing to compare. The checks agree on routine
+assignments but protect different properties: whether the reviewer's model
+differs, and whether it is the requested one. A different model is not
+established as an independent check. In the one direct study, a verifier from
+another provider, used in place of the same-model one, found fewer seeded
+faults; provider was confounded with capability
+([independent verification](../syntheses/independent-verification.md#agreement-and-conflict)).
 
 For a proposed retirement, compare both checks with the survivor alone on
 matched, isolated cases. [Check the grader](check-the-grader.md#grade-the-outcome-and-each-requirement-separately)
 against known violations and legitimate exceptions. Count failures only the
 second check catches, compliant actions it blocks and failures both miss.
-No unique catches in a sample that omits the rare failure tells little about
+Zero unique catches in a sample that omits the rare failure tells little about
 coverage.
 
 Hold acceptance criteria fixed. Compare
@@ -60,7 +69,8 @@ Hold acceptance criteria fixed. Compare
 including failed attempts, rework, maintenance and human review. If none
 qualify, report total cost and zero accepted results. This is a proposed
 test for [independent checks](../questions/questions.md#how-are-results-independently-checked-and-escalated),
-not a measured saving or a threshold for removing one.
+not a measured saving. No Atlas record establishes how few unique catches, or
+how much cost, justifies removing a check.
 
 ## Evidence and confidence
 

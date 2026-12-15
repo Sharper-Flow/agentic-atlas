@@ -101,26 +101,30 @@ channel alone proves whether a write took effect.
 invalid request only when authorized. After a timeout or uncertain write,
 reconcile authoritative state before retrying. A negative read that could be
 stale or incomplete does not disprove an effect. Retry only after confirmed no
-effect or under a valid documented replay mechanism; otherwise stop and report
-uncertainty. A confirmed effect needs no replay.
+effect, or replay under a documented mechanism whose receiver still holds this
+action's key; otherwise stop and report uncertainty. A confirmed effect needs
+no replay.
 
 **When building.** Surface both error channels, preserve actionable details,
 and document effect state, safe reconciliation and idempotency for writes.
-For a replay, the receiver must still recognize the same key for the same
-intended action across restart; check the receiver's retention window, which
-can expire.
+For replay, store the key durably so a restarted caller reuses it for the same
+intended action. A key generated per run is lost with that run, and the
+receiver deduplicates only while it retains the key;
+[Advance's secondary summary](../library/advance/execution/recovery.md#retry-safety-depends-on-the-receiver-and-key-lifetime)
+reports retention as short as 24 hours in some receivers.
 Validate structured results when the tool provides an
 [output schema](../library/mcp-tools-2025-11-25.md#mcp-clients-should-validate-structured-results-against-an-output-schema).
 
 **Check.** Feed a client a protocol error and an `isError: true` result; accept
 distinct error handling, not success. Simulate a write that commits before its
-response is lost: accept reconciliation showing one effect and no blind replay.
-In a hypothetical fixture, delay visibility of that committed effect until
-after the receiver's deduplication key expires, then restart the caller. An
-initial negative read must leave the effect unknown and stop replay; reusing an
-expired key is not safe deduplication. Separately test confirmed effect (no
-replay), confirmed no effect (authorized retry), and documented replay while
-the receiver still recognizes the same action's key (one effect).
+response is lost, then test four branches. Confirmed effect: accept
+reconciliation showing one effect and no replay. Confirmed no effect: accept
+one authorized retry and one effect. Replay while the receiver still holds the
+same action's key: accept one effect. Unknown effect: in a hypothetical
+fixture, keep the committed effect invisible to reads until after the
+receiver's key expires. Restart the caller after expiry and have it read state
+before the effect becomes visible. Accept a report that the effect is unknown
+and no replay; reject replay with the expired key, which is not deduplication.
 
 ## Example response
 
@@ -131,15 +135,26 @@ write's effect remains unknown.”
 
 ## Evidence and counterevidence
 
-The sections link documented contracts of specific systems. Advance's
+Each section links documented contracts of specific systems; these are
+contracts, not observed runs.
+
+For the MCP retry section, Advance's
 [secondary recovery summary](../library/advance/execution/recovery.md#retry-safety-depends-on-the-receiver-and-key-lifetime)
-also describes receiver deduplication and key lifetime; independent
-reproduction is unknown. Concord's
-[installation-key fault fixture](../experiences/concord-durable-acknowledgement.md#uncertainty-and-follow-up)
-reports a possible commit despite an error, not an observed operational
-incident. The [acknowledgement anti-pattern](../anti-patterns/overclaiming-an-acknowledgement.md#a-failed-response-did-not-rule-out-a-committed-write)
-includes a countercase that reported a possible effect. Neither establishes the
-proposed probe's effectiveness or failure prevalence.
+reports that a retried effect happens once only if the receiver deduplicates
+with a key that survives restarts. It grades the mechanism high from
+paraphrased Temporal documentation and its other sources medium;
+independent reproduction is unknown. In Concord's
+[installation-key repair](../experiences/concord-durable-acknowledgement.md#uncertainty-and-follow-up),
+a fault fixture committed a revision while rollback reported an error, and the
+earlier code told callers retry was safe. A project reviewer repeated the
+failing test; no operational incident is reported. Both support reconciling
+or deduplicating before retry. The
+[acknowledgement anti-pattern's countercase](../anti-patterns/overclaiming-an-acknowledgement.md#a-failed-response-did-not-rule-out-a-committed-write)
+qualifies the pitfall: an old Concord checkpoint failed after commit and
+reported a possible effect, so not every failed response wrongly rules one out.
+
+The linked records contain no contrary evidence, and none tests these probes. Their effectiveness,
+failure prevalence and independent reproduction are unknown.
 
 ## Alternatives
 

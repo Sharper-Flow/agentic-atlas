@@ -32,7 +32,7 @@ is not an observed incident.
 In the [screenshot pilot](../experiences/concord-instruction-pilot.md#example-a-missing-screenshot-requirement-changes-interpretation),
 the grader lacked the requirement. In [Salle et al.'s ProgramBench runs](../library/salle-2026-compaction.md#benchmark-summaries-lose-rules-even-when-task-scores-hold),
 a model judge found about one of three rule categories missing on average
-from the agent's first summary, even as benchmark scores held. The second
+from the agent's first compaction summary, even as benchmark scores held. The second
 observation concerns what survived in the summary, not whether the agent
 violated a rule. Few tasks, two runs per configuration and one OpenCode setup
 limit the comparison. Independent reproduction is unknown.
