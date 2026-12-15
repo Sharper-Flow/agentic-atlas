@@ -25,6 +25,14 @@ also cannot establish consolidation safety: its candidate combined changes and
 its rubric omitted a screenshot requirement. See the
 [pilot report](https://github.com/Sharper-Flow/concord/blob/47bdfc832a2cb50231efc27e628fb0294e991a87/.concord/docs/research/instruction-pilot-result.md#L55-L92).
 
+Later reductions show the same risk. When Concord cut helper standing context,
+its author reported that review restored five weakened obligations
+([helper load](../experiences/concord-standing-load.md#example-helper-loads-shrink-and-profile-growth-is-bounded)).
+Advance's compression and its later removal of a line guard reported byte,
+line and test counts, not behavioural equivalence
+([instruction budget](../experiences/advance-instruction-budget.md#example-repeated-compression-and-a-removed-line-guard)).
+Neither case measured task outcomes after the cut.
+
 ## Applying the lesson
 
 Run comparable tasks before and after compression: require a research handoff

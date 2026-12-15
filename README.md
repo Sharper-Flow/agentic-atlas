@@ -124,7 +124,8 @@ research there.
 
 [Why we replaced our harnesses](syntheses/why-we-replaced-our-harnesses.md)
 traces what went wrong in Goost, Advance, and Concord. It explains what we
-tried to fix in place and what we redesigned.
+tried to fix in place and what we redesigned. [What the harness evolution selected for](syntheses/what-the-harness-evolution-selected-for.md)
+reads the same history for recurring pressures and compares them with research.
 
 - **What did the source say?** The [library](library/) holds one curated
   note per public source, whether it's a paper, a specification, or a review.

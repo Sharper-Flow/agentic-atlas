@@ -32,6 +32,8 @@ research finding nor an owner-approved decision.
 - [Architecture context budget](advance-architecture-design.md#context-budget-and-the-cost-of-correctness)
 - [Context-selection hypotheses (H06, H07)](advance-hypotheses.md#hypotheses-and-disconfirmers)
 - [Foundational questions](advance-questions.md#foundational-questions-crosswalk)
+- [Instruction cuts reported size, not behaviour](advance-instruction-budget.md)
+- [Helper standing context shrank without an outcome measure](concord-standing-load.md)
 
 ### Intent
 
@@ -45,6 +47,7 @@ research finding nor an owner-approved decision.
 - [Intent Contract versus Engineering Plan](advance-foundation.md#choices-and-rationale)
 - [Foundational questions](advance-questions.md#foundational-questions-crosswalk)
 - [Intent through proposed act points](advance-architecture-design.md#example-one-work-item-through-proposed-act-points)
+- [A different goal or weaker verb could pass as done](concord-goal-binding.md)
 
 ### Information organization
 
@@ -66,6 +69,9 @@ research finding nor an owner-approved decision.
 - [Stale permission in the instruction mirror](advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror)
 - [Architecture contradictions and stale views](advance-architecture-design.md#contradictions-and-stale-views)
 - [Kept the planning authority and made plan review insertable](concord-planning-store-choice.md#example-retain-the-authority-and-repair-the-planning-path)
+- [Approval boundaries narrowed, then a session tightened](concord-approval-boundary.md)
+- [Removals carried their own criteria](host-removal-records.md)
+- [Coordination and coverage machinery retired](concord-subtraction-wave.md)
 
 ### Orchestration
 
@@ -81,6 +87,11 @@ research finding nor an owner-approved decision.
 - [Orchestration working proposals](advance-agreements.md#later-answers-and-working-proposals)
 - [Dynamic orchestration options](advance-questions.md#options-and-changing-design)
 - [Architecture enforcement and parallel integration](advance-architecture-design.md#enforcement-and-parallel-integration)
+- [Mechanisms removed with their maintenance surface](advance-mechanism-culls.md)
+
+### Human supervision
+
+- [Agent status kept being rebuilt](agent-status-visibility.md)
 
 ### Verification
 
@@ -95,6 +106,7 @@ research finding nor an owner-approved decision.
 - [Hidden-test protection question](advance-agreements.md#later-answers-and-working-proposals)
 - [Independent-validation questions](advance-questions.md#foundational-questions-crosswalk)
 - [Architecture joins exposed by composition](advance-architecture-design.md#joins-exposed-by-composition)
+- [Deployed was not the same as in effect](host-unverified-effects.md)
 
 ### Security and trust
 
@@ -128,6 +140,7 @@ research finding nor an owner-approved decision.
 - [Registry cost and state](concord-registry-cost.md)
 - [Law-lookup token and cache costs](concord-law-lookup-measurement.md#example-free-choice-exposed-incomplete-search-and-its-cost)
 - [Delegation cutoff and coordination cost](concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope)
+- [Parallel sessions moved cost onto one machine](host-parallel-load.md)
 - [OpenCode host tuning across a major upgrade](opencode-host-tuning-across-a-major-upgrade.md)
 - [Restricted omp tool set](advance-harness-baseline.md#example-restricting-the-omp-tool-set)
 - [Proposed model tiers per slot](advance-execution-design.md#dynamic-route-and-protected-fence)

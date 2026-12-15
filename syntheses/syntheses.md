@@ -70,6 +70,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [What drives the cost of an agent run, and which levers lower it?](what-drives-agent-run-cost-and-which-levers-lower-it.md) —
   [cost and models](../TOPICS.md#cost-and-models); token counts did not
   track billed cost, and no study reports cost per accepted change.
+- [What the harness evolution selected for](what-the-harness-evolution-selected-for.md) —
+  recurring pressures across Goost, Advance, Concord and the host layer,
+  compared with human-factors, safety and handoff research.
 
 ## Compact template
 

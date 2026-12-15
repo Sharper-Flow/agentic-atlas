@@ -31,7 +31,9 @@ independent replications or measured post-restoration success rates.
 [Goost's instruction reduction](../experiences/goost-instruction-budget.md#example-a-shorter-instruction-file-had-a-disputed-baseline-count)
 removed duplicates and moved setup material documented elsewhere. No failure is
 recorded for it, but no behavioral comparison is cited either, so it is neither
-a counterexample nor a further case.
+a counterexample nor a further case. [Advance's later instruction budgets](../experiences/advance-instruction-budget.md#example-repeated-compression-and-a-removed-line-guard)
+are in the same position: they report byte, line and test counts, with no
+recorded failure and no behavioural comparison.
 
 ## Warning signs and costs
 

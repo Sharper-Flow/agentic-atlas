@@ -27,6 +27,7 @@ not an owner-approved decision.
 
 - [Treating a check label as sufficient proof](treating-a-check-label-as-sufficient-proof.md)
 - [Overclaiming an acknowledgement](overclaiming-an-acknowledgement.md)
+- [Proving the document instead of the behaviour](proving-the-document-instead-of-the-behaviour.md)
 
 ### State, concurrency and recovery
 

@@ -33,6 +33,11 @@ harmful mechanisms. A lesson is not an owner-approved decision.
 
 - [Check what a control protects before retiring it](retire-duplicate-controls.md)
 - [Task recovery does not correct stale instructions](recovery-does-not-correct-instructions.md)
+- [Approval fails both with no checkpoint and with too many](keep-autonomy-between-checkpoints.md)
+
+### Human supervision
+
+- [Approval fails both with no checkpoint and with too many](keep-autonomy-between-checkpoints.md)
 
 ### Verification
 
