@@ -4,7 +4,7 @@
 
 Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-acceptance.md#count-accepted-outcomes-not-just-passing-checks) and the [human-supervision synthesis](../syntheses/human-supervision.md). The latter does not establish a delegation threshold: the [question of human time per independently accepted change](../questions/questions.md#when-does-another-concurrent-coding-agent-stop-saving-human-time-per-independently-accepted-change-at-equal-quality) remains open.
 
-Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per accepted result](../concepts/glossary.md#cost-per-accepted-result) · [Binding meter](../concepts/glossary.md#binding-meter) · [Harness](../concepts/glossary.md#harness) · [Baseline](../concepts/glossary.md#baseline) · [Peak request context](../concepts/glossary.md#peak-request-context) · [Context reset](../concepts/glossary.md#context-reset)
+Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per accepted result](../concepts/glossary.md#cost-per-accepted-result) · [Binding meter](../concepts/glossary.md#binding-meter) · [Harness](../concepts/glossary.md#harness) · [Baseline](../concepts/glossary.md#baseline) · [Peak request context](../concepts/glossary.md#peak-request-context) · [Context reset](../concepts/glossary.md#context-reset) · [Billed cost](../concepts/glossary.md#billed-cost) · [Budget signal](../concepts/glossary.md#budget-signal) · [Model escalation](../concepts/glossary.md#model-escalation)
 
 ## Delegation and operator effort
 
@@ -81,11 +81,11 @@ See the [orchestration structure synthesis](../syntheses/orchestration-structure
 
 Start with the [synthesis](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md) and the [batch intake](../inbox/2026-12-cost-and-models-batch-1.md).
 
-- [Token Reduction Is Not Cost Reduction](../library/weinberger-2026-token-reduction-not-cost-reduction.md): in billed Claude Code runs, cache traffic was about 80% of cost and 38% less tool output cost 6.8% more.
+- [Token Reduction Is Not Cost Reduction](../library/weinberger-2026-token-reduction-not-cost-reduction.md): in [billed](../concepts/glossary.md#billed-cost) Claude Code runs, cache traffic was about 80% of cost and 38% less tool output cost 6.8% more.
 - [SWE-Effi](../library/fan-2025-swe-effi.md): a scaffold's efficiency changed severalfold with the model; failures usually, not always, cost more.
 - [Timeout cascades](../library/zhou-2026-timeout-cascades.md): small model first cut GPU-hours 16.4% in simulation, at about double the time.
-- [SWE-Router](../library/son-2026-swe-router.md): escalating after a few cheap turns beat issue-only routing, but not on unseen repositories for one pair.
-- [Budget Tracker and BATS](../library/liu-2025-budget-aware-tool-use.md): showing remaining budget fixed early stopping in search agents; one coding check.
+- [SWE-Router](../library/son-2026-swe-router.md), a [model-escalation](../concepts/glossary.md#model-escalation) router: escalating after a few cheap turns beat issue-only routing, but not on unseen repositories for one pair.
+- [Budget Tracker and BATS](../library/liu-2025-budget-aware-tool-use.md): a [budget signal](../concepts/glossary.md#budget-signal) fixed early stopping in search agents; one coding check.
 
 ## What does plan-first isolation cost?
 

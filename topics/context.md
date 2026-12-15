@@ -6,7 +6,7 @@ Start with the [comparison of repository context files](../syntheses/do-reposito
 
 For peak context versus cost per accepted change, see the [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md).
 
-Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concepts/glossary.md#context-quality) · [Context file](../concepts/glossary.md#context-file) · [Compaction](../concepts/glossary.md#compaction) · [Working state](../concepts/glossary.md#working-state) · [Context rot](../concepts/glossary.md#context-rot) · [Lost in the middle](../concepts/glossary.md#lost-in-the-middle) · [Context failure modes](../concepts/glossary.md#context-failure-modes) · [Context reset](../concepts/glossary.md#context-reset) · [Peak request context](../concepts/glossary.md#peak-request-context)
+Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concepts/glossary.md#context-quality) · [Context file](../concepts/glossary.md#context-file) · [Compaction](../concepts/glossary.md#compaction) · [Working state](../concepts/glossary.md#working-state) · [Context rot](../concepts/glossary.md#context-rot) · [Lost in the middle](../concepts/glossary.md#lost-in-the-middle) · [Context failure modes](../concepts/glossary.md#context-failure-modes) · [Context reset](../concepts/glossary.md#context-reset) · [Peak request context](../concepts/glossary.md#peak-request-context) · [Constraint survival](../concepts/glossary.md#constraint-survival)
 
 ## What should reach an agent?
 
@@ -81,7 +81,7 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 
 ## Which rules survive compaction?
 
-- [Constraints synthesis](../syntheses/do-constraints-survive-compaction-and-handoff.md): summaries keep deliverables and lose behavioural rules.
+- [Constraint survival](../concepts/glossary.md#constraint-survival): the [constraints synthesis](../syntheses/do-constraints-survive-compaction-and-handoff.md) finds that summaries keep deliverables and lose behavioural rules.
 - [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) and [Governance Decay](../library/chen-2026-governance-decay.md) measure rule loss in compaction; [Omission Constraints Decay](../library/intent/gamage-2026-omission-constraints-decay.md) measures it as a conversation grows without compaction.
 - [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md): handoff summaries kept facts but dropped boundary markers.
 - [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): a rule kept only as a vague residue often failed to stop the prohibited action.

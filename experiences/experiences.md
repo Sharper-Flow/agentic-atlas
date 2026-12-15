@@ -1,6 +1,6 @@
 # Experiences
 
-An experience records one case or attempt, not a general rule. Create a note
+An [experience](../concepts/glossary.md#experience) records one case or attempt, not a general rule. Create a note
 when a case has evidence worth revisiting; update the same note when its
 outcome, evidence or interpretation changes. Follow the
 [retrospective workflow](../docs/retrospectives.md) and

@@ -69,7 +69,7 @@ it has been independently reproduced. Mark unknowns and evidence gaps rather
 than assuming reproduction. Use the [claim rubric](evidence.md#claim-rubric)
 and record temporal scope and stale triggers as described there.
 
-Keep findings, hypotheses, proposals and attributed decisions distinct. When
+Keep [findings](../concepts/glossary.md#finding), hypotheses, proposals and attributed decisions distinct. When
 recording a decision from prior work, identify its evidence and approval by the
 owner of the relevant domain.
 Where relevant, walk whole scenarios through a proposal and record cost and
@@ -102,7 +102,7 @@ roughly 1.5 times the next largest topic's count. Add the new topics to the
 [subject map](../TOPICS.md), give each a reading guide in `topics/`, and retag
 the original topic's records.
 
-Review source records manually: check required metadata, dates and topic slugs;
+Review source records manually: check required metadata, dates and [topic](../concepts/glossary.md#topic) slugs;
 compare IDs and citations across records for duplicates; and confirm every
 `related` ID names an existing source record. Check links and topic headings,
 and verify that citations, claims and relationships are supported by the

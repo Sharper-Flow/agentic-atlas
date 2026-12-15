@@ -1,6 +1,6 @@
 # Lessons
 
-A lesson is one transferable insight, scoped to the conditions its evidence
+A [lesson](../concepts/glossary.md#lesson) is one transferable insight, scoped to the conditions its evidence
 supports. Create one when cases or research warrant an insight worth applying
 beyond a single attempt; update it when evidence changes its scope or
 confidence. A lone failure can support a scoped caution, not a general rejection

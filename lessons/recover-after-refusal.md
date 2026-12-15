@@ -26,14 +26,10 @@ guard idea itself was unsuitable remain unknown.
 [Concord's refusal repair](../experiences/concord-refusal-replay.md#example-refusal-left-a-replayable-pending-task)
 instead retained the refusal while clearing replayable pending parts; its
 [probe](https://github.com/Sharper-Flow/concord/pull/1865) reported that
-<<<<<<< HEAD
-follow-up prompts completed without creating a worker.
+follow-up prompts completed without creating a [worker](../concepts/glossary.md#worker).
 The [dispatch timeout case](../experiences/concord-dispatch-timeout-replay.md#example-a-timeout-replayed-an-already-consumed-native-subtask)
 adds an upstream trigger: preventing the replay did not itself repair persisted
 session history.
-=======
-follow-up prompts completed without creating a [worker](../concepts/glossary.md#worker).
->>>>>>> ac9af2c (Ground the Atlas glossary and link its reading guides)
 
 In [Concord](../concepts/glossary.md#goost-advance-and-concord)'s [stale-registry case](../experiences/concord-refusal-replay.md#example-a-stale-registry-blocked-its-own-recovery),
 [issue 1408](https://github.com/Sharper-Flow/concord/issues/1408) reported a

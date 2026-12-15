@@ -4,7 +4,7 @@
 
 Start with [what an OpenCode before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md) and the [Python SDK’s per-tool checks](../library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation). These describe specific tool boundaries, not a general safety guarantee.
 
-Terms: [Enforcement](../concepts/glossary.md#enforcement) · [Guardrail](../concepts/glossary.md#guardrail) · [Compaction](../concepts/glossary.md#compaction) · [Context quality](../concepts/glossary.md#context-quality) · [Capability ceiling](../concepts/glossary.md#capability-ceiling)
+Terms: [Enforcement](../concepts/glossary.md#enforcement) · [Guardrail](../concepts/glossary.md#guardrail) · [Compaction](../concepts/glossary.md#compaction) · [Context quality](../concepts/glossary.md#context-quality) · [Capability ceiling](../concepts/glossary.md#capability-ceiling) · [Reward hacking](../concepts/glossary.md#reward-hacking)
 
 ## Instructions and context
 
@@ -62,7 +62,7 @@ Start with the [boundaries synthesis](../syntheses/where-do-boundaries-against-u
 
 - Anti-pattern: [fitting the tests instead of the requirement](../anti-patterns/fitting-the-tests-instead-of-the-requirement.md) describes special-casing and its evidence limits.
 - [EvilGenie](../library/security-and-trust/gabor-2025-evilgenie.md) measures hardcoding and test edits by three coding agents.
-- [Escalation channels](../library/security-and-trust/gomez-2026-escalation-channels.md) test a reporting tool and policy on defective problems.
+- [Reward hacking](../concepts/glossary.md#reward-hacking): - [Escalation channels](../library/security-and-trust/gomez-2026-escalation-channels.md) test a reporting tool and policy on defective problems.
 - A self-editing agent in [DGM](../library/orchestration/zhang-2025-darwin-godel-machine.md#with-the-hallucination-detector-hidden-the-agent-still-removed-the-markers-it-checked) reached a perfect score by removing the markers a hidden detector checked, which its own code wrote, in one sandboxed case study.
 
 

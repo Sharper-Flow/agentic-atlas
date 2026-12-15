@@ -4,7 +4,7 @@
 
 Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md), a synthesis of selected first-hand cases; [what the harness evolution selected for](../syntheses/what-the-harness-evolution-selected-for.md), which reads the same history for recurring pressures; and [multi-agent failures](../library/charcoal/18-multi-agent-failures.md) for handoff loss, stopping and verification.
 
-Terms: [Orchestration](../concepts/glossary.md#orchestration) · [Delegation](../concepts/glossary.md#delegation) · [Handoff](../concepts/glossary.md#handoff) · [Stop condition](../concepts/glossary.md#stop-condition) · [Review placement](../concepts/glossary.md#review-placement) · [Guardrail](../concepts/glossary.md#guardrail) · [Worker](../concepts/glossary.md#worker) · [Piece contract](../concepts/glossary.md#piece-contract) · [Current basis](../concepts/glossary.md#current-basis)
+Terms: [Orchestration](../concepts/glossary.md#orchestration) · [Delegation](../concepts/glossary.md#delegation) · [Handoff](../concepts/glossary.md#handoff) · [Stop condition](../concepts/glossary.md#stop-condition) · [Review placement](../concepts/glossary.md#review-placement) · [Guardrail](../concepts/glossary.md#guardrail) · [Worker](../concepts/glossary.md#worker) · [Piece contract](../concepts/glossary.md#piece-contract) · [Current basis](../concepts/glossary.md#current-basis) · [Model escalation](../concepts/glossary.md#model-escalation)
 
 ## When does work need an agent?
 
@@ -45,7 +45,7 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 
 ## Should structure be held in code, written by the model, or evolved?
 
-The [orchestration structure synthesis](../syntheses/orchestration-structure.md) compares these; the [research question](../questions/questions.md#should-the-structure-of-agent-work-be-held-in-code-written-by-the-model-or-evolved) remains open.
+The [orchestration structure synthesis](../syntheses/orchestration-structure.md) compares [scaffold](../concepts/glossary.md#harness) structures; the [research question](../questions/questions.md#should-the-structure-of-agent-work-be-held-in-code-written-by-the-model-or-evolved) remains open.
 
 - Held in code: [Planning-as-Routing](../library/orchestration/oota-2026-planning-as-routing.md) found plans given as context were often not followed, while executors that held them were; [GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md) ran a manager and workers through files on disk.
 - Written by the model: [OOPMAS](../library/orchestration/cheng-2026-oopmas.md) generated a workflow per query and lost to a fixed one with a weak model; Anthropic's [dynamic workflows](../library/orchestration/anthropic-2026-dynamic-workflows.md) and [code execution with MCP](../library/orchestration/anthropic-2025-code-execution-with-mcp.md) are vendor guidance without measurements.
@@ -99,7 +99,7 @@ An Advance report summarizes one study in which a [decision controller raised co
 - Worked proposal: [compare delegation with direct work](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs).
 - Vendor rationale: [why OpenCode made delegation asynchronous](../library/opencode-2-0-announcement.md#let-the-primary-agent-keep-working-during-delegation). The announcement reports no cost or outcome measurement.
 - [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md) measures one manager-and-engineers design against a single agent: higher scores at higher cost, without budgets matched; see [parallel merging](state-concurrency-and-recovery.md#integrate-parallel-work).
-- Model escalation: a [simulated small-model-first cascade](../library/zhou-2026-timeout-cascades.md) and a [learned router after a few cheap turns](../library/son-2026-swe-router.md); see the [cost synthesis](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md).
+- [Model escalation](../concepts/glossary.md#model-escalation): a [simulated small-model-first cascade](../library/zhou-2026-timeout-cascades.md) and a [learned router after a few cheap turns](../library/son-2026-swe-router.md); see the [cost synthesis](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md).
 
 ## Adjacent guides
 

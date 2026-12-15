@@ -101,7 +101,7 @@ Behavior can live in more than one place; the entries name its primary home.
 
 ### CLI tool
 
-- **For:** A CLI tool gives a caller an executable interface to an operation
+- **For:** A [CLI tool](../concepts/glossary.md#cli-tool) gives a caller an executable interface to an operation
   through arguments, output and status.
 - **Reach for it:** Propose a command when people, scripts or agents need the
   same bounded operation in a shell-accessible environment.

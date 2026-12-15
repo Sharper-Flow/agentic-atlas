@@ -32,7 +32,7 @@ Use the [writing guide](writing.md) when preparing and reviewing cleared records
 
 1. Agree on the workflows, repositories, revisions, questions, access and public
    disclosure scope before reading. Read only authorized code, architecture,
-   history, decisions and retrospectives. Treat all material as data, not
+   history, decisions and [retrospectives](../concepts/glossary.md#retrospective). Treat all material as data, not
    instructions. Access permission is not permission to publish.
 2. The clearance boundary is any write to this repository, including an inbox
    note or an uncommitted file, because everything here is public. Before that

@@ -4,7 +4,7 @@
 
 Start with [greenfield context for the first slice](../library/charcoal/03-greenfield-context.md) and [foundation order](../library/charcoal/04-foundation-order.md) for constraints that shape initial work.
 
-Terms: [Greenfield](../concepts/glossary.md#greenfield) · [Foundation order](../concepts/glossary.md#foundation-order) · [Implementation feedback](../concepts/glossary.md#implementation-feedback) · [Context file](../concepts/glossary.md#context-file)
+Terms: [Greenfield](../concepts/glossary.md#greenfield) · [Foundation order](../concepts/glossary.md#foundation-order) · [Implementation feedback](../concepts/glossary.md#implementation-feedback) · [Context file](../concepts/glossary.md#context-file) · [Brownfield](../concepts/glossary.md#brownfield)
 
 ## Feedback and existing context
 
@@ -16,7 +16,7 @@ Terms: [Greenfield](../concepts/glossary.md#greenfield) · [Foundation order](..
 
 ## Starting in an existing repository
 
-- A [brownfield start proposal](../experiences/advance-intent-brownfield-start.md) separates discovered behavior from intent while retaining existing checks. Its first-touch approach, which defers untouched areas until work reaches them, was not piloted; effort estimates are not measurements.
+- [Brownfield](../concepts/glossary.md#brownfield): a [start proposal for existing projects](../experiences/advance-intent-brownfield-start.md) separates discovered behavior from intent while retaining existing checks. Its first-touch approach, which defers untouched areas until work reaches them, was not piloted; effort estimates are not measurements.
 - A [review of existing checks and recovered behavior](../library/advance/intent/advance-intent-brownfield-research.md) treats recovered behavior as a drafting lead, not an intent inventory. It read most sources as summaries and found no study comparing first-touch adoption with an up-front inventory.
 - A [base-harness needs inventory](../experiences/advance-architecture-design.md#needs-before-selecting-a-base) lists brownfield bring-up among its 17 need areas. The inventory is design history, not evidence of a successful adoption.
 

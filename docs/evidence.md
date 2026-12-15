@@ -15,7 +15,7 @@ into a score.
   the source has a material conflict of interest. An author assertion without
   supporting method is a claim, not [independent verification](../concepts/glossary.md#independent-verification).
 - **Independent reproduction:** Record artifact status separately from
-  reproduction. Artifacts are **available** when the code, data or environment
+  reproduction. [Artifacts](../concepts/glossary.md#artifacts) are **available** when the code, data or environment
   can be retrieved; they are **functional** when someone has run them and they
   behave as documented, so name who ran them and where that is reported.
   Neither status is evidence of an independently reproduced result. Identify
@@ -27,7 +27,7 @@ into a score.
   for distinctions between artifact and result evaluation.
 - **Applicability:** State the population, task and conditions supported by the
   evidence and the intended setting. Direct evidence matches the setting;
-  partial applicability has material differences; otherwise applicability is
+  partial [applicability](../concepts/glossary.md#applicability) has material differences; otherwise applicability is
   unknown or unsupported. Explain the differences.
 - **Limitations:** Name sample, method, access and other material constraints,
   including conflicts of interest and uncertainty. Say unknown rather than
@@ -41,7 +41,7 @@ on identifying multiple reports of a study.
 
 Record negative results and failures with their scope, trade-offs and conditions
 that would warrant reconsideration. Distinguish a known cause from conjecture.
-Missing evidence is not evidence of a negative result. For a hypothesis, seek
+Missing evidence is not evidence of a negative result. For a [hypothesis](../concepts/glossary.md#hypothesis), seek
 counterevidence and state what would change the conclusion.
 
 ## Reasoned design cases
@@ -54,13 +54,13 @@ such, not findings.
 
 Run targeted empirical checks when material uncertainty could change a
 consequential design choice. Such checks are not a prerequisite for recording
-sound reasoning. Apply the claim rubric to empirical claims, and verify actual
-implementations and their effect boundaries; a reasoned case does not establish
+sound reasoning. Apply the [claim rubric](../concepts/glossary.md#claim-rubric) to empirical claims, and verify actual
+implementations and their effect boundaries; a [reasoned case](../concepts/glossary.md#reasoned-design-case) does not establish
 that a system works.
 
 ## Evaluations
 
-When an evaluation is material, name which of five targets it measures: the
+When an [evaluation](../concepts/glossary.md#evaluation) is material, name which of five targets it measures: the
 model, the harness, the combined system, human-assisted productivity, or actual
 engineering outcomes. Record the baseline, task, version and budget, retries,
 and whether the result measures an outcome or reports a perception.
@@ -84,7 +84,7 @@ and [SWE-bench Verified](https://openai.com/index/introducing-swe-bench-verified
 
 ## Claim relations
 
-Write a directed relation from the current claim to a specific claim in another
+Write a [directed relation](../concepts/glossary.md#claim-relation) from the current claim to a specific claim in another
 record, using an explicit relative Markdown link to its heading or anchor.
 Include the source locator and a reason, including scope differences. The
 direction is the current claim **to** the linked claim:

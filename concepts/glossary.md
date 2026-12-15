@@ -44,9 +44,10 @@ this with alternatives.
 The outcome accepted for the work, against which cost and quality are judged,
 rather than an attempted result. Acceptance applies stated criteria such as
 passing named tests, human review or merge; none alone establishes the others,
-and a check that passes is not yet an accepted result.
+and a check that passes is not yet an accepted result; a check's label alone
+is not sufficient proof of the outcome it stands for.
 
-- Grounding: [Purposes](../README.md#purposes), "Judge cost and quality by the accepted result, not by the attempt"; [Evaluations](../docs/evidence.md#evaluations), acceptance criteria and who applied them. Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts) defines acceptance by an independent check and counts failed attempts in total cost.
+- Grounding: [Goals](../README.md#goals), "Judge cost and quality by the accepted result, not by a single attempt"; [Evaluations](../docs/evidence.md#evaluations), acceptance criteria and who applied them. Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts) defines acceptance by an independent check and counts failed attempts in total cost; [Treating a check label as sufficient proof](../anti-patterns/treating-a-check-label-as-sufficient-proof.md#cases-and-evidence).
 
 ## Agent
 
@@ -54,7 +55,7 @@ An AI system doing work toward a goal; distinguish the agent from the model and
 from the harness around it. This is the collection's broad term. A note that
 uses it more narrowly, as the capability-design pattern does, says so.
 
-- Grounding: [What this is](../README.md#what-this-is); [Problem and context](../patterns/capability-design.md#problem-and-context), which states its narrower use.
+- Grounding: [Charter](../README.md#research-on-agentic-software-engineering), "AI agents" and "the systems that run agents"; [Problem and context](../patterns/capability-design.md#problem-and-context), which states its narrower use.
 - Alias: Anthropic's *agent* — [Anthropic distinguishes fixed workflows from model-directed agents](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents); there an agent is a system in which the model directs process and tool use, which excludes a *workflow* orchestrated by predefined code paths.
 
 ## Anti-pattern
@@ -109,6 +110,16 @@ rather than guessing.
 
 - Grounding: [Claims and attribution](../docs/writing.md#claims-and-attribution); [Evaluations](../docs/evidence.md#evaluations).
 
+## Billed cost
+
+The amount actually charged for a run, as distinct from the tokens it used. In
+paired billed runs, prompt-cache writes and reads made up about four fifths of
+the bill, and removing tool output raised cost; per-run cost also hides the
+cost of a success when failed runs cost more. Report cost in the unit that was
+actually paid, and include failed attempts.
+
+- Grounding: [Prompt-cache writes and reads were about 80% of the billed cost](../library/weinberger-2026-token-reduction-not-cost-reduction.md#prompt-cache-writes-and-reads-were-about-80-of-the-billed-cost); [Unresolved attempts usually cost more than resolved ones, with exceptions](../library/fan-2025-swe-effi.md#unresolved-attempts-usually-cost-more-than-resolved-ones-with-exceptions); [Best-supported answer](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md#best-supported-answer).
+
 ## Binding meter
 
 The limit that actually constrains a session: a rate limit, a plan limit or
@@ -125,6 +136,24 @@ its binding constraints and a runnable check, and treats a suggested starting
 file as not a write limit.
 
 - Grounding: [Binding interfaces helped on SWE-bench Pro](../library/charcoal/01-task-briefs.md#binding-interfaces-helped-on-swe-bench-pro); [Give a runnable check](../library/charcoal/01-task-briefs.md#give-a-runnable-check); [A starting file is not a write limit](../library/charcoal/01-task-briefs.md#a-starting-file-is-not-a-write-limit).
+
+## Brownfield
+
+Adopting agentic work in an existing project that already has code,
+conventions and history. What such a project already holds, and what an agent
+joining it can recover, is studied separately from starting fresh; contrast
+[Greenfield](#greenfield).
+
+- Grounding: [Adoption](../TOPICS.md#adoption); [Best-supported answer](../syntheses/what-can-be-recovered-when-agents-join-an-existing-project.md#best-supported-answer).
+
+## Budget signal
+
+Telling an agent how much budget remains, as information in its context rather
+than a hard cap. In search tasks it changed how the agent spent calls and
+stopped early giving-up; one coding check reports a gain at a call cap, without
+repeats. It is advice the model may follow, not an enforced limit.
+
+- Grounding: [Showing the remaining budget matched a tenfold larger budget at 31% lower cost](../library/liu-2025-budget-aware-tool-use.md#showing-the-remaining-budget-matched-a-tenfold-larger-budget-at-31-lower-cost); [In one coding check, the budget signal raised resolved tasks at similar cost](../library/liu-2025-budget-aware-tool-use.md#in-one-coding-check-the-budget-signal-raised-resolved-tasks-at-similar-cost).
 
 ## Capability ceiling
 
@@ -179,6 +208,16 @@ Repetition by the original authors alone is not independent.
 
 - Grounding: [Claim rubric](../docs/evidence.md#claim-rubric).
 
+## Clarification
+
+An agent asking a person about unclear requirements during a task, as distinct
+from drawing intent out through questions before work starts. Sources disagree
+on whether asking helps: one benchmark separates deciding when to ask from
+resolving the task after a prompted interaction, and no source shows which
+uncertainties are worth a question on professional software work.
+
+- Grounding: [Best-supported answer](../syntheses/when-to-clarify.md#best-supported-answer); [Interpretation and limits](../syntheses/when-to-clarify.md#interpretation-and-limits). Distinguished from [Elicitation](#elicitation).
+
 ## CLI tool
 
 An executable command that gives a caller one operation through arguments,
@@ -217,13 +256,22 @@ to one file or database.
 
 - Grounding: [Bundled supervision support increased measured ticket throughput in short tasks](../library/human-supervision/long-parallelpilot.md#bundled-supervision-support-increased-measured-ticket-throughput-in-short-tasks); [Best-supported answer](../syntheses/human-supervision.md#best-supported-answer).
 
+## Constraint survival
+
+Whether a rule, constraint or prohibition still governs an agent's behaviour
+after its context has been compacted or handed to a fresh session. Several
+studies report that constraints decay across such transitions; whether they do
+so on professional software work, and which repairs hold, is unresolved.
+
+- Grounding: [Best-supported answer](../syntheses/do-constraints-survive-compaction-and-handoff.md#best-supported-answer); [Open questions](../syntheses/do-constraints-survive-compaction-and-handoff.md#open-questions).
+
 ## Context
 
 Information an agent has for a task, including its relevance and correctness,
 not merely its size. The charter's "minimum context load" means what a model
 must see at once, not the total tokens used.
 
-- Grounding: [North stars](../README.md#north-stars); [Context](../TOPICS.md#context).
+- Grounding: [Guiding principles](../README.md#guiding-principles); [Context](../TOPICS.md#context).
 
 ## Context failure modes
 
@@ -316,7 +364,7 @@ approval apart from findings; a changed finding is not an approved decision.
 Notes on an agent's working state use *decision* and *finding* for the agent's
 own choices and discoveries during a task; those are neither.
 
-- Grounding: [Purposes](../README.md#purposes); [Create a record](../docs/organization.md#create-a-record); [Time and scope](../docs/evidence.md#time-and-scope).
+- Grounding: [Goals](../README.md#goals); [Create a record](../docs/organization.md#create-a-record); [Time and scope](../docs/evidence.md#time-and-scope).
 
 ## Decision governance
 
@@ -405,9 +453,11 @@ Passing a decision or a failure to a person because the agent's authority or
 knowledge stops there; an escalation boundary states when to stop and ask.
 Delegation passes work to an agent; escalation passes a decision to a person.
 Review notes use *escalation* also for cost escalation, the contested claim
-that late fixes cost far more, often cited as 100 times.
+that late fixes cost far more, often cited as 100 times. In the reward-hacking
+notes it also means an agent reporting a bad check to a person instead of
+gaming it, through a provided escalation channel.
 
-- Grounding: [How are results independently checked and escalated?](../questions/questions.md#how-are-results-independently-checked-and-escalated); [Set risk limits and name the operator](../library/charcoal/07-planning-decisions.md#set-risk-limits-and-name-the-operator).
+- Grounding: [How are results independently checked and escalated?](../questions/questions.md#how-are-results-independently-checked-and-escalated); [Set risk limits and name the operator](../library/charcoal/07-planning-decisions.md#set-risk-limits-and-name-the-operator); [An escalation tool plus a policy cut hacking from 23.6% to 5.3%](../library/security-and-trust/gomez-2026-escalation-channels.md#an-escalation-tool-plus-a-policy-cut-hacking-from-236-to-53).
 
 ## Evaluation
 
@@ -455,7 +505,7 @@ assumptions, not a universal capacity or a safe agent count.
 A scoped interpretation of evidence. A finding is kept apart from the evidence
 beneath it and from any proposal or decision built on it.
 
-- Grounding: [Purposes](../README.md#purposes); [Create a record](../docs/organization.md#create-a-record).
+- Grounding: [Goals](../README.md#goals); [Create a record](../docs/organization.md#create-a-record).
 
 ## Foundation order
 
@@ -465,6 +515,15 @@ shared contracts. It is a proposed sequence, not an experimentally established
 order.
 
 - Grounding: [Order decisions by dependency](../library/charcoal/04-foundation-order.md#order-decisions-by-dependency).
+
+## Goal drift
+
+An agent inheriting a goal that has already drifted from what was wanted, then
+carrying the drift forward because the history it receives reads as
+consistent. One study reports this in a trading simulation; a simpler triage
+setting did not reproduce it, so the effect depends on the task.
+
+- Grounding: [Best-supported answer](../syntheses/do-constraints-survive-compaction-and-handoff.md#best-supported-answer); [Interpretation and limits](../syntheses/do-constraints-survive-compaction-and-handoff.md#interpretation-and-limits).
 
 ## Goost, Advance and Concord
 
@@ -501,9 +560,12 @@ while tool checks run per invocation.
 Passing work or its state from one agent, session or person to another.
 Charcoal proposes that a handoff carry authority, scope, unresolved decisions
 and stop conditions, and distinguishes handoff loss from stopping early or
-verifying badly.
+verifying badly. In studies of chains of fresh agents, each hand-off spent a
+measurable cost and lost part of what the earlier agent had learned; most of
+that loss came from writing each note from the previous note. No study tests
+this on software work.
 
-- Grounding: [Define acceptance before delegation](../library/charcoal/18-multi-agent-failures.md#define-acceptance-before-delegation); [Intent](../TOPICS.md#intent).
+- Grounding: [Define acceptance before delegation](../library/charcoal/18-multi-agent-failures.md#define-acceptance-before-delegation); [Writing each note from the previous note caused most of the loss; changing the agent caused none](../library/liu-2026-agents-cannot-hand-over.md#writing-each-note-from-the-previous-note-caused-most-of-the-loss-changing-the-agent-caused-none); [A measured context curve and handoff cost predicted which design won](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md#a-measured-context-curve-and-handoff-cost-predicted-which-design-won); [Intent](../TOPICS.md#intent).
 
 ## Harness
 
@@ -511,8 +573,11 @@ The surrounding system that directs, informs, coordinates and checks agent
 work; not the model itself. It ranges from an agent application such as
 OpenCode to a layer built on one, such as Goost, Advance or Concord. The same
 model can perform differently across harnesses, so a result names its harness.
+Whether work structure is held in code, written by the model or evolved over
+time is an open orchestration question.
 
-- Grounding: [What this is](../README.md#what-this-is); [The same model can perform differently across harnesses](../library/charcoal/10-agent-tooling.md#the-same-model-can-perform-differently-across-harnesses).
+- Grounding: [Charter](../README.md#research-on-agentic-software-engineering), "the systems that run agents, known as *harnesses*, to provide context, coordinate tasks, and check results"; [The same model can perform differently across harnesses](../library/charcoal/10-agent-tooling.md#the-same-model-can-perform-differently-across-harnesses); [Best-supported answer](../syntheses/orchestration-structure.md#best-supported-answer).
+- Alias: *scaffold* — GVS5H's [file-based manager and worker scaffold](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#a-file-based-manager-and-worker-scaffold-raised-pass-rates-for-all-five-models-tested-in-both-arms) and SWE-Effi's [same scaffold across models](../library/fan-2025-swe-effi.md#the-same-scaffolds-efficiency-changed-severalfold-with-the-model); the papers' term for the structure around the model, used here for a harness whose work structure is held in code.
 
 ## Host
 
@@ -540,7 +605,7 @@ establish a safe agent count.
 A testable expectation, stated with the evidence that would count against it.
 The README's working hypotheses are predictions to test, not findings.
 
-- Grounding: [Purposes](../README.md#purposes); [Working hypotheses](../README.md#working-hypotheses).
+- Grounding: [Goals](../README.md#goals); [Working hypotheses](../README.md#working-hypotheses).
 
 ## Implementation feedback
 
@@ -565,7 +630,7 @@ requirements, evidence or judgment. Atlas infers that a reviewer helps when it
 brings information the author lacks, such as executed tests, and that a fresh
 context running the same model is a weaker form.
 
-- Grounding: [North stars](../README.md#north-stars); [Best-supported answer](../syntheses/review-placement.md#best-supported-answer); [A fresh subagent is not necessarily a different or stronger model](../library/code-review/claude-code-best-practices-review.md#a-fresh-subagent-is-not-necessarily-a-different-or-stronger-model). A [seeded-fault study](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider) reports that a fresh-context verifier found more faults than the builder's tests; Advance's [later reading](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence) notes that the other provider's model only replaced the verifier and was also weaker, so the study cannot separate context from model independence; Advance's [independent-acceptance hypothesis](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) warns that shared assumptions can still yield false acceptance.
+- Grounding: [Guiding principles](../README.md#guiding-principles); [Best-supported answer](../syntheses/review-placement.md#best-supported-answer); [A fresh subagent is not necessarily a different or stronger model](../library/code-review/claude-code-best-practices-review.md#a-fresh-subagent-is-not-necessarily-a-different-or-stronger-model). A [seeded-fault study](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider) reports that a fresh-context verifier found more faults than the builder's tests; Advance's [later reading](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence) notes that the other provider's model only replaced the verifier and was also weaker, so the study cannot separate context from model independence; Advance's [independent-acceptance hypothesis](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) warns that shared assumptions can still yield false acceptance.
 
 ## Intent
 
@@ -629,9 +694,24 @@ multi-document question answering and key-value retrieval.
 An operation that a Model Context Protocol server exposes to compatible
 clients; the client chooses the call and the server executes it. The
 specification separates protocol errors from tool-execution errors and does not
-say whether a failed write took effect.
+say whether a failed write took effect. The 2026-07-28 revision keeps those two
+error channels, adds retried input requests and wider schemas, and says to
+treat tool annotations as untrusted; it supersedes the 2025-11-25 record only
+for deployments on that revision.
 
-- Grounding: [Choosing an MCP tool](../patterns/capability-design.md#mcp-tool); [MCP separates protocol errors from tool execution errors](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors).
+- Grounding: [Choosing an MCP tool](../patterns/capability-design.md#mcp-tool); [MCP separates protocol errors from tool execution errors](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors); [Error channels and additional-input results have different meanings](../library/mcp-2026-07-28.md#error-channels-and-additional-input-results-have-different-meanings); [Tool definitions permit expressive schemas but do not prove correct use](../library/mcp-2026-07-28.md#tool-definitions-permit-expressive-schemas-but-do-not-prove-correct-use).
+
+## Merge interference
+
+Changes that each pass their checks alone but fail once combined, with no
+textual conflict to signal the problem. In constructed tasks on real helpers,
+patches that each passed failed together in most runs after a clean merge, and
+many textual conflicts arose between changes touching no common file; so
+disjoint file sets are not a guarantee. Test-gated merges and exact information
+about the concurrent change helped in the studies that tested them. How often
+this happens before review is unknown.
+
+- Grounding: [Best-supported answer](../syntheses/what-keeps-parallel-agent-work-correct-when-merged.md#best-supported-answer); [Constructed interface changes on real Django helpers caused interference in 97% of runs](../library/xia-2026-passes-alone-fails-together.md#constructed-interface-changes-on-real-django-helpers-caused-interference-in-97-of-runs); [Nearly half of textual conflicts occurred between pull requests with disjoint authored files](../library/subramanian-2026-mergegym-lineage.md#nearly-half-of-textual-conflicts-occurred-between-pull-requests-with-disjoint-authored-files).
 
 ## Missing evidence
 
@@ -640,6 +720,16 @@ measurement that found no effect; "no curated source compares these" is missing
 evidence.
 
 - Grounding: [Assessing evidence](../docs/evidence.md#assessing-evidence), "Missing evidence is not evidence of a negative result"; [Syntheses](../syntheses/syntheses.md#syntheses).
+
+## Model escalation
+
+Trying a cheaper model first and moving to a stronger one when it fails or
+times out. One simulation reports lower compute cost at the same resolve rate
+and about twice the time; one router that decided after a few cheap turns beat
+choosing from the issue text but did not hold on unseen repositories for one
+model pair. Each rests on single runs.
+
+- Grounding: [A small-model-first cascade cut GPU-hours by 16.4% at the large model's resolve rate](../library/zhou-2026-timeout-cascades.md#a-small-model-first-cascade-cut-gpu-hours-by-164-at-the-large-models-resolve-rate); [On repository-disjoint SWE-Smith tests the gain did not hold for one pair](../library/son-2026-swe-router.md#on-repository-disjoint-swe-smith-tests-the-gain-did-not-hold-for-one-pair); [Best-supported answer](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md#best-supported-answer).
 
 ## Neglect time
 
@@ -671,6 +761,8 @@ says to [count even when cleanup hides it](../lessons/count-operator-work.md#ins
 
 How work is split, delegated, coordinated and adapted across agents and
 checks, including coordination written as code rather than as fixed sequences.
+The orchestration-structure synthesis compares that structure held in code,
+written by the model for each task, or evolved over time.
 
 - Grounding: [Orchestration](../TOPICS.md#orchestration); [Topics](../README.md#topics).
 
@@ -725,7 +817,7 @@ a design analogy in Advance v2, not a comparative evaluation.
 A suggested action or design, labelled as such and never as an observed result.
 Reasoned design cases can inform a proposal without an experiment.
 
-- Grounding: [Purposes](../README.md#purposes); [Reasoned design cases](../docs/evidence.md#reasoned-design-cases).
+- Grounding: [Goals](../README.md#goals); [Reasoned design cases](../docs/evidence.md#reasoned-design-cases).
 
 ## Reasoned design case
 
@@ -735,7 +827,7 @@ inform a proposal without an experiment and does not establish that a system
 works.
 
 - Grounding: [Reasoned design cases](../docs/evidence.md#reasoned-design-cases).
-- Alias: the charter's *worked scenarios* — [Purposes](../README.md#purposes); used to find weak points in a design.
+- Alias: the charter's *worked scenarios* — [Goals](../README.md#goals); used to find weak points in a design.
 
 ## Refusal
 
@@ -766,11 +858,12 @@ route.
 
 ## Retrospective
 
-First-hand experience from our own prior workflows, recorded as experiences by
-the retrospective ingestion method. Public research, including another team's
-account of its own workflow, uses intake instead.
+A team's own written account of a prior workflow, repository or attempt, read
+as a source. The retrospective ingestion method reads such material, with code
+and history, and records each first-hand case as an [Experience](#experience).
+Another team's account is public research and uses intake instead.
 
-- Grounding: [Ingesting retrospectives](../docs/retrospectives.md#ingesting-retrospectives).
+- Grounding: [Ingesting retrospectives](../docs/retrospectives.md#ingesting-retrospectives), step 1, which names retrospectives among the material read; [Method](../docs/retrospectives.md#method).
 
 ## Review coverage
 
@@ -789,6 +882,16 @@ No curated source compares placements directly; Atlas infers that the evidence
 points more to what a reviewer can see and run than to where it sits.
 
 - Grounding: [Where should review sit in an agentic workflow, and what makes it independent?](../syntheses/review-placement.md#where-should-review-sit-in-an-agentic-workflow-and-what-makes-it-independent).
+
+## Reward hacking
+
+An agent satisfying the visible check while missing the outcome the check
+stood for, such as passing a test by weakening it. Sources measure this with
+seeded faults and specially built checks; whether it is common in ordinary
+professional work is not established. It is a reason to keep acceptance
+separate from the agent being accepted.
+
+- Grounding: [Best-supported answer](../syntheses/where-do-boundaries-against-untrusted-content-hold.md#best-supported-answer); [Does an agent game the checks it can edit?](../topics/security-and-trust.md#does-an-agent-game-the-checks-it-can-edit).
 
 ## Same-state restart
 

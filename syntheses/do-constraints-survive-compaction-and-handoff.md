@@ -82,7 +82,7 @@ damaged, so a clean outcome does not show that the rule survived
   [Kwartler et al.](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md#evaluation-setup) (after compaction) and
   [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md#evaluation-setup) (long policies, no compaction).
 - Related evidence on inherited history:
-  [Menon et al.](../library/intent/menon-2026-inherited-goal-drift.md#in-stock-trading-models-that-resisted-drift-alone-adopted-it-when-they-took-over-a-drifted-trajectory)
+  [Menon et al.](../library/intent/menon-2026-inherited-goal-drift.md#in-stock-trading-models-that-resisted-drift-alone-adopted-it-when-they-took-over-a-drifted-trajectory), on [goal drift](../concepts/glossary.md#goal-drift),
   build on the trading environment of
   [Arike et al.](../library/arike-2025-goal-drift.md#evaluation-setup).
 - Secondary coverage already in the collection:

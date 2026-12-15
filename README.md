@@ -20,8 +20,8 @@ troubleshooting, see [common pitfalls and proposed checks](patterns/agent-pitfal
 
 - **Learn before building.** Check what research, practical experience, and
   existing tools can teach you before starting from scratch.
-- **Assess the evidence.** Explain how strongly each source supports its
-  claims. Many results in this field still lack independent confirmation.
+- **Assess the [evidence](concepts/glossary.md#evidence).** Explain how strongly each source
+  supports its claims. Many results in this field still lack independent confirmation.
 - **Distinguish evidence from decisions.** Principles guide inquiry. Hypotheses
   make testable predictions. Findings interpret evidence within a specific
   scope. Proposals suggest actions. Decisions require evidence and approval

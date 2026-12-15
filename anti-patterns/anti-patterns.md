@@ -1,6 +1,6 @@
 # Anti-patterns
 
-An anti-pattern describes a recurring, tempting mechanism and the harms it
+An [anti-pattern](../concepts/glossary.md#anti-pattern) describes a recurring, tempting mechanism and the harms it
 causes in stated conditions. Create one when evidence links the mechanism and
 harms across distinct cases; update it when new evidence changes its boundaries.
 A lone failure is a scoped caution, not evidence of recurrence or proof that an
