@@ -48,7 +48,7 @@ The author grades the evidence L-M from a summary read of one preprint;
 artifact functionality and independent reproduction are unknown.
 
 Atlas reads the full text in
-[Sion et al.](../../verification/sion-2026-who-verifies-the-builder.md#a-verifier-from-another-provider-detected-fewer-faults-than-the-same-model-verifier);
+[Sion and April](../../verification/sion-2026-who-verifies-the-builder.md#a-verifier-from-another-provider-detected-fewer-faults-than-the-same-model-verifier);
 same study, not independent evidence. It confirms the replacement design and
 the provider-capability confound. The harness bug affected 282 of the 323
 tests counted as invalid, not 282 of all 323 verifier tests (§VI-E).
