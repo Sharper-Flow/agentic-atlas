@@ -46,6 +46,7 @@ and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
 ## What a summary keeps
 
 - [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md): work kept on disk survives compaction; rules stated only in conversation erode with each compaction.
+- [Snapcompact](../library/boluk-2026-snapcompact.md#prose-compaction-lost-facts-that-a-text-bitmap-carried-in-an-extractive-qa-test): in the omp maintainer's extractive QA test, prose compaction often lost passage facts that history rendered as text images kept; unreproduced, and recall is not task outcome.
 
 ## Restart with a fresh context
 

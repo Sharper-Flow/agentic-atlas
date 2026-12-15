@@ -1,0 +1,49 @@
+# omp development history and motivation
+
+- Origin: supplied request on 2026-12-15 to examine [omp.sh](https://omp.sh)
+  and its repository's development history, including why omp forked Pi.
+- Search: not a systematic search. Sources were the repository linked from
+  omp.sh, the Pi repository it forked, and essays by the omp maintainer found
+  through the maintainer's blog feed and the omp README on 2026-12-15.
+
+## Dispositions
+
+- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) Git history, tags,
+  READMEs and GitHub releases through v19.6.1: curated as new sections of
+  the existing [Oh My Pi record](../library/oh-my-pi.md#omp-began-as-a-fork-that-added-the-features-pi-declined),
+  which already held the same repository's memory and subagent
+  documentation. Introduces the fork's timeline, its stated motivation
+  against Pi's minimal design, divergence from upstream, release and
+  contributor progression, and a triage bot built on omp.
+- [Pi coding-agent README at v0.31.1](https://github.com/earendil-works/pi/blob/e32667781bcbcd726152e65d508049866141a543/packages/coding-agent/README.md#L951-L966)
+  and the [current Pi README](https://github.com/earendil-works/pi/blob/5b64100ad9036e633a1f74c9e843482ce9007723/README.md):
+  cited in the Oh My Pi record as Pi's stated position; no separate record,
+  because they are used only for that comparison.
+- [We improved 15 LLMs at coding in one afternoon](https://blog.can.ac/2026/02/12/the-harness-problem/):
+  curated, [record](../library/boluk-2026-harness-problem.md). Supports the
+  existing claim that the same model performs differently across harnesses,
+  from an interested author, with one tool varied.
+- [Snapcompact](https://blog.can.ac/2026/06/10/snapcompact/): curated,
+  [record](../library/boluk-2026-snapcompact.md). Supports the existing
+  finding that summarization drops most incidental facts, and introduces a
+  carrier comparison that keeps facts at lower input cost in one QA test.
+- [The Minutiae of Tool-calling](https://blog.can.ac/2026/08/03/the-minutiae-of-tool-calling/):
+  deferred as a source record; its results appear only in an interactive
+  scoreboard whose values the prose does not state. Its statements on Pi's
+  edit tool and minimal harnesses are cited as motivation in the Oh My Pi
+  record.
+
+## Knowledge changes
+
+- [Convergence question](../questions/questions.md#does-convergence-among-production-harnesses-indicate-which-designs-work):
+  adds Pi and omp as a design pair with no outcome comparison. The
+  [landscape synthesis](../syntheses/what-does-harness-convergence-show.md)
+  is unchanged: the pair records builders' choices, not outcomes.
+- [Context-carry-over question](../questions/questions.md#when-should-an-agent-clear-its-context-and-what-must-carry-over):
+  adds the snapcompact carrier result with its limits. The
+  [constraints synthesis](../syntheses/do-constraints-survive-compaction-and-handoff.md)
+  is unchanged, because snapcompact tests facts, not rules.
+- No glossary change.
+- Remaining public gaps: no statement of why omp forked rather than
+  extending Pi; no matched context-cost measurement of Pi and omp; no
+  independent run of either benchmark.

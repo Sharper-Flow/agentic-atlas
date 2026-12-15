@@ -75,6 +75,7 @@ For peak context versus cost per accepted change, see the [delegation and verifi
 - Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).
 - [Oh My Pi](../library/oh-my-pi.md) documents project memory and subagent prompt construction; effectiveness is untested.
 - [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md): in one benchmark, handoffs carrying context cut a successor's rediscovery work, while raw traces solved more tasks than notes.
+- [Snapcompact](../library/boluk-2026-snapcompact.md): in the omp maintainer's extractive QA test, two providers' compaction left almost no passage facts answerable, while history rendered as text images kept most; unreproduced, and facts are not rules or task outcomes.
 
 ## Which rules survive compaction?
 
