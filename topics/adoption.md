@@ -21,6 +21,15 @@ Research: [brownfield adoption and existing checks](../library/advance/intent/ad
 First-hand design history: [brownfield start](../experiences/advance-intent-brownfield-start.md);
 [base-harness needs inventory](../experiences/advance-architecture-design.md#needs-before-selecting-a-base).
 
+## What does an existing project already hold, and what can be recovered?
+
+Start with the [adoption synthesis](../syntheses/what-can-be-recovered-when-agents-join-an-existing-project.md) and its [open question](../questions/questions.md#should-agent-adoption-on-an-existing-project-start-with-an-inventory-or-per-change).
+
+- Agent configuration in public repositories: [Galster et al.](../library/adoption/galster-2026-harness-engineering-configuration.md)
+- Recovering behavior from code: [use cases](../library/adoption/xiao-2025-ucrbench-use-case-recovery.md) and [business rules at one enterprise](../library/adoption/agrawal-2026-business-rules-reverse-engineering.md)
+- Declared owners: [CODEOWNERS on GitHub](../library/adoption/lulla-2025-codeowners-review-assignments.md)
+- Adopting checks in existing code: [static analysis at Google](../library/adoption/sadowski-2018-static-analysis-lessons.md)
+
 ## Adjacent guides
 
 [Context](context.md) · [Intent](intent.md) · [Verification](verification.md) · [The landscape](the-landscape.md)
