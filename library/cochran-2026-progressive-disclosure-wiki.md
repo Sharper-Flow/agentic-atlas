@@ -55,10 +55,15 @@ Shared by the claims below (sections 3 and 4).
   whose agreement with the judge failed the preregistered reliability gate
   (pooled weighted κ = 0.23 against a planned 0.60). The author's affiliation
   is AI for Altruism; no product interest is stated. A related earlier study
-  by the same author is cited (section 2).
-- Artifacts and reproduction: preregistration public; the harness is
-  described as open (section 9; not checked). Independent reproduction:
-  unknown.
+  by the same author is cited (section 2). The frozen OSF registration holds
+  a pre-lock draft that specifies three replicates per cell; the locked plan
+  with two replicates is deposited separately, a disclosed deviation
+  (section 9).
+- Artifacts and reproduction: preregistration public; the harness, analyzer
+  and rubric are stated to be released (section 9; not checked). The corpus
+  is in a private repository, and the questions, gold answers and per-run
+  answers are withheld, so the result cannot be rerun on the original data.
+  Independent reproduction: unknown.
 
 ## Evidence
 

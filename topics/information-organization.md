@@ -28,7 +28,7 @@ Start with the [synthesis](../syntheses/does-organizing-code-and-records-change-
 - [When Names Disappear](../library/le-2025-when-names-disappear.md): single-call summaries of intent-rich code depend on names.
 - [Face/Off](../library/shen-2026-face-off-lexical-superstition.md): names from unrelated code hurt more than placeholders on snippet tasks.
 - [Code cleanliness and coding agents](../library/trivedi-2026-code-cleanliness-coding-agents.md): no pass-rate change, fewer pooled tokens, mixed per task.
-- [Progressive disclosure for a wiki](../library/cochran-2026-progressive-disclosure-wiki.md): summaries and a retrieval tool cut answer cost; quality held overall but not under preloading.
+- [Progressive disclosure for a wiki](../library/cochran-2026-progressive-disclosure-wiki.md): summaries and a retrieval tool cut answer cost; quality held overall but was not shown to hold under preloading.
 - [RepoRepair](../library/pan-2026-reporepair.md): per-unit documentation improved a repair pipeline's localization at higher token cost.
 
 ## Advance v2 (December 2026)

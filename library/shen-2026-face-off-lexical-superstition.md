@@ -98,18 +98,24 @@ Shared by the claims below (sections 3.3 to 3.6).
 
 ### Misleading names pulled outputs toward the donor code's meaning
 
-- Author's claim, source and locator: under confusing names, outputs were
-  more similar to the donor snippet's reference than random pairs were, and
-  replacing a single identifier hurt most when it was the function name
-  (section 5, summary in 5.3).
-- Evidence and conditions: donor comparisons in matching, summarization and
-  completion.
+- Author's claim, source and locator: when asked to choose between the
+  correct and the donor description, models chose less accurately under
+  confusing names (GPT-3.5-turbo 92.84% to 52.39%, near chance; the others
+  fell 20% to 26% relative), while anonymous names changed little except for
+  GPT-3.5-turbo (section 5.1, table 9). Summaries under confusing names were
+  more similar to the donor snippet's reference than random pairs were. In
+  a single-identifier test, replacing the function name gave the lowest
+  summary score (section 5.2, table 10).
+- Evidence and conditions: donor comparisons in selection and summarization,
+  and one completion case study.
 - Source quality and rationale: limited; output-similarity analysis, not
   access to internal causes (section 8.2).
 - Independent reproduction: unknown.
 - Applicability: partial; snippet-level stress tests with wider context
   withheld (section 8.4).
-- Limitations and unknowns: none further stated.
+- Limitations and unknowns: the authors treat the identifier-role result as
+  an association, because role, position and scope are not separated
+  (section 5.2); the completion evidence is a single case.
 - Relations: none.
 
 ### Prompting and fine-tuning narrowed but did not close the gap

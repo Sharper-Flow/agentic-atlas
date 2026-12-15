@@ -187,14 +187,16 @@ Copy this form into the register; replace prompts with supported details.
 - Evidence: [synthesis](../syntheses/does-organizing-code-and-records-change-agent-cost-or-correctness.md).
   Cleaner code left one agent's pass rate unchanged and cut pooled input
   tokens by 7.1%, with mixed per-task results
-  ([Trivedi and Schmitt](../library/trivedi-2026-code-cleanliness-coding-agents.md#most-tasks-disagreed-in-size-or-direction-with-the-pooled-saving));
-  page summaries and a retrieval tool cut wiki answer cost by about a third,
-  with a small correctness and completeness loss
+  ([Trivedi and Schmitt](../library/trivedi-2026-code-cleanliness-coding-agents.md#per-task-effects-varied-widely-and-11-of-27-tasks-reversed-the-pooled-saving));
+  page summaries and a retrieval tool cut wiki answer cost by 30% to 58%
+  across access conditions, with a small correctness and completeness loss
   ([Cochran](../library/cochran-2026-progressive-disclosure-wiki.md#answer-quality-held-overall-but-was-not-shown-to-hold-when-the-catalog-was-preloaded));
   generated documentation raised tokens and resolved issues in a fixed
   pipeline ([Pan et al.](../library/pan-2026-reporepair.md#documentation-raised-localization-and-repair-tokens)).
-  None reports accepted changes; only RepoRepair reports what producing the
-  aid cost, as part of its per-issue dollar figure.
+  None reports changes accepted by review or merge. Only RepoRepair reports
+  a cost for producing the aid: documentation generation averaged $0.12 of
+  $0.44 per issue on SWE-bench Lite and $0.20 of $0.56 on Multimodal,
+  amortized over each repository's issue sequence.
 - Evidence needed: the same tasks run by more than one model or harness on
   matched variants (names, structure, per-unit summaries or documentation,
   retrieval tool), counting every attempt, the cost of writing and

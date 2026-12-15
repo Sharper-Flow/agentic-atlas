@@ -52,8 +52,10 @@ Shared by the claims below (sections 2 and 3).
   existing tests, retries beyond the ten trials, human review.
 - Source quality: limited. The paired design and repeated trials suit the
   claims, but both authors work for SonarSource, the vendor of SonarQube,
-  the static-analysis tool used to define cleanliness, authored the whole benchmark, and report no
-  uncertainty; they list these limits themselves (section 6).
+  the static-analysis tool used to define cleanliness, authored the whole
+  benchmark, and report no uncertainty. Section 6 states the authoring
+  limit; it does not discuss the vendor affiliation or the missing
+  uncertainty.
 - Artifacts and reproduction: the benchmark is built on the Harbor framework
   and described as reusable; release of the private pairs is not stated.
   Independent reproduction: unknown; no direct replication checked.
@@ -89,7 +91,7 @@ Shared by the claims below (sections 2 and 3).
 - Limitations and unknowns: see the next claim on spread.
 - Relations: none.
 
-### Most tasks disagreed in size or direction with the pooled saving
+### Per-task effects varied widely, and 11 of 27 tasks reversed the pooled saving
 
 - Author's claim, source and locator: per-task input-token differences on the
   27 non-calibration tasks ranged from −47% to +44%, with a median of −4.5%;
@@ -127,10 +129,15 @@ Shared by the claims below (sections 2 and 3).
 
 - Author's claim, source and locator: after normalizing comment volume and
   removing suppression markers on four pairs (five trials per cell), the
-  cleaner side stayed cheaper or became cheaper; the largest change,
-  +1.2% to −18.0%, shrank to +2.9% to −13.0% after adjusting for lines read
-  (section 4.5, table 4). The authors conclude comments and markers do not
-  drive the contrast, and decline to claim the main results understated it.
+  input-token difference moved toward the cleaner side on the two pairs
+  with large comment gaps, sonar-caas-poc (+1.2% to −18.0%) and sonar-sca
+  (+1.3% to −8.5%). It changed by about two points on the two pairs whose
+  comment volume already matched, where only markers changed:
+  sonarcloud-codedatalake −29.0% to −30.6%, and genie +5.2% to +3.0%, where
+  the cleaner side stayed costlier. Adjusting for lines read shrank the
+  sonar-caas-poc change to +2.9% to −13.0% (section 4.5, table 4). The
+  authors conclude comments and markers do not drive the contrast, and
+  decline to claim the main results understated it.
 - Evidence and conditions: manual normalization with many interventions.
 - Source quality and rationale: limited; small samples, manual process.
 - Independent reproduction: unknown.

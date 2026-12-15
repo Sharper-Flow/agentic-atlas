@@ -31,8 +31,9 @@
 - [Shen et al., Face/Off, arXiv 2609.26388](https://arxiv.org/abs/2609.26388):
   curated as [shen-2026-face-off-lexical-superstition](../library/shen-2026-face-off-lexical-superstition.md).
   Introduces the ordering natural, placeholder, donor names on four snippet
-  tasks. The earlier notes' "92.8% to 52.4%" matching figure does not appear
-  in the version read; the record uses table 2 as published.
+  tasks. The earlier notes' "92.8% to 52.4%" figure is GPT-3.5-turbo's
+  accuracy in the two-description selection task (section 5.1, table 9:
+  92.84% to 52.39%), not the binary matching task in table 2.
 - [Trivedi and Schmitt, code cleanliness, arXiv 2605.20049](https://arxiv.org/abs/2605.20049):
   curated as [trivedi-2026-code-cleanliness-coding-agents](../library/trivedi-2026-code-cleanliness-coding-agents.md).
   Introduces an agent-level paired test: no pass-rate change, fewer pooled

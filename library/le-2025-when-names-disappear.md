@@ -46,11 +46,12 @@ Shared by the claims below (sections 4.1 and 5.1).
 - Not reported in the text read: significance tests, confidence intervals,
   human checks of the judge, and cost.
 - Source quality: limited. The renaming is controlled and the authors release
-  a benchmark site, but samples are small for execution, the summary judge is
-  a model from the same family as one model under test, and no uncertainty is
-  reported. Authors are from FPT Software AI Center, part of a software
-  company, Nanyang Technological University and the University of Texas at
-  Dallas; the paper states no product or funding interest.
+  a benchmark site, but samples are small for execution, the summary judge,
+  GPT-4o, is also one of the models under test and so grades its own
+  summaries (section 4.1), and no uncertainty is reported. Authors are from
+  FPT Software AI Center, part of a software company, Nanyang Technological
+  University and the University of Texas at Dallas; the paper states no
+  product or funding interest.
 - Artifacts and reproduction: the ClassEval-Obf benchmark is said to be
   available at classeval-obf.site (not checked). Independent reproduction:
   unknown; no direct replication checked.

@@ -42,24 +42,29 @@ Shared by the claims below (sections 3 and 4).
   Multimodal (517 test issues, JavaScript and TypeScript).
 - Measures: %Resolved (patch passes the benchmark tests); correct
   localization (the localized file set contains all files the developer's
-  patch changed, a recall measure); average dollar cost per run; tokens per
-  stage in the ablation. Baseline results are taken from their official
-  reports, not rerun.
+  patch changed, a recall measure); average dollar cost per tool run
+  (section 4.4); tokens per stage in the ablation. Baseline results are
+  taken from their official reports, not rerun.
 - Cost reported: average dollars per issue for the full method, $0.44 on
   Lite and $0.56 on Multimodal (tables 1 and 2), of which documentation
   generation by DeepSeek-V3 is $0.12 and $0.20, amortized by reusing
   documentation for unchanged files across a repository's issues in date
   order (sections 4.3 and 5.1). The text calls this both "per issue" and
-  "per fix"; it is read here as per attempted issue.
+  "per fix"; it is read here as per attempted issue. The cost of the first
+  full documentation pass is not reported separately.
 - Not reported in the text read: dollar cost of the ablation arms,
-  significance tests, repeated runs.
+  documentation tokens in the ablation's token totals, significance tests,
+  repeated runs.
 - Source quality: limited. The ablation varies one component at a time on
-  the full benchmarks, but each arm runs once at temperature 0 with no
-  uncertainty reported, and baselines come from different reports. Authors
-  are from Nanjing University and the University of Texas at Dallas; no
-  product interest is stated.
-- Artifacts and reproduction: availability not confirmed in the text read.
-  Independent reproduction: unknown.
+  the full benchmarks, but each arm runs once (localization at temperature 0
+  with a fixed seed; repair raises the temperature until a patch passes),
+  with no uncertainty reported, and baselines come from different reports.
+  Authors are from Nanjing University and the University of Texas at Dallas;
+  no product interest is stated.
+- Artifacts and reproduction: the authors state that the source code,
+  generated documentation and results are public at
+  [ZhongQiangDev/RepoRepair](https://github.com/ZhongQiangDev/RepoRepair)
+  (section 1; not checked). Independent reproduction: unknown.
 
 ## Evidence
 
@@ -105,9 +110,11 @@ Shared by the claims below (sections 3 and 4).
 - Independent reproduction: unknown.
 - Applicability: these totals exclude writing the documentation, which the
   full method's per-issue dollar figure includes ($0.12 of $0.44 on Lite,
-  $0.20 of $0.56 on Multimodal); the ablation arms have token totals only.
-- Limitations and unknowns: no dollar comparison of the arms; cost per
-  resolved issue for each arm is not reported.
+  $0.20 of $0.56 on Multimodal, section 5.1); the ablation arms have token
+  totals only.
+- Limitations and unknowns: the dollar cost of the no-documentation arm is
+  not reported, so the dollar difference documentation makes is unknown;
+  cost per resolved issue for each arm is not reported.
 - Relations: none.
 
 ### Weaker documentation lowered repair from 59% to 34% on one repository
@@ -132,7 +139,8 @@ Shared by the claims below (sections 3 and 4).
 - Author's claim, source and locator: the method cannot document
   configuration, style or entry files without functions (26 Multimodal
   cases, given as 4.2%) and cannot create new files (13 cases, given as
-  2.1%; neither percentage matches 517 issues as denominator); incremental
+  2.1%; both percentages match the 619 dev and test issues as denominator,
+  not the 517 test issues); incremental
   documentation may miss changes in an unchanged file's role (section 7).
 - Evidence and conditions: authors' failure analysis.
 - Source quality and rationale: limited.
@@ -148,7 +156,8 @@ In a fixed repair pipeline, model-written per-function and per-file
 documentation improved file localization and resolved issues, by a wide
 margin on JavaScript and TypeScript, and cost more tokens in localization.
 Better documentation mattered: a weaker writer model cut repair by about
-half on one repository. Documentation generation was a quarter to a third
-of the full method's dollar cost per issue, amortized by reuse; the ablation
-arms were compared in tokens only, and the documentation guided a fixed
-pipeline, not an agent.
+half on one repository. Documentation generation took 27% (Lite) and 36%
+(Multimodal) of the full method's dollar cost per issue, amortized by
+reuse; the ablation arms were compared in tokens only, cost per resolved
+issue is not reported, and the documentation guided a fixed pipeline, not
+an agent.

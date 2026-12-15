@@ -12,18 +12,23 @@ correctness, but not always in the same direction. Cleaner code left one
 agent's pass rate unchanged and cut pooled input tokens by 7.1%, with mixed
 per-task results
 ([Trivedi and Schmitt](../library/trivedi-2026-code-cleanliness-coding-agents.md#cleaner-code-did-not-change-the-pass-rate)).
-Page summaries and a retrieval tool cut wiki answer cost by about a third at
-non-inferior overall quality, with a small loss in correctness and
-completeness
+Page summaries and a retrieval tool cut wiki answer cost by 30% to 58%
+across access conditions at non-inferior overall quality, with a small loss
+in correctness and completeness
 ([Cochran](../library/cochran-2026-progressive-disclosure-wiki.md#summaries-and-a-retrieval-tool-cut-answer-cost-in-every-access-condition)).
 Generated per-function documentation went the other way: it raised
 localization tokens and improved resolved issues in a fixed repair pipeline
 ([Pan et al.](../library/pan-2026-reporepair.md#removing-generated-documentation-lowered-localization-and-repair-most-on-javascript-and-typescript)).
-Studies of single model calls show that descriptive names carry much of what
-models infer about code; names taken from unrelated code hurt more than
-placeholders in one study but were not consistently worse in the other
-([Le et al.](../library/le-2025-when-names-disappear.md#removing-descriptive-names-lowered-class-level-summary-scores-by-11-to-29-points);
-[Shen et al.](../library/shen-2026-face-off-lexical-superstition.md#names-taken-from-unrelated-code-lowered-performance-most-on-four-tasks)).
+In single model calls, descriptive names carried much of what models
+reported as the intent of intent-rich classes, though not of competitive code
+whose names were already short
+([Le et al.](../library/le-2025-when-names-disappear.md#removing-descriptive-names-lowered-class-level-summary-scores-by-11-to-29-points)).
+Names from unrelated code hurt more than placeholders on all four tasks in
+one study
+([Shen et al.](../library/shen-2026-face-off-lexical-superstition.md#names-taken-from-unrelated-code-lowered-performance-most-on-four-tasks)),
+while wrong-behaviour names were not consistently worse than placeholders in
+the other
+([Le et al.](../library/le-2025-when-names-disappear.md#renaming-also-lowered-execution-prediction-and-misleading-names-were-not-consistently-the-worst)).
 No study here measures cost per accepted change.
 
 ## Scope and currency
@@ -79,7 +84,9 @@ No study here measures cost per accepted change.
   and file), the mechanism (agent reading against a ranking step) and the
   measure (steps against recall of the patched files) all differ. Both
   results can hold.
-- **Names.** Both name studies found that removing names lowered summaries.
+- **Names.** Both name studies found that removing descriptive names lowered
+  summary scores; in Le et al. this held for intent-rich classes, not for
+  competitive code whose names were already short.
   They differ on misleading names: Shen et al.'s donor names were the worst
   condition on every task, while Le et al.'s wrong-behaviour names were not
   consistently worse than placeholders for execution prediction
@@ -94,8 +101,9 @@ per-unit documentation) are where the measured savings or gains appear;
 spreading logic over more units without making the change easier to locate
 cost more in one case study and was neutral on hotspot tasks. The evidence
 is thin: one model or pipeline per study, authored or single-corpus tasks,
-no significance tests in four of five, and in one study authors employed by
-SonarSource, the vendor of the static-analysis tool that defined
+no significance tests on the main results in four of five, and in one study
+authors employed by SonarSource, the vendor of the static-analysis tool that
+defined
 cleanliness. A cleaner side or a retrofitted corpus that cost the same or
 more under a second model would count against the efficiency reading.
 
