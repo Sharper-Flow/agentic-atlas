@@ -11,6 +11,9 @@ Nothing in `inbox/` is a curated record.
 Create one stable record per source. Check existing IDs and citations first;
 update the existing record for the same source. If a possible duplicate is
 ambiguous, do not overwrite either record: resolve or report the ambiguity.
+Separate publications about the same study or run are distinct sources, not
+independent studies. Crosslink their records and identify the shared study or
+run and any differences in methods, results or interpretation.
 Files and folders may be organized freely; moving a file must not change its
 record ID. Repair relative links when moving files.
 
@@ -51,6 +54,9 @@ When warranted, update a [synthesis](../syntheses/syntheses.md), an
 [open question](../questions/questions.md), or the
 [glossary](../concepts/glossary.md). If the new source changes none, say so
 in the intake disposition rather than making a token edit.
+
+See also: [transferable proposals](../patterns/patterns.md) and
+[manual retrieval checks](retrieval.md).
 
 ## Check the collection
 

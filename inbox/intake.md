@@ -12,6 +12,13 @@ reason. Check existing IDs and citations first. If a possible duplicate cannot
 be resolved, preserve both pieces of information without overwriting and report
 the ambiguity.
 
+For an actual search, record where and when it ran, the exact public query,
+limits and exclusions, and their reasons. Mark unknown details rather than
+inventing them. Identify a supplied batch as supplied, not as a search; retain
+its public provenance if known. Never publish private queries or other private
+data. See [PRISMA-S items 8, 9 and 13](https://systematicreviewsjournal.biomedcentral.com/articles/10.1186/s13643-020-01542-z)
+for search-reporting guidance.
+
 For material curated, identify what it confirms, challenges, qualifies or
 introduces in the existing knowledge. Follow the
 [evidence guide](../docs/evidence.md); update relevant
