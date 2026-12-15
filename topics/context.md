@@ -13,6 +13,7 @@ For peak context versus cost per accepted change, see the [delegation and verifi
 - [Document where to change and what must remain true](../library/charcoal/06-architecture-documentation.md)
 - [Select rules for standing attention](../library/charcoal/09-agent-rules.md)
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) compares rule sets and individual rules in one screened Python benchmark.
+- Synthesis: [rule text and enforcement](../syntheses/rule-text-and-enforcement.md) compares written guidance with escalation and tool-call prevention; the [comparison remains open](../questions/questions.md#when-does-enforcing-a-rule-prevent-more-violations-than-stating-it).
 - [Separate plans from durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [Charcoal's guide to coding context](../library/charcoal/README.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)

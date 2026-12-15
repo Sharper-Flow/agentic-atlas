@@ -15,6 +15,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
   checker limits and a hypothetical escalation example.
 - [When does feedback help, and when does a pass mislead?](feedback-and-acceptance.md) —
   [verification](../TOPICS.md#verification) and [cost per accepted result](../TOPICS.md#cost-and-models).
+- [When does enforcing a rule prevent more violations than stating it?](rule-text-and-enforcement.md) —
+  [context](../TOPICS.md#context), [verification](../TOPICS.md#verification) and
+  [security and trust](../TOPICS.md#security-and-trust); guidance, voluntary escalation and direct tool-call prevention.
 - [Human supervision and concurrent coding agents](human-supervision.md) —
   throughput, self-reported burden and the missing accepted-change cost.
 - [Human judgment with agents](human-judgment-with-agents.md) — collaboration,
