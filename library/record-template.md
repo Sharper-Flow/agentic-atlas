@@ -27,9 +27,17 @@ related = []
 
 ## Evidence
 
-For each material claim: source and locator; quality and rationale; independent
-reproduction; applicability; limitations and unknowns. Link and explain any
-directed [claim relations](../docs/evidence.md#claim-relations).
+Give each material claim its own heading so other notes can link to it.
+
+### Claim: short statement
+
+- Source and locator:
+- Source quality and rationale:
+- Independent reproduction:
+- Applicability:
+- Limitations and unknowns:
+- Relations: directed [claim relations](../docs/evidence.md#claim-relations)
+  with links and reasons, or none.
 
 ## Findings
 

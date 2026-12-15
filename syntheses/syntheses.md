@@ -18,6 +18,11 @@ Copy into a new synthesis note when a comparison is warranted:
 ```markdown
 # Question and scope
 
+## Scope and currency
+- Last checked: date or unknown.
+- Version and scope: models, harnesses, tasks and environments covered, or unknown.
+- Revisit triggers: new evidence or changes that would require review.
+
 ## Sources and dependencies
 Links to claims and locators; note shared data or other dependence.
 
