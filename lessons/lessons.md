@@ -29,7 +29,7 @@ harmful mechanisms. A lesson is not an owner-approved decision.
 
 ### Decision governance
 
-- [Duplicate controls create conflicting authority](retire-duplicate-controls.md)
+- [Check what a control protects before retiring it](retire-duplicate-controls.md)
 
 ### Verification
 
@@ -38,7 +38,7 @@ harmful mechanisms. A lesson is not an owner-approved decision.
 
 ### State, concurrency and recovery
 
-- [Multiple writers disagree about one fact](one-writer-per-fact.md)
+- [One writer does not guarantee durable success](one-writer-per-fact.md)
 - [A necessary refusal leaves work stuck](recover-after-refusal.md)
 
 ### Cost and models

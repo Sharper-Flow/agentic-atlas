@@ -21,7 +21,7 @@ research finding nor an owner-approved decision.
 
 ### Context
 
-- [Instruction budget lost operational detail](goost-instruction-budget.md)
+- [Shorter instructions, disputed baseline and unknown behavioral effect](goost-instruction-budget.md)
 - [Truncated report obscured work](advance-report-truncation.md)
 - [Resume view missed working context](concord-resume-context.md)
 - [Rubric missed a screenshot requirement](concord-instruction-pilot.md)

@@ -74,7 +74,9 @@ A finished framework, a product recommendation or settled answers. The research 
 
 ## Browse and contribute
 
-Start with [Why we replaced our harnesses](syntheses/why-we-replaced-our-harnesses.md): selected cases trace the gap between reported state and usable work.
+[Why we replaced our harnesses](syntheses/why-we-replaced-our-harnesses.md)
+traces what went wrong in Goost, Advance and Concord, what we tried to fix
+in place and what we redesigned.
 
 The index is linked Markdown. Each topic above links to its entry in the
 [subject map](TOPICS.md).
