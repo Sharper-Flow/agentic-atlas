@@ -48,6 +48,18 @@ Charcoal recommends pairing each rule with examples, counterexamples and accepta
 
 [Charcoal, line 30](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/11-elicitation-methods.md#L30); [Onagh and Nayebi](https://arxiv.org/pdf/2611.20195); [Example Mapping](https://medium.com/@mattwynne/introducing-example-mapping-42ccd15f8adf); [EARS](https://ieeexplore.ieee.org/document/5328509); [Kiro](https://kiro.dev/docs/specs/feature-specs/requirements-first/).
 
+### Stop when the remaining uncertainty cannot change the work
+
+Charcoal proposes inspecting existing contracts, drafting requirements,
+asking about decisions whose prerequisites are settled, writing obligations
+and examples, then challenging contradictions with the user. Stop when no
+open choice materially changes scope or behavior, every critical requirement
+has an observable check and remaining unknowns have named impacts. A reservation
+confirmation example illustrates why a scenario still needs definitions of
+validity, persistence and relevant failures. The sequence is not a tested bundle.
+
+[Charcoal, lines 34–75](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/11-elicitation-methods.md#L34-L75).
+
 ### A narrower interview still needs review
 
 For weaker models, Charcoal suggests a small question budget, an explicit “fact or decision?” classification, one decision per turn when dependency is uncertain, a fixed specification template and a requirement-to-example checklist. It cites reviewer reports that CLARITI’s 8B model clarified effectively in its evaluated setup and that ClarifyCodeBench found clarification skill varies independently of coding strength, with performance falling as ambiguity accumulates. Charcoal judges that these guardrails do not replace checking the final document; the scaffold itself was not evaluated.

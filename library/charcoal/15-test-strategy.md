@@ -28,6 +28,17 @@ For teams delegating to non-frontier agents, Charcoal proposes keeping fixtures 
 
 [Charcoal, lines 3–19](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L3-L19).
 
+### Review changes to the acceptance check separately
+
+In Charcoal’s proposed workflow the planner or engineer derives protected
+checks from the requirement. The implementer runs a baseline, confirms a new
+regression test fails for the intended reason, makes the change and reruns
+focused tests. The planner inspects test edits and runs the protected checks.
+Any change to those checks gets separate review against the requirement.
+The cited studies do not compare this whole sequence with another workflow.
+
+[Charcoal, lines 23–31](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L23-L31).
+
 ### Generated regression tests can preserve faults
 
 For 145 merged pull requests in SciPy, Qiskit and pandas, Charoosaei et al. found that 8–17% of tests generated from code asserted faulty behavior and 2.4–4.8% revealed faults. Developer suites later caught 14–30% of the enforced faults. Charcoal checked these figures against the abstract. Generating tests from existing code differs from writing them during repair.
@@ -47,6 +58,16 @@ qualifies: [Revealing reliable tests helped one library benchmark](03-greenfield
 On 16 HumanEval problems, Tanaka et al. report Claude 4 Sonnet’s example and property tests each detecting 68.75% of bugs and 81.25% together. Charcoal checked these figures against the abstract of this small study. Charcoal notes that a wrong property can pass everywhere, so it pairs properties with examples. It also notes that contracts cover only exercised interactions, a snapshot update can bless a regression, and a mutation score is not an acceptance oracle and can be gamed.
 
 [Charcoal, lines 37–46](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L37-L46); [Tanaka et al.](https://arxiv.org/abs/2510.25297).
+
+### Acceptance of generated tests is not a production defect rate
+
+Foster et al. report 571 privacy-hardening tests from 9,095 mutants at Meta.
+Engineers accepted 73% of the tests offered at test-a-thons. Charcoal checked
+the abstract. This single deployment measures test acceptance, not defects
+prevented. Charcoal suggests periodic checks of suite quality against a
+module-specific baseline rather than treating a mutation score as proof of intent.
+
+[Charcoal, lines 44–46](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L44-L46); [Foster et al.](https://arxiv.org/abs/2501.12862).
 
 ### A passing score can reward the wrong behavior
 

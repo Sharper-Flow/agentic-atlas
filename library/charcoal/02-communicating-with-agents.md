@@ -28,6 +28,17 @@ Charcoal recommends telling an agent the user outcome, a way to check the result
 
 [Charcoal, lines 9–16](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L9-L16); [Anthropic's long-running-agent experiments](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents); [Willison's red/green advice](https://simonwillison.net/guides/agentic-engineering-patterns/red-green-tdd/); [Willison's working-code account](https://simonwillison.net/2025/dec/18/code-proven-to-work/).
 
+### What senior engineers can supply before anyone asks
+
+Charcoal ranks inputs by the cost of guessing wrong: invariants and compatibility,
+production conditions and rollback authority, budgets with measurement methods,
+proof beyond passing tests, and exclusions or stop conditions. Keep lasting rules
+and runbooks in repository context. Name affected consumers, current rollout
+limits and required proof in the brief. This partition is Charcoal’s judgment,
+not a comparison tested by the clarification benchmarks.
+
+[Charcoal, lines 38–46](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L38-L46).
+
 ### Specificity has task-dependent effects
 
 Charcoal cites a small reasoning study in which specificity helped smaller models more, a code-generation study in which added specificity did not reliably improve correctness, and ambiguity experiments with mixed model-size effects. Its register marks all three as reviewer-reported. The studies measure different tasks, so Charcoal declines to average them into a rule and recommends adding detail that removes a consequential ambiguity rather than targeting a length.

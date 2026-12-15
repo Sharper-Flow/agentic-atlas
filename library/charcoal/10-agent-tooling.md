@@ -42,6 +42,15 @@ On SWE-bench Lite, Agentless reported correct localization of 20.7% at line leve
 
 [Charcoal, lines 15–17](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L15-L17); [Agentless](https://arxiv.org/abs/2407.01489); [AutoCodeRover](https://arxiv.org/abs/2404.05427); [RepoGraph](https://arxiv.org/abs/2410.14684).
 
+### Planning saved cost mainly for stronger models
+
+Fan et al. report little change in accuracy and cost savings concentrated
+among stronger models. Charcoal treats a plan tool as an aid to coordination,
+not evidence of a sound design. The reviewer report gives no basis for
+estimating the savings on a particular project.
+
+[Charcoal, line 17](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L17); [Fan et al.](https://arxiv.org/abs/2609.20804).
+
 ### Editing interfaces helped but one search design hurt
 
 SWE-agent reported GPT-4 Turbo resolving 18% of 300 SWE-bench Lite issues with its interface versus 11% with shell alone. Its iterative search tool did worse than no search tool in one ablation. At least one lint rejection occurred in 51.7% of trajectories; eventual edit success fell from 90.5% to 57.2% after a failed edit. These reviewer-reported single-run ablations and associations do not isolate general effects. The Codex prompting guide recommends its trained `apply_patch` format and shell, and says custom tools such as semantic search need more tuning.
@@ -53,6 +62,18 @@ SWE-agent reported GPT-4 Turbo resolving 18% of 300 SWE-bench Lite issues with i
 In a small practitioner experiment, language-server tools went mostly unused without instructions; a turn-end type-checker gate raised accepted outcomes from 1 to 11 of 12 seeded defects, while automatic diagnostic delivery did not help. Separately, a Qwen2.5-Coder-32B agent ran validation in only 52.3% of failing cases, and a patch-validation study reports patches that passed agent-run validation but failed developer tests. These reviewer reports illustrate skipped or insufficient feedback, not a general gain from blocking every turn.
 
 [Charcoal, lines 27–29](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L27-L29); [To Run or Not to Run](https://arxiv.org/abs/2606.26978); [LSP-for-LLMs experiment](https://github.com/ianbarber/lsps-for-llms/blob/main/REPORT.md); [A patch validation study](https://arxiv.org/abs/2503.15223).
+
+### Tool selection and valid output are different failure points
+
+Only 5 of 1,000 raw responses in a study of models under 2B parameters parsed
+directly as JSON. Bellam et al. report less use of semantic search when more
+tools competed. LongFuncEval reports worse selection as the number of functions
+grew, especially for smaller models. These reviewer reports neither establish
+a tool-count ceiling nor show whether an agent notices a missing tool.
+
+[Charcoal, line 37](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L37);
+[line 57](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L57);
+[raw responses](https://arxiv.org/abs/2609.07370), [Bellam et al.](https://arxiv.org/abs/2610.33958), [LongFuncEval](https://arxiv.org/abs/2505.10570).
 
 ### Expose a small task-shaped surface
 

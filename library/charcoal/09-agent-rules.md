@@ -36,6 +36,16 @@ Charcoal recommends naming actual check commands and requiring observed results 
 
 extends: [Give a runnable check](01-task-briefs.md#give-a-runnable-check) — Charcoal, lines 10–11. Standing controls can require evidence even when the brief already supplies a command.
 
+### Some positive directives had negative but inconclusive estimates
+
+Zhang et al. found lower pass rates with some positive instructions, including
+following code style and handling edge cases. None of those harmful effects
+was individually significant. Charcoal checked the study. The comparison used
+Claude Code with Opus 4.6 on 58 Python SWE-bench Verified tasks; it does not
+show that positive instructions generally hurt.
+
+[Charcoal, lines 9–19](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L9-L19); [Zhang et al.](https://arxiv.org/abs/2604.11088).
+
 ### Instruction counts do not define a safe budget
 
 Zhang et al. saw no degradation up to 50 rules in their Opus configuration. Reviewer-reported VeyraBench results put perfect responses at zero by 80 instructions across tested models on synthetic tasks. Different tasks, models and measures preclude a common threshold. Charcoal would omit generic best-practice advice, rules tooling already enforces, aspirational architecture and repeated emphasis. Anthropic warns that all-caps emphasis may cause over-application in current Claude models; Charcoal does not generalize that across vendors.
