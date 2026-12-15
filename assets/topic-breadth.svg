@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 782" width="1600" height="782" role="img" aria-labelledby="t d">
 <title id="t">Agentic Atlas: source records per topic</title>
-<desc id="d">Source records per topic: Verification 80, Context 41, Cost and models 38, Orchestration 34, Information organization 25, Intent 21, Security and trust 21, Human supervision 18, State, concurrency and recovery 17, The landscape 15, Decision governance 11, Adoption 8. A record can carry several topics, so counts do not sum to 154. Each square is one source record. Counts show size, not evidence strength.</desc>
+<desc id="d">Source records per topic: Verification 80; Context 41; Cost and models 38; Orchestration 34; Information organization 25; Intent 21; Security and trust 21; Human supervision 18; State, concurrency and recovery 17; The landscape 15; Decision governance 11; Adoption 8. A record can carry several topics, so counts do not sum to 154. Each square is one source record. Counts show size, not evidence strength.</desc>
 <style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:white}.n{font-weight:600;font-variant-numeric:tabular-nums}.l{fill-opacity:.72}.k{fill-opacity:.88}</style>
 <rect width="1600" height="782" fill="black"/>
 <text x="56" y="66" font-size="32" class="n" text-anchor="start">Source records per topic</text>

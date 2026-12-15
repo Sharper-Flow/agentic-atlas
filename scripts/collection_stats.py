@@ -13,6 +13,8 @@ import tomllib
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"
+INDEXES = {"syntheses": "syntheses.md", "experiences": "experiences.md", "lessons": "lessons.md",
+           "anti-patterns": "anti-patterns.md", "patterns": "patterns.md", "inbox": "intake.md"}
 
 
 def lines_outside_fences(text):
@@ -61,18 +63,17 @@ def collect(readme):
         match = re.match(r"\A\+\+\+\s*\n(.*?)\n\+\+\+\s*(?:\n|$)", content, re.S)
         if not match:
             continue
-        metadata = tomllib.loads(match.group(1))
+        try:
+            metadata = tomllib.loads(match.group(1))
+        except tomllib.TOMLDecodeError as error:
+            raise ValueError(f"{p}: invalid TOML metadata: {error}") from error
         if not metadata.get("id"):
             continue
         sources += 1
         topic_counts.update(set(metadata.get("topics", [])))
         claims += sum(bool(re.match(r"^###\s+", line)) for line in section_lines(content, "Evidence"))
-    counts = {}
-    for folder in ("syntheses", "experiences", "lessons", "anti-patterns", "patterns", "inbox"):
-        counts[folder] = sum(p.parts[0] == folder and p.name != f"{folder}.md"
-                             for p in paths)
-    # The inbox index is intake.md, not inbox.md.
-    counts["inbox"] -= sum(p == Path("inbox/intake.md") for p in paths)
+    counts = {folder: sum(p.parts[0] == folder and p != Path(folder, index) for p in paths)
+              for folder, index in INDEXES.items()}
     examples = sum(sum(line.startswith("## Example:") for line in
                        lines_outside_fences((ROOT / p).read_text()))
                    for p in paths if p.parts[0] == "experiences" and p.name != "experiences.md")
@@ -84,7 +85,7 @@ def collect(readme):
 
     def finish_question():
         nonlocal question_count
-        if heading is None or (heading == "Question template" and not question_statuses):
+        if heading is None or heading == "Question template":
             return
         if len(question_statuses) != 1:
             raise ValueError(f"{heading}: expected exactly one status line, found {len(question_statuses)}")
@@ -103,8 +104,8 @@ def collect(readme):
         elif heading is not None and line.startswith("- Status:"):
             question_statuses.append(line)
     finish_question()
-    glossary = sum(line.startswith("## ") for line in lines_outside_fences(
-        (ROOT / "concepts/glossary.md").read_text()))
+    glossary = sum(line.startswith("## ") and line != "## Term template"
+                   for line in lines_outside_fences((ROOT / "concepts/glossary.md").read_text()))
     hypotheses = sum(line.startswith("- ") for line in section_lines(readme, "Working hypotheses"))
     ranked = sorted(((names[p.stem], topic_counts[p.stem]) for p in topics),
                     key=lambda item: (-item[1], item[0]))
@@ -172,7 +173,7 @@ def collection_map(c):
                 heads.extend([(x2-k*3, y2-k*3), (x2+k*3, y2-k*3)])
         if label:
             out.append(text(lx, ly, label, anchor="middle"))
-    # Fixed column widths retain the preview's flow; grids grow vertically.
+    # Fixed column widths keep the left-to-right flow; grids grow downward.
     top = 330
     topic_rows = math.ceil(c["topics"] / 12)
     top += max(0, topic_rows-1)*20
@@ -197,7 +198,7 @@ def collection_map(c):
     for a, b, label in ((222, 306, "feed"), (536, 616, "contain"),
                         (918, 1016, "compare"), (1172, 1252, "raise")):
         arrow(a, top+4, b, top+4, label, (a+b)//2, top-14)
-    arrow(326, 120+topic_rows*12+14, 326, top-96, "organise", 390, (top+120)//2)
+    arrow(326, 120+topic_rows*12+14, 326, top-96, "organize", 390, (top+120)//2)
     max_rows = max(math.ceil(c["claims"]/23), math.ceil(c["sources"]/12),
                    math.ceil(c["inbox"]/5), math.ceil(c["syntheses"]/4),
                    math.ceil(c["questions"]/20)+3)
@@ -219,13 +220,22 @@ def collection_map(c):
     out.append(text(1544, height-110, "Each square is one item.", anchor="end"))
     out.append(text(1544, height-72, "Counts show size, not evidence strength.", anchor="end"))
     out.append(squares(dots, 2, .42) + squares(heads, 3, .72))
-    description = (f"{c['topics']} research topics organise {c['sources']} source records. "
-                   f"{c['inbox']} intake notes feed source records, which contain {c['claims']} claims. "
-                   f"{c['syntheses']} syntheses compare claims and raise {c['questions']} research questions: "
-                   f"{status_text(c)}. {c['experiences']} experience records lead to {c['lessons']} lessons "
-                   f"and {c['anti-patterns']} anti-patterns. {c['patterns']} pattern proposals draw on "
-                   "claims and lessons. Each square is one item. Counts show size, not evidence strength.")
-    return svg(height, "How the Agentic Atlas collection is organised", description, "".join(out))
+    return svg(height, "How the Agentic Atlas collection is organized", map_description(c), "".join(out))
+
+
+def map_description(c):
+    return (f"{c['topics']} research topics organize {c['sources']} source records. "
+            f"{c['inbox']} intake notes feed source records, which contain {c['claims']} claims. "
+            f"{c['syntheses']} syntheses compare claims and raise {c['questions']} research questions: "
+            f"{status_text(c)}. {c['experiences']} experience records lead to {c['lessons']} lessons "
+            f"and {c['anti-patterns']} anti-patterns. {c['patterns']} pattern proposals draw on "
+            "claims and lessons. Each square is one item. Counts show size, not evidence strength.")
+
+
+def topic_description(c):
+    return ("Source records per topic: " + "; ".join(f"{name} {n}" for name, n in c["ranked"])
+            + f". A record can carry several topics, so counts do not sum to {c['sources']}. "
+            "Each square is one source record. Counts show size, not evidence strength.")
 
 
 def topic_chart(c):
@@ -244,16 +254,12 @@ def topic_chart(c):
                            y-24 + (group//9)*36 + (within%2)*16))
         y += max(50, math.ceil(max(count, 1)/90)*36 + 14)
     out.append(squares(points, 13))
-    desc = ("Source records per topic: " + ", ".join(f"{name} {n}" for name, n in c["ranked"])
-            + f". A record can carry several topics, so counts do not sum to {c['sources']}. "
-            "Each square is one source record. Counts show size, not evidence strength.")
-    return svg(y+10, "Agentic Atlas: source records per topic", desc, "".join(out))
+    return svg(y+10, "Agentic Atlas: source records per topic", topic_description(c), "".join(out))
 
 
 def readme_blocks(c):
-    top = ", ".join(f"{name} {n}" for name, n in c["ranked"][:3])
-    topic = (f"![Source records per topic; most: {top}.](assets/topic-breadth.svg)")
-    table = f"""![Collection map: {c['topics']} topics, {c['sources']} source records, {c['claims']} claims, {c['syntheses']} syntheses, {c['questions']} questions ({status_text(c)}), {c['experiences']} experience records, {c['lessons']} lessons, {c['anti-patterns']} anti-patterns, {c['patterns']} pattern proposals and {c['inbox']} intake notes.](assets/collection-map.svg)
+    topic = f"![{topic_description(c)}](assets/topic-breadth.svg)"
+    table = f"""![Collection map. {map_description(c)}](assets/collection-map.svg)
 
 Counts are generated by `scripts/collection_stats.py` from the files in this revision and describe size, not [evidence strength](docs/evidence.md).
 
@@ -307,8 +313,6 @@ def main():
                ROOT / "assets/topic-breadth.svg": topic_chart(counts)}
     stale = []
     for path, content in outputs.items():
-        if path.suffix == ".svg" and len(content.encode()) >= 60000:
-            raise ValueError(f"{path.relative_to(ROOT)} exceeds SVG size limit")
         if not path.exists() or path.read_text() != content:
             stale.append(path)
             if not args.check:

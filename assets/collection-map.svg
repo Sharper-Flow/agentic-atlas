@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 930" width="1600" height="930" role="img" aria-labelledby="t d">
-<title id="t">How the Agentic Atlas collection is organised</title>
-<desc id="d">12 research topics organise 154 source records. 15 intake notes feed source records, which contain 454 claims. 14 syntheses compare claims and raise 10 research questions: 7 open, 3 investigating. 39 experience records lead to 13 lessons and 2 anti-patterns. 4 pattern proposals draw on claims and lessons. Each square is one item. Counts show size, not evidence strength.</desc>
+<title id="t">How the Agentic Atlas collection is organized</title>
+<desc id="d">12 research topics organize 154 source records. 15 intake notes feed source records, which contain 454 claims. 14 syntheses compare claims and raise 10 research questions: 7 open, 3 investigating. 39 experience records lead to 13 lessons and 2 anti-patterns. 4 pattern proposals draw on claims and lessons. Each square is one item. Counts show size, not evidence strength.</desc>
 <style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:white}.n{font-weight:600;font-variant-numeric:tabular-nums}.l{fill-opacity:.72}.k{fill-opacity:.88}</style>
 <rect width="1600" height="930" fill="black"/>
 <text x="320" y="72" font-size="52" class="n" text-anchor="start">12</text>
@@ -27,7 +27,7 @@
 <text x="576" y="316" font-size="26" class="l" text-anchor="middle">contain</text>
 <text x="967" y="316" font-size="26" class="l" text-anchor="middle">compare</text>
 <text x="1212" y="316" font-size="26" class="l" text-anchor="middle">raise</text>
-<text x="390" y="225" font-size="26" class="l" text-anchor="middle">organise</text>
+<text x="390" y="225" font-size="26" class="l" text-anchor="middle">organize</text>
 <text x="40" y="692" font-size="52" class="n" text-anchor="start">39</text>
 <text x="40" y="724" font-size="26" class="l" text-anchor="start">Experience records</text>
 <path fill="white" fill-opacity="1" d="M40 740h8v8h-8zM52 740h8v8h-8zM64 740h8v8h-8zM76 740h8v8h-8zM88 740h8v8h-8zM100 740h8v8h-8zM112 740h8v8h-8zM124 740h8v8h-8zM136 740h8v8h-8zM148 740h8v8h-8zM160 740h8v8h-8zM172 740h8v8h-8zM184 740h8v8h-8zM40 752h8v8h-8zM52 752h8v8h-8zM64 752h8v8h-8zM76 752h8v8h-8zM88 752h8v8h-8zM100 752h8v8h-8zM112 752h8v8h-8zM124 752h8v8h-8zM136 752h8v8h-8zM148 752h8v8h-8zM160 752h8v8h-8zM172 752h8v8h-8zM184 752h8v8h-8zM40 764h8v8h-8zM52 764h8v8h-8zM64 764h8v8h-8zM76 764h8v8h-8zM88 764h8v8h-8zM100 764h8v8h-8zM112 764h8v8h-8zM124 764h8v8h-8zM136 764h8v8h-8zM148 764h8v8h-8zM160 764h8v8h-8zM172 764h8v8h-8zM184 764h8v8h-8z"/>
