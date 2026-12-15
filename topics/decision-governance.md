@@ -10,6 +10,7 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 - [Plans versus durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
 - Lesson: [retire duplicate controls](../lessons/retire-duplicate-controls.md).
+- Vendor rationale: the [OpenCode V1 migration guide](../library/opencode-v1-migration-guide.md#administered-restrictions-belong-in-policies-because-settings-cannot-stop-users-adding-things) puts administered restrictions in a separate policy layer, because ordinary settings cannot stop users adding providers, servers, agents or plugins.
 - [Schema precedents](../library/advance/governance/schema-precedents.md) compare rule-loading, provenance and verification formats, read as summaries. No source combines the proposed fields, and transfer to a new record store is unvalidated.
 - A [promotion and staleness review](../library/advance/governance/promotion-and-staleness.md) distinguishes revoking authority from invalidating dependent work; its proposed mechanisms remain untested.
 - A [stale instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror) kept a superseded experiment permission; the record shows a proposed correction, not proof that live settings changed.

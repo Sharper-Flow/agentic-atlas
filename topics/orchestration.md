@@ -58,6 +58,8 @@ The first-hand [coordination scope case](../experiences/concord-coordination-sco
 
 An Advance report summarizes one study in which a [decision controller raised cost per attempt without raising the pass rate](../library/advance/briefs/controller-cost.md#a-decision-controller-increased-cost-without-increasing-pass-rate-in-one-test); benchmark pass is not an accepted engineering outcome.
 
+- Vendor rationale: [why OpenCode made delegation asynchronous](../library/opencode-2-0-announcement.md#let-the-primary-agent-keep-working-during-delegation). The announcement reports no cost or outcome measurement.
+
 ## Adjacent guides
 
 [Human supervision](human-supervision.md) · [Cost and models](cost-and-models.md) · [Intent](intent.md) · [State, concurrency and recovery](state-concurrency-and-recovery.md) · [Verification](verification.md)

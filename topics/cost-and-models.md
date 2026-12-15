@@ -50,6 +50,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - Source reading: [OpenCode v2.5.1 placement and compaction](../library/opencode-v2-5-1-source.md).
 - First-hand case: [OpenCode host tuning across a major upgrade](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lessons: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md) and [recheck harness tuning after a major upgrade](../lessons/recheck-harness-tuning-after-a-major-upgrade.md).
+- Vendor rationale: [OpenCode Reloaded](../library/opencode-reloaded.md#the-author-names-hot-reload-without-cache-busting-as-the-goal) names avoiding cache invalidation as a goal of hot reload. The post reports no measurement.
 
 ## Adjacent guides
 
