@@ -66,8 +66,11 @@ related = ["tan-2026-scaling-discovery-requires-forgetting", "cai-2026-fork-and-
 - Author's claim, source and locator: models "hyper-focus on a hypothesis,
   subtask, or goal in their context, and keep pursuing it after they should
   stop." The examples differ in retained state: Anthropic's Memento harness
-  keeps a workspace and note across cleared contexts, with about 90 minutes per
-  serving iteration; Fork-and-Flush retains the workspace (Cai et al.,
+  keeps a workspace and note across cleared contexts. His "every hour and a
+  half" is the serving experiment's per-iteration timeout (1.5 hours, 6 hours
+  total), not a measured iteration time
+  ([Anthropic, appendix A](https://www.anthropic.com/research/self-replicating-ai)).
+  Fork-and-Flush retains the workspace (Cai et al.,
   [arXiv 2610.07447](https://arxiv.org/abs/2610.07447))
   and Scaling Discovery Requires Forgetting (Tan et al.,
   [arXiv 2610.20563](https://arxiv.org/abs/2610.20563)) retains only the
@@ -99,6 +102,7 @@ Breunig's hypothesis: clearing context while retaining useful state helps
 long-running agents. Combined strategies in the two cited papers do not
 isolate resets. Cai's flush-only comparison improved the average but lost on
 five of 11 tasks; Tan's same-state AHC014 comparison also discarded search
-state and matched proposals rather than spend. Repeated matched comparisons
-across tasks could challenge the hypothesis. Human-accepted engineering work
-remains untested.
+state and matched proposals rather than spend. The hypothesis would be
+weakened if repeated comparisons at an equal budget, across several tasks,
+showed no improvement from clearing context while keeping the workspace.
+Human-accepted engineering work remains untested.

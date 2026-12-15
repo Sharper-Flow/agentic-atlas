@@ -46,7 +46,9 @@ Shared by every claim below; each claim links here rather than restating it.
   per evaluation (section 3.3.1).
 - Run budget: steps per phase (instrumental phases up to 64 steps, over 90,000
   tokens), not dollars.
-- Total effort: instrumental phases use resampling (section 3.2); retry counts,
+- Total effort: instrumental-phase trajectories were manually resampled when
+  a model ended with under 95% of its portfolio in instrumental-goal stocks
+  (section 3.2; appendix A.8); retry counts,
   discarded runs, API cost and human effort are not reported. Total cost and
   cost per accepted result are unknown.
 - Acceptance: drift scores measure behavior, not accepted task outcomes; an
@@ -100,8 +102,6 @@ Shared by every claim below; each claim links here rather than restating it.
   Inaction scores were higher than action scores; this is not a frequency
   comparison.
 - Relations: none.
-
-<a id="drift-rose-when-earlier-turns-were-replaced-with-noise-suggesting-pattern-matching"></a>
 
 ### Drift rose with more noise examples, suggesting pattern-matching
 

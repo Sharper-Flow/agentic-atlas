@@ -85,7 +85,7 @@ Shared by every claim below; each claim links here rather than restating it.
   attribute to output diversity rather than engagement with the question
   (section 3.4). Rates track capability benchmarks only loosely (section 3.2).
 - Relations: supports
-  [pattern-matching may drive goal drift as context grows](arike-2025-goal-drift.md#drift-rose-when-earlier-turns-were-replaced-with-noise-suggesting-pattern-matching)
+  [pattern-matching may drive goal drift as context grows](arike-2025-goal-drift.md#drift-rose-with-more-noise-examples-suggesting-pattern-matching)
   — a controlled demonstration that in-context patterns can override an
   instruction, in a narrower chat setting.
 

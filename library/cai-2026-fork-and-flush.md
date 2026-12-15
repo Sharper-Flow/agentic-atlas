@@ -50,10 +50,13 @@ Shared by every claim below; each claim links here rather than restating it.
 - Tasks: 13 — nine from Frontier-CS, two from EdgeBench, a VLIW kernel task
   and a custom tinyCIFAR task (section 2; appendix B, table 4).
 - Runs: 8 single-run baselines per task; 5 fork-and-flush runs per task (4 on
-  tinyCIFAR). Table 1 reports max, mean and s.d.
+  tinyCIFAR) (section 5.1; appendix B). Table 1 reports max, mean and s.d.,
+  but its caption says "across 5 independent runs (4 for tinyCIFAR)" for every
+  arm, so the single-run sample behind Table 1 is unresolved.
 - Run budget: matched in GitHub Copilot CLI credits per run, 6,000 to 100,000
-  per task, including 6,000 for Borden-inv, about 100 credits to US$1
-  (sections 2 and 5.1; table 4). A credit meters
+  per task, including 10,000 for Borden-inv in the main study, about 100
+  credits to US$1 (sections 2 and 5.1; table 4). The ablation runs Borden-inv
+  at 6,000 (appendix A, table 3). A credit meters
   model tokens, not time. Table 4 reports, for single-run baselines only, the
   median working hours to reach the budget, excluding pauses (5 to 107 hours);
   these times do not establish a cross-arm time comparison.
@@ -108,7 +111,8 @@ Shared by every claim below; each claim links here rather than restating it.
   clearly p150 (160.80 against 123.47) and order-add (40.73 against 24.60)
   (appendix A, table 3).
 - Evidence and conditions: the ablation arms in the
-  [evaluation setup](#evaluation-setup), at the matched credit budget, five
+  [evaluation setup](#evaluation-setup), at the matched credit budget (6,000
+  on Borden-inv rather than the main study's 10,000), five
   draws for each intervention except four flush-only draws on LLM-SQL; six to
   eight single-run baselines per task (appendix A, table 3).
 - Source quality and rationale: limited; the most direct test of clearing

@@ -49,7 +49,7 @@ engineering work per dollar.
 - Mechanism evidence from other settings:
   [Camassa and Shiller](../library/camassa-2026-instruction-induction-conflict.md#every-model-tested-shifted-toward-the-contrary-pattern-in-at-least-some-conditions-at-different-points)
   (chat, hardcoded history) and
-  [Arike et al.](../library/arike-2025-goal-drift.md#drift-rose-when-earlier-turns-were-replaced-with-noise-suggesting-pattern-matching)
+  [Arike et al.](../library/arike-2025-goal-drift.md#drift-rose-with-more-noise-examples-suggesting-pattern-matching)
   (simulated trading agent; suggestive only).
 - Citation dependency, not a further measurement:
   [Breunig's talk](../library/breunig-2026-state-of-context-engineering.md#breunig-hypothesizes-context-inertia-in-long-running-agents)
@@ -69,7 +69,7 @@ engineering work per dollar.
   Tan et al. compare means of task scores (for example AHC014, the mean of 30
   test cases) with a dollar budget; Cai et al. compare a min–max normalized
   mean across tasks with a credit budget.
-- Reset alone: Cai et al.'s flush only scored 0.55 against 0.45 for single runs
+- Reset-focused tests: Cai et al.'s flush only scored 0.55 against 0.45 for single runs
   on average, against 0.71 for the full method; forking alone scored 0.57.
   Tan et al.'s same-state test favoured forgetting in every arm (team +9.2%
   against +1.4%), with forgetting spending less over the same 30 proposals.
