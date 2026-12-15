@@ -6,7 +6,9 @@ private material in either directory. Link to originals and preserve their
 provenance; do not publish third-party full texts without the necessary rights.
 Nothing in `inbox/` is a curated record.
 
-For prior work, use the [retrospective ingestion method](retrospectives.md).
+For first-hand experience from our own prior work, use the
+[retrospective ingestion method](retrospectives.md); public research, including
+a third-party repository, follows [source intake](../inbox/intake.md).
 [Experiences](../experiences/experiences.md) record individual cases;
 [lessons](../lessons/lessons.md) and
 [anti-patterns](../anti-patterns/anti-patterns.md) derive insights from linked

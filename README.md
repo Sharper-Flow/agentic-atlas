@@ -78,7 +78,7 @@ Start with [intake](inbox/intake.md) for public links, then use the
 [open questions](questions/questions.md) and [glossary](concepts/glossary.md).
 Use the [patterns index](patterns/patterns.md) for transferable proposals and
 the [retrieval guide](docs/retrieval.md) to check how well a batch can be found.
-For learning from prior work, use the
+For first-hand experience from our own prior work, use the
 [retrospective ingestion method](docs/retrospectives.md) and browse
 [experiences](experiences/experiences.md), [lessons](lessons/lessons.md) and
 [anti-patterns](anti-patterns/anti-patterns.md).
