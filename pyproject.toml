@@ -1,0 +1,17 @@
+[project]
+name = "agentic-atlas"
+version = "0.1.0"
+description = "Local research index"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "model2vec==0.7.0",
+    "huggingface-hub>=0.23,<2",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["atlas"]
