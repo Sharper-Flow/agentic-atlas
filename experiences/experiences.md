@@ -69,6 +69,99 @@ research finding nor an owner-approved decision.
 
 - [OpenCode host tuning across a major upgrade](opencode-host-tuning-across-a-major-upgrade.md)
 
+### Context
+
+- [Stale permission in the instruction mirror](advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror).
+- [Code-map pilot design, not result](advance-retrieval-organization-and-code-map.md#example-a-pilot-design-not-a-pilot-result).
+- [Intent Contract elicitation](advance-intent-contract-elicitation.md).
+- [Leading context measure and elicitation](advance-agreements.md#example-context-cost-and-elicitation).
+- [Architecture context budget](advance-architecture-design.md#context-budget-and-the-cost-of-correctness).
+- [Context-selection hypotheses (H06, H07)](advance-hypotheses.md#hypotheses-and-disconfirmers).
+- [Foundational questions](advance-questions.md#foundational-questions-crosswalk).
+
+### Intent
+
+- [Intent Contract elicitation](advance-intent-contract-elicitation.md).
+- [Gap finding](advance-intent-gap-finding.md).
+- [Brownfield start](advance-intent-brownfield-start.md).
+- [Ownership and silence](advance-intent-ownership-and-silence.md).
+- [Question flow](advance-intent-question-flow.md).
+- [Intent Contract versus Engineering Plan](advance-foundation.md#choices-and-rationale).
+- [Foundational questions](advance-questions.md#foundational-questions-crosswalk).
+- [Intent through proposed act points](advance-architecture-design.md#example-one-work-item-through-proposed-act-points).
+
+### Decision governance
+
+- [Authority and schema inconsistency](advance-governance-design.md).
+- [Bounded authority and promotion](advance-agreements.md#example-bounded-authority-and-promotion).
+- [Ownership and silence](advance-intent-ownership-and-silence.md).
+- [Decision rounds and status](advance-questions.md#decision-rounds-and-status).
+- [Stale permission in the instruction mirror](advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror).
+- [Architecture contradictions and stale views](advance-architecture-design.md#contradictions-and-stale-views).
+
+### Orchestration
+
+- [Dynamic route and protected fence](advance-execution-design.md#dynamic-route-and-protected-fence).
+- [Question flow](advance-intent-question-flow.md).
+- [Coordination hypotheses (H01, H03, H15)](advance-hypotheses.md#hypotheses-and-disconfirmers).
+- [Orchestration working proposals](advance-agreements.md#later-answers-and-working-proposals).
+- [Dynamic orchestration options](advance-questions.md#options-and-changing-design).
+- [Architecture enforcement and parallel integration](advance-architecture-design.md#enforcement-and-parallel-integration).
+
+### Verification
+
+- [Design walks and a local gate](advance-checks-design-walks.md).
+- [Fourteen walkthrough cases](advance-checks-walkthrough-cases.md).
+- [Gap finding](advance-intent-gap-finding.md).
+- [Piece contracts and current basis](advance-execution-design.md#piece-contracts-and-current-basis).
+- [Governance joins remained proposals](advance-governance-design.md#example-joins-and-invalidation-remained-proposals).
+- [Independent-acceptance hypothesis (H09)](advance-hypotheses.md#hypotheses-and-disconfirmers).
+- [Hidden-test protection question](advance-agreements.md#later-answers-and-working-proposals).
+- [Independent-validation questions](advance-questions.md#foundational-questions-crosswalk).
+- [Architecture joins exposed by composition](advance-architecture-design.md#joins-exposed-by-composition).
+
+### Information organization
+
+- [Code-map selection and unrun pilot](advance-retrieval-organization-and-code-map.md).
+- [Separating agreements from proposals](advance-foundation.md#context).
+- [Naming, graph and static-measure hypotheses (H08, H12–H14)](advance-hypotheses.md#hypotheses-and-disconfirmers).
+- [Governance schema inconsistency](advance-governance-design.md#example-a-schema-developed-an-internal-inconsistency).
+- [Architecture components and stores](advance-architecture-design.md#components-stores-and-boundaries).
+
+### State, concurrency and recovery
+
+- [Recovery and uncertain effects](advance-execution-design.md#recovery-and-effect-uncertainty).
+- [Crash and resume walkthrough](advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment).
+- [Recovery and amendment conflicts](advance-checks-design-walks.md#example-combining-proposals-exposes-conflicts).
+- [Serialized merging of verified increments](advance-agreements.md#example-bounded-authority-and-promotion).
+- [Recovery and merge decisions](advance-questions.md#decision-id-retrieval-crosswalk).
+- [Architecture enforcement and parallel integration](advance-architecture-design.md#enforcement-and-parallel-integration).
+
+### Cost and models
+
+- [Restricted omp tool set](advance-harness-baseline.md#example-restricting-the-omp-tool-set).
+- [Model tiers per slot](advance-execution-design.md#dynamic-route-and-protected-fence).
+- [Walkthrough budget exhaustion](advance-checks-walkthrough-cases.md#8-search-investigation-exhausts-its-budget).
+- [Estimated peak context in design walks](advance-checks-design-walks.md#outcome-and-cost).
+- [Architecture context budget](advance-architecture-design.md#context-budget-and-the-cost-of-correctness).
+
+### Security and trust
+
+- [Local gate trust boundary](advance-checks-design-walks.md#example-a-local-gate-changes-the-trust-boundary).
+- [Check integrity walkthrough](advance-checks-walkthrough-cases.md#6-rejected-rate-limiter-and-check-integrity).
+- [Brownfield start](advance-intent-brownfield-start.md).
+- [Enforcement and shell-interpreter hypotheses (H02, H16)](advance-hypotheses.md#hypotheses-and-disconfirmers).
+- [Architecture contradictions and stale views](advance-architecture-design.md#contradictions-and-stale-views).
+
+### Adoption
+
+- [Brownfield start](advance-intent-brownfield-start.md).
+- [Base-harness needs inventory](advance-architecture-design.md#needs-before-selecting-a-base).
+
+### The landscape
+
+- [Restricted omp tool set](advance-harness-baseline.md).
+
 ## Template
 
 Copy into a new note; replace prompts with evidence or mark unknown. Add

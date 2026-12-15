@@ -13,17 +13,16 @@
 ## Dispositions
 
 - [Chen, Governance Decay, arXiv 2606.22528](https://arxiv.org/abs/2606.22528):
-  curated as [chen-2026-governance-decay](../library/intent/chen-2026-governance-decay.md).
-  Introduces synthetic evidence that dropped policies are violated and that
-  pinning prevents it. Previously covered only secondhand by
-  [Charcoal's session-compaction chapter](../library/charcoal/16-session-compaction.md#pinning-restored-compliance-in-synthetic-scenarios),
-  whose register marked it as read from the abstract; this record reads v2 in
-  full.
+  duplicate of [chen-2026-governance-decay](../library/chen-2026-governance-decay.md),
+  added on main while this batch was in progress. Not overwritten; three
+  claims from this batch's full reading were appended (channel and strategy
+  effects, framework reproductions, and the impersonation and injection
+  results), and the topic Intent was added.
 - [Salle et al., Benchmarks Are Surprisingly Compaction-Friendly, arXiv 2610.31778](https://arxiv.org/abs/2610.31778):
-  curated as [salle-2026-benchmarks-compaction-friendly](../library/intent/salle-2026-benchmarks-compaction-friendly.md).
-  Confirms rule loss in real sessions and qualifies Chen: the link from a
-  dropped rule to a violation was weak and not significant on realistic
-  tasks. Previously covered secondhand by Charcoal.
+  duplicate of [salle-2026-compaction](../library/salle-2026-compaction.md),
+  added on main while this batch was in progress. Not overwritten; one claim
+  was appended (the dropped-rule violation analysis in §6.13, which qualifies
+  Chen), with affiliations, the code link and the topic Intent.
 - [Wang et al., Facts Without Rules, arXiv 2608.29028](https://arxiv.org/abs/2608.29028):
   curated as [wang-2026-facts-without-rules](../library/intent/wang-2026-facts-without-rules.md).
   Introduces handoff evidence for boundary loss and typed boundaries.
@@ -93,8 +92,8 @@
   [Do constraints survive compaction and handoff?](../syntheses/do-constraints-survive-compaction-and-handoff.md)
 - New question:
   [How should a harness keep prohibitions and boundaries intact across compaction, handoff and long sessions?](../questions/questions.md#how-should-a-harness-keep-prohibitions-and-boundaries-intact-across-compaction-handoff-and-long-sessions)
-- Confirms Charcoal's secondhand summaries of Chen and Salle et al. from the
-  full texts, and qualifies them: Salle et al.'s violation analysis and
+- Extends the main-branch records of Chen and Salle et al. and qualifies
+  them: Salle et al.'s violation analysis and
   Kwartler et al.'s replay both weaken the step from "rule dropped" or "rule
   present" to "rule obeyed".
 - Glossary: no change needed.

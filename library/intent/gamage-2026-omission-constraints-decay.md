@@ -71,7 +71,7 @@ Shared by every claim below; each claim links here rather than restating it.
 - Limitations and unknowns: a violation at turn 10 stays in the model's own
   history at turn 16 and may compound the measured decay.
 - Relations: extends
-  [compaction drops constraints](chen-2026-governance-decay.md#a-constraint-dropped-by-compaction-was-violated-38-of-the-time-one-that-survived-0)
+  [compaction drops constraints](../chen-2026-governance-decay.md#judged-rule-survival-is-associated-with-fewer-violations)
   — reports prohibitions decaying with conversation depth without any
   compaction step, on a different benchmark and model set.
 

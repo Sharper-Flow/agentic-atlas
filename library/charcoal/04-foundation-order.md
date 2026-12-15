@@ -14,7 +14,7 @@ related = ["charcoal-greenfield-context"]
 
 Source: [Charcoal report](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/04-foundation-order.md). Last checked: 2026-12-14.
 
-The evidence below comes from the published Charcoal report. Atlas checked the report, not the underlying studies or runs. Independent reproduction is unknown. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
+The evidence below comes from the published Charcoal report. Atlas also checked the primary Ambig-SWE text for the linked claim; other underlying studies remain secondary reports here. Atlas did not reproduce the runs. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
 
 Topics: [Adoption](../../TOPICS.md#adoption), [Decision governance](../../TOPICS.md#decision-governance), [Orchestration](../../TOPICS.md#orchestration).
 
@@ -44,7 +44,7 @@ Charcoal uses Cockburn’s walking skeleton to mean tested production code conne
 
 ### Require evidence when the next choice needs it
 
-Charcoal proposes resolving scope before commitment, behavior-changing ambiguity before implementation, ownership before shared use, affected behavior before merge and recovery before risky rollout. Ambig-SWE, whose primary text Charcoal read, shows agents can miss the need to clarify, not that every project needs sequential approvals. Reviewer-reported field research describes extra planning and review costs alongside perceived reliability, not measured reliability gains.
+Charcoal proposes resolving scope before commitment, behavior-changing ambiguity before implementation, ownership before shared use, affected behavior before merge and recovery before risky rollout. In [Ambig-SWE's first-three-turn detection comparison](../vijayvargiya-2026-ambig-swe.md#strong-prompting-reduced-missed-clarification-for-some-models-and-worsened-it-for-others), miss rates varied across three prompts and six models. GPT-4o supplied the user proxy; this does not establish that every project needs sequential approvals. Reviewer-reported field research describes extra planning and review costs alongside perceived reliability, not measured reliability gains.
 
 [Charcoal, lines 31–39](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/04-foundation-order.md#L31-L39); [Ambig-SWE](https://arxiv.org/html/2502.13069v3#S4.T2); [field research](https://arxiv.org/abs/2608.25202v5).
 

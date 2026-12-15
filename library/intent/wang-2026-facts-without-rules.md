@@ -5,7 +5,7 @@ source = "Wang, Y., Goyal, A., Chandrasekharan, E., Sundaram, H. Facts Without R
 kind = "preprint"
 date = "2026-08-29"
 topics = ["intent", "context", "security-and-trust", "orchestration"]
-related = ["chen-2026-governance-decay", "salle-2026-benchmarks-compaction-friendly"]
+related = ["chen-2026-governance-decay"]
 +++
 
 # Facts Without Rules: Boundary Metadata Collapse in Multi-Agent LLM Handoffs
@@ -72,7 +72,7 @@ Shared by every claim below; each claim links here rather than restating it.
   in harness compaction.
 - Limitations and unknowns: synthetic scenarios; survival is judge-scored.
 - Relations: supports
-  [compaction drops constraints](chen-2026-governance-decay.md#a-constraint-dropped-by-compaction-was-violated-38-of-the-time-one-that-survived-0)
+  [compaction drops constraints](../chen-2026-governance-decay.md#judged-rule-survival-is-associated-with-fewer-violations)
   — an independent study finding that compression keeps facts and loses
   rules, in handoffs rather than compaction.
 

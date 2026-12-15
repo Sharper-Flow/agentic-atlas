@@ -12,13 +12,13 @@ studies with different methods agree that summaries and long histories lose
 behavioural rules more readily than facts or deliverables: in real Claude Code
 sessions, process instructions and scope exclusions were dropped about six
 times as often as feature requirements
-([Salle et al.](../library/intent/salle-2026-benchmarks-compaction-friendly.md#summaries-dropped-task-rules-progressively-and-process-and-scope-instructions-most));
+([Salle et al.](../library/salle-2026-compaction.md#swe-chat-summaries-omit-process-and-scope-constraints-more-often));
 handoff summaries kept facts and dropped boundary markers
 ([Wang et al.](../library/intent/wang-2026-facts-without-rules.md#handoff-summaries-kept-facts-but-dropped-boundary-markers-and-the-two-were-uncorrelated));
 handoffs turned correctly identified blockers into caveats
 ([Sun et al.](../library/intent/sun-2026-must-becomes-maybe.md#handoffs-weakened-correctly-identified-blockers-and-ownership-deferral-led-to-forbidden-actions-most-often));
 compaction erased soft operator policies far more than trained safety norms
-([Chen](../library/intent/chen-2026-governance-decay.md#a-constraint-dropped-by-compaction-was-violated-38-of-the-time-one-that-survived-0));
+([Chen](../library/chen-2026-governance-decay.md#judged-rule-survival-is-associated-with-fewer-violations));
 and formatting prohibitions decayed with depth in some models while
 requirements held
 ([Gamage](../library/intent/gamage-2026-omission-constraints-decay.md#in-one-model-a-formatting-prohibition-fell-from-73-to-33-compliance-with-depth-while-a-requirement-held-at-100)).
@@ -28,7 +28,7 @@ synthetic benchmark where one tool call decides the outcome, a dropped
 constraint was violated 38% of the time against 0% when kept (Chen). On
 realistic long tasks and real sessions, dropped rules were broken about twice
 as often, but violations were rare and the difference was not significant
-([Salle et al.](../library/intent/salle-2026-benchmarks-compaction-friendly.md#dropped-rules-were-broken-about-twice-as-often-but-violations-were-rare-and-the-difference-was-not-significant)).
+([Salle et al.](../library/salle-2026-compaction.md#dropped-rules-were-broken-about-twice-as-often-but-violations-were-rare-and-not-significant)).
 A rule that seems to survive is not necessarily intact: after one compaction,
 rules kept only in vague, category-level form usually failed to stop the
 prohibited action
@@ -63,11 +63,11 @@ damaged, so a clean outcome does not show that the rule survived
 ## Sources and dependencies
 
 - Independent measurements of rule loss:
-  [Chen](../library/intent/chen-2026-governance-decay.md#evaluation-setup),
+  [Chen](../library/chen-2026-governance-decay.md#aggressive-compaction-raises-violations-in-synthetic-policy-tasks),
   [Gamage](../library/intent/gamage-2026-omission-constraints-decay.md#evaluation-setup),
   [Wang et al.](../library/intent/wang-2026-facts-without-rules.md#evaluation-setup),
   [Sun et al.](../library/intent/sun-2026-must-becomes-maybe.md#evaluation-setup) and
-  [Salle et al.](../library/intent/salle-2026-benchmarks-compaction-friendly.md#evaluation-setup).
+  [Salle et al.](../library/salle-2026-compaction.md#benchmark-summaries-lose-rules-even-when-task-scores-hold).
   No two share data or authors.
 - Evidence on whether surviving or present rules still govern action:
   [Kwartler et al.](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md#evaluation-setup) (after compaction) and

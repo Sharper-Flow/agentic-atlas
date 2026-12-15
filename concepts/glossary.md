@@ -46,12 +46,25 @@ hypothesis, proposal or approved decision.
 ## Independent verification
 
 Checking a result separately from the agent that produced it; distinct from
-self-attestation.
+self-attestation. Separate execution does not by itself ensure independent
+requirements, evidence or judgment.
+
+- Grounding: a [seeded-fault study](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider)
+  reports that a fresh-context verifier found more faults than the builder's
+  tests. Advance's [later reading](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence)
+  notes that the other provider's model only replaced the verifier and was
+  also weaker, so the study cannot separate context from model independence.
+  Advance's [independent-acceptance hypothesis](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers)
+  warns that shared assumptions can still yield false acceptance.
 
 ## Accepted result
 
 The outcome accepted for the work, against which cost and quality are judged,
 rather than an attempted result.
+
+- Grounding: Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts)
+  defines acceptance by an independent check and counts failed attempts in
+  total cost.
 
 ## Fan-out
 
@@ -67,5 +80,16 @@ interaction before its performance falls below a threshold. Measured time
 between interactions need not represent this capability.
 
 - Grounding: [Perkins et al.](../library/human-supervision/perkins-fan-out-revisited.md#separating-robot-capability-from-human-return-time-changes-the-model), §§II–III.
+
+## Peak request context
+
+The largest amount of information visible to a model in any one request in a
+specified run. It is distinct from total input across requests and attempts,
+and a lower peak alone does not establish a lower cost per accepted result.
+
+- Grounding: Advance's [proposed context measures](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness)
+  separate the largest request from total input across attempts; the
+  [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md#worked-example-a-scoped-change-with-an-ambiguous-rule)
+  notes that a lower peak can coexist with higher total cost.
 
 See the [subject map](../TOPICS.md) and [evidence guide](../docs/evidence.md).

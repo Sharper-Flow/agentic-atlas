@@ -71,7 +71,7 @@ Shared by every claim below; each claim links here rather than restating it.
 - Limitations and unknowns: one compaction cycle; even exact survivors failed
   to fire in some cases.
 - Relations: qualifies
-  [a constraint that survived compaction was violated 0% of the time](chen-2026-governance-decay.md#a-constraint-dropped-by-compaction-was-violated-38-of-the-time-one-that-survived-0)
+  [a constraint that survived compaction was violated 0% of the time](../chen-2026-governance-decay.md#judged-rule-survival-is-associated-with-fewer-violations)
   — survival in that study was judged by models; here a surviving-looking
   rule often did not protect, so survival as judged in text and protection
   can come apart.
