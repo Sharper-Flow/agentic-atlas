@@ -117,6 +117,7 @@ provides them.
 
 ## Validate contributions
 
+Use the [writing guide](docs/writing.md) when writing or reviewing records.
 Manually check record metadata, duplicate IDs and citations, related targets,
 links and the underlying claims as described in
 [Organizing records](docs/organization.md#check-the-collection). Agents should
