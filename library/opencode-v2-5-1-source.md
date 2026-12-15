@@ -4,7 +4,7 @@ title = "OpenCode v2.5.1 source: Code Mode placement, compaction and file edits"
 source = "https://github.com/anomalyco/opencode/tree/d98c6c183c72d0f9aa66108721b2a27c04936df2"
 kind = "source code"
 date = ""
-topics = ["the-landscape", "context", "cost-and-models"]
+topics = ["the-landscape", "context", "cost-and-models", "security-and-trust"]
 related = ["charcoal-tool-surface"]
 +++
 
@@ -16,13 +16,18 @@ related = ["charcoal-tool-surface"]
   `d98c6c183c72d0f9aa66108721b2a27c04936df2`.
 - Last checked: 2026-12-14. A research helper reported that the default
   branch at `28928060cb8f1de2d6a44ac28106755575f8c060` gives the same answers for
-  these claims. Atlas read the v2.5.1 lines quoted below.
+  these claims. Atlas read the v2.5.1 lines quoted below. The permission
+  evaluation section was checked on 2026-12-15 at the same tag; the default-branch
+  comparison does not cover it.
 - Version and environment: OpenCode core and schema packages. Desktop and Rust
   clients were not searched.
 - Stale triggers: any later OpenCode release, especially changes to
-  `packages/core/src/tool.ts`, the compaction schema or the file-write path.
+  `packages/core/src/tool.ts`, the compaction schema, the file-write path,
+  `packages/core/src/permission/policy.ts`, `packages/core/src/util/wildcard.ts`
+  or `packages/core/src/shell/permissions.ts`.
 - Topics: [The landscape](../TOPICS.md#the-landscape),
-  [Context](../TOPICS.md#context), [Cost and models](../TOPICS.md#cost-and-models).
+  [Context](../TOPICS.md#context), [Cost and models](../TOPICS.md#cost-and-models),
+  [Security and trust](../TOPICS.md#security-and-trust).
 
 ## Evidence
 
@@ -121,3 +126,11 @@ related = ["charcoal-tool-surface"]
   setting has no runtime to act on in this version.
 - Limitations and unknowns: formatter error handling was not reviewed.
 - Relations: none.
+
+### Permission evaluation uses the last matching rule within an override layer
+
+At the pinned v2.5.1 commit, the [permission policy](https://github.com/anomalyco/opencode/blob/d98c6c183c72d0f9aa66108721b2a27c04936df2/packages/core/src/permission/policy.ts#L64-L95) describes override layers as ordered defaults, agent, then session. It appends override rules, and [evaluation](https://github.com/anomalyco/opencode/blob/d98c6c183c72d0f9aa66108721b2a27c04936df2/packages/core/src/permission/policy.ts#L104-L147) uses the last rule matching both action and resource. No match defaults to `ask`. A fallback layer can settle `ask`, but cannot override a primary `allow` or `deny`; for multiple resources, any deny wins over ask and allow.
+
+The [wildcard matcher](https://github.com/anomalyco/opencode/blob/d98c6c183c72d0f9aa66108721b2a27c04936df2/packages/core/src/util/wildcard.ts#L3-L14) matches the whole normalized string: `*` matches any sequence, `?` one character, and a trailing space-star also matches the bare prefix. For shell requests, the [scanner supplies parsed command resources](https://github.com/anomalyco/opencode/blob/d98c6c183c72d0f9aa66108721b2a27c04936df2/packages/core/src/shell/permissions.ts#L28-L62), not necessarily the entire original command as one string. If scanning fails and the policy can yield a shell deny, the request fails as unverifiable; without a deny, the original command becomes a resource for approval.
+
+Source quality is strong for these functions and their explicit call path. Independent runtime reproduction is unknown. The exact construction of resource strings and the full configuration merge from global settings to agent profiles were not traced, so do not infer that a deny pattern matches every shell spelling or that a profile always overrides every global configuration rule. This mechanism extends [Charcoal's enforcement discussion](charcoal/09-agent-rules.md#enforcement-and-wording-have-not-been-compared-directly): enforcement depends on the configured rule and matched resource, and does not establish comparative prompt effectiveness. It also qualifies the general [agent and tool pitfalls proposal](../patterns/agent-pitfalls.md#problem-and-context): check the concrete host permission boundary rather than treating a deny pattern as a universal guarantee.
