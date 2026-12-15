@@ -15,6 +15,7 @@ Start with [task briefs](../library/charcoal/01-task-briefs.md) for outcomes and
 - Acceptance in one Java service: [Are Harnesses Worth the Cost?](../library/jain-2026-harness-cost.md) pairs a detailed brief and a guidance-and-feedback bundle with external tests.
 - User-owned intent and an agent-owned engineering plan were kept as separate records in [Advance's foundation design](../experiences/advance-foundation.md#choices-and-rationale), a recorded design rather than an implemented system.
 - Behavior recovered from an existing repository is a lead, not a complete intent inventory, according to an [existing-repository research review](../library/advance/intent/advance-intent-brownfield-research.md) that read most sources through summaries. A related [bring-up proposal](../experiences/advance-intent-brownfield-start.md) was not tested; its effort estimates are illustrative.
+- Concord report: [Binding goals to outcomes](../library/concord/goal-to-outcome-binding.md) separates an objective, its checks and revisable candidates.
 
 ## Who resolves uncertainty?
 
@@ -59,6 +60,7 @@ The [constraints synthesis](../syntheses/do-constraints-survive-compaction-and-h
 - [Do as I Say, Not as I Do](../library/camassa-2026-instruction-induction-conflict.md): contrary examples in hardcoded chat histories drew tested models away from explicit instructions in some conditions, with substantial differences by model and task.
 - Synthesis: [Which agent rules help?](../syntheses/which-agent-rules-help.md#availability-is-not-compliance)
 - A [design walkthrough](../experiences/advance-architecture-design.md#example-one-work-item-through-proposed-act-points) explores keeping the required outcome fixed while changing how agents split and order the work. It illustrates a proposal, not a successful run.
+
 
 ## Adjacent guides
 
