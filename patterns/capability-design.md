@@ -183,10 +183,10 @@ passing check and human review. These are premises, not observed results.
    consider a model-directed loop. Require useful feedback, limits on edits and
    attempts, and a way to escalate. Anthropic's
    [feedback and stopping guidance](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents)
-   supports those conditions, not the success of this case. A passing link
-   check alone cannot establish intended identity; without evidence identifying
-   the target, leave the link unresolved for a human. If a fixed path can
-   resolve the cases to the same acceptance standard, prefer it.
+   supports feedback and stopping limits, not the success of this case.
+   A passing link check alone cannot establish intended identity. Without
+   evidence identifying the target, leave the link unresolved for a human.
+   If a fixed path meets the same acceptance standard, prefer it.
 5. **Access:** Add an MCP adapter only when real protocol clients need shared
    access to the operation and lack a suitable path. Both CLI and adapter
    should call one operation with one enforcement boundary; a skill grants no
