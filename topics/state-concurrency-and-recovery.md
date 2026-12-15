@@ -14,6 +14,7 @@ Terms: [Effect](../concepts/glossary.md#effect) · [Refusal](../concepts/glossar
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
 - [GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md) coordinates a manager and fresh-context workers only through a plan, task list, notes and solution on disk.
 - First-hand cases: [workflow store](../experiences/advance-workflow-store.md), [archive state disagreement](../experiences/advance-archive-state.md), [parallel migration](../experiences/concord-parallel-migration.md), [Advance to Concord](../experiences/advance-to-concord.md).
+- [OpenSpec's archive incident](../library/openspec-2025-archive-overwrite.md#archiving-concurrent-changes-replaced-earlier-scenarios): the commit author reports scenario loss while archiving concurrent changes and describes manual restoration. Current behavior and incident frequency are unknown.
 - First-hand case: [OpenCode host tuning across a major upgrade](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lesson: [one writer per fact](../lessons/one-writer-per-fact.md).
 - Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.

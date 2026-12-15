@@ -8,6 +8,7 @@ Terms: [Intent](../concepts/glossary.md#intent) · [Brief](../concepts/glossary.
 
 ## What should a brief communicate?
 
+- [Which parts of specification workflows are worth keeping?](../syntheses/what-to-keep-from-spec-workflows.md) separates agreeing on an outcome from requiring every planning stage.
 - [Outcomes, proof and what agents may not ask](../library/charcoal/02-communicating-with-agents.md)
 - [Greenfield context before the first slice](../library/charcoal/03-greenfield-context.md)
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
@@ -15,6 +16,7 @@ Terms: [Intent](../concepts/glossary.md#intent) · [Brief](../concepts/glossary.
 - [CAFE(S) context quality](../library/houck-2026-cafes-context-quality.md)
 - Drafting before coding: [ReqClarifyBench](../library/chen-2026-reqclarifybench.md), [NL2Repo-Bench](../library/ding-2026-nl2repo-bench.md) and [Specify First, Code Later](../library/sacouto-2026-spec-driven-coding.md) use different tasks and graders.
 - Acceptance in one Java service: [Are Harnesses Worth the Cost?](../library/jain-2026-harness-cost.md) pairs a detailed brief and a guidance-and-feedback bundle with external tests.
+- Practitioner accounts: [Asana's spec, code and tests shared a mistaken design](../library/li-batra-2026-asana-spec-driven.md#a-shared-spec-can-preserve-a-mistaken-design); [one team retained intent and evidence after retiring its pipeline](../library/ocallaghan-2026-retiring-spec-pipelines.md#retiring-the-pipeline-retained-intent-and-evidence). Neither account establishes a general outcome.
 - User-owned intent and an agent-owned engineering plan were kept as separate records in [Advance's foundation design](../experiences/advance-foundation.md#choices-and-rationale), a recorded design rather than an implemented system.
 - Behavior recovered from an existing repository is a lead, not a complete intent inventory, according to an [existing-repository research review](../library/advance/intent/advance-intent-brownfield-research.md) that read most sources through summaries. A related [bring-up proposal](../experiences/advance-intent-brownfield-start.md) was not tested; its effort estimates are illustrative.
 - Concord report: [Binding goals to outcomes](../library/concord/goal-to-outcome-binding.md) separates an objective, its checks and revisable candidates.

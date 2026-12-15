@@ -13,6 +13,7 @@ Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per a
 - Worked proposals: [delegate or work directly](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs) and [compare cost per accepted result](../patterns/cost-per-accepted-result.md#worked-decision-compare-two-repair-workflows).
 - First-hand case: [registry cost](../experiences/concord-registry-cost.md).
 - Research: [cross-model review cost and regressions](../library/code-review/xiang-2026-cross-model-code-review.md).
+- [Terminal agent review](../library/code-review/charoenwet-2026-terminal-agent-review.md#estimated-token-costs-and-phase-allocations-differed-by-reviewer): estimated per-phase token costs differed across reviewers on selected historical tasks; trajectories for CodeRabbit were unavailable, and full cost per accepted change is unknown.
 - Synthesis: [delegation and verification](../syntheses/advance-delegation-and-verification.md) separates findings from open questions.
 - Research: an Advance report summarizes a study in which a [decision controller raised cost per attempt by 19% without raising the pass rate](../library/advance/briefs/controller-cost.md#a-decision-controller-increased-cost-without-increasing-pass-rate-in-one-test) on 21 Terminal-Bench tasks.
 - Research: an Advance survey relays a press account of a support-desk audit in which [forcing review or a specialist subagent raised cost](../library/advance/briefs/decision-ready-evidence.md#forcing-review-or-a-specialist-subagent-raised-cost-in-a-planted-pattern-audit); the task was not coding, and Anthropic called the results illustrative.
@@ -25,9 +26,12 @@ Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per a
 
 ## Context, tools and task setup
 
+- [One SWE-bench submission](../library/swe-bench-2026-mini-gemini-run.md#call-averages-depend-on-the-denominator-and-missing-attempts): 39.03 recorded calls per suite item or 44.25 per listed attempt. Neither is a price.
+- [TokenEconomizer](../library/li-2026-tokeneconomizer.md#early-tasks-could-cost-more-than-the-default): savings over a sequence can hide higher initial costs. [Isolated savings did not add up](../library/li-2026-tokeneconomizer.md#the-combined-saving-was-smaller-than-the-sum-of-isolated-savings) to the measured combined saving.
 - [Task briefs: outcome and proof](../library/charcoal/01-task-briefs.md)
 - [Greenfield context: the first slice](../library/charcoal/03-greenfield-context.md)
 - [Jain’s Java experiment](../library/jain-2026-harness-cost.md) reports API-equivalent estimates, not billed cost; [Specify First, Code Later](../library/sacouto-2026-spec-driven-coding.md) compares tokens and elapsed time with a single-call baseline.
+- [Vals AI's harness benchmark](../library/vals-2026-harness-benchmark.md#stock-harness-scores-and-costs-vary-by-model) compares stock harness scores and cost per test for fixed models on selected tasks; cost per human-accepted result is unknown.
 - [Agent tooling: selection, feedback and exposure cost](../library/charcoal/10-agent-tooling.md)
 - The omp maintainer reports that [changing only the edit format](../library/boluk-2026-harness-problem.md) from patch-style diffs to hash-anchored lines moved one model's pass rate from 6.7% to 68.3% on single-file fixes, and that [text images cut compaction input tokens](../library/boluk-2026-snapcompact.md#image-carriers-cut-input-tokens-while-decoding-output-rose-for-some-models), while output tokens rose for one model and fell slightly for another; both are unreproduced author experiments.
 - [Charcoal’s tool surface: server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)

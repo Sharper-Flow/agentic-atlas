@@ -8,6 +8,9 @@ Terms: [Harness](../concepts/glossary.md#harness) · [Host](../concepts/glossary
 
 ## Choose and examine tooling
 
+- [Audit a SWE-bench submission](../library/swe-bench-2026-mini-gemini-run.md#one-instance-joins-submission-patch-and-recorded-verdict) from one agent trace through the predicted patch to the recorded tests.
+- [Public repository survey](../inbox/2026-12-public-repository-landscape.md): what to borrow or test from [peer indexes](../inbox/2026-12-public-repository-landscape.md#priorities-peer-knowledge-collections), [workflows](../inbox/2026-12-public-repository-landscape.md#adjacent-workflow-repositories-and-experience), and [benchmark artifacts](../inbox/2026-12-public-repository-landscape.md#harnesses-traces-and-measurement). Includes uncurated leads and exclusions.
+- [Which parts of specification workflows are worth keeping?](../syntheses/what-to-keep-from-spec-workflows.md) compares exercise results with what teams used and retired.
 - [Agent tooling: selection, feedback and exposure cost](../library/charcoal/10-agent-tooling.md)
 - [Charcoal’s tool surface: server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)
@@ -24,6 +27,9 @@ Terms: [Harness](../concepts/glossary.md#harness) · [Host](../concepts/glossary
 - A [Pi package audit](../library/advance/harness/package-audit.md) probes extension loading in omp, not task value. The vendor cost and retrieval claims it relays were not independently verified.
 - Concord report: [Mechanism hardening](../library/concord/mechanism-hardening.md) compares documented durable-execution and state mechanisms without treating product adoption as proof.
 - Concord report: [Code Mode discovery benchmark](../library/concord/code-mode-benchmark.md) measures one host's request bytes for direct and scripted tool calls.
+- Specification workflows: [Asana's reported handoffs](../library/li-batra-2026-asana-spec-driven.md#asana-used-persistent-state-and-scripts-for-handoffs) and [one team's retirement of its pipeline](../library/ocallaghan-2026-retiring-spec-pipelines.md#retiring-the-pipeline-retained-intent-and-evidence) are practitioner accounts, not controlled comparisons.
+- [OpenSpec's archive incident](../library/openspec-2025-archive-overwrite.md#archiving-concurrent-changes-replaced-earlier-scenarios) reports lost scenarios in a historical commit; current behavior is not established.
+- [Vals AI's harness benchmark](../library/vals-2026-harness-benchmark.md#stock-harness-scores-and-costs-vary-by-model) compares pinned stock harnesses on selected tasks; the proprietary report does not establish general engineering outcomes.
 
 ## What does a harness add to a request?
 

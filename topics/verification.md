@@ -23,6 +23,7 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 - Test provenance and exposure: [Investigating Test Overfitting](../library/ahmed-2026-test-overfitting.md), [NL2Repo-Bench](../library/ding-2026-nl2repo-bench.md) and [ExecCritic](../library/tao-2026-execcritic.md).
 - Feedback timing and repair: [Barber’s submission gate](../library/barber-2026-language-server-feedback.md), [Pyrefly’s vendor report](../library/nilsen-2026-pyrefly-feedback.md), [Type-Error Ablation](../library/krishnamurthi-2026-type-error-ablation.md) and [Generative Compilation](../library/mundler-sasahara-2026-generative-compilation.md).
 - [Jain’s Java experiment](../library/jain-2026-harness-cost.md) defines test acceptance separately from the bundled implementation feedback.
+- Practitioner accounts: [Asana found a mistaken assumption shared by spec, code and tests](../library/li-batra-2026-asana-spec-driven.md#a-shared-spec-can-preserve-a-mistaken-design); [one team retained proportionate proof when retiring its pipeline](../library/ocallaghan-2026-retiring-spec-pipelines.md#retiring-the-pipeline-retained-intent-and-evidence). These accounts do not establish general effectiveness.
 - Anthropic's [check guidance](../library/code-review/claude-code-best-practices-review.md#anthropic-recommends-runnable-checks-and-evidence-of-their-results) recommends runnable checks and their evidence; it does not establish specification coverage.
 - Concord's [instruction-effectiveness report](../library/concord/instruction-effectiveness.md#proposed-edits-require-outcome-and-safety-evaluation) proposes paired outcome and safety experiments; its smoke design cannot validate every rule or skill.
 - An Advance [research summary on verification](../library/advance/execution/verification.md) describes buggy test oracles and the limits of generated suites; its external studies were not checked directly by Atlas.
@@ -35,6 +36,7 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 
 ## Clarify before generating, and check more than the outcome
 
+- [Specification workflows](../syntheses/what-to-keep-from-spec-workflows.md#agreement-and-conflict): distinguish a mistaken premise shared by tests and code from a valid scenario lost during archiving.
 - [ClarifyGPT](../library/intent/mu-2024-clarifygpt.md) uses disagreement among sampled programs as the trigger for asking.
 - [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): a presence check on a summary is not a safety check.
 - [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): deterministic grading of prohibited actions found missed controls that completion scores hide.
@@ -42,6 +44,7 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 
 ## Interpret checks and their limits
 
+- [A SWE-bench artifact audit](../library/swe-bench-2026-mini-gemini-run.md#one-instance-joins-submission-patch-and-recorded-verdict) matched the submitted patch to the stored test verdict. Reading the log is not a new test run.
 - Synthesis: [did the tool run?](../syntheses/did-the-tool-run.md) distinguishes turn exit, action and check timing.
 - Synthesis: [rule text and enforcement](../syntheses/rule-text-and-enforcement.md) distinguishes test passes under guidance from prevention at tool calls; the [comparison remains open](../questions/questions.md#when-does-enforcing-a-rule-prevent-more-violations-than-stating-it).
 - Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
@@ -113,6 +116,7 @@ The [independent verification synthesis](../syntheses/independent-verification.m
 
 ## Protect tests and check combined changes
 
+- [OpenSpec's archive incident](../library/openspec-2025-archive-overwrite.md#archiving-concurrent-changes-replaced-earlier-scenarios): a pinned commit reports scenario loss during concurrent archiving, not current behavior or incident frequency.
 - Advance's [threat-model research](../library/advance/checks/advance-checks-threat-evidence.md) summarizes read-only tests that did not prevent special-casing; the benchmark deliberately used adversarial tests and does not establish ordinary development outcomes.
 - The [hidden-test decision history](../experiences/advance-agreements.md#later-answers-and-working-proposals) records a protection choice, not proof that the tests were protected.
 - A [parallel-integration survey](../library/advance/execution/parallel-merging.md) reports clean text merges that failed builds or tests in human-team research; its quoted failure share has an unclear denominator.
