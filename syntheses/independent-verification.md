@@ -116,6 +116,11 @@ split, the cost in tokens and the four other studies above.
 
 ## Interpretation and limits
 
+The [synthetic verification replay](../examples/verification/README.md)
+illustrates escape and false-block scoring on four interval-union candidates.
+Its finite reference cases do not prove correctness, and the illustration
+does not estimate general effectiveness, cost or independence.
+
 Atlas inference, resting on one small study and three studies of mechanism:
 the evidence leans towards checks whose author did not see the
 builder's reasoning or tests and whose output the builder cannot edit or
