@@ -21,10 +21,19 @@ whether that path also built the lane registry.
 
 ## Example: Deferred registries reduce initialization but not every workflow
 
+### Situation
+
+Workflow and lane registries were constructed at package initialization.
+
+### Action
+
 On October 9, [PR 1618](https://github.com/Sharper-Flow/concord/pull/1618)
-deferred workflow and lane registry construction until first use. Its author
-reports same-host before and after store package initialization of 770 ms and
-115 MB versus 2.9 ms and 1.8 MB. For `concord --version`, the author reports
+deferred workflow and lane registry construction until first use.
+
+### Observed consequence
+
+Its author reports same-host before and after store package initialization of
+770 ms and 115 MB versus 2.9 ms and 1.8 MB. For `concord --version`, the author reports
 wall-time median ranges over 15 runs of 608–712 ms before and 52–63 ms after.
 For an upgrade plan using a temporary store, the author reports medians over 10
 runs of 622 ms before and 681 ms after, and describes the result as no change
@@ -41,12 +50,21 @@ remove it from commands that open a store.
 
 ## Example: Current workflow state replaces retained replay history
 
+### Situation
+
+Workflow definitions retained history.
+
+### Action
+
 On October 25, [PR 1967](https://github.com/Sharper-Flow/concord/pull/1967)
 removed retained released workflow definitions, in-flight pins, and event fold
 and replay in favor of current state. Its stated rationale was governance:
-current state bound to digests replaced history as authority. It reports no
-timing, so the evidence does not establish whether it removed the registry
-history cost that PR 1618 measured.
+current state bound to digests replaced history as authority.
+
+### Observed consequence
+
+It reports no timing, so the evidence does not establish whether it removed the
+registry history cost that PR 1618 measured.
 
 ## Outcome and cost
 
