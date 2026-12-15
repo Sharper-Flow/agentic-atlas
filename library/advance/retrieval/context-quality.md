@@ -2,8 +2,8 @@
 id = "advance-retrieval-context-quality"
 title = "Advance context-quality implications"
 source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/context-quality-and-context-engineering/03-implications-for-turbogoost.md"
-kind = "research-report"
-date = ""
+kind = "research report"
+date = "2026-12-13"
 topics = ["context", "information-organization"]
 related = ["advance-retrieval-naming"]
 +++
@@ -12,7 +12,7 @@ related = ["advance-retrieval-naming"]
 
 ## Scope and currency
 
-Source date unknown; checked 2026-12-14. This is an interpretation of two earlier sources, not an experiment. New evidence about context quality or navigation may change the interpretation. Topics: [Context](../../../TOPICS.md#context), [Information organization](../../../TOPICS.md#information-organization).
+Written 2026-12-13 with its two source reviews; checked 2026-12-14. This is an interpretation of two earlier sources, not an experiment. New evidence about context quality or navigation may change the interpretation. Topics: [Context](../../../TOPICS.md#context), [Information organization](../../../TOPICS.md#information-organization).
 
 ## Evidence
 

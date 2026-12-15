@@ -2,7 +2,7 @@
 id = "advance-retrieval-graph-retrieval"
 title = "Advance review of semantic organization and graph retrieval"
 source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/semantic-graph-retrieval/semantic-organization-and-graph-retrieval.md"
-kind = "research-report"
+kind = "research report"
 date = "2026-12-11"
 topics = ["information-organization", "context"]
 related = ["advance-retrieval-naming"]

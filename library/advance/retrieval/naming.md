@@ -2,7 +2,7 @@
 id = "advance-retrieval-naming"
 title = "Advance review of naming and hierarchy evidence"
 source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/naming-hierarchy-and-code-maps/02-naming-grouping-and-hierarchy-evidence.md"
-kind = "research-report"
+kind = "research report"
 date = "2026-12-11"
 topics = ["information-organization"]
 related = ["advance-retrieval-graph-retrieval"]

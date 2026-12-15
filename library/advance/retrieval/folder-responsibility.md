@@ -2,7 +2,7 @@
 id = "advance-retrieval-folder-responsibility"
 title = "Advance comparison of folder, role and task responsibility"
 source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/folder-vs-agent-responsibility/folder-vs-agent-responsibility.md"
-kind = "research-report"
+kind = "research report"
 date = "2026-12-11"
 topics = ["information-organization", "security-and-trust"]
 related = []

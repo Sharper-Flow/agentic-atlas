@@ -2,8 +2,8 @@
 id = "advance-retrieval-cafes-review"
 title = "Advance review of CAFE(S) context quality"
 source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/context-quality-and-context-engineering/01-cafes-acm-queue.md"
-kind = "research-report"
-date = ""
+kind = "research report"
+date = "2026-12-13"
 topics = ["context", "information-organization"]
 related = ["advance-retrieval-context-quality"]
 +++
@@ -12,7 +12,7 @@ related = ["advance-retrieval-context-quality"]
 
 ## Scope and currency
 
-Source date unknown; reviewed 2026-12-14. The report describes an [ACM Queue position paper](https://queue.acm.org/doi/10.1145/3847288), not an empirical measurement system. New empirical validation could change its applicability. Topics: [Context](../../../TOPICS.md#context), [Information organization](../../../TOPICS.md#information-organization).
+Review written 2026-12-13; checked 2026-12-14. The report describes an [ACM Queue position paper](https://queue.acm.org/doi/10.1145/3847288) published 2026-09-24, not an empirical measurement system. New empirical validation could change its applicability. Topics: [Context](../../../TOPICS.md#context), [Information organization](../../../TOPICS.md#information-organization).
 
 ## Evidence
 
