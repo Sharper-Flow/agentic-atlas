@@ -41,6 +41,11 @@ The [constraints synthesis](../syntheses/do-constraints-survive-compaction-and-h
 - [ClarifyGPT](../library/intent/mu-2024-clarifygpt.md): asking clarifying questions when sampled programs disagreed raised benchmark pass rates; cost not measured.
 - [Requirements completeness with a language model](../library/intent/luitel-2024-requirements-completeness.md): masked-word prediction surfaced some missing terms, mostly as noise.
 
+## How do goals hold over a long task?
+
+- [Evaluating Goal Drift](../library/arike-2025-goal-drift.md): a stronger goal statement reduced drift under pressure. Some drift remained after a goal switch with the strong prompt, but switching had no weak-prompt control; inaction drift scores exceeded action scores.
+- [Do as I Say, Not as I Do](../library/camassa-2026-instruction-induction-conflict.md): contrary examples in hardcoded chat histories drew tested models away from explicit instructions in some conditions, with substantial differences by model and task.
+
 ## Advance v2 (December 2026)
 
 The [Advance v2 batch](../inbox/advance-v2.md) brings together research and first-hand design history, not Atlas decisions.

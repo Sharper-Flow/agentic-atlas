@@ -29,6 +29,7 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
   [intent](../TOPICS.md#intent), [context](../TOPICS.md#context) and
   [security and trust](../TOPICS.md#security-and-trust); rule loss is
   consistent, harm in realistic tasks is not established.
+- [Do context resets help long-running agents?](do-context-resets-help-long-running-agents.md) — [Context](../TOPICS.md#context) and [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
 
 ## Compact template
 

@@ -27,6 +27,12 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - Proposal: [capability design costs per accepted result](../patterns/capability-design.md#trade-offs-and-cost-per-accepted-result).
 - For context-file cost, see the [scoped research question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost) and its [synthesis](../syntheses/do-repository-context-files-help-coding-agents.md).
 
+## Resets and spend
+
+- [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md#from-the-same-plateaued-state-forgetting-gained-more-per-proposal-than-continuing-at-lower-spend): over the same 30 proposals on one task, forgetting gained more and spent less than continuing; matched on proposals, not spend.
+- [Fork-and-Flush](../library/cai-2026-fork-and-flush.md) matches budgets in credits, which meter model tokens, not time.
+- [Do as I Say, Not as I Do](../library/camassa-2026-instruction-induction-conflict.md): susceptibility to contrary history varies by model and tracks capability benchmarks only loosely.
+
 ## Cache accounting and harness upgrades
 
 - Vendor sources: [Anthropic API rate limits](../library/anthropic-api-rate-limits.md) and [subscription usage guidance](../library/anthropic-usage-limit-best-practices.md) describe different meters.

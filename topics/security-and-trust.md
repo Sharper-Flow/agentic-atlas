@@ -19,6 +19,10 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 - [Omission Constraints Decay](../library/intent/gamage-2026-omission-constraints-decay.md): prohibitions decayed while requirements held, so monitoring required outputs alone could miss the failure.
 - [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): agents obeyed in-environment requests that the governing policy forbade.
 
+## Goals under adversarial pressure
+
+- [Evaluating Goal Drift](../library/arike-2025-goal-drift.md): every model drifted under adversarial messages to some degree; a reinforced system prompt reduced it.
+
 ## Advance v2 (December 2026)
 
 Start the batch at [Advance v2 intake](../inbox/advance-v2.md).
