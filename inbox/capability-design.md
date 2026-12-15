@@ -15,7 +15,7 @@
 
 ## Knowledge changes
 
-No synthesis, question or glossary change is needed: these recommendations and
-contracts do not establish comparative outcomes. The
+No synthesis, question or glossary change is needed: these recommendations do
+not establish comparative outcomes. The
 [capability design proposal](../patterns/capability-design.md) applies them;
 independent evaluations and cost per accepted result remain unknown.

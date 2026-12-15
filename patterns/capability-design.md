@@ -7,7 +7,9 @@ Status: proposal
 When designing work for an agent, choose which decisions require model judgment
 and which behavior belongs in instructions or code. This proposal covers agents,
 skills, command-line interface (CLI) tools and Model Context Protocol (MCP)
-tools. These shapes can be combined; none automatically justifies the others.
+tools. Here *agent* means a model-directed loop in Anthropic's sense, narrower
+than the [glossary term](../concepts/glossary.md#agent). These shapes can be
+combined; none automatically justifies the others.
 The checks below are proposed probes, not measured results or prevalence claims.
 
 ## Mechanism
@@ -51,6 +53,8 @@ Behavior can live in more than one place; the entries name its primary home.
   boundary. Anthropic discusses [feedback and stopping](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents);
   the OpenAI Python SDK documents [limits of parallel input checks](../library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
   and [per-tool checks](../library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation).
+  Before adopting a framework, weigh Anthropic's
+  [abstraction caution](../library/anthropic-building-effective-agents.md#anthropic-cautions-that-framework-abstraction-can-hide-prompts-and-invite-complexity).
 - **Working:** Compare accepted outcomes, failures, human effort and total cost
   against the fixed baseline on varied tasks; verify boundary enforcement.
 - **Way it goes wrong:** A rejected request still causes a write. Probe the
@@ -80,8 +84,8 @@ Behavior can live in more than one place; the entries name its primary home.
 
 - **For:** A CLI tool gives a caller an executable interface to an operation
   through arguments, output and status.
-- **Reach for it:** Propose a command when people or scripts need the same
-  bounded operation in a shell-accessible environment.
+- **Reach for it:** Propose a command when people, scripts or agents need the
+  same bounded operation in a shell-accessible environment.
 - **Choose another shape:** Use a skill for judgment guidance, or an MCP tool
   when a supported client needs protocol discovery and structured calls rather
   than shell access. A library function may suffice inside one program.
@@ -92,8 +96,10 @@ Behavior can live in more than one place; the entries name its primary home.
   is general; document each command's actual statuses.
   [GNU grep](../library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception)
   shows why nonzero does not always mean an error. The CLI guidelines address
-  human users and scripts; when a model forms the invocation, also apply Anthropic's
-  [tool-interface guidance](../library/anthropic-building-effective-agents.md#anthropic-recommends-understandable-tool-interfaces).
+  human users and scripts; when a model forms the invocation, also apply
+  Anthropic's [tool-interface guidance](../library/anthropic-building-effective-agents.md#anthropic-recommends-understandable-tool-interfaces).
+  If the command changes state, document its effect and safe re-run as for an
+  [MCP write](#mcp-tool).
 - **Working:** Exercise valid input, invalid input and noninteractive use;
   inspect streams and distinguish each documented outcome.
 - **Way it goes wrong:** A caller treats every nonzero status as failure; use the

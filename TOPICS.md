@@ -22,6 +22,7 @@ and the [glossary](concepts/glossary.md) alongside this map.
 `orchestration` — How is work split, coordinated and adapted?
 
 - [Anthropic on workflows and agents](library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents)
+- [Anthropic on framework abstraction](library/anthropic-building-effective-agents.md#anthropic-cautions-that-framework-abstraction-can-hide-prompts-and-invite-complexity)
 - [Choosing an agent](patterns/capability-design.md#agent)
 - [Python SDK parallel input checks](library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
@@ -41,6 +42,7 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 
 - [CLI output guidance](library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams)
 - [CLI exit-code guidance](library/cli-interface-guidelines.md#cli-guidelines-recommend-success-and-failure-exit-codes)
+- [CLI interactivity guidance](library/cli-interface-guidelines.md#cli-guidelines-recommend-noninteractive-input-behavior)
 - [Choosing a CLI tool](patterns/capability-design.md#cli-tool)
 - [Choosing an MCP tool](patterns/capability-design.md#mcp-tool)
 - [GNU grep exit status](library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception)
@@ -51,7 +53,6 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 
 `information-organization` — How do naming and hierarchy support navigation?
 
-- [CLI interactivity guidance](library/cli-interface-guidelines.md#cli-guidelines-recommend-noninteractive-input-behavior)
 - [Choosing a skill](patterns/capability-design.md#skill)
 - [Skill metadata](library/agent-skills-specification.md#skill-metadata-precedes-body-instructions)
 - [Skill discovery pitfall proposal](patterns/agent-pitfalls.md#skill-the-relevant-instruction-is-never-loaded)

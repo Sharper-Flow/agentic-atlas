@@ -4,8 +4,8 @@ title = "Command Line Interface Guidelines"
 source = "https://clig.dev/"
 kind = "practitioner guidance"
 date = ""
-topics = ["information-organization", "verification"]
-related = []
+topics = ["verification"]
+related = ["gnu-grep-exit-status"]
 +++
 
 # Command Line Interface Guidelines
@@ -14,8 +14,7 @@ related = []
 
 Aanand Prasad, Ben Firshman, Carl Tashian and Eva Parish authored this guide.
 Publication date and revision are unknown; checked 2026-12-14. A guide revision
-or changed CLI environment could make recommendations stale. Topics:
-[information organization](../TOPICS.md#information-organization) and
+or changed CLI environment could make recommendations stale. Topic:
 [verification](../TOPICS.md#verification).
 
 ## Evidence
@@ -47,9 +46,8 @@ failure modes.
 This is practitioner guidance, not a universal command contract. The guide is
 available; tested implementations, comparative method and independent
 reproduction are unknown. Applicability depends on the command and its callers.
-[GNU grep's specific exit status contract](gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception)
-qualifies this general recommendation: GNU grep documents a no-match status and
-a `-q` exception.
+See [GNU grep's exit status contract](gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception),
+which qualifies this recommendation with a no-match status and a `-q` exception.
 
 ### CLI guidelines recommend noninteractive input behavior
 
