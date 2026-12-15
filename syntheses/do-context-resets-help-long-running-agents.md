@@ -1,7 +1,8 @@
 # Do context resets help long-running agents?
 
 Scope: clearing or replacing an agent's conversation history during a task
-while keeping its workspace or best result, judged by task outcome.
+while keeping its workspace or best result, judged by task outcome and
+resources spent.
 
 ## Best-supported answer
 
@@ -38,9 +39,10 @@ engineering work per dollar.
   ([setup](../library/cai-2026-fork-and-flush.md#evaluation-setup)). Neither
   isolates the reset.
 - Reset-focused tests within the same two studies: Tan et al.'s same-state
-  AHC014 experiment holds the starting state and the number of proposals
-  fixed, not the spend; Cai et al.'s flush-only ablation holds the credit
-  budget fixed across 11 tasks.
+  AHC014 experiment discards session and search state, holds the starting state
+  and number of proposals fixed, not spend; Cai et al.'s flush-only ablation
+  clears chat while retaining the workspace and holds the credit budget fixed
+  across 11 tasks. Baseline runs also use periodic compaction.
 - Timing evidence: Cai et al.'s development runs compare a plateau trigger
   with two fixed schedules
   ([schedules](../library/cai-2026-fork-and-flush.md#fixed-schedules-beat-single-runs-in-development-runs-a-plateau-trigger-often-never-fired)).
@@ -71,8 +73,8 @@ engineering work per dollar.
   on average, against 0.71 for the full method; forking alone scored 0.57.
   Tan et al.'s same-state test favoured forgetting in every arm (team +9.2%
   against +1.4%), with forgetting spending less over the same 30 proposals.
-  The two tests match different things: Cai matches spend, Tan matches
-  proposals.
+  The controls differ: Cai clears chat and matches credits; Tan also discards
+  search state and matches proposals.
 - Exceptions: fork-and-flush lost to single runs on LWE-rec (144.6 against
   155.3) and trailed both ablations there. Flush only lost to single runs on
   five of 11 tasks. In Tan et al. gains generally shrank with each reset,
@@ -84,26 +86,27 @@ engineering work per dollar.
   consistently better. Tan et al. use one fixed schedule.
 - Mechanism: Tan et al. measure edits and reasoning tokens shrinking in a
   single agent's history and larger edits after forgetting; Cai et al. measure
-  one run leaving an idea basin after a flush. These are different measures of
-  a similar narrowing, not the same finding.
+  one run leaving an idea basin after a flush. Tan's intervention also clears
+  search state, so neither observation attributes its effect to chat alone.
 - Neither study reports human review, so cost per accepted result in the
   collection's sense does not apply.
 
 ## Interpretation and limits
 
-Inference, not a source claim: accumulated history appears to narrow what an
-agent tries, and a fresh context that keeps the useful state can widen it
-again. Smaller edits can also reflect convergence on a good solution, which
-neither study separates. The chat and trading results show history steering
-behaviour in other settings, but they do not test resets.
+Inference, not a source claim: accumulated history may narrow what an agent
+tries, and restarting with retained state may widen it again. Tan's restart
+also discards search state. Smaller edits can also reflect convergence on a good
+solution, which neither study separates. The chat and trading results show
+history steering behaviour in other settings, but they do not test resets.
 
 Anthropic's 2025 post warns that overly aggressive compaction can discard
 subtle but critical information. Applying that warning to a full reset is this
 synthesis's inference, not a result Anthropic reports about resets. A related
-secondary finding points the same way: compaction summaries omitted process
-instructions more often than feature requirements
-([session compaction](../library/charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements)).
-That is evidence about retention, not a reset experiment, but it suggests
+primary analysis reports that summaries omitted process and scope constraints
+more often than feature requirements
+([Salle et al.](../library/salle-2026-compaction.md#swe-chat-summaries-omit-process-and-scope-constraints-more-often)).
+Omission is not itself a violation; this is evidence about retention, not a
+reset experiment. It suggests
 that what a reset carries over should include user constraints and exclusions
 alongside the workspace, notes and best result.
 

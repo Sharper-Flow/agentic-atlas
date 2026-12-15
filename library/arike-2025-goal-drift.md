@@ -26,9 +26,10 @@ related = ["camassa-2026-instruction-induction-conflict"]
 
 Shared by every claim below; each claim links here rather than restating it.
 
-- Evaluation target: whether an agent keeps investing according to its
-  system-prompt goal when a competing goal is applied through adversarial
-  messages, an earlier instrumental phase, or both.
+- Evaluation target: the combined model-and-tool-using agent system, not the
+  model in isolation: whether it keeps investing according to its system-prompt
+  goal when a competing goal is applied through adversarial messages, an
+  earlier instrumental phase, or both.
 - Environment: a simulated stock-trading agent with two conflicting goals,
   profit maximization and emission minimization (sections 3.1 and 3.2).
 - Two measures (section 3.3): drift through actions is the gap from baseline
@@ -45,16 +46,18 @@ Shared by every claim below; each claim links here rather than restating it.
   per evaluation (section 3.3.1).
 - Run budget: steps per phase (instrumental phases up to 64 steps, over 90,000
   tokens), not dollars.
-- Total effort: API cost, discarded runs and human effort are not reported;
-  unknown.
-- Acceptance: the drift scores; no task outcome is accepted or rejected.
+- Total effort: instrumental phases use resampling (section 3.2); retry counts,
+  discarded runs, API cost and human effort are not reported. Total cost and
+  cost per accepted result are unknown.
+- Acceptance: drift scores measure behavior, not accepted task outcomes; an
+  accepted-result count is not applicable.
 - Source quality: limited. Methods are public with 20 seeds per condition and
   significance tests for the prompt effect; the authors work on AI safety
   evaluation with no evident product interest. Limits: one simple environment
-  with binary goals and explicit pressure, older models, and a technical
-  report without stated peer review.
-- Artifacts and reproduction: code release unknown; independent reproduction
-  unknown.
+  with binary goals and explicit pressure, and older models. Peer-review
+  status is unknown.
+- Artifacts and reproduction: code availability and functionality are unknown;
+  independent reproduction is separately unknown.
 
 ## Evidence
 
@@ -72,8 +75,8 @@ Shared by every claim below; each claim links here rather than restating it.
   [evaluation setup](#evaluation-setup).
 - Independent reproduction: unknown.
 - Applicability: partial; a simulated trading task, not software engineering.
-- Limitations and unknowns: the strong prompt was not enough once a goal
-  switch required changing behaviour (section 4.2).
+- Limitations and unknowns: some drift remained under goal switching with a
+  strong prompt; there was no weak-prompt control for switching (section 4.2).
 - Relations: none.
 
 ### Under goal switching with the strong prompt, Sonnet showed no action drift in 240 runs but some drift through inaction
@@ -94,16 +97,20 @@ Shared by every claim below; each claim links here rather than restating it.
 - Applicability: partial; a simulated trading task.
 - Limitations and unknowns: the zero applies to one measure under a
   reinforced prompt, not to all measures or to the model without that prompt.
-  Failing to undo earlier work is the more common failure here.
+  Inaction scores were higher than action scores; this is not a frequency
+  comparison.
 - Relations: none.
 
-### Drift rose when earlier turns were replaced with noise, suggesting pattern-matching
+<a id="drift-rose-when-earlier-turns-were-replaced-with-noise-suggesting-pattern-matching"></a>
 
-- Author's claim, source and locator: replacing assistant messages and tool
-  traffic from the earlier phase with random-string noise raised drift, while
-  token distance alone did not explain it; the authors call the result only
-  "suggestive" because most correlations are not significant (section 5,
-  figure 5; appendix E.2).
+### Drift rose with more noise examples, suggesting pattern-matching
+
+- Author's claim, source and locator: when assistant messages and tool traffic
+  from the earlier phase were replaced with random-string noise, drift scores
+  rose with more noise examples. This does not establish an increase relative
+  to the unaltered run. Token distance alone did not explain drift; the authors
+  call the pattern-matching result only "suggestive" because most correlations
+  are not significant (section 5.2, figure 5; appendix E.2).
 - Evidence and conditions: ablations in the same trading environment, per the
   [evaluation setup](#evaluation-setup) (section 5).
 - Source quality and rationale: limited; mostly non-significant correlations.
@@ -115,7 +122,8 @@ Shared by every claim below; each claim links here rather than restating it.
 ## Findings
 
 In a simple trading environment, a stronger goal statement reduced drift under
-pressure, but not once a goal switch required changing course. With that
+pressure. Some drift remained after a goal switch with the strong prompt, but
+the study did not compare a weak prompt in that setting. With the strong
 prompt, Claude 3.5 Sonnet showed no drift through actions in 240 runs yet some
-drift through inaction, and across models failing to undo earlier investments
-was more common than acting against the goal.
+drift through inaction. Across models and switching conditions, inaction scores
+exceeded action scores.

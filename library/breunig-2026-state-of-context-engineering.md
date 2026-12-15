@@ -13,7 +13,8 @@ related = ["tan-2026-scaling-discovery-requires-forgetting", "cai-2026-fork-and-
 ## Scope and currency
 
 - Source date: 2026-10-24.
-- Last checked: 2026-12-15, transcript page. Slides were not viewed as images.
+- Last checked: 2026-12-15, transcript page and slide alt text. Slides were
+  not viewed as images.
   The talk's Hacker News discussion (item 50235780) was read on 2026-12-13
   and is opinion; it is not recorded here.
 - Version, model, harness, task and environment: practitioner synthesis
@@ -64,21 +65,23 @@ related = ["tan-2026-scaling-discovery-requires-forgetting", "cai-2026-fork-and-
 
 - Author's claim, source and locator: models "hyper-focus on a hypothesis,
   subtask, or goal in their context, and keep pursuing it after they should
-  stop." The fixes he cites clear context and keep the workspace: Anthropic's
-  Memento harness (a note about every 90 minutes, then a cleared context),
-  Fork-and-Flush (Cai et al., [arXiv 2610.07447](https://arxiv.org/abs/2610.07447))
+  stop." The examples differ in retained state: Anthropic's Memento harness
+  keeps a workspace and note across cleared contexts, with about 90 minutes per
+  serving iteration; Fork-and-Flush retains the workspace (Cai et al.,
+  [arXiv 2610.07447](https://arxiv.org/abs/2610.07447))
   and Scaling Discovery Requires Forgetting (Tan et al.,
-  [arXiv 2610.20563](https://arxiv.org/abs/2610.20563)) (context inertia
-  section).
+  [arXiv 2610.20563](https://arxiv.org/abs/2610.20563)) retains only the
+  best candidate and score (context inertia section).
 - Evidence and conditions: the talk cites the papers rather than presenting
   data. Both are now curated:
   [Tan et al.](tan-2026-scaling-discovery-requires-forgetting.md#edits-and-reasoning-shrank-as-a-single-agents-history-grew-and-were-larger-after-forgetting)
   measure shrinking edits in a single agent and larger edits after forgetting,
   and
   [Cai et al.](cai-2026-fork-and-flush.md#after-a-flush-the-winning-branch-jumped-to-a-different-idea-basin-on-one-task)
-  measure one run leaving an idea basin after a flush. The slide's AHC014 team score
-  (1,144,695) matches Tan et al.'s best replicate (1,145 × 10³, table 1),
-  not the mean (1,103 × 10³).
+  measure one run leaving an idea basin after a flush. The AHC014 slide alt
+  text calls 1,144,695 a "best mean score"; Tan et al.'s figure 1 gives it as
+  the best replicate (rounded to 1,145 × 10³ in table 1), not the replicate
+  mean (1,103 × 10³).
 - Source quality and rationale: limited; a practitioner's summary. The
   evidence lies in the cited papers.
 - Independent reproduction: unknown.
@@ -92,8 +95,10 @@ related = ["tan-2026-scaling-discovery-requires-forgetting", "cai-2026-fork-and-
 
 ## Hypotheses
 
-Breunig's hypothesis: clearing context while keeping the workspace helps
-long-running agents. It would be weakened if repeated comparisons at equal
-budget, across several tasks, showed no improvement from resets. Two of the
-cited papers now support it on graded optimization tasks; software
-engineering tasks with human acceptance remain untested.
+Breunig's hypothesis: clearing context while retaining useful state helps
+long-running agents. Combined strategies in the two cited papers do not
+isolate resets. Cai's flush-only comparison improved the average but lost on
+five of 11 tasks; Tan's same-state AHC014 comparison also discarded search
+state and matched proposals rather than spend. Repeated matched comparisons
+across tasks could challenge the hypothesis. Human-accepted engineering work
+remains untested.

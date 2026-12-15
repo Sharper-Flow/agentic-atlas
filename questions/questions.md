@@ -139,11 +139,13 @@ Copy this form into the register; replace prompts with supported details.
   fired and that two fixed schedules both beat single runs
   ([schedules](../library/cai-2026-fork-and-flush.md#fixed-schedules-beat-single-runs-in-development-runs-a-plateau-trigger-often-never-fired));
   which timing rule generalizes is unknown. On carry-over, the studies keep
-  the workspace or the best candidate, and Memento keeps the workspace and a
-  short note; secondary evidence that summaries drop process instructions more
-  often than feature requirements
-  ([session compaction](../library/charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements))
-  bears on retention, not on resets. No source covers human-accepted
+  the workspace or the best candidate, and
+  [Memento](https://www.anthropic.com/research/self-replicating-ai) keeps the
+  workspace and a short note. Salle et al. report that summaries omit process
+  and scope constraints more often than feature requirements
+  ([primary analysis](../library/salle-2026-compaction.md#swe-chat-summaries-omit-process-and-scope-constraints-more-often));
+  omission is not itself a violation, and this measures retention, not resets.
+  No source covers human-accepted
   engineering work.
 - Evidence needed: matched-budget comparisons on software engineering tasks
   that vary reset timing and what is carried over (workspace, notes, best

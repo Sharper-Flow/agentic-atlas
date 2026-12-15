@@ -1,6 +1,7 @@
 # Context batch 2: resets and drift
 
-- Origin: supplied. Sources deferred from
+- Origin: supplied; provenance of the supplied list is otherwise unknown.
+  Sources deferred from
   [Context batch 1](2026-12-context-batch-1.md) as cited in Breunig's talk, plus
   two sources on drift and compaction from the same earlier research notes.
   Not a search; no query to report.
@@ -15,7 +16,7 @@
 - [Cai et al., Fork-and-Flush, arXiv 2610.07447](https://arxiv.org/abs/2610.07447):
   curated as [cai-2026-fork-and-flush](../library/cai-2026-fork-and-flush.md).
   Independent matched-budget evidence across 13 tasks; corrects an
-  attribution in Breunig's slide.
+  attribution in Breunig's transcript.
 - [Camassa and Shiller, Do as I Say, Not as I Do, arXiv 2605.20382](https://arxiv.org/abs/2605.20382):
   curated as [camassa-2026-instruction-induction-conflict](../library/camassa-2026-instruction-induction-conflict.md).
   Introduces controlled chat evidence that history can override instructions.
@@ -43,12 +44,6 @@
 - New question:
   [When should an agent clear its context, and what must carry over?](../questions/questions.md#when-should-an-agent-clear-its-context-and-what-must-carry-over)
 - Glossary: no change needed.
-- Revised after review on 2026-12-15: the full texts, including Cai et al.'s
-  appendices A, B, D and E, were read once arxiv.org was reachable. Changes:
-  Tan et al.'s headline corrected (the team with forgetting led on all four
-  tasks); reset-only tests separated from combined strategies; Cai et al.'s
-  schedule evidence, LWE-rec exception and flush-only per-task losses added;
-  Arike et al.'s prompt condition and two drift measures described;
-  Camassa and Shiller's condition families and workshop-poster status stated.
 - Remaining gaps: no code release confirmed for Tan et al., Cai et al. or
-  Camassa and Shiller; which reset timing rule generalizes is untested.
+  Camassa and Shiller; independent reproduction is unknown; which reset timing
+  rule generalizes is untested.

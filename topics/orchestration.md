@@ -28,7 +28,7 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 
 ## Do parallel teams and periodic restarts beat a single run?
 
-- [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) compares a single agent, parallel agents and a communicating team with resets at a matched dollar budget; the team led on all four tasks, but no matched team without resets was run.
+- [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) compares a single agent, parallel agents and a communicating team with resets at a matched dollar budget; the team led on all four tasks, but no full-budget matched team without resets was run.
 - [Fork-and-Flush](../library/cai-2026-fork-and-flush.md) forks fresh-context branches and continues the best; forking alone helped slightly more than clearing context alone.
 - Vendor guidance: [Anthropic on sub-agents with clean contexts](../library/rajasekaran-2025-effective-context-engineering.md).
 

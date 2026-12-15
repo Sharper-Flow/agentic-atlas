@@ -17,6 +17,7 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 ## Restart with a fresh context
 
 - [Context resets synthesis](../syntheses/do-context-resets-help-long-running-agents.md): what a reset keeps (workspace, notes, best result) and what the evidence does not yet show.
+- [Reset timing and carry-over question](../questions/questions.md#when-should-an-agent-clear-its-context-and-what-must-carry-over).
 - [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) and [Fork-and-Flush](../library/cai-2026-fork-and-flush.md) restart from the best candidate or the workspace on graded tasks.
 - Vendor guidance: [Anthropic on compaction and external notes](../library/rajasekaran-2025-effective-context-engineering.md).
 

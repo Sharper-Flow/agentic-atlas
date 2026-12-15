@@ -4,7 +4,7 @@ title = "Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents"
 source = "Cai, Z., Ziakas, C., Kontonis, V., Pearce, T., Sen, S., Krishnamurthy, A., Garg, S., Papailiopoulos, D. Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents. arXiv:2610.07447, 2026. https://arxiv.org/abs/2610.07447"
 kind = "preprint"
 date = "2026-10-05"
-topics = ["context", "state-concurrency-and-recovery", "orchestration"]
+topics = ["context", "state-concurrency-and-recovery", "orchestration", "cost-and-models"]
 related = ["tan-2026-scaling-discovery-requires-forgetting", "breunig-2026-state-of-context-engineering"]
 +++
 
@@ -20,40 +20,46 @@ related = ["tan-2026-scaling-discovery-requires-forgetting", "breunig-2026-state
 - Stale triggers: other harnesses or models; a working adaptive trigger.
 - Topics: [Context](../TOPICS.md#context),
   [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery),
-  [Orchestration](../TOPICS.md#orchestration).
+  [Orchestration](../TOPICS.md#orchestration),
+  [Cost and models](../TOPICS.md#cost-and-models).
 
 ## Evaluation setup
 
 Shared by every claim below; each claim links here rather than restating it.
 
-- Evaluation target: whether periodically forking an agent into branches with
-  fresh chat contexts, then continuing from the best branch, reaches a higher
-  graded score than single runs or best-of-4 at the same credit budget.
+- Evaluation target: the combined model-and-harness system: whether periodically
+  forking an agent into branches with fresh chat contexts, then continuing from
+  the best branch, reaches a higher graded score than single runs or best-of-4
+  at the same credit budget.
 - Method (abstract; section 4): branches keep the accumulated workspace but
   start with an empty chat context; each runs for a fixed horizon and the
   highest-scoring one continues. The main schedule is fixed: an initial round
   of four from empty workspaces, then fork-and-flush rounds at 33% and 66% of
   the budget, each branch getting about 6% of the total (section 4;
-  appendix D).
+  appendix D). Appendix G also describes some kernel and tinyCIFAR runs with
+  one round at 50%. Two of four branches receive a diversity prompt
+  (appendix I).
 - Baselines: single runs, and best-of-4 runs splitting the budget four ways.
   An ablation adds flush only (one branch, context cleared at each forced
   round) and fork only (four branches that keep the trunk's context)
-  (section 5.3, appendix A).
-- Harness and models: GitHub Copilot CLI v1.0.73 with the same tools, prompt
-  and workspace in every arm; GPT-5.6-terra (high reasoning) for 11 tasks and
+  (section 5.3, appendix A). Agents also periodically compact conversational
+  history, including in the baselines (section 7).
+- Harness and models: GitHub Copilot CLI v1.0.73 with the same tools, base prompt
+  and task workspace in every arm; GPT-5.6-terra (high reasoning) for 11 tasks and
   GPT-5.5 (extra-high) for kernel and tinyCIFAR (sections 2 and 5.1).
 - Tasks: 13 — nine from Frontier-CS, two from EdgeBench, a VLIW kernel task
   and a custom tinyCIFAR task (section 2; appendix B, table 4).
 - Runs: 8 single-run baselines per task; 5 fork-and-flush runs per task (4 on
   tinyCIFAR). Table 1 reports max, mean and s.d.
 - Run budget: matched in GitHub Copilot CLI credits per run, 6,000 to 100,000
-  per task, about 100 credits to US$1 (sections 2 and 5.1). A credit meters
+  per task, including 6,000 for Borden-inv, about 100 credits to US$1
+  (sections 2 and 5.1; table 4). A credit meters
   model tokens, not time. Table 4 reports, for single-run baselines only, the
   median working hours to reach the budget, excluding pauses (5 to 107 hours);
-  elapsed time is not compared across conditions.
+  these times do not establish a cross-arm time comparison.
 - Total effort: development runs exist (appendix D, table 5) but their total
-  cost is not reported; human effort and any repeated or discarded runs are
-  not reported; unknown.
+  cost is not reported; retries, discarded runs, human effort, accepted-result
+  counts and cost per accepted result are unknown.
 - Acceptance: each task's deterministic grader; the result is the best score
   over all lineages (section 2). No human review.
 - Source quality: limited. Methods are described publicly and the comparison
@@ -61,9 +67,9 @@ Shared by every claim below; each claim links here rather than restating it.
   Microsoft Research, with academic co-authors, and every arm uses the same
   Microsoft-owned Copilot CLI; the paper states no product claim, but the
   affiliation is noted. Limits: one harness, a fixed schedule, few runs per
-  task, and not peer-reviewed.
-- Artifacts and reproduction: no release found; independent reproduction
-  unknown.
+  task. Peer-review status is unknown.
+- Artifacts and reproduction: no code or data release found; artifact
+  functionality and independent reproduction are unknown.
 
 ## Evidence
 
@@ -103,12 +109,13 @@ Shared by every claim below; each claim links here rather than restating it.
   (appendix A, table 3).
 - Evidence and conditions: the ablation arms in the
   [evaluation setup](#evaluation-setup), at the matched credit budget, five
-  draws per method.
+  draws for each intervention except four flush-only draws on LLM-SQL; six to
+  eight single-run baselines per task (appendix A, table 3).
 - Source quality and rationale: limited; the most direct test of clearing
-  context in the paper, but with five draws per cell and task-specific
-  scales.
+  context in the paper, but with few draws per cell and task-specific scales.
 - Independent reproduction: unknown.
-- Applicability: as for the main comparison.
+- Applicability: 11 automatically graded research and optimization tasks;
+  software engineering judged by review or merge is not covered.
 - Limitations and unknowns: the average gain hides task-level losses; the
   normalized average depends on which methods are normalized together.
 - Relations: qualifies
@@ -130,7 +137,8 @@ Shared by every claim below; each claim links here rather than restating it.
 - Source quality and rationale: limited; small, unsystematic samples, as the
   authors say ("we did not systematically sweep all schedule parameters").
 - Independent reproduction: unknown.
-- Applicability: as for the main comparison.
+- Applicability: six automatically graded research and optimization tasks in
+  development runs; not a schedule test for reviewed software engineering.
 - Limitations and unknowns: evidence about these schedules on these tasks,
   not a rule for when to reset; no schedule was tuned for software
   engineering work.

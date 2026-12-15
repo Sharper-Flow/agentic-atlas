@@ -28,9 +28,9 @@ related = ["cai-2026-fork-and-flush", "breunig-2026-state-of-context-engineering
 
 Shared by every claim below; each claim links here rather than restating it.
 
-- Evaluation target: whether a team that restarts from its best candidate
-  with an empty context reaches a higher automatic task score than a single
-  agent or independent parallel agents.
+- Evaluation target: the combined model-and-harness system: whether a team that
+  restarts from its best candidate with an empty context reaches a higher
+  automatic task score than a single agent or independent parallel agents.
 - Method (section 3.1, figure 2): at the end of each round the agent discards
   its session and search state (candidate commits, scores and feedback),
   keeping only the best candidate and its score; a new agent starts with an
@@ -42,7 +42,8 @@ Shared by every claim below; each claim links here rather than restating it.
   team without forgetting, so the headline comparison does not isolate the
   reset from communication. The only continuing-team result is the
   30-proposal extension in table 3.
-- Harness and model: the Pi agent harness with DeepSeek V4.1 Flash (section 4).
+- Harness and model: the Pi agent harness, version unknown, with DeepSeek
+  V4.1 Flash (section 4).
 - Tasks (table 4, appendix A): AHC014 (heuristic programming, C++; each score
   is the mean over 30 official test cases), a VLIW kernel optimization task
   (cycles, lower is better), Frontier-CS Q171 and nanochat-autoresearch
@@ -51,19 +52,19 @@ Shared by every claim below; each claim links here rather than restating it.
   replicate; table 1 reports best and mean ± s.d. Differences are observed
   scores over three replicates, not tests of significance.
 - Run budget: the same total budget per configuration in the main comparison,
-  set in dollars per replicate (table 4; table 1 says "same total token
-  cost"). Token counts and wall-clock time per configuration are not
+  $20 per replicate except $40 for VLIW (table 4; table 1 says "same total
+  token cost"). Token counts and wall-clock time per configuration are not
   reported.
-- Total effort: development runs, discarded or repeated runs, human effort in
-  building tasks and prompts, and total cost of the study are not reported;
-  unknown.
+- Total effort: development runs, retries, discarded or repeated runs, human
+  effort, accepted-result counts, total study cost and cost per accepted result
+  are not reported; unknown.
 - Acceptance: each task's automatic score. No human review.
 - Source quality: limited. Methods and prompts are public (appendix B) and the
   main comparison holds the dollar budget fixed. Limits: one model, one
-  harness, four tasks, three replicates, a fixed schedule, no code release
-  stated, and not peer-reviewed.
-- Artifacts and reproduction: no code release stated; independent
-  reproduction unknown.
+  harness, four tasks, three replicates and a fixed schedule. Peer-review
+  status is unknown.
+- Artifacts and reproduction: no code release stated; artifact availability and
+  functionality and independent reproduction are unknown.
 
 ## Evidence
 
@@ -91,8 +92,8 @@ Shared by every claim below; each claim links here rather than restating it.
   [the same-state comparison](#from-the-same-plateaued-state-forgetting-gained-more-per-proposal-than-continuing-at-lower-spend).
   Gains generally shrink with each reset but not always: on Q171 the second
   gain (+4.7%) exceeded the first (+3.6%) (table 2). Parallel agents kept
-  improving on Frontier-CS (section 4.1). Cost per accepted result does not
-  apply, since no result is accepted or rejected.
+  improving on Frontier-CS (section 4.1). Accepted-result counts and cost per
+  accepted result are unknown.
 - Relations: supports
   [fork-and-flush beat single runs and best-of-4 at a matched budget](cai-2026-fork-and-flush.md#fork-and-flush-beat-single-runs-and-best-of-4-at-a-matched-budget)
   — an independent run with a different harness, model and combined method
@@ -108,10 +109,10 @@ Shared by every claim below; each claim links here rather than restating it.
   +4.5 ± 2.1% forgetting ($3.44); four parallel agents +1.9 ± 1.5% ($27.51)
   against +7.0 ± 3.3% ($13.97); team of four +1.4 ± 1.3% ($24.67) against
   +9.2 ± 6.9% ($15.32). Three replicates each.
-- Evidence and conditions: the same tasks, harness and model as the
-  [evaluation setup](#evaluation-setup), but this test holds the starting
-  state and proposal count fixed, not the dollar budget. Forgetting spent
-  less in every arm.
+- Evidence and conditions: AHC014 only, with the harness and model in the
+  [evaluation setup](#evaluation-setup). This test holds the starting state and
+  proposal count fixed, not the dollar budget. Forgetting discards search state
+  as well as session context and spent less in every arm.
 - Source quality and rationale: limited, but the most direct test of resetting
   in the paper, because the starting state is fixed and the team arm compares
   communication with and without forgetting. One task, three replicates, high
