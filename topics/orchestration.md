@@ -28,6 +28,15 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 - Human review roles and reviewer selection: [Microsoft review](../library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google review](../library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](../library/code-review/rigby-bird-2013-convergent-review-practices.md), and [review expertise](../library/code-review/mcintosh-2016-review-practices-software-quality.md).
 - Model review: [MapCoder](../library/code-review/islam-2024-mapcoder.md), [cross-model review](../library/code-review/xiang-2026-cross-model-code-review.md), and [Claude Code reviewer subagent](../library/code-review/claude-code-best-practices-review.md).
 
+## Should structure be held in code, written by the model, or evolved?
+
+The [orchestration structure synthesis](../syntheses/orchestration-structure.md) compares these; the [research question](../questions/questions.md#should-the-structure-of-agent-work-be-held-in-code-written-by-the-model-or-evolved) remains open.
+
+- Held in code: [Planning-as-Routing](../library/orchestration/oota-2026-planning-as-routing.md) found plans given as context were often not followed, while executors that held them were; [GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md) ran a manager and workers through files on disk.
+- Written by the model: [OOPMAS](../library/orchestration/cheng-2026-oopmas.md) generated a workflow per query and lost to a fixed one with a weak model; Anthropic's [dynamic workflows](../library/orchestration/anthropic-2026-dynamic-workflows.md) and [code execution with MCP](../library/orchestration/anthropic-2025-code-execution-with-mcp.md) are vendor guidance without measurements.
+- Evolved: [AFlow](../library/orchestration/zhang-2024-aflow.md) searched workflows with a held-out test split; [SICA](../library/orchestration/robeyns-2025-self-improving-coding-agent.md) edited its own code; [continual harness evolution](../library/orchestration/zhao-2026-continual-harness-evolution.md) lost earlier task types when evolution moved on.
+- Whether to split: [Attention Tax, Handoff Tax](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md) measured when fresh agents with notes beat one long context; Cognition's [2025](../library/orchestration/cognition-2025-dont-build-multi-agents.md) and [2026](../library/orchestration/cognition-2026-multi-agents-working.md) positions moved to a single writer with advisory agents.
+
 ## What happens when guards and control flow interact?
 
 - [Python SDK parallel input checks](../library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)

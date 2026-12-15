@@ -90,6 +90,14 @@ Copy this form into the register; replace prompts with supported details.
   results. None measures the complete accepted-change cost for Advance.
   The [human supervision comparison](../syntheses/human-supervision.md#best-supported-answer)
   examines the human-time component separately.
+  On one synthetic sequential task, fresh agents passing notes beat one
+  long-context agent at matched per-step budgets
+  ([Anchan and Sen](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md#a-chain-of-fresh-agents-beat-one-long-context-agent-on-a-20--to-100-step-ledger-task)),
+  and a code-run manager and worker loop raised coding pass rates at about
+  three times the cost
+  ([GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#the-scaffold-roughly-tripled-cost-but-some-scaffolded-cheaper-models-beat-a-frontier-single-call-at-lower-cost));
+  neither counts accepted changes. See the
+  [orchestration structure synthesis](../syntheses/orchestration-structure.md#agreement-and-conflict).
 - Evidence needed: matched single-loop, parallel-reader and parallel-writer
   comparisons with equal acceptance criteria, actual request sizes and serving
   costs, all attempts, integration, verification, rework and human effort.
@@ -142,3 +150,24 @@ Copy this form into the register; replace prompts with supported details.
   access.
 - Reopen if: new evidence or changed conditions materially challenge a
   scoped answer.
+
+## Should the structure of agent work be held in code, written by the model, or evolved?
+
+- Topic: [Orchestration](../TOPICS.md#orchestration),
+  [Cost and models](../TOPICS.md#cost-and-models).
+- Status: open.
+- Evidence: the [orchestration structure synthesis](../syntheses/orchestration-structure.md#best-supported-answer).
+  With mid-size models, structure held in an executor was kept and helped
+  more than a plan given as context, but the models chose planning modes no
+  better than a fixed preference. Per-query generated workflows beat fixed
+  ones with strong models and lost with a weak one, without a described
+  held-out split. Evolved harnesses gained on the tasks used to select them
+  and lost much of that performance when evolution moved to another task
+  type. All results are benchmark scores; none counts accepted changes.
+- Evidence needed: on held-out repository tasks, a comparison of a fixed
+  code-held workflow, a model-written per-task workflow and an evolved
+  workflow, with the same models and acceptance criteria, counting all
+  attempts, cost and human review; and a test of whether rules an evolving
+  harness promotes from one task type harm others.
+- Reopen if: a model-written or evolved workflow beats a fixed one on
+  held-out professional tasks at equal or lower cost per accepted change.
