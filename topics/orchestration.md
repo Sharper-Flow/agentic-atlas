@@ -13,6 +13,7 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 
 ## How should work and checks be ordered?
 
+- Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
 - [Operator attention scheduling](../library/human-supervision/chien-operator-attention-scheduling.md) compares queue designs in simulated robot rescue; missed victims and false positives differed in opposite directions.
 - [Foundation order](../library/charcoal/04-foundation-order.md)
 - [Research and elicitation loops](../library/charcoal/08-research-and-elicitation-loops.md)
@@ -28,17 +29,26 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 - Human review roles and reviewer selection: [Microsoft review](../library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google review](../library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](../library/code-review/rigby-bird-2013-convergent-review-practices.md), and [review expertise](../library/code-review/mcintosh-2016-review-practices-software-quality.md).
 - Model review: [MapCoder](../library/code-review/islam-2024-mapcoder.md), [cross-model review](../library/code-review/xiang-2026-cross-model-code-review.md), and [Claude Code reviewer subagent](../library/code-review/claude-code-best-practices-review.md).
 
+## Do parallel teams and periodic restarts beat a single run?
+
+- [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) compares a single agent, parallel agents and a communicating team with resets at a matched dollar budget; the team led on all four tasks, but no full-budget matched team without resets was run.
+- [Fork-and-Flush](../library/cai-2026-fork-and-flush.md) forks fresh-context branches and continues the best; forking alone helped slightly more than clearing context alone.
+- Vendor guidance: [Anthropic on sub-agents with clean contexts](../library/rajasekaran-2025-effective-context-engineering.md).
+
 ## What happens when guards and control flow interact?
 
 - [Python SDK parallel input checks](../library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
 - [Python SDK per-tool checks](../library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - Proposal: [a rejected request still caused a tool call](../patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call).
 - Anti-pattern: [compressing away control flow](../anti-patterns/compressing-away-control-flow.md).
+- Agent handoffs as a security boundary: [multi-agent CaMeL](../library/security-and-trust/peters-gill-2026-multi-camel.md#individually-secured-agents-were-still-hijacked-at-an-agent-boundary) found that securing each agent did not secure the tree. The [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-content-hold.md) compares it with single-agent designs; its [open question](../questions/questions.md#when-does-a-structural-boundary-against-untrusted-content-hold-and-at-what-utility-cost) remains open.
 - First-hand cases: [repetition guard and strict loop instructions](../experiences/goost-loop-guard.md), [task loop](../experiences/advance-task-loop.md), [research templates](../experiences/advance-research-templates.md), and [worker report identity](../experiences/concord-report-identity.md).
 
 ## What does delegation cost?
 
 The first-hand [coordination scope case](../experiences/concord-coordination-scope.md) includes a [delegation cutoff](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope). The case does not measure universal time savings or cost per accepted result. The [human-supervision comparison](../syntheses/human-supervision.md) likewise leaves the accepted-change cost threshold unknown; its [open question](../questions/questions.md#when-does-another-concurrent-coding-agent-stop-saving-human-time-per-independently-accepted-change-at-equal-quality) describes the missing measurement.
+
+- Vendor rationale: [why OpenCode made delegation asynchronous](../library/opencode-2-0-announcement.md#let-the-primary-agent-keep-working-during-delegation). The announcement reports no cost or outcome measurement.
 
 ## Advance v2 (December 2026)
 

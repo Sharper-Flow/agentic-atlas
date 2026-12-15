@@ -23,6 +23,9 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 
 ## Interpret checks and their limits
 
+- Synthesis: [did the tool run?](../syntheses/did-the-tool-run.md) distinguishes turn exit, action and check timing.
+- Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
+- Anti-pattern: [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md).
 - [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) measures repository-rule effects in one agent setup, not enforcement.
 - [Agent tooling: selection and feedback](../library/charcoal/10-agent-tooling.md)
@@ -57,6 +60,7 @@ The [independent verification synthesis](../syntheses/independent-verification.m
 - [Review mandate](../library/human-supervision/he-review-mandate.md) reports falling human review coverage and rising reviewer load at one enterprise, not review quality.
 - [Cognitive forcing](../library/human-supervision/bucinca-cognitive-forcing.md) reports less agreement with wrong suggestions in a simulated decision aid, without restoring unaided accuracy on those items.
 - [Beginners and generated code](../library/human-supervision/zi-beginners-llm-code.md) compares students' prompt and generated-code output predictions, not expert review.
+- [Expert and novice debugging](../library/human-supervision/jeffries-expert-novice-debugging.md) compares ten programmers debugging human-written Pascal, not agent output.
 - [AutoAnalysis](../library/human-supervision/vaccaro-autoanalysis.md) synthesizes generative-AI collaboration studies; its AI-alone subset may not represent the full corpus.
 - [Jagged frontier](../library/human-supervision/dellacqua-jagged-frontier.md) reports lower assisted correctness but greater persuasiveness on one preselected consultant task.
 - Human review: [Microsoft](../library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google](../library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](../library/code-review/rigby-bird-2013-convergent-review-practices.md) and [coverage, discussion and expertise](../library/code-review/mcintosh-2016-review-practices-software-quality.md).
@@ -83,6 +87,12 @@ not observed production failures.
 - First-hand design history: [design walks and a local gate](../experiences/advance-checks-design-walks.md); [fourteen walkthrough cases](../experiences/advance-checks-walkthrough-cases.md); [gap finding](../experiences/advance-intent-gap-finding.md); [piece contracts and current basis](../experiences/advance-execution-design.md#piece-contracts-and-current-basis); [governance joins remained proposals](../experiences/advance-governance-design.md#example-joins-and-invalidation-remained-proposals).
 - First-hand design history: [independent-acceptance hypothesis (H09)](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers); [hidden-test protection question](../experiences/advance-agreements.md#later-answers-and-working-proposals); [independent-validation questions](../experiences/advance-questions.md#foundational-questions-crosswalk); [architecture joins exposed by composition](../experiences/advance-architecture-design.md#joins-exposed-by-composition).
 - Lesson: [scope changes](../lessons/advance-scope-changes.md).
+
+## Do agents game the checks they can edit?
+
+The [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-content-hold.md) compares these studies with injection defenses.
+
+- [EvilGenie](../library/security-and-trust/gabor-2025-evilgenie.md) and [escalation channels](../library/security-and-trust/gomez-2026-escalation-channels.md): reward hacking against editable and defective tests. [Nasr et al.](../library/security-and-trust/nasr-2025-attacker-moves-second.md) on evaluating defenses against adaptive attackers.
 
 ## Adjacent guides
 
