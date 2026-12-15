@@ -4,7 +4,7 @@ Topics: [Intent](../TOPICS.md#intent), [State, concurrency and recovery](../TOPI
 
 ## Context
 
-Goost and Advance were successive attempts to support agent-assisted development. The project owner recalls dissatisfaction with stock OpenCode, the Claude Code CLI and specification tooling such as GitHub Spec Kit, and reluctance to trust a large externally built harness such as oh-my-openagent. This is firsthand recollection of motivation, not a public incident report, evidence of adoption or a finding about those tools. Acceptance criteria for the transition and who applied them are unknown.
+Goost and Advance were successive attempts to support agent-assisted development. The project owner recalls dissatisfaction with stock OpenCode, the Claude Code CLI and specification tooling such as GitHub Spec Kit, and reluctance to trust a large externally built harness. This is firsthand recollection of motivation, not a public incident report, evidence of adoption or a finding about those tools. Acceptance criteria for the transition and who applied them are unknown.
 
 ## Choices and rationale
 

@@ -28,21 +28,39 @@ instead retained the refusal while clearing replayable pending parts; its
 [probe](https://github.com/Sharper-Flow/concord/pull/1865) reported that
 follow-up prompts completed without creating a worker.
 
+In Concord's [stale-registry case](../experiences/concord-refusal-replay.md#example-a-stale-registry-blocked-its-own-recovery),
+[issue 1408](https://github.com/Sharper-Flow/concord/issues/1408) reported a
+check that refused every workflow action on a work item, including the contract
+replacement its own refusal named as recovery. The
+[repair](https://github.com/Sharper-Flow/concord/pull/1411) admitted that
+replacement for the item's own stale pin only; the item's next actions still
+did not offer it, so callers had to know to request it. A
+[later retrospective](https://github.com/Sharper-Flow/concord/blob/e18e7b6be0693652dbc08c572fcf4161bd92e61c/.concord/docs/lessons/2026-10-01-a-recurring-defect-shape-needs-root-cause-analys.md#L3-L22)
+reported about 17 such dead ends in four days and traced them to admission
+rules maintained by hand in four or more places. It does not establish that
+issue 1408 was among them.
+
 ## Applying the lesson
 
 Test both a fresh refusal and an already-stuck session: refuse the unauthorized
 operation, preserve its reason, then submit an ordinary follow-up and verify
-completion without an unauthorized worker. Concord's repair reports this check
-through unit tests and the probe. Also inject partial cleanup failure and check
-that a subsequent refusal can retry safely; the repair orders its writes for
-that case, but no cited report tests it. Keep destructive or ambiguous
-recovery with the operator. Independent recovery paths add maintenance and
-must not become an unguarded second mutation route.
+completion without an unauthorized worker. Concord's replay repair reports this
+check through unit tests and the probe. Also inject partial cleanup failure and
+check that a subsequent refusal can retry safely; the replay repair orders its
+writes for that case, but no cited report tests it. Check that the recovery
+route appears where callers look for next actions: an admitted but
+unadvertised route still depends on outside knowledge. When fixes keep adding
+one exception per report, compare the reports for a shared cause before adding
+another. Keep destructive or ambiguous recovery with the operator. Independent
+recovery paths add maintenance and must not become an unguarded second
+mutation route.
 
 ## Evidence and confidence
 
 The sources are project reports and commits, not independent reproductions.
-Concord's synthetic-provider probe covers one host version; the full local
+The stale-registry repair reports unit tests, and the retrospective is the
+authors' own account of a shared cause. Concord's synthetic-provider probe
+covers one host version; the full local
 adapter suite timed out. The refusal predates Concord's
 [October 30 retirement of its worker launcher](https://github.com/Sharper-Flow/concord/pull/2168),
 so the repair describes a historical interface. Whether Advance's affected

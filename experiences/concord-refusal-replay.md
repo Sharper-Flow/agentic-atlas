@@ -101,3 +101,5 @@ cause across the two examples.
 ## Derived lessons
 
 The repair retained the refusal while clearing replayable pending parts, supporting [recovery that leaves the next ordinary operation usable](../lessons/recover-after-refusal.md#observations-and-explanation). The reported probe covers one host version and a synthetic provider.
+
+The stale-registry repair admitted recovery without advertising it, supporting the same lesson's [discoverability check](../lessons/recover-after-refusal.md#applying-the-lesson). The retrospective's shared cause is the authors' account and is not shown to cover this issue.

@@ -6,8 +6,9 @@ Topics: [Orchestration](../TOPICS.md#orchestration), [State, concurrency and rec
 
 In January 2026, Goost, an OpenCode plugin and instruction set, tried two
 responses to agents that repeated themselves: an automatic guard that aborted
-repetitive responses, and instructions for multi-phase commands. Commit dates
-are UTC. The environment and who applied the instructions are unknown.
+repetitive responses, and instructions for multi-phase commands. The apply
+command those instructions tightened had treated its invocation as contract
+approval since December 2025. Commit dates are UTC. The environment and who applied the instructions are unknown.
 Evidence was checked on 2026-12-15 UTC.
 
 ## Choices and rationale
@@ -57,7 +58,14 @@ mechanism or cite a reproduction.
 
 ### Situation
 
-The January 14 [proposal](https://github.com/JRedeker/goost/blob/ee02a5dde9420b233e2298a8cbcfb8eb0668ee05/openspec/changes/archive/2026-01-14-soften-apply-enforcement/proposal.md#L5-L24)
+On December 30, 2025, a
+[confirmation change](https://github.com/JRedeker/goost/commit/71c93abe0276fef076fc6d01be0dc22b79eb7c1f)
+removed the apply command's request to confirm its generated contract. The
+change stated that invoking the command was implicit approval because the
+specification provided the contract; a separate quick-contract command kept
+explicit confirmation because its criteria were inferred. The January 12
+planning change then required a tool call as the next output after the
+contract. The January 14 [proposal](https://github.com/JRedeker/goost/blob/ee02a5dde9420b233e2298a8cbcfb8eb0668ee05/openspec/changes/archive/2026-01-14-soften-apply-enforcement/proposal.md#L5-L24)
 described apply instructions that lost final criteria confirmation, forbade
 explanation in the name of avoiding loops, and required red/green evidence even
 for typos. The authors said that blanket evidence rule could cause unnecessary
@@ -94,3 +102,5 @@ interference mechanism or loop outcomes.
 ## Derived lessons
 
 The reported Bash interference qualifies [guard and recovery design](../lessons/recover-after-refusal.md#observations-and-explanation): a control can obstruct ordinary work. The evidence does not distinguish an unsuitable guard idea from a faulty hook scope.
+
+The confirmation episode is one reversal of an approval shortcut, with stated friction but no measured outcome, so it does not yet warrant its own lesson.

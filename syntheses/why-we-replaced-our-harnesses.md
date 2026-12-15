@@ -1,8 +1,8 @@
 # Why we replaced our harnesses
 
 What work did the harness leave to the person running it? Goost tried to keep
-agents on task, but one rule took away the operator's last chance to correct
-the task. Advance gave work more structure, yet operators still
+agents on task, but its apply command skipped the operator's last check of the
+success criteria. Advance gave work more structure, yet operators still
 had to decide which status to believe and how to clean up finished work.
 Concord set out to settle who owned each fact. It too could leave people
 with finished work they could neither accept nor restart.
@@ -21,10 +21,11 @@ not an assessment of third-party tools. A later proposal drew inspiration from
 OpenSpec, a different tool from GitHub Spec Kit.
 
 Goost made success criteria immutable so an agent couldn't finish early by
-rewriting its own to-do list. But to stop endless planning, the instructions
-required a tool call immediately after displaying the contract. The operator
-[lost the chance to correct the criteria](../experiences/goost-loop-guard.md#example-strict-apply-instructions-lost-human-confirmation)
-before they became binding. Goost restored confirmation. It also removed a
+rewriting its own to-do list. But its apply command treated invocation as
+approval of the generated criteria, and a later anti-loop rule required a tool
+call immediately after displaying them. The authors wrote that users
+[lost their last chance to verify the criteria](../experiences/goost-loop-guard.md#example-strict-apply-instructions-lost-human-confirmation)
+before they became immutable. Goost restored confirmation. It also removed a
 [repetition guard](../experiences/goost-loop-guard.md#example-a-repetition-guard-gave-way-to-narrower-failure-tracking)
 after its hook reportedly interfered with Bash.
 
