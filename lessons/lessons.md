@@ -18,7 +18,32 @@ harmful mechanisms. A lesson is not an owner-approved decision.
 
 ## Index
 
-Add each note under a heading named for its subject map heading.
+### Context
+
+- [Instructions lose executable steps](preserve-executable-instructions.md)
+- [Resume restores status but not working context](restore-working-state.md)
+
+### Intent
+
+- [A replacement must address the actual boundary](replace-the-boundary.md)
+
+### Decision governance
+
+- [Duplicate controls create conflicting authority](retire-duplicate-controls.md)
+
+### Verification
+
+- [A grader passes the wrong thing](check-the-grader.md)
+- [Evidence loses its subject or producer](transport-evidence-identity.md)
+
+### State, concurrency and recovery
+
+- [Multiple writers disagree about one fact](one-writer-per-fact.md)
+- [A necessary refusal leaves work stuck](recover-after-refusal.md)
+
+### Cost and models
+
+- [Human cleanup hides the cost](count-operator-work.md)
 
 ## Template
 

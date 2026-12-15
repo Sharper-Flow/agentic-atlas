@@ -15,6 +15,8 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [Human supervision and concurrent coding agents](human-supervision.md) —
   throughput, self-reported burden and the missing accepted-change cost.
 - [Do repository context files help coding agents?](do-repository-context-files-help-coding-agents.md) — [Context](../TOPICS.md#context)
+- [Why we replaced our harnesses](why-we-replaced-our-harnesses.md) — selected
+  cases from Goost through Concord, including repairs and their limits.
 
 ## Compact template
 

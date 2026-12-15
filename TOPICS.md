@@ -26,6 +26,12 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
 - [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
 - [Do repository context files help coding agents?](syntheses/do-repository-context-files-help-coding-agents.md)
+- Cases: [instruction budget](experiences/goost-instruction-budget.md),
+  [truncated report](experiences/advance-report-truncation.md),
+  [resume context](experiences/concord-resume-context.md),
+  [missing screenshot requirement](experiences/concord-instruction-pilot.md).
+- Lessons: [preserve executable instructions](lessons/preserve-executable-instructions.md),
+  [restore working state](lessons/restore-working-state.md).
 
 ## Intent
 
@@ -40,6 +46,9 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Constraints by role: design choices and local obligations](library/charcoal/12-constraints-by-role.md)
 - [Charcoal’s guide to agentic coding context](library/charcoal/README.md)
 - [CAFE(S)](library/houck-2026-cafes-context-quality.md)
+- Cases: [inferred check results](experiences/goost-contract-checks.md),
+  [Goost to structured work](experiences/goost-to-advance.md).
+- Lesson: [replace the boundary](lessons/replace-the-boundary.md).
 
 ## Decision governance
 
@@ -50,6 +59,7 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Constraints by role: design choices and local obligations](library/charcoal/12-constraints-by-role.md)
 - [Plans versus durable docs: keep knowledge with a continuing use](library/charcoal/14-plans-versus-durable-docs.md)
 - [How a cited finding can miss the decision it should inform](library/charcoal/concern-and-evidence-linkage.md)
+- Lesson: [retire duplicate controls](lessons/retire-duplicate-controls.md).
 
 ## Orchestration
 
@@ -64,6 +74,13 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - [Agent pitfall and recovery proposal](patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call)
 - [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
+- Cases: [repetition guard](experiences/goost-loop-guard.md),
+  [task loop](experiences/advance-task-loop.md),
+  [research templates](experiences/advance-research-templates.md),
+  [worker report identity](experiences/concord-report-identity.md),
+  [coordination scope](experiences/concord-coordination-scope.md).
+- Anti-pattern: [compressing away control flow](anti-patterns/compressing-away-control-flow.md).
+- Synthesis: [why we replaced our harnesses](syntheses/why-we-replaced-our-harnesses.md).
 
 ## Human supervision
 
@@ -93,6 +110,13 @@ and the [open question](questions/questions.md#how-are-results-independently-che
 - [GNU grep exit status](library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception)
 - [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
 - [CLI pitfall proposal](patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation)
+- Cases: [unresolvable test ID](experiences/advance-evidence-handoff.md),
+  [review baseline digest](experiences/concord-review-baseline.md),
+  [inferred check results](experiences/goost-contract-checks.md),
+  [missing screenshot requirement](experiences/concord-instruction-pilot.md).
+- Lessons: [check the grader](lessons/check-the-grader.md),
+  [transport evidence identity](lessons/transport-evidence-identity.md).
+- Question: [independent checking and escalation](questions/questions.md#how-are-results-independently-checked-and-escalated).
 
 ## Information organization
 
@@ -108,6 +132,7 @@ and the [open question](questions/questions.md#how-are-results-independently-che
 - [Skill discovery pitfall proposal](patterns/agent-pitfalls.md#skill-the-relevant-instruction-is-never-loaded)
 - [Meta precomputed context files](library/ganeriwal-2026-meta-precomputed-context-files.md)
 - [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
+- Case: [manual cleanup](experiences/advance-manual-cleanup.md).
 
 ## State, concurrency and recovery
 
@@ -118,6 +143,15 @@ and the [open question](questions/questions.md#how-are-results-independently-che
 - [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
 - [MCP recovery proposal](patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry)
 - [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
+- Cases: [workflow store](experiences/advance-workflow-store.md),
+  [archive state disagreement](experiences/advance-archive-state.md),
+  [overlapping recovery tools](experiences/advance-recovery-tools.md),
+  [Advance to Concord](experiences/advance-to-concord.md),
+  [parallel migration](experiences/concord-parallel-migration.md),
+  [refusal replay](experiences/concord-refusal-replay.md),
+  [post-commit checkpoint](experiences/concord-durable-acknowledgement.md).
+- Lessons: [one writer per fact](lessons/one-writer-per-fact.md),
+  [recover after refusal](lessons/recover-after-refusal.md).
 
 ## Cost and models
 
@@ -131,6 +165,9 @@ See [accepted outcomes versus passing checks](syntheses/feedback-and-acceptance.
 - [Lost in the Middle](library/liu-2024-lost-in-the-middle.md)
 - [Context Rot](library/hong-2025-context-rot.md)
 - [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
+- Cases: [registry cost](experiences/concord-registry-cost.md),
+  [delegation cutoff and coordination cost](experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope-and-risk).
+- Lesson: [count operator work](lessons/count-operator-work.md).
 
 ## Security and trust
 
