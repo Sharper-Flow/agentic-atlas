@@ -27,7 +27,7 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - Concord report: [Impact propagation](../library/concord/impact-propagation.md) separates keyed notices from acknowledgment and freshness checks.
 - Concord report: [Workflow composition](../library/concord/workflow-composition.md) compares independent recovery with parent/child execution.
 - First-hand case: [parallel sessions moved cost onto one machine](../experiences/host-parallel-load.md), adding maintenance latency to the [host tuning case](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
-- [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md) measures what a successor coding agent rediscovers after takeover.
+- First-hand case: [deployed was not the same as in effect](../experiences/host-unverified-effects.md), including nightly maintenance that kept failing while about 210 GB accumulated.
 
 ## Integrate parallel work
 
@@ -58,6 +58,7 @@ and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
 ## Recover after interruption or refusal
 
 - [Interruption timing](../library/human-supervision/bailey-iqbal-interruption-timing.md) reports shorter resumption lag at previously identified low-workload boundaries in prescribed tasks.
+- [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md) measures what a successor coding agent rediscovers when it takes over an interrupted task.
 - First-hand cases: [overlapping recovery tools](../experiences/advance-recovery-tools.md), [refusals that blocked recovery](../experiences/concord-refusal-replay.md), [post-commit checkpoint](../experiences/concord-durable-acknowledgement.md).
 - Lesson: [recover after refusal](../lessons/recover-after-refusal.md).
 - SQLite documents [reader-blocked WAL checkpoints](../library/sqlite-wal.md#a-reader-can-prevent-wal-checkpoint-completion-and-reset), the mechanism behind the post-commit checkpoint case.

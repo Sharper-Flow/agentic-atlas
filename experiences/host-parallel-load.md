@@ -62,16 +62,28 @@ Before the latency bound, an automatic run delayed startup by 10 minutes
 
 ## Example: Local savings changed the cost boundary
 
+### Situation
+
 The [host tuning case](opencode-host-tuning-across-a-major-upgrade.md#choices-and-rationale)
-records two related choices: turning off per-session language servers and the
-1.x formatter, and turning off context pruning after a measurement showed it
-multiplied prompt-cache writes
+records why the host turned off per-session language servers and the 1.x
+formatter, and why it turned off context pruning after a measurement showed
+pruning multiplied prompt-cache writes
 ([pruning](opencode-host-tuning-across-a-major-upgrade.md#example-pruning-tool-output-multiplied-cache-writes)).
-The host records add one framing to the language-server choice: an earlier
-decision had concerned which language server to run, and the July 20 change
-turned the question into whether to run one per session at all. Both choices
-moved cost from one meter, such as context or memory per session, to another,
-such as quota or shared processes.
+An earlier host decision had concerned which language server to run.
+
+### Action
+
+On July 20 the host replaced the per-session language servers and the
+formatter with one shared search service and command-line checks. On
+August 14 it turned context pruning off.
+
+### Observed consequence
+
+The July 20 change turned the question from which language server to run into
+whether to run one per session at all. Each change moved cost between meters:
+the language-server change traded memory in every session for one shared
+service, and turning pruning off accepted larger contexts to cut cache writes.
+The supplied records do not measure either change's net cost.
 
 ## Outcome and cost
 

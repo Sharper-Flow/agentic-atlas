@@ -44,7 +44,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - First-hand proposal: Advance's [context budget](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness) defined request measures with illustrative caps, not accepted thresholds.
 - Organization and cost: [code cleanliness](../library/trivedi-2026-code-cleanliness-coding-agents.md), [progressive disclosure](../library/cochran-2026-progressive-disclosure-wiki.md) and [RepoRepair](../library/pan-2026-reporepair.md), compared in the [organization synthesis](../syntheses/does-organizing-code-and-records-change-agent-cost-or-correctness.md).
 - Concord report: [Code Mode discovery benchmark](../library/concord/code-mode-benchmark.md) compares scripted request bytes, not model reliability or billing.
-- First-hand cases: [Advance's instruction budgets](../experiences/advance-instruction-budget.md) and [Concord's helper standing context](../experiences/concord-standing-load.md) report bytes, lines or tokens, not task outcomes.
+- First-hand cases: [Advance's instruction budgets](../experiences/advance-instruction-budget.md) and [Concord's helper standing context](../experiences/concord-standing-load.md) report bytes, lines or tokens, not task outcomes. [Advance's mechanism culls](../experiences/advance-mechanism-culls.md#example-a-duplicate-runtime-hint-was-reverted) include an author's estimate that a duplicate runtime hint cost about 80 tokens per turn.
 - [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md) compares the tokens a successor agent spends under different handoffs.
 
 ## Resets and spend

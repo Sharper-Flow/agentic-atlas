@@ -19,6 +19,10 @@ not an owner-approved decision.
 
 ## Index
 
+### Decision governance
+
+- [Proving the document instead of the behaviour](proving-the-document-instead-of-the-behaviour.md)
+
 ### Orchestration
 
 - [Compressing away control flow](compressing-away-control-flow.md)

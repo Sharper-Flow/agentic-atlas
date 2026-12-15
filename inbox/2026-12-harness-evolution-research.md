@@ -201,5 +201,9 @@ Not curated in this pass; candidates for later intake.
   the [context-files question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost)
   now covers per-role standing instructions.
 - Reading guides in `topics/` list the new records, cases, lesson, anti-pattern and synthesis under their subject questions.
+- Overlap resolved: the [parallel-load case](../experiences/host-parallel-load.md)
+  keeps only host facts absent from the existing
+  [host tuning case](../experiences/opencode-host-tuning-across-a-major-upgrade.md)
+  and links that case for the shared incidents, CPU count and pruning measurement.
 - Remaining gap: no source measures operator time and accepted changes for
   coding agents under different approval or handoff designs.

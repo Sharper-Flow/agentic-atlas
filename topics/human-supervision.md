@@ -11,6 +11,7 @@ Start with the [human-supervision comparison](../syntheses/human-supervision.md)
 - [UNAGI](../library/human-supervision/savelieva-unagi.md) reports tracking ratings and objective-dependent scores in short coding blocks; tasks and order confound session-count comparisons.
 - [Developers as managers](../library/human-supervision/chou-developers-as-managers.md) observes checking and task switching in short workplace sessions, without measuring agent capacity.
 - [Review mandate](../library/human-supervision/he-review-mandate.md) reports rising review load and falling human review coverage at one enterprise; concurrent agents were not measured.
+- First-hand case: [agent status kept being rebuilt](../experiences/agent-status-visibility.md) across terminal markers and harness views as one owner followed parallel sessions; it does not show which surface improves supervision.
 
 ## How can supervisory capacity be modeled?
 
@@ -43,7 +44,6 @@ Start with the [human-supervision comparison](../syntheses/human-supervision.md)
 - [Pop-up fatigue](../library/human-supervision/bravo-lillo-2014-pop-up-fatigue.md): repeated dialogs reduced responses to a changed instruction in an artificial task.
 - [User-authored permission policies](../library/human-supervision/yan-2026-permission-policies.md): in a simulated agent study, policies cut prompts but blocked less overreach and did not reliably cut intervention time.
 - First-hand cases: [Goost confirmation](../experiences/goost-loop-guard.md#example-strict-apply-instructions-lost-human-confirmation) and [Concord's approval boundary](../experiences/concord-approval-boundary.md); lesson: [name the operator's checkpoints and let agents work between them](../lessons/keep-autonomy-between-checkpoints.md). See the [approval-class question](../questions/questions.md#does-narrowing-operator-approval-to-a-few-classes-preserve-oversight-quality-or-does-familiarity-erode-it).
-- First-hand case: [agent status kept being rebuilt](../experiences/agent-status-visibility.md) across terminal markers and harness views; it does not show which surface improves supervision.
 
 ## What does delegation cost?
 
