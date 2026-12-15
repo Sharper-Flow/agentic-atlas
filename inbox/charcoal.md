@@ -22,14 +22,72 @@ The existing glossary distinguishes the harness, independent verification and
 an accepted result; no new definition is needed.
 
 The [197 register entries](../library/charcoal/sources.md#reference-leads-from-charcoal)
-are retained as cited leads. The [Agent Skills specification](../library/agent-skills-specification.md#skill-metadata-precedes-body-instructions)
-already has an Atlas record; the register citation is not a second review.
-New primary-source reviews are deferred:
-the supplied material groups some publications and often reports other
-reviewers’ accounts. This intake did not independently evaluate those originals
-or reproduce the studies. Repeated reports of a result are not replications.
+are cited leads, not a count of vetted studies. The initial intake checked
+Charcoal’s reports. The follow-up below tracks the originals Atlas separately
+read or already holds. Repeated reports of a result are not replications.
 
-## Dispositions
+## Original-source follow-up
+
+The follow-up prioritizes claims that change a recommendation about when to
+ask, what to preserve, or what counts as proof. Each record names the sections
+or tables Atlas checked, the conditions tested, and what the result cannot
+establish. Atlas did not rerun these experiments. The other register leads are
+deferred; their presence in the register does not verify a claim.
+
+### Original records added
+
+- [ReqClarifyBench](../library/chen-2026-reqclarifybench.md) — checked the
+  draft and clarification comparisons; used the paper’s prose, not the
+  figure cells, for the harness result.
+- [Ambig-SWE](../library/vijayvargiya-2026-ambig-swe.md) — checked missed
+  clarification and the prose-reported interaction results; the fraction of
+  full-information performance is not a percentage-point gain.
+- [SWE-Clar](../library/li-2026-swe-clar.md) — checked benchmark pass rates
+  and the clarify-before-coding comparison; simulated clients did not accept
+  the work on behalf of the original clients.
+- [Investigating Test Overfitting on SWE-bench](../library/ahmed-2026-test-overfitting.md)
+  — checked hidden failures among generated-test passes, not among all tasks.
+- [NL2Repo-Bench](../library/ding-2026-nl2repo-bench.md) — checked the
+  one-model comparison where agents saw the suite used for scoring.
+- [Type-Error Ablation and AI Coding Agents](../library/krishnamurthi-2026-type-error-ablation.md)
+  — checked the seeded repair comparison and its limits.
+- [Language-server feedback](../library/barber-2026-language-server-feedback.md)
+  — checked the practitioner’s submission-gate experiment in the pinned report.
+- [Pyrefly feedback report](../library/nilsen-2026-pyrefly-feedback.md)
+  — checked the reported behavior; the source does not consistently attribute
+  its numerical improvement to a benchmark.
+- [ExecCritic](../library/tao-2026-execcritic.md) — checked the fixed repair
+  agent’s results with different sources of tests.
+- [Generative Compilation](../library/mundler-sasahara-2026-generative-compilation.md)
+  — checked functionality and compiler errors separately in the full-text mirror.
+- [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md)
+  — checked benchmark runs and the separate assessment of SWE-chat summaries.
+- [Governance Decay](../library/chen-2026-governance-decay.md) — checked the
+  synthetic policy-retention comparisons; no real-world violation rate follows.
+- [Are Harnesses Worth the Cost?](../library/jain-2026-harness-cost.md) —
+  checked the original acceptance criterion and API-equivalent cost estimates.
+- [Specify First, Code Later](../library/sacout-2026-spec-driven-coding.md) —
+  checked the publisher PDF, including the single-call baseline and the
+  difference between weighted scores and full passes.
+- [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) — checked
+  the distinct samples used for the rule-set comparison and individual ablations.
+
+### Existing original records reused
+
+- [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md),
+  [Context Rot](../library/hong-2025-context-rot.md),
+  [CAFE(S)](../library/houck-2026-cafes-context-quality.md) and
+  [Meta’s context-file report](../library/ganeriwal-2026-meta-precomputed-context-files.md)
+  — the Charcoal chapters summarize these sources; they do not add another run.
+- [Agent Skills specification](../library/agent-skills-specification.md#skill-metadata-precedes-body-instructions)
+  — already curated; the register citation is not a second review.
+
+The [feedback and acceptance synthesis](../syntheses/feedback-and-acceptance.md)
+links the checked comparisons. [Who checks and escalates?](../questions/questions.md#how-are-results-independently-checked-and-escalated)
+remains open: the studies do not isolate check ownership, feedback timing and
+human review cost in the same design. No glossary change is needed.
+
+## Dispositions for the supplied Charcoal documents
 
 - [Charcoal’s guide to agentic coding context](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/README.md) — curated: [Choose what the agent must know before a decision](../library/charcoal/README.md#choose-what-the-agent-must-know-before-a-decision)
 - [Task briefs: name the outcome and its proof](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md) — curated: [Binding interfaces helped on SWE-bench Pro](../library/charcoal/01-task-briefs.md#binding-interfaces-helped-on-swe-bench-pro)

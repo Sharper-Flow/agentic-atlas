@@ -14,7 +14,7 @@ related = ["charcoal-greenfield-context"]
 
 Source: [Charcoal report](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md). Last checked: 2026-12-14.
 
-The evidence below comes from the published Charcoal report. Atlas checked the report, not the underlying studies or runs. Independent reproduction is unknown. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
+The evidence below comes from the published Charcoal report. Atlas also read the primary Ahmed paper linked below; other underlying studies and runs were not checked. Independent reproduction is unknown. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
 
 Topics: [Verification](../../TOPICS.md#verification), [Orchestration](../../TOPICS.md#orchestration).
 
@@ -47,7 +47,7 @@ For 145 merged pull requests in SciPy, Qiskit and pandas, Charoosaei et al. foun
 
 ### Passing visible tests can hide acceptance failures
 
-On SWE-bench, Ahmed et al. found that 21.8% of Claude 3.7 Sonnet and 33.0% of GPT-4o patches passing issue-generated tests failed hidden tests. After refining against generated tests, the figures rose to 25.5% and 35.9%. Charcoal checked table 1. No study Charcoal cites compares human- and agent-authored acceptance tests on the same changes.
+On 449 TDD-bench Verified Python issues, Ahmed et al. found that among patches passing issue-generated tests, 50/229 Claude 3.7 Sonnet and 58/176 GPT-4o patches failed hidden gold or relevant regression tests. With refinement, the counts were 64/251 and 71/198. The passing subsets differ between setups; see the [primary study](../ahmed-2026-test-overfitting.md#generated-test-passes-included-hidden-test-failures) for methods and limitations. No study Charcoal cites compares human- and agent-authored acceptance tests on the same changes.
 
 [Charcoal, line 21](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L21); [Ahmed et al.](https://arxiv.org/abs/2511.16858).
 
