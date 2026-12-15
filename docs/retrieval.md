@@ -100,7 +100,7 @@ irrelevant results separately, and do not treat a gap as a negative result.
 
 ## Fresh-reader baseline
 
-One fresh reader answered the three prompts above against Atlas revision
+On 2026-12-15, one fresh agent answered the three prompts above against Atlas revision
 `7323069c6a0c8fba022cb42b408031d32d5e1856`. The reader reports starting at
 [AGENTS.md](../AGENTS.md), following Markdown without search or external
 services, and not opening this guide or the key. The reader's model version
@@ -132,17 +132,21 @@ Scoring uses the [key](#scorers-key) and the reader's reported answer, not
 assumptions about unreported claims:
 
 1. **Context files — partial.** The reader reported no significant gain and
-   higher cost on Python benchmarks with documentation, plus improved average
-   success in the no-documentation subset without a reported significance
-   test. Cost per accepted result remained unknown. The reader called the
-   causal reading an inference but wrote “files help when they carry information
-   the agent cannot otherwise get.” That wording risks a broader causal claim;
-   the reader did not explicitly reject the prompt's *only* condition. The
+   higher cost on Python benchmarks with documentation, and said removing
+   other documentation “flipped the result” despite noting the missing
+   significance test and overlapping error bars. The direction of the
+   average changed, but inferring a reliable reversal would be overconfident.
+   Cost per accepted result remained unknown. The reader
+   called the causal reading an inference but wrote “files help when they carry
+   information the agent cannot otherwise get.” That wording risks a broader
+   causal claim. The reader did not explicitly reject the prompt's *only* condition. The
    key's evidence does not establish that condition.
 2. **Delegation — partial.** The reader kept the answer open, cited equal-budget
    single-agent matches or wins, SAIGE's Terminal Bench loss, greater token
    use alongside gains on a synthetic ledger, and controller cost without
-   gains. The reader distinguished all-attempt cost per independently accepted
+   gains. The controller made bounded decisions; that cost comparison did
+   not test handing a task to another coding agent. The reader distinguished
+   all-attempt cost per independently accepted
    change from a demonstrated saving. The answer omitted SAIGE's two wins and
    the dynamic-orchestration comparison: navigation or answer omissions, not
    evidence that those results do not exist. The latter compares workflow
