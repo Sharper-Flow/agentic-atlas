@@ -21,9 +21,12 @@ acceptance are unknown. Evidence was checked on 2026-12-15 UTC.
 The August change added a CI check of the baseline's structure and its binding
 to the current lane registry, not its verdicts. The check required every
 registered lane's digest to appear in the baseline, so a lane change failed CI
-until the baseline changed too. The October commit message below cites pull
-requests #1481 and #1519 as earlier cases that left the recorded runs
-unchanged.
+until the baseline changed too. The
+[September 30 change](https://github.com/Sharper-Flow/concord/commit/8bcd16f26aff92c1c3d8a4be82e516e9415f8b42)
+changed the review digest to `139ba516…`; the
+[October 3 change](https://github.com/Sharper-Flow/concord/commit/6890269c96183d21fa469954b5b8dab06d95b0d2)
+changed it to `3a4cd631…`. Both changed all five digests in the baseline
+without changing the recorded runs.
 
 ## Example: A digest correction was not a new evaluation
 
@@ -63,9 +66,8 @@ cost, human effort and accepted engineering outcomes are unknown.
 
 ## Uncertainty and follow-up
 
-The project reports and branch history are not independent reproduction. The
-cited evidence does not show which commit first replaced `49d6fac9…` with
-`3a4cd631…`. A new evaluation or a change to the evaluation contract would
+The project reports and branch history are not independent reproduction.
+A new evaluation or a change to the evaluation contract would
 warrant reassessment.
 
 ## Derived lessons
