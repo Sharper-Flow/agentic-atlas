@@ -12,6 +12,7 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - Lesson: [count operator work](../lessons/count-operator-work.md).
 - First-hand case: [registry cost](../experiences/concord-registry-cost.md).
 - Research: [cross-model review cost and regressions](../library/code-review/xiang-2026-cross-model-code-review.md).
+- Model choice for checks: [Correlated errors](../library/verification/kim-2025-correlated-errors.md) found that different models often chose the same wrong answer on multiple-choice questions; [TestSuiteBench](../library/verification/egashira-2026-testsuitebench.md#higher-reasoning-effort-raised-mutation-score-at-higher-cost) reports one model's mutation score rising with reasoning effort, from $0.45 to $2.40 per instance.
 
 ## Context, tools and task setup
 
