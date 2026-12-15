@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd3
 kind = "research report"
 date = "2026-12-11"
 topics = ["orchestration", "cost-and-models"]
-related = []
+related = ["oota-2026-planning-as-routing"]
 +++
 
 # Advance research on code orchestration and model slots
@@ -19,6 +19,8 @@ Checked 2026-12-14 at the pinned revision. The report [presents](https://github.
 ### Process compliance is not the same as optimal task structure
 
 The [report](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/orchestration-and-model-slots/01-code-as-orchestration-evidence.md#L20-L24) grades M the claim that agents follow a process held in code more reliably than one written in the prompt. In SOPBench (arXiv 2503.08669; 7 synthetic service domains, 903 test cases), models given the procedure in the prompt passed 33.3% to 76.1% of cases. One added line of time pressure cut o4-mini-high from 93.7% to 37.4% on a tested subset. In Blueprint First (arXiv 2508.02721), an expert-written procedure run as code scored 67.7 against 57.6 for function calling with the same model on τ-bench; the report grades it L-M. These separate studies support concern about prompted compliance, not a universal fixed workflow. The report cites vendor advice that agents beat fixed workflows on open-ended tasks. Model-written test cases, one model and vendor-affiliated authors limit transfer to software work. Independent reproduction and artifact functionality were not checked.
+
+A separate primary study, [Oota et al.](../../orchestration/oota-2026-planning-as-routing.md#generic-agents-often-did-not-keep-the-structure-of-a-plan-they-had-written), **supports** this report's claim from different tasks: plans given only as context were often not kept, while executors that held the structure in code kept it by construction.
 
 ### Crystallization has an uncontrolled operational precedent
 
