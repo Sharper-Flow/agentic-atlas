@@ -17,9 +17,9 @@ or patterns.
 
 ## Worked guides
 
-- [Delegate or work directly](delegation.md#worked-decision-two-independent-documentation-repairs).
-- [Compare cost per accepted result](cost-per-accepted-result.md#worked-decision-compare-two-repair-workflows).
-- [Design AGENTS.md](designing-agents-md.md#worked-example).
+- [Delegate or work directly](delegation.md#worked-decision-two-independent-documentation-repairs): weigh parallel repairs against handoffs and review.
+- [Compare cost per accepted result](cost-per-accepted-result.md#worked-decision-compare-two-repair-workflows): count failed attempts and human time.
+- [Design AGENTS.md](designing-agents-md.md#worked-example): separate standing rules from guidance for specific tasks.
 - [Choose code or model judgment](capability-design.md#worked-decision-deterministic-code-or-model-judgment).
 - [Decide whether a tool or skill earns its complexity](capability-design.md#worked-decision-does-a-tool-or-skill-earn-its-complexity).
 - [Diagnose repeated agent mistakes](agent-pitfalls.md#diagnose-repeated-agent-mistakes).

@@ -77,9 +77,12 @@ Check a reader's claims against their cited notes, not just their links.
    denominators are passing subsets of Python benchmark patches, not all
    tasks, and neither test pass is human acceptance. Counterevidence to a
    blanket claim that more checking is always beneficial: a
-   [seeded-fault comparison](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider)
-   reports a fresh-context verifier finding more faults than the builder's
-   tests, but its release gate blocked a correct program in 14 of 15 units;
+   [summary of a seeded-fault comparison](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence)
+   reports 85.1% detection by the builder's tests, 95.4% by a fresh-context
+   verifier using the same model and 85.1% with another provider's model
+   **instead**, not in addition. The replacement model was weaker, so the
+   study does not isolate a provider effect. The two-phase release gate
+   blocked a correct program in 14 of 15 units. The
    [two accounts](../syntheses/advance-delegation-and-verification.md#best-supported-answer)
    describe one small study, not independent replications, and the synthesis
    warns that a separate checker can share wrong requirements. The

@@ -13,7 +13,7 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - [Document where to change and what must remain true](../library/charcoal/06-architecture-documentation.md)
 - [Select rules for standing attention](../library/charcoal/09-agent-rules.md)
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) compares rule sets and individual rules in one screened Python benchmark.
-- Synthesis: [which agent rules help?](../syntheses/which-agent-rules-help.md). Proposal: [design repository agent instructions](../patterns/designing-agents-md.md#worked-example).
+- Synthesis: [Which agent rules help?](../syntheses/which-agent-rules-help.md) Proposal: [design repository agent instructions](../patterns/designing-agents-md.md#worked-example).
 - [Separate plans from durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [Charcoal's guide to coding context](../library/charcoal/README.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)

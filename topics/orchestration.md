@@ -18,7 +18,7 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - [Foundation order](../library/charcoal/04-foundation-order.md)
 - [Research and elicitation loops](../library/charcoal/08-research-and-elicitation-loops.md)
 - [Ambig-SWE](../library/vijayvargiya-2026-ambig-swe.md) distinguishes deciding when to ask from resolving a task after a prompted interaction.
-- Synthesis: [when should a coding agent clarify?](../syntheses/when-to-clarify.md).
+- Synthesis: [When should a coding agent clarify?](../syntheses/when-to-clarify.md)
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)

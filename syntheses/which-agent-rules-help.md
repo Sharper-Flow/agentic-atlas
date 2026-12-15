@@ -33,8 +33,8 @@ individual comparisons were not significant. The comparison of prohibitions
 and positive instructions depends on the authors' chosen threshold.
 In [experiment 1](../library/zhang-2026-agent-rules.md#curated-and-random-rules-tied-in-a-screened-comparison),
 curated and random rules both passed 63.8% versus 50.0% without rules on 58
-screened tasks; no difference was significant. Both experiments belong to
-one study, not two independent replications.
+screened tasks; no difference was significant. The experiments answer
+different questions within one study.
 
 Whole-file comparisons ask a different question. The
 [repository-context synthesis](do-repository-context-files-help-coding-agents.md#agreement-and-conflict)
@@ -55,10 +55,10 @@ Zhang's individual rules or establish a contradiction.
 Vijayvargiya et al. [report in table 2](../library/vijayvargiya-2026-ambig-swe.md#strong-prompting-reduced-missed-clarification-for-some-models-and-worsened-it-for-others)
 that stronger clarification prompting reduced misses for Claude Sonnet 4
 and Claude Haiku 3.5 and increased them for Deepseek-v2. For Llama 3.1 70B
-it reduced misses while unnecessary interactions rose. This measures detection
-of synthetic ambiguity, not
-an AGENTS.md rule ablation; percentage denominators are not specified in the
-Atlas record.
+it reduced misses while unnecessary interactions rose. The study tests
+whether models notice deliberately underspecified requests, not what happens
+when a rule is removed from AGENTS.md. The Atlas record does not give the
+denominators for these percentages.
 
 Camassa and Shiller [report in section 3.1](../library/camassa-2026-instruction-induction-conflict.md#every-model-tested-shifted-toward-the-contrary-pattern-in-at-least-some-conditions-at-different-points)
 that every tested model shifted away from an explicit instruction in
