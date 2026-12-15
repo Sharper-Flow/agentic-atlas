@@ -18,7 +18,7 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 ## Who decides, and how is authority bounded?
 
 - A [design history of bounded authority and promotion](../experiences/advance-agreements.md#example-bounded-authority-and-promotion) records owner-approved directions and provisional mechanisms, not an operational result.
-- A separate [ownership and silent intent proposal](../experiences/advance-intent-ownership-and-silence.md) leaves ambiguous ownership unresolved. Advance never approved its proposed narrowing of the owner's reservation over choices the contract leaves silent.
+- [Who decides when a contract leaves a choice open?](../experiences/advance-intent-ownership-and-silence.md) Advance proposed letting agents decide in areas they owned. The records show no approval for that change and leave disputed ownership unresolved.
 - The [governance design case](../experiences/advance-governance-design.md) examines authority, schema inconsistencies and untested joins. Its examples are design artifacts, not implementation evidence.
 - [Decision rounds and status](../experiences/advance-questions.md#decision-rounds-and-status) distinguish approved working proposals from validation and a later proposed reclassification.
 
