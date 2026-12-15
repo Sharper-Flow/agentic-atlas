@@ -26,6 +26,7 @@ Terms: [Effect](../concepts/glossary.md#effect) · [Refusal](../concepts/glossar
 - An Advance [research report](../library/advance/execution/piece-contracts.md) describes how a newly applicable rule can be absent from a prior read set. Its proposed agent-harness controls are untested analogies.
 - The [scope-change lesson](../lessons/advance-scope-changes.md) draws a design-review caution from paper walkthroughs, not a measured failure rate.
 - Concord report: [Mechanism hardening](../library/concord/mechanism-hardening.md) compares authority, storage concurrency and checkpoint boundaries across durable-execution and agent-state systems.
+- Concord's [parallel-work provenance proposal](../library/concord/expedited-parallel-work.md#provenance-need-not-imply-blocking-or-decomposition) distinguishes a non-blocking origin link from a dependency; its effect was not measured.
 - Concord report: [Impact propagation](../library/concord/impact-propagation.md) separates keyed notices from acknowledgment and freshness checks.
 - Concord report: [Workflow composition](../library/concord/workflow-composition.md) compares independent recovery with parent/child execution.
 - First-hand case: [parallel sessions moved cost onto one machine](../experiences/host-parallel-load.md), adding maintenance latency to the [host tuning case](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
