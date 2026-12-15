@@ -21,6 +21,10 @@ and the [glossary](concepts/glossary.md) alongside this map.
 
 `orchestration` — How is work split, coordinated and adapted?
 
+- [Python SDK parallel input checks](library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
+- [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
+- [Agent pitfall and recovery proposal](patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call)
+
 ## Human supervision
 
 `human-supervision` — When can one person follow several agents, spot trouble
@@ -33,13 +37,23 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 
 `verification` — How are results independently checked and escalated?
 
+- [GNU grep exit status](library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception)
+- [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
+- [CLI pitfall proposal](patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation)
+
 ## Information organization
 
 `information-organization` — How do naming and hierarchy support navigation?
 
+- [Skill metadata](library/agent-skills-specification.md#skill-metadata-precedes-body-instructions)
+- [Skill discovery pitfall proposal](patterns/agent-pitfalls.md#skill-the-relevant-instruction-is-never-loaded)
+
 ## State, concurrency and recovery
 
 `state-concurrency-and-recovery` — How does work persist, run in parallel and resume?
+
+- [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
+- [MCP recovery proposal](patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry)
 
 ## Cost and models
 
@@ -48,6 +62,8 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 ## Security and trust
 
 `security-and-trust` — How do boundaries hold when outside content is untrusted?
+
+- [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 
 ## Adoption
 
