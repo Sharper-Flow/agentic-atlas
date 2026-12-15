@@ -8,7 +8,9 @@ Terms: [Harness](../concepts/glossary.md#harness) · [Host](../concepts/glossary
 
 ## Choose and examine tooling
 
-- [Public repository survey](../inbox/2026-12-public-repository-landscape.md) separates peer research indexes from workflow tools and benchmark evidence.
+- [Audit a submitted run](../library/swe-bench-2026-mini-gemini-run.md#one-instance-joins-submission-patch-and-recorded-verdict) from one agent trace through the predicted patch to the recorded tests.
+- [Public repository survey](../inbox/2026-12-public-repository-landscape.md): what to borrow or test from [peer indexes](../inbox/2026-12-public-repository-landscape.md#priorities-peer-knowledge-collections), [workflows](../inbox/2026-12-public-repository-landscape.md#adjacent-workflow-repositories-and-experience), and [benchmark artifacts](../inbox/2026-12-public-repository-landscape.md#harnesses-traces-and-measurement). Includes uncurated leads and exclusions.
+- [Which parts of specification workflows are worth keeping?](../syntheses/what-to-keep-from-spec-workflows.md) compares exercise results with what teams used and retired.
 - [Agent tooling: selection, feedback and exposure cost](../library/charcoal/10-agent-tooling.md)
 - [Charcoal’s tool surface: server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)

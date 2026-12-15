@@ -36,6 +36,7 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 
 ## Clarify before generating, and check more than the outcome
 
+- [Specification workflows](../syntheses/what-to-keep-from-spec-workflows.md#agreement-and-conflict): distinguish a mistaken premise shared by tests and code from a valid scenario lost during archiving.
 - [ClarifyGPT](../library/intent/mu-2024-clarifygpt.md) uses disagreement among sampled programs as the trigger for asking.
 - [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): a presence check on a summary is not a safety check.
 - [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): deterministic grading of prohibited actions found missed controls that completion scores hide.
@@ -43,6 +44,7 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 
 ## Interpret checks and their limits
 
+- [A SWE-bench artifact audit](../library/swe-bench-2026-mini-gemini-run.md#one-instance-joins-submission-patch-and-recorded-verdict) matched the submitted patch to the stored test verdict. Reading the log is not a new test run.
 - Synthesis: [did the tool run?](../syntheses/did-the-tool-run.md) distinguishes turn exit, action and check timing.
 - Synthesis: [rule text and enforcement](../syntheses/rule-text-and-enforcement.md) distinguishes test passes under guidance from prevention at tool calls; the [comparison remains open](../questions/questions.md#when-does-enforcing-a-rule-prevent-more-violations-than-stating-it).
 - Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.

@@ -8,10 +8,24 @@ collection fit, popularity and evidential strength are separate judgments.
 The search did not find a large, established exact Atlas equivalent in this
 sample; that says nothing conclusive about the whole web.
 
-Use [Awesome Loop Engineering](#bounded-index-sample) to find original work,
-deusyu/harness-engineering to compare reading routes, and
-[run artifacts](#harnesses-traces-and-measurement) to study what a harness
-actually recorded. None warrants a bulk import.
+## What to take from the sample
+
+- **Building a collection:** borrow the [peers' checks](#priorities-peer-knowledge-collections),
+  not their ratings. Count papers separately from software, trace each entry
+  to its original, and test the link checker on known failures.
+- **Choosing a workflow:** compare [what teams kept](../syntheses/what-to-keep-from-spec-workflows.md)
+  with [what a tool can enforce](#adjacent-workflow-repositories-and-experience).
+  A prompt, a configured tool list, and a refusal in code answer different questions.
+- **Comparing agents:** [follow one task through the evidence](#harnesses-traces-and-measurement).
+  Separate the initial attempt, retries, test verdict, and human acceptance.
+  Include setup costs before projecting savings to short runs.
+
+These are proposals, not adoption decisions. The rows cover named candidates,
+not every search hit or every file. “Deferred” means no separate curated
+record, not that the source has nothing to teach. The [search record](#search-record)
+describes selection. The follow-up read selected original documents, data,
+and code on 2026-12-15; Atlas did not run upstream software or reproduce the
+reported experiments.
 
 ## Priorities: peer knowledge collections
 
@@ -22,13 +36,17 @@ stars/forks as observed in this search.
 | Source and snapshot | Disposition and next action |
 | --- | --- |
 | [Awesome Loop Engineering](https://github.com/ChaoYue0307/awesome-loop-engineering), 64/9; [v0.11.0](https://github.com/ChaoYue0307/awesome-loop-engineering/releases/tag/v0.11.0) 2026-10-24, default commit Dec 13 | Deferred as a source record; used as a discovery index. Its pinned [resource table](https://github.com/ChaoYue0307/awesome-loop-engineering/blob/7543e0b69cdd46b3cbde8bd567796b14c23fcdbc/data/resources.csv) has 1,022 data rows, all with `source_line`, and 1,022 distinct canonical URLs. The table assigns A/B/C to 863/140/19 rows; these are the author's judgments, not Atlas evidence grades. Deduplicate original URLs and DOIs; do not import the table. |
-| [PurCL/ASE](https://github.com/PurCL/ASE/tree/4c7dfc7b04c6e5c37dee91e148aa3f64d132dbdb), 645/44, Jul 17 | Deferred: authors report 1,663 proceedings papers. Cross-check searches against [venues](https://github.com/PurCL/ASE/blob/4c7dfc7b04c6e5c37dee91e148aa3f64d132dbdb/data/venues.json) and [labels](https://github.com/PurCL/ASE/blob/4c7dfc7b04c6e5c37dee91e148aa3f64d132dbdb/data/labeldata/labeldata.json). No root license was found; use links only. |
-| [deusyu/harness-engineering](https://github.com/deusyu/harness-engineering/tree/a17cbfc0d3455bec00a9cb42c9b3bd0a29086564), 6,358/552, Dec 13 | Deferred: closest structural peer in this sample, with concepts, thinking, practice, references and feedback. Compare navigation. An English README is available; substantive assessment of the Chinese body remains open. |
-| [Dive into Claude Code](https://github.com/VILA-Lab/Dive-into-Claude-Code/tree/3f309448822848004352489f404cfe02160b3bd4), 2,284/341, Dec 7 | Deferred: [architecture analysis](https://github.com/VILA-Lab/Dive-into-Claude-Code/blob/3f309448822848004352489f404cfe02160b3bd4/docs/architecture.md) covers version 2.1.88 and links an [arXiv paper](https://arxiv.org/abs/2604.14228). Check provenance and rights before assessing mechanisms; no code copied. |
-| [lopopolo/harness-engineering](https://github.com/lopopolo/harness-engineering/tree/226c8d35fb6ea3ed55467753dba6dea2b5fd5778), 2,785/280, Jul 18 | Deferred historical design archive: source register, proof documents and review playbook merit comparison. Two July 18 commits; quiet for roughly five months, so not a current-maintenance exemplar. |
-| [ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering/tree/d502c4e5cd7768938de4e7d51089210c2a360893), 5,372/1,014, Dec 14 | Deferred: harvest original-source leads and examine the verification-gates template, not the list as proof. |
-| [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering/tree/fe2c4ebd2010aa877b504e141437729296c934e8), 27,190/3,141, Nov 24 | Deferred: teaching material, not evidence that its practices work. |
-| [Picrew/awesome-agent-harness](https://github.com/Picrew/awesome-agent-harness), 2,032/293, last push Nov 4 | Deferred: implementation-first discovery lead. |
+| [PurCL/ASE](https://github.com/PurCL/ASE/tree/4c7dfc7b04c6e5c37dee91e148aa3f64d132dbdb), 645/44, Jul 17 | Deferred: compare the reported 1,663 papers with 1,666 keys in the [labels](https://github.com/PurCL/ASE/blob/4c7dfc7b04c6e5c37dee91e148aa3f64d132dbdb/data/labeldata/labeldata.json). Grouping by `type` gives 29 software entries, three blogs, and nine without a type. Normalize case and check [venue coverage](https://github.com/PurCL/ASE/blob/4c7dfc7b04c6e5c37dee91e148aa3f64d132dbdb/data/venues.json) before counting studies. No root license found; link only. |
+| [deusyu/harness-engineering](https://github.com/deusyu/harness-engineering/tree/a17cbfc0d3455bec00a9cb42c9b3bd0a29086564), 6,358/552, Dec 13 | Deferred: the Chinese [register](https://github.com/deusyu/harness-engineering/blob/a17cbfc0d3455bec00a9cb42c9b3bd0a29086564/references/articles.md) defines an article as a numbered heading and excludes tracked products. All 79 numbers occurred once. Publish the counting rule next to the count; pair failed checks with a [repair path](https://github.com/deusyu/harness-engineering/blob/a17cbfc0d3455bec00a9cb42c9b3bd0a29086564/concepts/02-mechanical-enforcement.md). Neither establishes article quality. |
+| [Dive into Claude Code](https://github.com/VILA-Lab/Dive-into-Claude-Code/tree/3f309448822848004352489f404cfe02160b3bd4), 2,284/341, Dec 7 | Deferred: reuse the [architecture questions](https://github.com/VILA-Lab/Dive-into-Claude-Code/blob/3f309448822848004352489f404cfe02160b3bd4/docs/architecture.md) about reasoning, execution paths, default permissions, and limiting resources. The v2.1.88 account and [paper](https://arxiv.org/abs/2604.14228) are related, not independent confirmation. Atlas did not inspect the third-party code snapshot or establish its provenance. |
+| [lopopolo/harness-engineering](https://github.com/lopopolo/harness-engineering/tree/226c8d35fb6ea3ed55467753dba6dea2b5fd5778), 2,785/280, Jul 18 | Deferred historical example: [source register](https://github.com/lopopolo/harness-engineering/blob/226c8d35fb6ea3ed55467753dba6dea2b5fd5778/sources/README.md) separates link, snapshot, retrieval date, review date, and rights. [Validation](https://github.com/lopopolo/harness-engineering/blob/226c8d35fb6ea3ed55467753dba6dea2b5fd5778/sources/scripts/validate_manifest.py) checks artifact paths. Borrow the distinctions, not private evidence or an assumption of ongoing maintenance. |
+| [ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering/tree/d502c4e5cd7768938de4e7d51089210c2a360893), 5,372/1,014, Dec 14 | Deferred: the [verification template](https://github.com/ai-boost/awesome-harness-engineering/blob/d502c4e5cd7768938de4e7d51089210c2a360893/templates/VERIFICATION_GATES.md) suggests probing a nonexistent path alongside a real one. If both return the same success page, status alone cannot verify the link. A checklist is not proof the check ran. |
+| [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering/tree/fe2c4ebd2010aa877b504e141437729296c934e8), 27,190/3,141, Nov 24 | Deferred: compare [audit severity and repair hints](https://github.com/walkinglabs/learn-harness-engineering/blob/fe2c4ebd2010aa877b504e141437729296c934e8/tools/audit-harness.sh) with [case-specific expectations](https://github.com/walkinglabs/learn-harness-engineering/blob/fe2c4ebd2010aa877b504e141437729296c934e8/skills/harness-creator/evals/evals.json). Try distinguishing blocking failures from suggestions. Teaching examples do not demonstrate better outcomes. |
+| [Picrew/awesome-agent-harness](https://github.com/Picrew/awesome-agent-harness), 2,032/293, last push Nov 4 | Deferred: [catalog checks](https://github.com/Picrew/awesome-agent-harness/blob/e7e8f8d268f7ac5311b778832327e4be2f555507/scripts/verify_catalog.py) compare duplicate links and language editions. Tie results to a revision: the [October 8 report](https://github.com/Picrew/awesome-agent-harness/blob/e7e8f8d268f7ac5311b778832327e4be2f555507/reports/verification/2026-10-08.md) predates November changes. A 403 leaves content unverified. |
+
+One concrete check of the checker: Awesome Loop's [offline fixture](https://github.com/ChaoYue0307/awesome-loop-engineering/blob/7543e0b69cdd46b3cbde8bd567796b14c23fcdbc/scripts/check_url_checker.py)
+expects a retry after a transient server error but not after a permanent 404.
+That tests error classification, not whether a cited page supports the claim.
 
 Other peer dispositions: defer [VoltAgent/awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers) (1,946/221, Dec 13; overlaps PurCL), [tmgthb/Autonomous-Agents](https://github.com/tmgthb/Autonomous-Agents) (1,397/103, Jun 24 despite a daily badge), [EmpathYang/Proactive-AI-for-Superintelligent-Agents](https://github.com/EmpathYang/Proactive-AI-for-Superintelligent-Agents) (34/1, Oct 30; adjacent papers), [wquguru/harness-books](https://github.com/wquguru/harness-books) (3,296/396, Apr 19), and [DeepSoftwareAnalytics/Awesome-Issue-Resolution](https://github.com/DeepSoftwareAnalytics/Awesome-Issue-Resolution) (89/4, Nov 24; narrower topic). Reject [walkinglabs/awesome-harness-engineering](https://github.com/walkinglabs/awesome-harness-engineering) as overlapping and [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) as a plugin catalog, despite its 60,052 stars.
 
@@ -47,15 +65,17 @@ matches, not screened literature.
 
 | Original source | Disposition |
 | --- | --- |
-| [Governance Decay](https://arxiv.org/abs/2606.22528) | Duplicate: DOI/arXiv check found the [existing Atlas record](../library/chen-2026-governance-decay.md). |
-| [Addressable Recall Compaction](https://arxiv.org/abs/2607.25066), catalog [line 1355](https://github.com/ChaoYue0307/awesome-loop-engineering/blob/7543e0b69cdd46b3cbde8bd567796b14c23fcdbc/README.md#L1355) | Deferred: abstract checked; inspect methods, full text, artifact scope and applicability before curation. |
-| [MemTxn](https://arxiv.org/abs/2607.27834), catalog [line 1363](https://github.com/ChaoYue0307/awesome-loop-engineering/blob/7543e0b69cdd46b3cbde8bd567796b14c23fcdbc/README.md#L1363) | Deferred: abstract checked; inspect methods, full text, artifact scope and applicability before curation. |
+| [Governance Decay](https://arxiv.org/abs/2606.22528) | Duplicate: reuse the [counterfactual summary comparison](../library/chen-2026-governance-decay.md#removing-the-rule-from-an-otherwise-identical-summary-caused-the-violations). Remove and restore one rule in otherwise identical summaries and score the resulting action, not just the text. These were simulated tasks. |
+| [Addressable Recall Compaction](https://arxiv.org/abs/2607.25066), catalog [line 1355](https://github.com/ChaoYue0307/awesome-loop-engineering/blob/7543e0b69cdd46b3cbde8bd567796b14c23fcdbc/README.md#L1355) | Deferred after full-text review: keep references to omitted tool output. Test exact reconstruction separately from whether the agent chooses the right reference. Compare [LongBench results](https://arxiv.org/html/2607.25066v1#Sx5.T1) with the [budget sweep](https://arxiv.org/html/2607.25066v1#A2.T8): at the smallest budget a sliding window beat ARC on Qwen3-32B. No implementation verified. |
+| [MemTxn](https://arxiv.org/abs/2607.27834), catalog [line 1363](https://github.com/ChaoYue0307/awesome-loop-engineering/blob/7543e0b69cdd46b3cbde8bd567796b14c23fcdbc/README.md#L1363) | Deferred after full-text review: persist the visible key-to-version map, reopen after recovery, and compare the whole map. [Table 4](https://arxiv.org/html/2607.27834v1#Sx4.T4) reports no failures in 272 controlled runs at 64 active and 16 affected keys, not concurrent-fault coverage. [Ordered token matching](https://arxiv.org/html/2607.27834v1#Sx4.T1) tests source wording, not truth. |
 | [Agentic Code Review in the Terminal](https://arxiv.org/abs/2607.16740), catalog [line 1096](https://github.com/ChaoYue0307/awesome-loop-engineering/blob/7543e0b69cdd46b3cbde8bd567796b14c23fcdbc/README.md#L1096) | Curated in [Atlas](../library/code-review/charoenwet-2026-terminal-agent-review.md): in a 362-task benchmark, two terminal reviewers matched historical human comments more often than five static reviewers; two other terminal reviewers did not uniformly outperform. Phase token costs differ, but the study does not establish human acceptance or total cost per accepted result. Methods and artifacts are listed in the record. |
 
 Before this batch, Atlas found no existing record for the latter three arXiv
 identifiers in git-tracked library, inbox, syntheses or questions. Index
 classifications and titles are discovery aids, not independently established
-findings.
+findings. For terminal review, track matched comments, confirmed defects,
+and accepted fixes separately. The [phase analysis](../library/code-review/charoenwet-2026-terminal-agent-review.md#planning-and-validation-were-associated-with-benchmark-outcomes-not-shown-to-cause-them)
+does not justify cutting validation when unsuccessful tasks use more of it.
 
 ## Adjacent workflow repositories and experience
 
@@ -65,13 +85,13 @@ controls. Stars/forks and default-branch dates are snapshots.
 
 | Source | Disposition and evidence to seek |
 | --- | --- |
-| [Superpowers](https://github.com/obra/superpowers), 337,974/30,184, Dec 12 | Deferred: [pinned subagent skill](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/SKILL.md) asks for independent acceptance by prompt; that alone is not an enforcement boundary. |
-| [Spec Kit](https://github.com/github/spec-kit), 155,583/13,961, Dec 14 | Deferred: distinguish templates from the actual [`workflows/speckit/workflow.yml`](https://github.com/github/spec-kit/blob/main/workflows/speckit/workflow.yml) runner before judging gates. |
-| [OpenSpec](https://github.com/Fission-AI/OpenSpec), 77,099/5,283, Dec 14 | Curated: [historical archive-overwrite report](https://github.com/Fission-AI/OpenSpec/commit/fef961f6e3e21fadc20074b2042d47d578936821) and [Atlas record](../library/openspec-2025-archive-overwrite.md). A maintainer [closed a separate report of scenario loss as fixed](https://github.com/Fission-AI/OpenSpec/issues/1246#issuecomment-5049852581); Atlas did not verify the latest release. |
-| [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD), 56,709/6,269, Dec 13 | Deferred: inspect multi-reviewer prompt triage and actual execution. |
-| [Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model), 27,195/2,029, Dec 14 | Deferred: [design critic protocol](https://github.com/google/elephant-goldfish-model/blob/2718d152bacfe5ca7ae0f271b5585017f7709d09/agents/design_critic.md); trace host tool grants before calling it read-only. |
-| [GSD Core](https://github.com/open-gsd/gsd-core), 12,255/891, Dec 13 on `next` | Deferred: examine the workstream-local state machine and actual gates. |
-| [Spec Kitty](https://github.com/spec-kitty/spec-kitty), 1,778/205, Dec 15, 4.x prerelease | Deferred: trace artifacts and acceptance CLI to actual gates. |
+| [Superpowers](https://github.com/obra/superpowers), 337,974/30,184, Dec 12 | Deferred: the [subagent skill](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/SKILL.md) prompts independent acceptance; [verification guidance](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md) asks for fresh command evidence. Test reported results against exit status and output; prompts alone do not enforce either step. |
+| [Spec Kit](https://github.com/github/spec-kit), 155,583/13,961, Dec 14 | Deferred: the [workflow](https://github.com/github/spec-kit/blob/88a1d6ca2c67abb2b0069bd3e77b1d869582a76d/workflows/speckit/workflow.yml) selects abort on rejection. The [CLI gate](https://github.com/github/spec-kit/blob/88a1d6ca2c67abb2b0069bd3e77b1d869582a76d/src/specify_cli/workflows/step/gate/__init__.py#L149-L212) pauses without input in noninteractive use and returns failure on rejection under that policy. Other policies differ. Check who supplied a verdict and whether [interrupted writes can repeat](https://github.com/github/spec-kit/blob/88a1d6ca2c67abb2b0069bd3e77b1d869582a76d/docs/workflows/developing.md). |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec), 77,099/5,283, Dec 14 | Curated the [historical archive-overwrite report](https://github.com/Fission-AI/OpenSpec/commit/fef961f6e3e21fadc20074b2042d47d578936821) in [Atlas](../library/openspec-2025-archive-overwrite.md). A maintainer [closed a separate report as fixed](https://github.com/Fission-AI/OpenSpec/issues/1246#issuecomment-5049852581). See the [source check](#what-does-openspec-protect) for what to test; Atlas did not run the latest release. |
+| [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD), 56,709/6,269, Dec 13 | Deferred: [review triage](https://github.com/bmad-code-org/BMAD-METHOD/blob/466d3822ba28eeff215d08a52500b2aa4df06cf3/skills/method/bmad-code-review/step-03-triage.md) asks reviewers to collect all lenses first. Try preserving finding IDs and sources before deduplication; the prompt does not prove severity. |
+| [Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model), 27,195/2,029, Dec 14 | Deferred: compare the [critic's instructions](https://github.com/google/elephant-goldfish-model/blob/2718d152bacfe5ca7ae0f271b5585017f7709d09/agents/design_critic.md) with the [Claude adapter](https://github.com/google/elephant-goldfish-model/blob/2718d152bacfe5ca7ae0f271b5585017f7709d09/.claude-plugin/agents/design_critic.md), which lists Read, Grep, and Glob. Test actual tool grants on each host before calling the critic read-only. |
+| [GSD Core](https://github.com/open-gsd/gsd-core), 12,255/891, Dec 13 on `next` | Deferred: [gate verdict handling](https://github.com/open-gsd/gsd-core/blob/f39554d356b04823d6f754248f26ed5648cab21d/src/gate-verdict.cts) separates unreadable, empty and pass; blocking is separate, so trace the caller. The [active workstream store](https://github.com/open-gsd/gsd-core/blob/f39554d356b04823d6f754248f26ed5648cab21d/src/active-workstream-store.cts) scopes a pointer by session; test two sessions. |
+| [Spec Kitty](https://github.com/spec-kitty/spec-kitty), 1,778/205, Dec 15, 4.x prerelease | Deferred: [acceptance preflight](https://github.com/spec-kitty/spec-kitty/blob/0f655dced447903f4da8d185f3d8c19da06df95c/src/specify_cli/consolidation/preflight_acceptance.py) distinguishes corrupt metadata from an absent `meta.json`, which is exempt. Test acceptance and resume; this preflight does not prove universal enforcement. |
 
 Reject [archived GSD predecessor](https://github.com/gsd-build/get-shit-done)
 as a current example despite 64,039 stars; reject archived
@@ -85,14 +105,31 @@ archived and unrelated to the agent workflow.
 | --- | --- |
 | [Asana's spec-driven development account](https://asana.com/inside-asana/spec-driven-development) | Curated in [Atlas](../library/li-batra-2026-asana-spec-driven.md): internal experience and uncontrolled numbers; some engineers had tried Spec Kit and OpenSpec without making either routine. Qualifies general adoption claims. |
 | [Alludium's retiring spec pipelines](https://donalocallaghan.com/work/spec-driven/) | Curated in [Atlas](../library/ocallaghan-2026-retiring-spec-pipelines.md): the team customized Spec Kit, then retired its replacement while retaining layer skills, an agreed outcome and proportionate proof. Provides a counterexample to assuming the pipeline must be retained. |
-| [Tan Le's Spec Kit account](https://tanle.ca/blog/spec-driven-development-spec-kit/) | Deferred positive contrast: one author reports two shipped features and a design problem caught by analysis; 2,600 document lines and production also falsified assumptions. |
-| [OpenSpec and Superpowers after three weeks](https://austinxyz.github.io/blogs/blog/openspec-superpowers-three-weeks-later) | Deferred: one combined-workflow case lost a planned UI in handoff. |
-| [Superpowers skills account](https://leftofthe.dev/2026/02/19/claude-code-skills-superpowers.html) | Deferred: assess practical use with its token ceiling. |
-| [OpenSpec discussion 1159](https://github.com/Fission-AI/OpenSpec/discussions/1159) | Deferred: one test and its limits. |
-| [Hacker News discussion](https://news.ycombinator.com/item?id=48739459) | Deferred: pseudonymous comments only. |
-| [Compound engineering guide](https://every.to/guides/compound-engineering) and [plugin](https://github.com/EveryInc/compound-engineering-plugin), 26,457/2,042 | Deferred: maintainer practice and implementation lead, not independent adoption evidence. |
+| [Tan Le's Spec Kit account](https://tanle.ca/blog/spec-driven-development-spec-kit/) | Deferred: analysis caught incompatible database escaping in the test environment but missed real production volumes. Keep a quickstart with expected counts and test load assumptions. One author, two features, about 2,600 lines of documentation to review. |
+| [Austin Xu on OpenSpec and Superpowers](https://austinxyz.github.io/blogs/blog/openspec-superpowers-three-weeks-later) | Deferred: a dashboard layout became a generic table at handoff. Save the agreed mock, link it from the task, and compare the implementation to it. One retrospective; visual differences also produce false alarms. |
+| [Aaron Sumner on Superpowers](https://leftofthe.dev/2026/02/19/claude-code-skills-superpowers.html) | Deferred: compare side-by-side execution with delegated work against a reviewable plan. The author hit a subscription ceiling on larger tasks, not a measured cost threshold for others. |
+| [OpenSpec discussion 1159](https://github.com/Fission-AI/OpenSpec/discussions/1159) | Deferred: the [same author's comparison](https://github.com/jtlapp/sdd-cmp-plan/blob/main/RESULTS.md) reports more questions with OpenSpec but zero of four planted defects surfaced in conversation versus one with native Claude Code. Count gaps resolved and inspect [added complexity](https://github.com/jtlapp/sdd-cmp-plan/blob/main/results/code-analysis.txt), not questions alone. One project; the author did not review the generated specs. |
+| [Hacker News discussion](https://news.ycombinator.com/item?id=48739459) | Deferred: pseudonymous reports of better test discipline and excessive work on tiny edits suggest comparing skill triggers by task size. No prevalence estimate. The [Superpowers release account](https://blog.fsck.com/2026/06/15/Superpowers-6/) describes correcting its own evaluation errors; audit what the scorer counts before trusting savings. |
+| [Compound engineering guide](https://every.to/guides/compound-engineering) | Deferred: the authors ask whether the system would catch the same failure next time. Try replaying it after adding guidance or a check. Their staffing and time allocations are not measured optima. |
+| [Compound engineering plugin](https://github.com/EveryInc/compound-engineering-plugin), 26,457/2,042 | Deferred: the [review skill](https://github.com/EveryInc/compound-engineering-plugin/blob/2f1dbd5dbc951f1f4e6dd9ff4ade2b00c854836f/skills/ce-code-review/SKILL.md) distinguishes launching a reviewer from receiving its result. Check the actual returned evidence against the [proof expected for that change type](https://github.com/EveryInc/compound-engineering-plugin/blob/2f1dbd5dbc951f1f4e6dd9ff4ade2b00c854836f/compound.yaml). A declaration does not prove enforcement. |
 
 These selected anecdotes cannot estimate retention or a majority pattern.
+For the two curated cases, try [challenging an assumption independently of the spec](../library/li-batra-2026-asana-spec-driven.md#a-shared-spec-can-preserve-a-mistaken-design)
+and [keeping reusable guidance separate from the process](../library/ocallaghan-2026-retiring-spec-pipelines.md#retiring-the-pipeline-retained-intent-and-evidence).
+
+### What does OpenSpec protect?
+
+At the inspected revision, the [archive path](https://github.com/Fission-AI/OpenSpec/blob/f0c26a9584064f615d520e5589d070adaaaafc78/src/core/archive.ts#L1829-L1869)
+rebuilds a proposed update before writing. For a modified requirement, the
+[apply code](https://github.com/Fission-AI/OpenSpec/blob/f0c26a9584064f615d520e5589d070adaaaafc78/src/core/specs-apply.ts#L567-L572)
+rejects missing scenario names. The [comparison](https://github.com/Fission-AI/OpenSpec/blob/f0c26a9584064f615d520e5589d070adaaaafc78/src/core/parsers/requirement-blocks.ts#L686-L716)
+counts repeated names, and the [authoring validator](https://github.com/Fission-AI/OpenSpec/blob/f0c26a9584064f615d520e5589d070adaaaafc78/src/core/validation/validator.ts#L796-L806)
+can flag the loss earlier. This is a source reading, not a tested merge guarantee.
+
+Try two edits to one requirement. After applying the first, check the second
+against the updated requirement, including a case with two identically named
+scenarios. Then change a scenario's meaning without changing its name.
+The name comparison alone cannot detect that loss.
 
 ## Harnesses, traces and measurement
 
@@ -101,28 +138,34 @@ a proxy for accepted human outcomes. Stars/forks and dates are search snapshots.
 
 | Source | Disposition and limits |
 | --- | --- |
-| [mini-swe-agent output files](https://github.com/SWE-agent/mini-swe-agent/blob/04d809ceab9df28f9adaed044884180159172930/docs/usage/output_files.md), 10,569/1,431, Sep 3; [SWE-bench experiments](https://github.com/SWE-bench/experiments), 289/349, Sep 3 | Deferred, high priority: select one transcribed run and compare its [manifest](https://github.com/SWE-bench/experiments/blob/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260901_mini-v2.4.2_gemini-3-5-flash/metadata.yaml), predictions and [submitter trajectories](https://github.com/SWE-bench/20260901_mini-v2.4.2_gemini-3-5-flash/tree/2f6637a2557da1f7b5f2b583ab7090a077bbeed2/trajs). Do not infer all 500 have traces or equate test regrading with independent reproduction. |
-| [TokenEconomizer](https://github.com/microsoft/TokenEconomizer/tree/7993da53b42288263e2837c96707a2fc30f90066), 9,209/668, Dec 1 | Deferred first-party lead: [experiments](https://github.com/microsoft/TokenEconomizer/blob/7993da53b42288263e2837c96707a2fc30f90066/experiments/README.md) describe task matching, baselines, ablations and token overhead. Authors report 277 matched coding tasks across five combinations, 18.4–30.9% lower mean cost, and higher Pass@1 in four of five combinations. Preregistration and independent reproduction were not established. |
-| [Aider leaderboards](https://aider.chat/docs/leaderboards/), repository 50,474/5,182, May 22 | Deferred: dated cost and context counters compare models in the same harness; latest runs are October 2025 and do not measure human-accepted results. |
-| [SWE-agent](https://github.com/SWE-agent/SWE-agent), 20,982/2,294, Jul 16; [OpenHands](https://github.com/OpenHands/OpenHands), 95,567/12,841, Dec 15; [OpenHands benchmarks](https://github.com/OpenHands/benchmarks), 139/98, Nov 24 | Deferred: SWE-agent has packaged demos. This pass found no comparable trace set for these sources; that does not establish that none exists. |
-| [SWE-bench](https://github.com/SWE-bench/SWE-bench), 6,332/1,084, Sep 2; [SWE-smith](https://github.com/SWE-bench/SWE-smith), 851/143, Mar 21 | Deferred: benchmark lookup and generated-task lead respectively. |
-| [DeepSWE vendor pilot](https://deepswe.datacurve.ai/blog/deepswe-v1-1) | Deferred for separate review: the authors compared mini-swe-agent and native harnesses on ten tasks. The small, benchmark-specific pilot does not establish a general ranking. |
-| [Vals harness benchmark](https://www.vals.ai/benchmarks/harness-benchmark) | Curated in [Atlas](../library/vals-2026-harness-benchmark.md): near scores do not establish equivalence; costs and benchmark selection differ. Qualifies harness-comparison claims. |
-| [Strands harness-choice report](https://strandsagents.com/blog/we-ran-94000-trials-to-measure-the-cost-of-harness-choice/) | Deferred: reports self-evaluation, 82,400 matched trials of roughly 94,000, estimated costs, accuracy excluding errors and mixed noncoding tasks; no human acceptance outcome. |
+| [mini-swe-agent output files](https://github.com/SWE-agent/mini-swe-agent/blob/04d809ceab9df28f9adaed044884180159172930/docs/usage/output_files.md), 10,569/1,431, Sep 3 | Deferred as a separate source: compare the documented fields with a real trace. A submission is not a verdict, and a zero cost field need not mean free execution. |
+| [SWE-bench experiments](https://github.com/SWE-bench/experiments), 289/349, Sep 3 | Curated [one submission](../library/swe-bench-2026-mini-gemini-run.md). Link the [manifest](https://github.com/SWE-bench/experiments/blob/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260901_mini-v2.4.2_gemini-3-5-flash/metadata.yaml) to a revision and distinguish suite size from the 441 items with call counts. |
+| [Submitter trajectories](https://github.com/SWE-bench/20260901_mini-v2.4.2_gemini-3-5-flash/tree/2f6637a2557da1f7b5f2b583ab7090a077bbeed2/trajs) | Part of the same [curated run](../library/swe-bench-2026-mini-gemini-run.md#one-instance-joins-submission-patch-and-recorded-verdict): match patch bytes across trace, prediction, and log before interpreting the test result. The checked Django example is not evidence of all 500 outcomes. |
+| [TokenEconomizer](https://github.com/microsoft/TokenEconomizer/tree/7993da53b42288263e2837c96707a2fc30f90066), 9,209/668, Dec 1 | Curated [paper](https://arxiv.org/html/2610.22732v1) in [Atlas](../library/li-2026-tokeneconomizer.md); the [experiments](https://github.com/microsoft/TokenEconomizer/blob/7993da53b42288263e2837c96707a2fc30f90066/experiments/README.md) are supporting artifacts, not a replication. On 277 tasks, mean cache-aware cost fell 18.4–30.9%, but first-attempt success fell in one of five settings. Measure initial overhead and the combined system; do not add isolated savings. |
+| [Aider leaderboards](https://aider.chat/docs/leaderboards/), repository 50,474/5,182, May 22 | Deferred: the gpt-5 (high) run dated 2025-08-23 passed 117/225 on the first attempt and 198/225 by the second; 91.6% were well formed. Split retries from format compliance when comparing runs. [Prices are historical](https://aider.chat/docs/leaderboards/notes.html#notes-on-pricing); latest runs are October 2025 and do not measure human-accepted results. |
+| [SWE-agent](https://github.com/SWE-agent/SWE-agent), 20,982/2,294, Jul 16 | Deferred: compare [command definitions](https://github.com/SWE-agent/SWE-agent/blob/3ea751c087f32b16e039a2233dd6eefecef325d5/sweagent/tools/commands.py) with [action parsers](https://github.com/SWE-agent/SWE-agent/blob/3ea751c087f32b16e039a2233dd6eefecef325d5/sweagent/tools/parsing.py). Count malformed tool calls separately from failed commands. Demos do not establish failure rates. |
+| [OpenHands](https://github.com/OpenHands/OpenHands), 95,567/12,841, Dec 15 | Deferred: the [architecture](https://github.com/OpenHands/OpenHands/blob/729b3b25fa3c1b6e5dbbb5856f624e04f2c995ea/docs/architecture.md) separates the control interface from the server that runs actions. Follow [the agent protocol](https://github.com/OpenHands/OpenHands/blob/729b3b25fa3c1b6e5dbbb5856f624e04f2c995ea/docs/ACP_AGENTS.md) to the execution host before attributing behavior to the UI. Server behavior not tested. |
+| [OpenHands benchmarks](https://github.com/OpenHands/benchmarks), 139/98, Nov 24 | Deferred: [Commit0](https://github.com/OpenHands/benchmarks/blob/07f0e162072b71f43379d46d603bce9786fa07c8/benchmarks/commit0/README.md) documents separate patches, test output, and runner exit codes per repository. Retain all three. Filling stubs is not equivalent to solving reported issues. |
+| [SWE-bench](https://github.com/SWE-bench/SWE-bench), 6,332/1,084, Sep 2 | Deferred: [grading code](https://github.com/SWE-bench/SWE-bench/blob/02e7a74ffd0b707aab73d203fe87bdc7c76afc8e/swebench/harness/grading.py) looks for positive evidence a test suite ran. Try an empty test log as a negative control. This pin is not necessarily the grader used for the submission above. |
+| [SWE-smith](https://github.com/SWE-bench/SWE-smith), 851/143, Mar 21 | Deferred: the [generation pipeline](https://github.com/SWE-bench/SWE-smith/blob/9b74ac08118a85c39c356802f7961893af73e07f/README.md) selects synthetic faults that break at least one test. Use these for known-failure checks, not to estimate how often real defects escape a suite. |
+| [DeepSWE vendor pilot](https://deepswe.datacurve.ai/blog/deepswe#evaluation-harness) | Deferred: the authors compared mini-swe-agent and native harnesses for three models on the same ten SWE-Bench Pro tasks. Audit the grader before attributing differences; the small pilot cannot establish a general ranking. Separately defer the [v1.1 grading update](https://deepswe.datacurve.ai/blog/deepswe-v1-1), which grades a committed diff in a fresh verifier. |
+| [Vals harness benchmark](https://www.vals.ai/benchmarks/harness-benchmark) | Curated in [Atlas](../library/vals-2026-harness-benchmark.md): near scores do not establish equivalence; costs and benchmark selection differ. Inspect timeout and disk-exhaustion breakdowns rather than only aggregate scores; causes and frequency remain uncertain. Qualifies harness-comparison claims. |
+| [Strands harness-choice report](https://strandsagents.com/blog/we-ran-94000-trials-to-measure-the-cost-of-harness-choice/) | Deferred: reports self-evaluation and 82,400 matched trials across nine models and matched model-dataset combinations, out of roughly 94,000 trials. Report both denominators: estimated costs include errored trials, while accuracy excludes errors. Mixed noncoding tasks and no human acceptance outcome limit comparison. |
 
 ## Knowledge disposition and gaps
 
-The five curated records add bounded evidence about intent, review and cost, and
-workflow state. The OpenSpec report concerns a historical failure and recovery;
-the two experience reports are uncontrolled cases; the review and harness
-benchmarks do not measure human acceptance. The results extend the
-[spec-driven coding comparison](../library/sacouto-2026-spec-driven-coding.md)
-to production accounts without repeating that experiment. The batch does not
-change the existing [verification](../questions/questions.md#how-are-results-independently-checked-and-escalated)
-or accepted-result cost questions: comparable longitudinal data, review effort,
-and acceptance criteria remain missing. No new term or synthesis is needed.
-Deduplication beyond the sampled sources, Chinese-language source review, rights
-and independent reproduction remain open.
+Seven curated records cover two production accounts, an archive incident,
+terminal review, stock harnesses, a cost controller, and one benchmark
+submission. [What to keep from specification workflows](../syntheses/what-to-keep-from-spec-workflows.md)
+compares the accounts and incident with the existing staged exercise study.
+They do not establish that one workflow beats another in production.
+
+The [verification](../questions/questions.md#how-are-results-independently-checked-and-escalated)
+and [accepted-result cost](../questions/questions.md#when-does-delegation-or-reduced-peak-context-reduce-cost-per-accepted-change)
+questions remain open. No new term is needed. Across the sample, comparable
+review effort, long-term retention, and independent reproduction are missing.
+The Chinese-language check covered selected sections, not the full corpus.
+Deduplication beyond the sample and rights for further reuse remain open.
 
 ## Search record
 

@@ -10,6 +10,8 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 
 ## Index
 
+- [Which parts of specification workflows are worth keeping?](what-to-keep-from-spec-workflows.md) —
+  compare staged exercises, production handoffs, and the cost of review.
 - [When should a coding agent clarify requirements?](when-to-clarify.md) —
   timing, missed questions and unnecessary interaction.
 - [Which agent rules help?](which-agent-rules-help.md) — individual rule

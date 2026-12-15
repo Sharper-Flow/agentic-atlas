@@ -26,6 +26,8 @@ Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per a
 
 ## Context, tools and task setup
 
+- [One SWE-bench submission](../library/swe-bench-2026-mini-gemini-run.md#call-averages-depend-on-the-denominator-and-missing-attempts): 39.03 recorded calls per suite item or 44.25 per listed attempt. Neither is a price.
+- [TokenEconomizer](../library/li-2026-tokeneconomizer.md#early-tasks-could-cost-more-than-the-default): savings over a sequence can hide higher initial costs. [Isolated savings did not add up](../library/li-2026-tokeneconomizer.md#the-combined-saving-was-smaller-than-the-sum-of-isolated-savings) to the measured combined saving.
 - [Task briefs: outcome and proof](../library/charcoal/01-task-briefs.md)
 - [Greenfield context: the first slice](../library/charcoal/03-greenfield-context.md)
 - [Jain’s Java experiment](../library/jain-2026-harness-cost.md) reports API-equivalent estimates, not billed cost; [Specify First, Code Later](../library/sacouto-2026-spec-driven-coding.md) compares tokens and elapsed time with a single-call baseline.

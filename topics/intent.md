@@ -8,6 +8,7 @@ Terms: [Intent](../concepts/glossary.md#intent) · [Brief](../concepts/glossary.
 
 ## What should a brief communicate?
 
+- [Which parts of specification workflows are worth keeping?](../syntheses/what-to-keep-from-spec-workflows.md) separates agreeing on an outcome from requiring every planning stage.
 - [Outcomes, proof and what agents may not ask](../library/charcoal/02-communicating-with-agents.md)
 - [Greenfield context before the first slice](../library/charcoal/03-greenfield-context.md)
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
