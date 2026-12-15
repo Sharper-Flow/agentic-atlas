@@ -64,3 +64,4 @@ and bears on, without testing, the
 [structured-records hypothesis](../README.md#working-hypotheses).
 Revisit when consumer binding, evidence quality evaluations or transport
 contracts change.
+For a symptom-first recovery proposal, see [real evidence rejected as missing](../patterns/agent-pitfalls.md#handoff-real-evidence-is-rejected-as-missing).

@@ -21,6 +21,7 @@ Start with [task briefs](../library/charcoal/01-task-briefs.md) for outcomes and
 - [Planning decisions and unanswered questions](../library/charcoal/07-planning-decisions.md)
 - [Elicitation methods and checkable obligations](../library/charcoal/11-elicitation-methods.md)
 - [Ambig-SWE](../library/vijayvargiya-2026-ambig-swe.md) measures missed clarification; [SWE-Clar](../library/li-2026-swe-clar.md) compares when to finish clarification in simulated greenfield work.
+- Synthesis: [When should a coding agent clarify?](../syntheses/when-to-clarify.md)
 - First-hand cases: [inferred check results](../experiences/goost-contract-checks.md) and [Goost to structured work](../experiences/goost-to-advance.md).
 - Lesson: [replace the boundary](../lessons/replace-the-boundary.md).
 - Recording a disposition for each concern and ordering questions by dependency are recommended in a [source read of Charcoal](../library/advance/intent/advance-intent-charcoal.md) that did not run the system; its benchmark account is secondary, not independent confirmation.
@@ -37,6 +38,7 @@ Start with [task briefs](../library/charcoal/01-task-briefs.md) for outcomes and
 
 - [Evaluating Goal Drift](../library/arike-2025-goal-drift.md): a stronger goal statement reduced drift under pressure. Some drift remained after a goal switch with the strong prompt, but switching had no weak-prompt control; inaction drift scores exceeded action scores.
 - [Do as I Say, Not as I Do](../library/camassa-2026-instruction-induction-conflict.md): contrary examples in hardcoded chat histories drew tested models away from explicit instructions in some conditions, with substantial differences by model and task.
+- Synthesis: [Which agent rules help?](../syntheses/which-agent-rules-help.md#availability-is-not-compliance)
 - A [design walkthrough](../experiences/advance-architecture-design.md#example-one-work-item-through-proposed-act-points) explores keeping the required outcome fixed while changing how agents split and order the work. It illustrates a proposal, not a successful run.
 
 ## Adjacent guides
