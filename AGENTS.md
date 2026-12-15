@@ -1,5 +1,8 @@
 # Agent instructions
 
+For pitfalls when building, using or refining agents, skills, CLI or MCP tools,
+see [symptoms, recovery and proposed checks](patterns/agent-pitfalls.md).
+
 Before research intake, read [Organizing records](docs/organization.md) and the
 [subject map](TOPICS.md). For development, use the [README](README.md).
 When writing or reviewing records, use the [writing guide](docs/writing.md).
