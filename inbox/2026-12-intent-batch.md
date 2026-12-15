@@ -106,7 +106,7 @@
 
 - 2026-12-15, self-review against the PR 17 review standard: re-read each
   full text and appendix. Corrected Menon et al.'s triage result (the
-  conditioning effect largely reversed there) and added a cross-reference to
+  conditioning effect largely disappeared there) and added a cross-reference to
   the Arike record. Added Chen's counterfactual-summary and
   summarizer-by-agent ablations, and separated manipulated tests from
   associations in the synthesis. Added deeper-depth and per-model results
