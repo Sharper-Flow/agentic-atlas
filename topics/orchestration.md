@@ -41,6 +41,15 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 - Synthesis: [delegation and verification](../syntheses/advance-delegation-and-verification.md) separates findings from open questions.
 - Reviewer independence: a [fresh-context verifier found more seeded faults than the builder's own tests](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider) in one small study. Advance's [reassessment](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence) notes that provider and model capability varied together.
 
+## Should structure be held in code, written by the model, or evolved?
+
+The [orchestration structure synthesis](../syntheses/orchestration-structure.md) compares these; the [research question](../questions/questions.md#should-the-structure-of-agent-work-be-held-in-code-written-by-the-model-or-evolved) remains open.
+
+- Held in code: [Planning-as-Routing](../library/orchestration/oota-2026-planning-as-routing.md) found plans given as context were often not followed, while executors that held them were; [GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md) ran a manager and workers through files on disk.
+- Written by the model: [OOPMAS](../library/orchestration/cheng-2026-oopmas.md) generated a workflow per query and lost to a fixed one with a weak model; Anthropic's [dynamic workflows](../library/orchestration/anthropic-2026-dynamic-workflows.md) and [code execution with MCP](../library/orchestration/anthropic-2025-code-execution-with-mcp.md) are vendor guidance without measurements.
+- Evolved: [AFlow](../library/orchestration/zhang-2024-aflow.md) searched workflows with a held-out test split; [SICA](../library/orchestration/robeyns-2025-self-improving-coding-agent.md) edited its own code; [continual harness evolution](../library/orchestration/zhao-2026-continual-harness-evolution.md) lost earlier task types when evolution moved on.
+- Whether to split: [Attention Tax, Handoff Tax](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md) measured when fresh agents with notes beat one long context; Cognition's [2025](../library/orchestration/cognition-2025-dont-build-multi-agents.md) and [2026](../library/orchestration/cognition-2026-multi-agents-working.md) positions moved to a single writer with advisory agents.
+
 ## What should a handoff carry?
 
 - [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md): typed audience fields prevented leaks that prose summaries caused.

@@ -35,6 +35,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
   turn exit, action and check timing.
 - [Why we replaced our harnesses](why-we-replaced-our-harnesses.md) — selected
   cases from Goost through Concord, including repairs and their limits.
+- [Should the structure of agent work be held in code, written by the model for each task, or evolved over time?](orchestration-structure.md) —
+  [orchestration](../TOPICS.md#orchestration) and [cost and models](../TOPICS.md#cost-and-models);
+  held structure helps, model-chosen and evolved structure are not yet shown to transfer.
 - [What OpenCode learned while redesigning its harness](opencode-team-lessons.md) —
   the team's reasons for V2, with limits on what transfers.
 - [Where should review sit in an agentic workflow, and what makes it independent?](review-placement.md) —
