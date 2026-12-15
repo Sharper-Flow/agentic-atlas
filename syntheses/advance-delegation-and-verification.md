@@ -17,8 +17,14 @@ separate checker is not automatically correct or independent of the same
 requirements and evidence. The
 [seeded-fault study summary](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider)
 reports more faults found with fresh-context verification than builder-authored
-tests. The gains concentrated in a few faults and one service; switching
-providers added no detection in that study.
+tests. The gains concentrated in a few faults and one service. The study
+used another provider's model only as a **replacement** verifier, never as an
+addition; that replacement detected fewer faults, but it was also the weaker
+model, so provider and capability are confounded. The two-phase verifier's
+release gate also blocked correct programs at a high rate. Advance's
+[later correction](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence)
+of its own earlier summary, not a second study, establishes this reading:
+the study cannot separate context independence from model independence.
 An escalation path must distinguish a repairable failure from an ambiguous
 requirement or protected owner decision. The path below is a proposal, not a
 demonstrated Advance process.
@@ -56,18 +62,35 @@ reports improved execution of declared plans in benchmark settings, while
 model selection of planning mode often failed to beat a task-blind default;
 generated workflows cost more and a smaller model lost to a fixed scaffold.
 These results pull in different directions but do not contradict each other:
-execution and route selection differ, and some gains used extra budget. The
+execution and route selection differ, and some gains used extra budget.
+Two further reports qualify delegation as a default. The
+[budget survey](../library/advance/briefs/budgets-and-stopping.md#equal-budget-comparisons-did-not-favor-adding-agents)
+relays that single agents matched or beat multi-agent systems at equal
+thinking-token budgets on two reasoning benchmarks, and that a subagent
+spawned only at a narrow dependency boundary used about the same tokens,
+beat a single agent on two of four benchmarks and trailed on another. A
+[vendor-reported audit](../library/advance/briefs/decision-ready-evidence.md#forcing-review-or-a-specialist-subagent-raised-cost-in-a-planted-pattern-audit)
+of a support-desk agent attributes 55% extra cost to forcing a specialist
+subagent and 89% to reviewing every tool call. Neither measures accepted
+engineering changes, and the audit's planted results are illustrative. The
 [writer-strategy survey](../library/advance/briefs/source-verification.md#a-matched-writer-strategy-comparison-remains-missing)
 found no matched comparison of parallel writers against one writer with
 parallel readers or reviewers. Its reported worst time efficiency for one
 shared-workspace arm on PaperBench is not a result for professional code edits.
+A [later summary read](../library/advance/governance/transfer-screen.md#protected-tests-and-parallelism-have-bounded-evidence)
+found the parallel arms' gains model- and repository-dependent, with an
+opposite result on another model.
 The [stopping survey](../library/advance/briefs/budgets-and-stopping.md#stopping-savings-depend-on-the-serving-regime)
 also reports savings under cache forking but extra cost under repeated
 black-box prefilling for a reasoning study. Serving details can reverse a cost
 claim; those tasks are not engineering changes.
 
 For checking, the [seeded-fault study](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider)
-is narrow and confounded by capability, concentrated faults and a harness bug. The
+is narrow and confounded by capability, concentrated faults and a harness bug.
+On raw evidence its release gate blocked a correct program in 14 of 15
+two-phase verifier units, against none for builder-only checking, so a fresh-context
+checker can over-reject; false blocks need measuring alongside detection
+([correction note](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-closure-round8/R8-E-full-text-reads-and-transfer-screen.md#L58-L62)). The
 [model-judge survey](../library/advance/briefs/decision-ready-evidence.md#a-richer-judging-prompt-can-move-false-rejection-in-the-wrong-direction)
 reports that a richer prompt reduced false acceptance but increased false
 rejection for one judge; tests reduced false rejection in two settings. Tests
@@ -151,4 +174,7 @@ and [verification question](../questions/questions.md#how-are-results-independen
 ## Revisions
 
 - 2026-12-14: Initial comparison of the pinned Advance records and their
-  stated evidence boundaries; no operational decision is implied.
+  stated evidence boundaries; no operational decision is implied. The
+  provider-verifier result follows Advance's later correction (replacement,
+  not addition; capability-confounded; high false blocks), not its earlier
+  "added nothing" summary.

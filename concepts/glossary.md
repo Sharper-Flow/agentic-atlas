@@ -49,7 +49,9 @@ Checking a result separately from the agent that produced it; distinct from
 self-attestation. Separate execution does not by itself ensure independent
 requirements, evidence or judgment.
 
-- Grounding: [fresh-context seeded-fault study and limits](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider);
+- Grounding: [fresh-context seeded-fault study and limits](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider),
+  with its [correction](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence):
+  the other-provider model replaced the verifier, confounded by capability;
   [shared-assumption risk](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers).
 
 ## Accepted result

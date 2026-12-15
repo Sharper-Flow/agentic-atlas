@@ -14,7 +14,7 @@ related = ["advance-harness-comparison"]
 
 Last checked: 2026-12-14.
 
-The report reviews Concord at `2325197` without running it. Recommendations are the report author's interpretation, not validated outcomes. Later Concord revisions may differ. Topics: [decision governance](../../../TOPICS.md#decision-governance), [verification](../../../TOPICS.md#verification), [the landscape](../../../TOPICS.md#the-landscape).
+The report reviews Concord at `2325197` without running it. Its recommendations are the author's interpretation, not validated outcomes; the report's header states that Advance's owner later [approved them as written](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/concord-best-parts/concord-best-parts-ranked.md#L3-L5). That approval is an Advance design decision, not evidence that the mechanisms improve outcomes. Later Concord revisions may differ. Topics: [decision governance](../../../TOPICS.md#decision-governance), [verification](../../../TOPICS.md#verification), [the landscape](../../../TOPICS.md#the-landscape).
 
 ## Evidence
 
