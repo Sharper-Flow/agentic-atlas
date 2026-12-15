@@ -12,6 +12,15 @@ Start with [greenfield context for the first slice](../library/charcoal/03-green
 - [AutoCommenter randomized rollout](../library/code-review/vijayvergiya-2024-autocommenter.md)
 - The [context-file synthesis](../syntheses/do-repository-context-files-help-coding-agents.md) and its [research question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost) compare evidence under different documentation conditions.
 
+## Advance v2 (December 2026)
+
+The [Advance v2 batch](../inbox/advance-v2.md) brings together research and first-hand design history, not Atlas decisions.
+
+Research: [brownfield adoption and existing checks](../library/advance/intent/advance-intent-brownfield-research.md).
+
+First-hand design history: [brownfield start](../experiences/advance-intent-brownfield-start.md);
+[base-harness needs inventory](../experiences/advance-architecture-design.md#needs-before-selecting-a-base).
+
 ## Adjacent guides
 
 [Context](context.md) · [Intent](intent.md) · [Verification](verification.md) · [The landscape](the-landscape.md)

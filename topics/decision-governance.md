@@ -11,6 +11,22 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
 - Lesson: [retire duplicate controls](../lessons/retire-duplicate-controls.md).
 
+## Advance v2 (December 2026)
+
+The [Advance v2 batch](../inbox/advance-v2.md) brings together research and first-hand design history. Its Advance decisions are not Atlas decisions.
+
+Research: [review records versus independent review](../library/advance/harness/concord-review.md);
+[provenance-link precedents](../library/advance/governance/schema-precedents.md);
+[promotion and stale instructions](../library/advance/governance/promotion-and-staleness.md);
+[constraint delivery and checking](../library/advance/governance/constraint-delivery.md).
+
+First-hand design history: [authority and schema inconsistency](../experiences/advance-governance-design.md);
+[bounded authority and promotion](../experiences/advance-agreements.md#example-bounded-authority-and-promotion);
+[ownership and silence](../experiences/advance-intent-ownership-and-silence.md);
+[decision rounds and status](../experiences/advance-questions.md#decision-rounds-and-status);
+[stale permission in the instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror);
+[architecture contradictions and stale views](../experiences/advance-architecture-design.md#contradictions-and-stale-views).
+
 ## Adjacent guides
 
 [Intent](intent.md) · [Information organization](information-organization.md) · [Verification](verification.md) · [Security and trust](security-and-trust.md)

@@ -20,6 +20,18 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - First-hand cases: [overlapping recovery tools](../experiences/advance-recovery-tools.md), [refusals that blocked recovery](../experiences/concord-refusal-replay.md), [post-commit checkpoint](../experiences/concord-durable-acknowledgement.md).
 - Lesson: [recover after refusal](../lessons/recover-after-refusal.md).
 
+## Advance v2 (December 2026)
+
+Start the batch at [Advance v2 intake](../inbox/advance-v2.md).
+
+The research and first-hand design history describe Advance's work, not Atlas
+decisions. The walkthroughs are paper simulations, not observed failures.
+
+- Research: [clean merges that break integration](../library/advance/execution/parallel-merging.md); [retry safety and fencing](../library/advance/execution/recovery.md); [newly applicable rules](../library/advance/execution/piece-contracts.md); [undoing authority versus invalidating work](../library/advance/governance/promotion-and-staleness.md).
+- Paper simulations: [first-pass joins between intent and enforcement](../library/advance/checks/advance-checks-first-walks.md); [second-pass combined-proposal contradictions](../library/advance/checks/advance-checks-second-walks.md).
+- First-hand design history: [recovery and uncertain effects](../experiences/advance-execution-design.md#recovery-and-effect-uncertainty); [crash and resume walkthrough](../experiences/advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment); [recovery and amendment conflicts](../experiences/advance-checks-design-walks.md#example-combining-proposals-exposes-conflicts); [serialized merging of verified increments](../experiences/advance-agreements.md#example-bounded-authority-and-promotion); [recovery and merge decisions](../experiences/advance-questions.md#decision-id-retrieval-crosswalk); [architecture enforcement and parallel integration](../experiences/advance-architecture-design.md#enforcement-and-parallel-integration).
+- The [scope-change lesson](../lessons/advance-scope-changes.md) draws a design-review caution from paper walkthroughs, not a measured failure rate.
+
 ## Adjacent guides
 
 [Orchestration](orchestration.md) · [Context](context.md) · [Verification](verification.md) · [Security and trust](security-and-trust.md)
