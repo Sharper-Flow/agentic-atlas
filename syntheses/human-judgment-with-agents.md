@@ -12,14 +12,18 @@ allocation rule. Incorrect assisted output was
 and participants [often agreed](../library/human-supervision/bucinca-cognitive-forcing.md#forcing-conditions-reduced-agreement-with-wrong-suggestions-but-did-not-restore-unaided-accuracy)
 with wrong suggestions. The [supervision proposal](../patterns/supervising-concurrent-agents.md)
 assigns people framing, evaluation where AI is unreliable and final selection;
-no cited study tests that allocation. Evidence on expert pattern recognition
-and the validity limits of intuition is not yet curated.
+no cited study tests that allocation. [Jeffries](../library/human-supervision/jeffries-expert-novice-debugging.md#experts-used-layered-representations-and-familiar-patterns-when-debugging)
+describes expert pattern recognition in a small study of human-written Pascal,
+not agent output. [Kahneman and Klein](../library/human-supervision/kahneman-klein-intuitive-expertise.md#skilled-intuition-requires-valid-cues-and-opportunity-to-learn)
+argue that skilled intuition requires valid cues and an opportunity to learn;
+they do not measure agent supervision.
 
 ## Scope and currency
 
 Checked 2026-12-15. Evidence spans mixed human–AI experiments, generative AI,
-novice code comprehension, prescribed interruption tasks and simulated robots.
-Models, populations and outcomes vary. Revisit for expert evaluations,
+novice code comprehension, expert debugging of human-written Pascal, a position
+article on intuition, prescribed interruption tasks and simulated robots.
+Models, populations and outcomes vary. Revisit for expert evaluations of agent output,
 independent replication or changed models and interfaces. See
 [Human supervision](../TOPICS.md#human-supervision) and the
 [concurrency synthesis](human-supervision.md).
@@ -65,6 +69,15 @@ overall performance did not improve significantly.
 report that 29 of 32 beginning students at least once gave the intended rather
 than the actual behavior of generated code; this does not prove automation
 bias or generalize to experts.
+[Jeffries](../library/human-supervision/jeffries-expert-novice-debugging.md#experts-missed-fewer-injected-bugs-and-found-more-before-symptoms)
+reports fewer missed bugs and more bugs found before symptoms among six experts
+than four novices debugging two human-written Pascal programs in 1982. The
+descriptive comparison and Zi's generated-code output predictions measure
+different tasks and do not establish an expert advantage on AI output.
+[Kahneman and Klein](../library/human-supervision/kahneman-klein-intuitive-expertise.md#subjective-confidence-is-an-unreliable-indicator-of-validity)
+argue that subjective confidence is unreliable and that
+[expertise can be fractionated](../library/human-supervision/kahneman-klein-intuitive-expertise.md#expertise-is-fractionated-and-its-boundaries-can-be-hard-to-see);
+their conceptual synthesis is not a direct test of either programming study.
 [Wu et al.](../library/human-supervision/wu-action-approval.md#reported-workload-reduction-coexisted-with-mental-demand)
 report that 101 of 203 surveyed agent users reported reduced workload
 alongside high mental demand in at least five of ten supervision activities.
@@ -84,16 +97,23 @@ Human judgment is particularly needed where correctness depends on context,
 consequences or criteria not captured by an output's fluency. This is an
 inference, not a demonstrated uniquely human faculty. Expertise, capacity to
 verify and attention may constrain that judgment. Robot-to-agent scheduling
-transfer is also inference. See the [supervision proposal](../patterns/supervising-concurrent-agents.md)
+transfer is also inference. Applying Kahneman and Klein's conditions to agent
+supervision is inference: a supervisor's confidence alone is not evidence that
+an agent's output is valid, and the task's cues and feedback must be examined
+before trusting learned intuition. Neither Jeffries nor Kahneman and Klein
+studies experts judging agent output. See the [supervision proposal](../patterns/supervising-concurrent-agents.md)
 for candidate interventions and counterevidence.
 
 ## Open questions
 
 The [judgment question](../questions/questions.md#which-parts-of-agent-work-most-need-human-judgment-and-how-should-they-be-presented-to-avoid-over-reliance)
 needs direct comparisons of presentation and independently evaluated outcomes.
-Evidence on expert pattern recognition and the validity limits of intuition is
-not yet curated.
+Matched expert and novice studies of agent-output judgment and its feedback
+conditions remain missing; [Kahneman and Klein](../library/human-supervision/kahneman-klein-intuitive-expertise.md#skilled-intuition-requires-valid-cues-and-opportunity-to-learn)
+propose conditions rather than measuring that setting.
 
 ## Revisions
 
+- 2026-12-15: Added expert debugging and intuition evidence to clarify what
+  transfers only by inference and what remains unknown about agent supervision.
 - 2026-12-15: Initial comparison of judgment, assistance and attention evidence.
