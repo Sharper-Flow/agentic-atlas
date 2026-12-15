@@ -4,34 +4,76 @@ Topics: [Orchestration](../TOPICS.md#orchestration), [State, concurrency and rec
 
 ## Context
 
-In January 2026, Goost changed its multi-phase planning workflow and a response guard. The environment, acceptance criteria and who applied them are unknown. The public evidence below was checked on 2026-12-15 UTC.
+In January 2026, Goost, an OpenCode plugin and instruction set, tried two
+responses to agents that repeated themselves: an automatic guard that aborted
+repetitive responses, and instructions for multi-phase commands. Commit dates
+are UTC. The environment, acceptance criteria and who applied them are unknown.
+Evidence was checked on 2026-12-15 UTC.
 
 ## Choices and rationale
 
-The changes addressed planning loops and attempted to stop repetitive responses without interrupting tool calls. The later removal attributed Bash interference to the timing of state updates; the public record cited here does not independently establish that cause.
+The guard aimed to stop runaway responses automatically without interrupting a
+running tool. The instruction changes aimed to end planning loops at phase
+transitions in sub-agent orchestration. The cited commits do not record
+alternatives that were considered.
 
 ## Example: A repetition guard gave way to narrower failure tracking
 
 ### Situation
 
-Goost's [January 12 planning change](https://github.com/JRedeker/goost/commit/e04b042780197e5c27c5f6643bf7bbeb3e8a81c7) describes loops after workers in multi-phase planning.
+On January 12, Goost's
+[anomaly detection change](https://github.com/JRedeker/goost/commit/7d9b573fc47e54c6040f182345c0b524f9d8a256)
+targeted runaway responses with repetitive content. Less than two hours later,
+a [planning change](https://github.com/JRedeker/goost/commit/e04b042780197e5c27c5f6643bf7bbeb3e8a81c7)
+targeted planning loops during phase transitions and recorded the failure as
+`planning_loop` in the project's catalog of agent mistakes.
 
 ### Action
 
-The planning change used synthesis markers and directed an immediate tool call for apply. A [same-day guard](https://github.com/JRedeker/goost/commit/7d9b573fc47e54c6040f182345c0b524f9d8a256) added response aborting for responses over 20,000 characters containing an 80-character substring repeated at least three times, intended not to interrupt a tool call.
+The [detector](https://github.com/JRedeker/goost/blob/7d9b573fc47e54c6040f182345c0b524f9d8a256/plugin/anomaly.ts#L37-L80)
+ran once a response reached a
+[default threshold of 20,000 characters](https://github.com/JRedeker/goost/blob/7d9b573fc47e54c6040f182345c0b524f9d8a256/plugin/types.ts#L352-L365),
+then after each further 2,000 characters. It sampled 80-character windows at a
+40-character stride and aborted the session when a sampled window occurred at
+least three times, so it could miss repetitions its samples did not cover. The
+commit states that it would not abort during a tool call. The planning change
+added synthesis-complete markers, a 500-word limit on output without a tool
+call in the preparation command, direct aggregation steps in other commands,
+and a rule that the apply command's next output after displaying a contract must be a
+tool call.
 
 ### Observed consequence
 
-The [January 14 change](https://github.com/JRedeker/goost/commit/c82987ec98555b8914fc51034659e01ab2536d3a) attributes Bash interference to updating state before all tools completed. It removes the anomaly detector and retains narrow subagent failure tracking. This is a documented attribution and code change, not an independently reproduced diagnosis.
+On January 14, the
+[removal commit](https://github.com/JRedeker/goost/commit/c82987ec98555b8914fc51034659e01ab2536d3a)
+states that the detection work called `setState()` in the before-execution
+hook for every tool, not only task tools, and that this interfered with Bash
+execution. It removed the detector and convergence tracking with their tests,
+deleting 1,532 lines, and kept simple sub-agent failure tracking for
+repeated-failure warnings. The commit does not describe the interference
+mechanism or cite a reproduction. About two hours later, a
+[workflow change](https://github.com/JRedeker/goost/commit/c33a53efd11242a806b58e7da5a118c84c1ce4c3)
+replaced the mandatory tool call after a contract with a user confirmation
+question and an optional one-line statement of intent.
 
 ## Outcome and cost
 
-The cited changes do not document loop frequency or prove that command instructions alone fixed loops. Acceptance, attempts, human effort and cost are unknown.
+The guard existed for about 33 hours. The cited evidence does not record how
+often it aborted a response, how often planning loops occurred, or whether the
+instructions alone stopped them. Acceptance, attempts, human effort and cost
+are unknown.
 
 ## Uncertainty and follow-up
 
-The commits are primary evidence of changes and their stated rationale, not a controlled evaluation. Independent reproduction is unknown. Revisit if tool traces or a later evaluation establish the interference mechanism or loop outcomes; later Goost revisions may differ.
+The commits are primary evidence of the changes and the author's stated
+reasons, not a controlled evaluation. Whether the failure lay in the guard's
+idea or in its hook scope cannot be separated from this evidence: the removal
+names hook scope, yet removed the detector too. Independent reproduction is
+unknown. Revisit if tool traces or a later evaluation establish the
+interference mechanism or loop outcomes.
 
 ## Derived lessons
 
-No lesson is linked yet. Compare the guard's interference and narrower tracking with other documented loop-control cases before drawing a transferable lesson.
+No lesson is linked yet. Compare the guard's interference and the narrower
+tracking with other documented loop-control cases before drawing a
+transferable lesson.

@@ -4,45 +4,67 @@ Topics: [Orchestration](../TOPICS.md#orchestration), [Verification](../TOPICS.md
 
 ## Context
 
-Concord required worker results to carry the opaque identity of the authorized
-dispatch. The identity let admission associate a result with its dispatch, but
-workers had to copy the values exactly. The original choice of that boundary
-and alternatives considered are unknown.
+Concord dispatches workers with a packet that carries four opaque identity
+fields: attempt ID, lane ID, lane version and lane digest. Until September
+2026, a worker's report had to copy those fields exactly, and the core required
+byte equality to admit the report. Evidence was checked on 2026-12-15 UTC.
+
+## Choices and rationale
+
+Copying identity into the report let admission bind a result to its
+authorized dispatch. Why the original design relied on the model to copy the
+values, and which alternatives were considered, is unknown. When the design
+failed, [the incident report](https://github.com/Sharper-Flow/concord/issues/962)
+argued that the dispatch window already owned the identity, so model
+transcription made an exact match probabilistic. The repair report rejects an
+alternative: overwriting conflicting identity before validation.
 
 ## Example: Copied identity rejected substantive results
 
 ### Situation
 
 [The incident report](https://github.com/Sharper-Flow/concord/issues/962)
-describes three substantive worker results rejected because copied identity did
-not match: two omitted suffixes and one dropped a zero. There was no restart.
+describes three worker results that completed substantive work and returned the
+required evidence shape but were rejected as invalid reports: two attempt IDs
+lacked their generated suffix and one dropped a zero. The workflow had no route
+to accept the evidence or restart the lane.
 
 ### Action
 
-In September 2026, [the adapter change](https://github.com/Sharper-Flow/concord/pull/975)
-moved four identity fields into the adapter, which obtains them from the
-authorized packet. The adapter rejects worker-supplied identity even when the
-values are correct.
+On September 9, 2026,
+[the adapter change](https://github.com/Sharper-Flow/concord/pull/975)
+removed the four fields from the worker report schema. The adapter validates
+the worker's content, then attaches identity from the dispatch packet. A report
+that supplies any identity field now fails admission, even when its values are
+correct; the change is marked as breaking.
 
 ### Observed consequence
 
-The change reports admission regressions and 314 adapter tests. Previously
-rejected results were not accepted retroactively. The tests support the
-specified admission boundary; they do not establish that all future worker
-results will be accepted.
+The change reports 314 passing adapter tests, with coverage for an omitted
+suffix, an omitted zero, each supplied identity field and identity-free content
+reaching worker completion. The previously rejected results stayed unaccepted.
+The change asked that the incident stay open until deployment and one
+authorized live worker completion proved the new pairing.
+[The closing comment](https://github.com/Sharper-Flow/concord/issues/962#issuecomment-5607104301)
+reports the change released in v8.0.1, installed and in daily use. It cites no
+specific live worker completion and no measure of later acceptance.
 
 ## Outcome and cost
 
-Three results were rejected in the incident; their subsequent disposition is
-unknown. Human effort, total cost and acceptance of later results are unknown.
+The three rejected results were not accepted; how their work was eventually
+handled is unknown. The fix was reported in daily use, but the acceptance rate
+of later worker reports, human effort and total cost are unknown.
 
 ## Uncertainty and follow-up
 
-The incident and tests are project reports, not independent reproduction.
-The evidence was supplied as checked on 2026-12-15 UTC. Revisit the boundary
-if dispatch identity or adapter admission changes.
+The incident, tests and closing comment are project reports, not independent
+reproduction. Because supplied identity is now refused, the change requires
+the adapter and the regenerated lane prompts to be deployed together; a lane
+prompt that still asks workers to copy identity would produce rejected reports.
+Revisit if dispatch identity or adapter admission
+changes.
 
 ## Derived lessons
 
-Compare this case with other identity and authorization boundaries before
-linking a lesson.
+No lesson is linked yet. Compare this case with other identity and
+authorization boundaries before linking a lesson.

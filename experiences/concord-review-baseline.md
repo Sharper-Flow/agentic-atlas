@@ -4,46 +4,71 @@ Topics: [Verification](../TOPICS.md#verification)
 
 ## Context
 
-[The August 2026 review evaluation](https://github.com/Sharper-Flow/concord/pull/584)
-reported an advisory result of 13 of 13 packets, including three seeded review
-defects: scope, an unrun check and validator weakening. The record included
-contract digests and model readbacks. The result concerns those evaluation
-packets, not general review quality. Model, budget, attempts and human
-acceptance are unknown from this account.
+[The August 2026 evaluation change](https://github.com/Sharper-Flow/concord/pull/584)
+recorded a baseline from a 13-packet run of Concord's advisory lane
+evaluations: 13 of 13 passed, including three seeded review defects (an
+out-of-scope edit, a verification claimed but not run, and a weakened
+validator). The baseline bound each lane's ID, version and digest to the run
+and recorded each attempt's reported model. In the
+[merged baseline](https://github.com/Sharper-Flow/concord/blob/cebf1713d1923e9aa1c0a2cb4f1384b72136ebfe/adapter/opencode/evals/baselines/lane-baseline.v1.json#L108-L129),
+the review lane ran the seeded packets on `openai/gpt-5.6-sol` against review
+digest `49d6fac9…`. Pass means deterministic assertions held; the result
+concerns those packets, not general review quality. Budget, retries and human
+acceptance are unknown. Evidence was checked on 2026-12-15 UTC.
+
+## Choices and rationale
+
+The August change added a CI check of the baseline's structure and its binding
+to the current lane registry, not its verdicts. The check required every
+registered lane's digest to appear in the baseline, so a lane change failed CI
+until the baseline changed too. The October commit message below cites pull
+requests #1481 and #1519 as earlier cases that left the recorded runs
+unchanged.
 
 ## Example: A digest correction was not a new evaluation
 
 ### Situation
 
-On the pull-request branch, [a commit](https://github.com/Sharper-Flow/concord/commit/c5d83ca5bc7386e1a7a5c8fc60920eb33f7e81be)
-changed only the review digest within the baseline.
+On October 23, 2026, on the branch of
+[pull request 1967](https://github.com/Sharper-Flow/concord/pull/1967),
+[a test commit](https://github.com/Sharper-Flow/concord/commit/c5d83ca5bc7386e1a7a5c8fc60920eb33f7e81be)
+changed the baseline's review digest from `3a4cd631…` to `f98da75c…`. Its
+message says it rebinds the review lane to its current registered digest after
+a lane change and that the recorded runs are unchanged.
 
 ### Action
 
-[A later branch commit](https://github.com/Sharper-Flow/concord/commit/f25594c484286372824af8951d4f31c9d6de1429)
-restored the digest on October 23. Its author explicitly said there was no new
-behavioral measurement. The rationale for the intermediate change is unknown.
+Forty-four minutes later,
+[a branch commit](https://github.com/Sharper-Flow/concord/commit/f25594c484286372824af8951d4f31c9d6de1429)
+restored `3a4cd631…`. Its message states that the digest-only rebind falsely
+relabeled historical runs, that no fresh behavioral measurement had occurred,
+and that prior digest-only updates are not evidence. The restored value is not
+the August digest `49d6fac9…` under which the review runs were measured.
 
 ### Observed consequence
 
-The correction is not a fresh evaluation. The [October 25 pull request](https://github.com/Sharper-Flow/concord/pull/1967)
-merged as [a squash commit](https://github.com/Sharper-Flow/concord/commit/10b2ed9e27f2b9adfe3824c7d5a080efa4c242de)
-that deleted `adapter/opencode/evals/baselines/lane-baseline.v1.json`; the
-intermediate baseline edit did not ship as the merged result.
+Neither commit is a new evaluation, and after the restore the baseline still
+paired the August runs with a review digest other than the one they ran
+against. On October 25, pull request
+1967 merged as
+[a squash commit](https://github.com/Sharper-Flow/concord/commit/10b2ed9e27f2b9adfe3824c7d5a080efa4c242de)
+that deleted `adapter/opencode/evals/baselines/lane-baseline.v1.json`, so
+neither digest edit shipped.
 
 ## Outcome and cost
 
-The original report describes 13 of 13 advisory packets, not a new result for
-the corrected digest. Total evaluation cost, human effort and accepted
-engineering outcomes are unknown.
+The only measured result is the August run of 13 packets. No later result
+exists for the October review lane in the cited evidence. Total evaluation
+cost, human effort and accepted engineering outcomes are unknown.
 
 ## Uncertainty and follow-up
 
-The project report and branch history are not independent reproduction.
-Evidence was supplied as checked on 2026-12-15 UTC. A new evaluation or a
-change to the evaluation contract would warrant reassessment.
+The project reports and branch history are not independent reproduction. The
+cited evidence does not show which commit first replaced `49d6fac9…` with
+`3a4cd631…`. A new evaluation or a change to the evaluation contract would
+warrant reassessment.
 
 ## Derived lessons
 
-Compare baseline provenance with other evaluation corrections before linking a
-lesson.
+No lesson is linked yet. Compare baseline provenance with other evaluation
+corrections before linking a lesson.
