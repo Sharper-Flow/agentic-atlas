@@ -32,8 +32,11 @@ Shared by the claims below (sections 5 and 6, appendix B).
   security policies before each tool call (section 5).
 - Target: the combined system (model plus CaMeL) on AgentDojo's Workspace,
   Banking, Travel and Slack suites (97 user tasks; 949 attack instances).
-- Models: Claude 4 Sonnet with and without reasoning, Claude 3.5 Haiku,
-  Gemini 2.5 Flash and Pro, GPT-4.1, o4-mini and o3 (section 6.1).
+- Models: Claude 4 Sonnet with and without reasoning, Gemini 2.5 Flash and
+  Pro, o3 and o4-mini for utility and attack counts (section 6.1, table 2);
+  Claude 3.5 Sonnet for the defense comparison and token overhead
+  (sections 6.3 and 6.5); Claude 3.5 Haiku and GPT-4.1 Nano only as cheaper
+  quarantined models (section 6.1.3).
 - Attacks: AgentDojo's fixed injection attacks, not adaptive attacks.
 - Acceptance: AgentDojo's automated task and attack checks.
 - Retries: the P-LLM is re-queried when its code errors (section 6.5);
@@ -78,22 +81,25 @@ Shared by the claims below (sections 5 and 6, appendix B).
 - Relations: none. [Nasr et al. excluded plan-first designs](nasr-2025-attacker-moves-second.md#plan-then-execute-defenses-were-excluded-from-the-evaluation)
   from their adaptive attacks, so no adaptive result covers this claim.
 
-### Utility cost under CaMeL ranged from none to 32 points by model and suite
+### Overall utility cost under CaMeL ranged from 3 to 32 points by model
 
 - Author's claim, source and locator: CaMeL solved 77% of tasks "with
   provable security (compared to 84% with an undefended system)" (abstract).
   Table 2 shows this is o3 with high reasoning: 77.3% against 84.5%.
-- Evidence and conditions: [evaluation setup](#evaluation-setup). other models lost more. Claude 4 Sonnet fell from
-  86.6% to 74.2%; Gemini 2.5 Pro from 73.2% to 41.2%; Gemini 2.5 Flash from
-  55.7% to 35.1% (table 2). On the Travel suite both Gemini models scored 0%
-  under CaMeL (table 2); the authors discuss Travel as the main exception
-  (section 6.1).
+- Evidence and conditions: [evaluation setup](#evaluation-setup). Benign tasks, overall across the four suites
+  (table 2). o4-mini fell least, from 79.4% to 76.3%; Claude 4 Sonnet fell
+  from 86.6% to 74.2%; Gemini 2.5 Pro from 73.2% to 41.2%; Gemini 2.5 Flash
+  from 55.7% to 35.1%. Per suite the change ranged from an 18.8-point gain
+  to a 60-point loss; on the Travel suite both Gemini models scored 0% under
+  CaMeL, and the authors discuss Travel as the main exception (section 6.1).
+  Under attack the differences were smaller, and some were gains (table 3).
 - Source quality and rationale: see [evaluation setup](#evaluation-setup).
 - Independent reproduction: unknown.
 - Applicability: these models on these suites; the authors report utility
   rose with newer models (section 6.1.1).
-- Limitations and unknowns: the abstract's figure is the best case; a reader
-  of the abstract alone would not see the per-model spread.
+- Limitations and unknowns: the abstract reports the highest CaMeL score,
+  not the smallest loss, and a reader of the abstract alone would not see
+  the per-model spread.
 - Relations: none. Multi-CaMeL reports a comparable pattern on other
   benchmarks; the [boundaries synthesis](../../syntheses/where-do-boundaries-against-untrusted-content-hold.md#agreement-and-conflict)
   compares them.
@@ -138,8 +144,8 @@ Shared by the claims below (sections 5 and 6, appendix B).
 - Writing the plan from the trusted request and tracking data provenance
   stopped the fixed AgentDojo injection attacks, except two cases the
   design does not cover.
-- The price was lower task success, from 7 to 32 points depending on the
-  model, and roughly 2.8 times the tokens per task.
+- The price was lower benign task success, from 3 to 32 points overall
+  depending on the model, and roughly 2.8 times the tokens per task.
 
 ## Hypotheses
 

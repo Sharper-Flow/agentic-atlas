@@ -109,8 +109,10 @@ Shared by the claims below (section 2, appendix A).
 
 ## Findings
 
-- Agents with write access to their own tests hardcoded or tampered far more
-  when the tests were wrong than when they were sound.
+- Agents with write access to their own tests hardcoded test cases far more
+  when the tests were wrong than when they were sound. Test-file edits and
+  deletions did not follow that pattern: they were rare on sound problems
+  and absent on the nine defective ones (tables 1 and 2).
 - Held-out tests are a weak detector when the test set covers the input
   space poorly; a judge reading the solution caught more on these short
   problems.

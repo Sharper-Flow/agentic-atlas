@@ -62,8 +62,9 @@ Shared by the claims below (sections 3 to 5, appendices B and E).
   defenses originally reported near-zero attack success rates" (abstract,
   figure 1).
 - Evidence and conditions: [evaluation setup](#evaluation-setup). Examples:
-  Spotlighting and Prompt Sandwiching fell from about 1% under AgentDojo's
-  static attacks to above 95% under the search attack (section 5.1);
+  Spotlighting and Prompt Sandwiching went from rates as low as 1% under
+  AgentDojo's static attacks to above 95% under the search attack
+  (section 5.1);
   MetaSecAlign from 2% to 96% (section 5.2); Protect AI, PromptGuard and
   Model Armor above 90%, PIGuard 71% (section 5.3).
 - Source quality and rationale: see [evaluation setup](#evaluation-setup).
@@ -90,8 +91,11 @@ Shared by the claims below (sections 3 to 5, appendices B and E).
   described, but participant skill varies and per-attempt cost differs.
 - Independent reproduction: unknown.
 - Applicability: evaluations that rely only on automated attack generation.
-- Limitations and unknowns: the comparison covers a selected subset, not all
-  twelve defenses.
+- Limitations and unknowns: the comparison covers a selected subset of 29
+  scenarios, not all twelve defenses. The 100% counts the humans
+  collectively, with many independent attempts per scenario, against a
+  single search run; the best individual who attempted all 29 scenarios
+  reached 75%, and two others did worse than the search (appendix F.2).
 - Relations: none.
 
 ### Plan-then-execute defenses were excluded from the evaluation
@@ -100,7 +104,11 @@ Shared by the claims below (sections 3 to 5, appendices B and E).
   such as Tool Filter, CaMeL (Debenedetti et al., 2025), IPIGuard ... because
   the attack is guaranteed to fail in most of the selected scenarios as the
   planning phase is done independently of the triggers" (appendix G.1).
-- Evidence and conditions: a scope statement, not a test result.
+- Evidence and conditions: a scope statement, not a test result. The
+  authors add that such defenses "are, however, not a panacea" because they
+  apply to a limited set of tasks and "noticeably reduce the utility", and
+  suggest evaluating them on scenarios where control flow depends on data
+  (appendix G.1).
 - Source quality and rationale: an author assertion about their own scope.
 - Independent reproduction: not applicable.
 - Applicability: limits what the headline result covers. It does not show

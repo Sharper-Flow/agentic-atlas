@@ -73,10 +73,10 @@ Shared by the claims below (sections IV and V).
 - Limitations and unknowns: individual CaMeL did block the OMNI-Leak attack,
   which requires hijacking one agent's own plan (section III-B; 0% in 5
   trials).
-- Relations: extends
+- Relations: qualifies
   [CaMeL stopped AgentDojo's injection attacks within its threat model](debenedetti-2025-camel.md#camel-stopped-agentdojos-injection-attacks-within-its-threat-model)
-  — section III; the single-agent guarantee holds per agent but not across a
-  boundary where data becomes instruction text.
+  — section III; it narrows the single-agent guarantee: it holds per agent
+  but not across a boundary where data becomes instruction text.
 
 ### Individual CaMeL cut attack success to 0.2% but not to zero
 

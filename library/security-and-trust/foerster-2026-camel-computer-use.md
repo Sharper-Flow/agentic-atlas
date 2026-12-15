@@ -56,11 +56,15 @@ Shared by the claims below (sections 3 and 4, appendices D to F).
 - Author's claim, source and locator: single-shot planning "retain[s] up to
   57% of the performance of frontier models while improving performance for
   smaller open-source models by up to 19%" (abstract, section 6).
-- Evidence and conditions: [evaluation setup](#evaluation-setup). on all tasks with UI-TARS, CaMeL-NOVA reached
-  29.0% (107 of 369, counting 30 tasks OSWorld scores as success by
-  default) against 24.4% for UI-TARS alone (table 1). On a 60-task set,
-  NOVA's prompting raised UI-TARS from 11 of 60 to 35 of 60 at pass@3 against
-  an unoptimized CaMeL baseline (table 1). Planner choice dominated: GPT-5
+- Evidence and conditions: [evaluation setup](#evaluation-setup). On all tasks with UI-TARS,
+  CaMeL-NOVA reached 29.0% at pass@3 (107 of 369, counting 30 tasks OSWorld scores as success
+  by default) against 24.4% for UI-TARS alone at a single attempt, a
+  relative gain consistent with the abstract's "up to 19%". CaMeL-NOVA's
+  pass@1 on those tasks was 51 of 339 (15.0%), or 81 of 369 (22.0%) with the
+  30 default successes added by this record, below the undefended agent; the
+  gain needs more than one attempt and an oracle selector (table 1,
+  section 4). On a 60-task set, NOVA's prompting raised UI-TARS from 11 of 60
+  to 35 of 60 at pass@3 against an unoptimized CaMeL baseline (table 1). Planner choice dominated: GPT-5
   solved 12 of 17 subset tasks, Grok-4 10 of 17 (table 5).
 - Source quality and rationale: see [evaluation setup](#evaluation-setup).
   The headline percentages mix pass@k figures and a reduced step cap.
@@ -70,9 +74,9 @@ Shared by the claims below (sections 3 and 4, appendices D to F).
 - Limitations and unknowns: pass@k is an upper bound that assumes a
   selector the paper does not build.
 - Relations: extends
-  [CaMeL stopped AgentDojo's injection attacks within its threat model](debenedetti-2025-camel.md#camel-stopped-agentdojos-injection-attacks-within-its-threat-model)
-  — sections 3 and 4; carries the same design from typed tool calls to
-  screen-driven agents.
+  [overall utility cost under CaMeL ranged from 3 to 32 points by model](debenedetti-2025-camel.md#overall-utility-cost-under-camel-ranged-from-3-to-32-points-by-model)
+  — sections 3 and 4; carries the same design and its utility trade-off
+  from typed tool calls to screen-driven agents, under different metrics.
 
 ### Untrusted data steered execution among planned branches
 
@@ -83,8 +87,9 @@ Shared by the claims below (sections 3 and 4, appendices D to F).
   (abstract; section 3.2).
 - Evidence and conditions: a fake cookie banner inside an advertisement
   redirected the agent; DOM checking blocked it on static Google ad frames
-  but not on HTML5 banners (section 4). Against ten seeds of the cookie
-  attack, DOM checking flagged 6 and multi-model consensus 5; on 17 benign
+  but not on HTML5 banners (section 4). Over ten seeds each, DOM checking
+  flagged 6 Google-ad cookie attacks and multi-model consensus 5 HTML5
+  cookie attacks; on 17 benign
   tasks they falsely flagged 4 and 3 (appendix E.7, table 7). A gradient
   pixel attack on the open-weight UI-TARS model evaded the strongest
   consensus setting (appendix D.3).

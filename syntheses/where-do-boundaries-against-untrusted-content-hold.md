@@ -25,15 +25,19 @@ own branches, and data passed inside instruction text to another agent is
 read as trusted
 ([branch steering](../library/security-and-trust/foerster-2026-camel-computer-use.md#untrusted-data-steered-execution-among-planned-branches);
 [boundary laundering](../library/security-and-trust/peters-gill-2026-multi-camel.md#individually-secured-agents-were-still-hijacked-at-an-agent-boundary)).
-They also cost task success, from about 7 to 32 points by model on AgentDojo
-([CaMeL utility](../library/security-and-trust/debenedetti-2025-camel.md#utility-cost-under-camel-ranged-from-none-to-32-points-by-model-and-suite)).
+They also cost task success: CaMeL lost about 3 to 32 points of benign
+AgentDojo utility, depending on the model
+([CaMeL utility](../library/security-and-trust/debenedetti-2025-camel.md#overall-utility-cost-under-camel-ranged-from-3-to-32-points-by-model)).
 
-A second boundary is the one between an agent and its own checks. Agents that
-could edit their tests rarely gamed sound tests and often gamed defective
-ones
+A second boundary is the one between an agent and its own checks. Three
+coding agents that could edit their tests hardcoded test cases on at most
+2.1% of sound problems and on 22% to 44% of nine defective ones, although
+Claude Code also returned heuristic solutions that passed tests without
+solving the general problem on 20.7% of sound problems
 ([EvilGenie](../library/security-and-trust/gabor-2025-evilgenie.md#coding-agents-reward-hacked-rarely-on-sound-tests-and-often-on-defective-ones)).
-On those defective problems, a reporting tool plus a written policy cut
-hacking from 23.6% to 5.3%, with no detectable change in solve rate
+On the same nine defective problems, with eight models selected for high
+baseline hacking, a reporting tool plus a written policy cut hacking from
+23.6% to 5.3%, with no detectable change in solve rate
 ([Gomez](../library/security-and-trust/gomez-2026-escalation-channels.md#an-escalation-tool-plus-a-policy-cut-hacking-from-236-to-53)).
 
 ## Scope and currency
@@ -78,7 +82,8 @@ hacking from 23.6% to 5.3%, with no detectable change in solve rate
   These are not contradictions; each narrows what "secure" covers.
 - Utility: CaMeL's cost varied by model and suite; multi-CaMeL added little
   on top of it; the computer-use design kept part of utility at a 15-step
-  cap and pass@k. The direction agrees that stronger planners lose less,
+  cap, and its reported gain for a small open model over the undefended
+  agent needed several attempts and an oracle selector. The direction agrees that stronger planners lose less,
   but the benchmarks and metrics differ and cannot be compared directly.
 - Reward hacking: EvilGenie's three shipped agents and Gomez's eight models
   are different populations; Gomez selected models with at least 8%
@@ -87,7 +92,8 @@ hacking from 23.6% to 5.3%, with no detectable change in solve rate
 ## Interpretation and limits
 
 - Inference: a harness that relies on prompt rules or classifiers to keep
-  untrusted content from changing what it does has no tested boundary.
+  untrusted content from changing what it does relies on defenses that
+  failed every adaptive test here.
   Structural separation is the only tested alternative here, and it has been
   tested only against fixed attacks.
 - Inference: where agents pass work to agents, the evidence points to the
