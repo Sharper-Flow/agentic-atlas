@@ -41,6 +41,8 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
   [verification](../TOPICS.md#verification); one small study favours context
   separation over model separation, with provider confounded by capability.
 - [Do context resets help long-running agents?](do-context-resets-help-long-running-agents.md) — [Context](../TOPICS.md#context) and [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
+- [What do existing harnesses converge on, and what does that not show?](what-does-harness-convergence-show.md) —
+  [The landscape](../TOPICS.md#the-landscape); shared designs are documented, their outcomes are not.
 - [What can be recovered when agents join an existing project?](what-can-be-recovered-when-agents-join-an-existing-project.md) —
   [Adoption](../TOPICS.md#adoption); recovery is incomplete and no source compares adoption orders.
 - [Does organizing code and records change agent cost or correctness?](does-organizing-code-and-records-change-agent-cost-or-correctness.md) —

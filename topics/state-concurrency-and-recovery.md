@@ -23,6 +23,7 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 ## Integrate parallel work
 
 - An Advance [parallel-merging survey](../library/advance/execution/parallel-merging.md) describes clean merges that break builds or tests; its reported share has an unclear denominator and is not an agent failure rate.
+- Source reading: [Gas Town's merge queue](../library/the-landscape/gastown-2026-source-reading.md) is documented as batch-then-bisect, but at the pinned commit branches merge one at a time.
 - Advance's [agreement history](../experiences/advance-agreements.md#example-bounded-authority-and-promotion) records a serialized, test-gated merge direction, not evidence of an implemented queue.
 - The [architecture design history](../experiences/advance-architecture-design.md#enforcement-and-parallel-integration) separates workspace isolation, integration and enforcement; it reports no measured comparison of the parallel-work model.
 - The [recovery and merge questions](../experiences/advance-questions.md#decision-id-retrieval-crosswalk) preserve a design-time crosswalk, not current operational results.

@@ -24,6 +24,14 @@ Start with [Charcoal’s guide to agentic coding context](../library/charcoal/RE
 - [First-request measurements across harnesses](../library/advance/harness/first-requests.md) combine single stub captures with separately constructed requests. The methods are not a controlled comparison; token conversions are estimates, not measured costs or task outcomes.
 - The [restricted-tool omp baseline](../library/advance/harness/baseline.md) and [first-hand case](../experiences/advance-harness-baseline.md) report fewer constructed request characters with four tools in an empty project, not provider tokens or accepted results. The repeated baseline is not an independent reproduction.
 
+## What do shipped harnesses share, and does it show what works?
+
+Start with the [landscape synthesis](../syntheses/what-does-harness-convergence-show.md) and its [open question](../questions/questions.md#does-convergence-among-production-harnesses-indicate-which-designs-work).
+
+- Eleven harnesses read at source: [Barbaste et al.](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md) (no frameworks or code embeddings, on-demand skills, memory write paths, isolation).
+- Many agents on one repository: [Cursor's scaling report](../library/the-landscape/lin-2026-cursor-scaling-agents.md), with outside checks of its browser by [Willison](../library/the-landscape/willison-2026-fastrender-build.md) and [SIG](../library/the-landscape/heijstek-2026-fastrender-maintainability.md).
+- Documentation against wiring: [Gas Town's merge queue](../library/the-landscape/gastown-2026-source-reading.md).
+
 ## Adjacent guides
 
 [Adoption](adoption.md) · [Context](context.md) · [Orchestration](orchestration.md) · [Security and trust](security-and-trust.md)

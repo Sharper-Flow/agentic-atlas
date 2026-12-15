@@ -35,6 +35,7 @@ For peak context versus cost per accepted change, see the [delegation and verifi
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
 - [Tool server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - Source reading: [OpenCode v2.5.1 tool placement and compaction](../library/opencode-v2-5-1-source.md).
+- Source study: of [eleven harnesses at July 2026 pins](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md), none retrieves code by embeddings, 8 of the 9 with skills load skill bodies on demand and seven compact at a threshold; it read code and measured no outcome.
 - Lesson: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md).
 - Vendor rationale: [why OpenCode lets models script tool calls](../library/opencode-2-0-announcement.md#let-models-compose-tools-without-loading-every-schema) and [why the compaction buffer can scale with the model window](../library/opencode-v1-migration-guide.md#a-compaction-buffer-set-as-a-share-of-the-model-window-fits-models-with-different-window-sizes).
 - A root context file lowered runtime without lowering total tokens, and correctness was not measured, according to a [context-file review](../library/advance/briefs/context-files.md). The review summarizes studies also cited elsewhere here, not independent replications.

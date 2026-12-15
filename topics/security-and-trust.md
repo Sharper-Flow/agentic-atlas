@@ -24,6 +24,7 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 ## Execution and enforcement boundaries
 
 - Advance's [OpenCode and omp source comparison](../library/advance/harness/comparison.md) found tool hooks do not establish process isolation; it did not run an adversarial test.
+- [Eleven harnesses read at source](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#os-level-isolation-is-a-choice-and-several-large-harnesses-ship-none): OpenCode and Pi ship no OS-level sandbox at the July 2026 pins; a source reading, not an adversarial test.
 - The [omp hook inventory](../library/advance/harness/hooks.md) describes different tool-call and stop-hook coverage from documentation, not a runtime test.
 - A [package audit and load probe](../library/advance/harness/package-audit.md) inspected packages and tested extension loading, but did not run them on a real repository or measure task value.
 - Advance's [threat-model research](../library/advance/checks/advance-checks-threat-evidence.md) combines secondary incident accounts with a partial source recheck. It reports project-supplied configuration or code running with the user's privileges before or outside any model decision, and read-only tests that did not stop special-casing.
