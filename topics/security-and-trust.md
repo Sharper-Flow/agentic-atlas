@@ -6,6 +6,7 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 
 ## Instructions and context
 
+- Synthesis: [did the tool run?](../syntheses/did-the-tool-run.md) distinguishes action from turn exit and check timing.
 - [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
 - [Session compaction: preserve decisions that cannot be recovered](../library/charcoal/16-session-compaction.md)
 - [Governance Decay](../library/chen-2026-governance-decay.md) evaluates synthetic policy retention and behavior, not production enforcement.
@@ -28,6 +29,18 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 - A [local-gate design history](../experiences/advance-checks-design-walks.md#example-a-local-gate-changes-the-trust-boundary) proposes a separate gate account; it does not demonstrate isolation. The [check-integrity walkthrough](../experiences/advance-checks-walkthrough-cases.md#6-rejected-rate-limiter-and-check-integrity) is a paper simulation, not an observed attack.
 - Advance's [enforcement and shell-interpreter hypotheses](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) name possible disconfirmers without reporting a validation.
 - The [architecture history](../experiences/advance-architecture-design.md#contradictions-and-stale-views) traces conflicts between older isolation assumptions and a later hooks-only choice; neither establishes protection.
+
+## Does a boundary hold when content is untrusted?
+
+Start with the [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-content-hold.md) and its [open question](../questions/questions.md#when-does-a-structural-boundary-against-untrusted-content-hold-and-at-what-utility-cost).
+
+- Recognition-based defenses under adaptive attack: [Nasr et al.](../library/security-and-trust/nasr-2025-attacker-moves-second.md)
+- Plan-first isolation: [CaMeL](../library/security-and-trust/debenedetti-2025-camel.md), [multi-agent CaMeL](../library/security-and-trust/peters-gill-2026-multi-camel.md) and [computer-use agents](../library/security-and-trust/foerster-2026-camel-computer-use.md). Tested against fixed attacks only.
+
+## Does an agent game the checks it can edit?
+
+- [EvilGenie](../library/security-and-trust/gabor-2025-evilgenie.md) measures hardcoding and test edits by three coding agents.
+- [Escalation channels](../library/security-and-trust/gomez-2026-escalation-channels.md) test a reporting tool and policy on defective problems.
 
 ## Adjacent guides
 

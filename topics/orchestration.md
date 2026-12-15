@@ -11,6 +11,7 @@ Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harn
 
 ## How should work and checks be ordered?
 
+- Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
 - [Operator attention scheduling](../library/human-supervision/chien-operator-attention-scheduling.md) compares queue designs in simulated robot rescue; missed victims and false positives differed in opposite directions.
 - [Foundation order](../library/charcoal/04-foundation-order.md)
 - [Research and elicitation loops](../library/charcoal/08-research-and-elicitation-loops.md)
@@ -47,6 +48,7 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 - [Python SDK per-tool checks](../library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - Proposal: [a rejected request still caused a tool call](../patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call).
 - Anti-pattern: [compressing away control flow](../anti-patterns/compressing-away-control-flow.md).
+- Agent handoffs as a security boundary: [multi-agent CaMeL](../library/security-and-trust/peters-gill-2026-multi-camel.md#individually-secured-agents-were-still-hijacked-at-an-agent-boundary) found that securing each agent did not secure the tree. The [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-content-hold.md) compares it with single-agent designs; its [open question](../questions/questions.md#when-does-a-structural-boundary-against-untrusted-content-hold-and-at-what-utility-cost) remains open.
 - First-hand cases: [repetition guard and strict loop instructions](../experiences/goost-loop-guard.md), [task loop](../experiences/advance-task-loop.md), [research templates](../experiences/advance-research-templates.md), and [worker report identity](../experiences/concord-report-identity.md).
 - Hook coverage: [omp stop hooks exclude subagent sessions](../library/advance/harness/hooks.md#tool-call-and-stop-hooks-have-different-coverage), according to documentation, not a runtime test.
 - Recovery: [retry safety depends on the receiver and key lifetime](../library/advance/execution/recovery.md#retry-safety-depends-on-the-receiver-and-key-lifetime). [Lease expiry alone cannot stop an old writer](../library/advance/execution/recovery.md#lease-expiry-alone-cannot-fence-an-old-writer).

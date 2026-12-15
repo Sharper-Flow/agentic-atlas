@@ -20,6 +20,12 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [Human judgment with agents](human-judgment-with-agents.md) — collaboration,
   over-reliance and attention.
 - [Do repository context files help coding agents?](do-repository-context-files-help-coding-agents.md) — [Context](../TOPICS.md#context)
+- [When do length, position and surrounding material matter in a single input?](long-input-position-and-length.md) —
+  [context](../TOPICS.md#context) and [cost and models](../TOPICS.md#cost-and-models);
+  distinct effects and a proposed matched comparison.
+- [When does a tool denial mean the action did not run?](did-the-tool-run.md) —
+  [verification](../TOPICS.md#verification) and [security and trust](../TOPICS.md#security-and-trust);
+  turn exit, action and check timing.
 - [Why we replaced our harnesses](why-we-replaced-our-harnesses.md) — selected
   cases from Goost through Concord, including repairs and their limits.
 - [What OpenCode learned while redesigning its harness](opencode-team-lessons.md) —
@@ -28,6 +34,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
   [verification](../TOPICS.md#verification) and [orchestration](../TOPICS.md#orchestration);
   placement remains unresolved.
 - [Do context resets help long-running agents?](do-context-resets-help-long-running-agents.md) — [Context](../TOPICS.md#context) and [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
+- [Where do boundaries against untrusted content hold?](where-do-boundaries-against-untrusted-content-hold.md) —
+  [security and trust](../TOPICS.md#security-and-trust) and [verification](../TOPICS.md#verification);
+  plan-first designs are untested against adaptive attacks.
 
 ## Compact template
 
