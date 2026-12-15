@@ -4,7 +4,7 @@
 
 Start with the [comparison of repository context files](../syntheses/do-repository-context-files-help-coding-agents.md). The [research question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost) asks when such files improve accepted results per unit cost; the answer remains under investigation.
 
-Also start with the [Advance delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md), which considers peak context against cost per accepted change.
+For peak context versus cost per accepted change, see the [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md).
 
 ## What should reach an agent?
 
@@ -13,9 +13,13 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - [Document where to change and what must remain true](../library/charcoal/06-architecture-documentation.md)
 - [Select rules for standing attention](../library/charcoal/09-agent-rules.md)
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) compares rule sets and individual rules in one screened Python benchmark.
+- A stale line in an instruction file was followed when the task led through it, and never otherwise ([stale instruction files](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#a-stale-line-was-followed-when-the-task-led-through-it-and-never-when-it-did-not)). Short rules injected when their trigger fired reached 95% against 55% for naive retrieval, outside coding ([Decision Context](../library/decision-governance/vahdat-2026-decision-context.md#compiled-rules-injected-at-the-decision-point-reached-95-against-55-for-naive-retrieval)). Developers who reviewed and scoped what the agent remembered scored higher than automatic memory in one short study ([MemoSync](../library/decision-governance/zhang-2026-memosync.md#reviewed-scoped-memory-scored-higher-than-automatic-memory-or-a-shared-file)).
+- Synthesis: [Which agent rules help?](../syntheses/which-agent-rules-help.md) Proposal: [design repository agent instructions](../patterns/designing-agents-md.md#worked-example).
 - [Separate plans from durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [Charcoal's guide to coding context](../library/charcoal/README.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
+- Untagged intent clauses threaten both coverage and context efficiency, argues an Advance [elicitation proposal](../experiences/advance-intent-contract-elicitation.md) that suggests scoped records; the combined workflow was not evaluated. A [source read of Charcoal](../library/advance/intent/advance-intent-charcoal.md) describes concern dispositions and question ordering without running the system.
+- How to deliver complete mandatory constraints, and how to expire knowledge without assuming erasure from active context, are among the questions in Advance's [foundational-question crosswalk](../experiences/advance-questions.md#foundational-questions-crosswalk), which records design history rather than validated answers.
 
 ## Where does longer context stop helping?
 
@@ -23,24 +27,54 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - [Lost in the Middle](../library/liu-2024-lost-in-the-middle.md) reports lower performance when relevant information sits in the middle of a long input.
 - [Context Rot](../library/hong-2025-context-rot.md) reports uneven degradation as input length grows, but no notable needle-position effect on one task.
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md) proposes context failure modes and hypothesizes context inertia in long-running agents.
+- [LLMs Get Lost In Multi-Turn Conversation](../library/intent/laban-2025-lost-in-multi-turn-conversation.md): requirements spread over turns degraded results more than the same text in one turn.
+- Instruction-count effects in synthetic tests do not establish a universal file-size limit. A [transfer screen](../library/advance/governance/transfer-screen.md) contrasts them with a coding study of file length, read through summaries.
 
 ## How should context be judged and loaded?
 
 - [CAFE(S) context quality](../library/houck-2026-cafes-context-quality.md) and [Charcoal's discussion](../library/charcoal/17-context-quality-cafes.md)
 - [Meta's precomputed context files](../library/ganeriwal-2026-meta-precomputed-context-files.md)
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
+- Measurable context-file instructions were followed always or never in real commits ([context-file adherence](../library/decision-governance/voria-2026-context-file-adherence.md#instructions-were-mostly-followed-always-or-never)). In one personal harness, total rule text kept growing after the always-loaded file was capped ([lessons outliving failures](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md#total-rule-text-kept-growing-after-the-always-loaded-file-was-capped)).
 - [Tool server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - Source reading: [OpenCode v2.5.1 tool placement and compaction](../library/opencode-v2-5-1-source.md).
+- Source study: of [eleven harnesses at July 2026 pins](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md), none retrieves code by embeddings, 8 of the 9 with skills load skill bodies on demand and seven compact at a threshold; it read code and measured no outcome.
 - Lesson: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md).
+- [Token Reduction Is Not Cost Reduction](../library/weinberger-2026-token-reduction-not-cost-reduction.md) reports that in billed Claude Code runs, cutting tool output 38% raised cost 6.8%, because cache traffic dominated the bill and trajectories changed.
 - Vendor rationale: [why OpenCode lets models script tool calls](../library/opencode-2-0-announcement.md#let-models-compose-tools-without-loading-every-schema) and [why the compaction buffer can scale with the model window](../library/opencode-v1-migration-guide.md#a-compaction-buffer-set-as-a-share-of-the-model-window-fits-models-with-different-window-sizes).
+- [Skill Retrieval Augmentation](../library/su-2026-skill-retrieval-augmentation.md) separates retrieving, incorporating and applying skills; its abstract reports distractor and execution failures.
+- A root context file lowered runtime without lowering total tokens, and correctness was not measured, according to a [context-file review](../library/advance/briefs/context-files.md). The review summarizes studies also cited elsewhere here, not independent replications.
+- Context fitness is broader than brevity. The [CAFE(S) review](../library/advance/retrieval/cafes-review.md) describes a conceptual lens, not a validated score; a [context-quality review](../library/advance/retrieval/context-quality.md) applies it to argue that smaller context must stay sufficient and faithful, an interpretation rather than an experiment.
+- Delivering a rule, scoping it correctly and obeying it are separate questions. See the comparison of [rule-loading formats](../library/advance/governance/schema-precedents.md), the distinction between [scope, delivery and obedience](../library/advance/governance/constraint-delivery.md), and an [unrun evaluation](../library/advance/briefs/seeded-constraint-evaluation.md) designed to measure them.
+- Static index paths do not measure agent lookup: a [static index demonstration](../library/advance/retrieval/static-organization.md) estimates reading paths in one snapshot. A separate [unrun pilot design](../experiences/advance-retrieval-organization-and-code-map.md#example-a-pilot-design-not-a-pilot-result) proposes measuring retrieval and estimates its token cost.
+- Peak context differs from completeness and from total tokens, a distinction drawn in [Advance's agreement history](../experiences/advance-agreements.md#example-context-cost-and-elicitation). A proposed [context budget](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness) compares configurations by estimated tokens, not accepted outcomes, and Advance's [context-selection hypotheses](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) remain unvalidated.
+- Concord report: [Instruction effectiveness review](../library/concord/instruction-effectiveness.md) separates external evidence from untested local instruction hypotheses.
+- Concord report: [Code Mode discovery benchmark](../library/concord/code-mode-benchmark.md) compares scripted request bytes, not model reliability or billing.
+
+## Can retrieval find enough context?
+
+- Agents sometimes never open a benchmark-relevant file, and retrieval recall is a separate outcome from downstream correctness, according to a secondary [retrieval survey](../library/advance/briefs/retrieval-errors.md).
+- No retrieval family wins across tasks in a [graph retrieval review](../library/advance/retrieval/graph-retrieval.md) based mostly on summaries. In a [small graph-search comparison](../library/advance/briefs/decision-ready-evidence.md), a graph was not cheaper than disciplined search; the comparison measured exploration cost, not accepted edits.
+- A [code-map measurement](../library/advance/retrieval/code-map-measurement.md) found output and resolution limits on three symbols in one repository, without agent tasks.
 
 ## What survives a handoff or compaction?
 
 - [Session compaction](../library/charcoal/16-session-compaction.md)
 - Original studies: [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) separates score stability from missed constraints; [Governance Decay](../library/chen-2026-governance-decay.md) measures rule survival and behavior in synthetic cases.
+- [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): in a trading simulation, models that held their goal alone adopted another model's drift when they continued its trajectory; in a triage simulation most recovered.
 - First-hand cases: [instruction budget](../experiences/goost-instruction-budget.md), [truncated report](../experiences/advance-report-truncation.md), [resume context](../experiences/concord-resume-context.md), and [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [preserve executable instructions](../lessons/preserve-executable-instructions.md) and [restore working state](../lessons/restore-working-state.md).
+- An instruction mirror can keep a permission after its source is superseded. An Advance case of a [stale permission in the instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror) documents the conflicting guidance and a proposed correction, not proof of correction.
 - Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).
+- [Oh My Pi](../library/oh-my-pi.md) documents project memory and subagent prompt construction; effectiveness is untested.
+
+## Which rules survive compaction?
+
+- [Constraints synthesis](../syntheses/do-constraints-survive-compaction-and-handoff.md): summaries keep deliverables and lose behavioural rules.
+- [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) and [Governance Decay](../library/chen-2026-governance-decay.md) measure rule loss in compaction; [Omission Constraints Decay](../library/intent/gamage-2026-omission-constraints-decay.md) measures it as a conversation grows without compaction.
+- [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md): handoff summaries kept facts but dropped boundary markers.
+- [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): a rule kept only as a vague residue often failed to stop the prohibited action.
+- [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): without compaction, agents under long policy documents usually failed at least one policy criterion.
 
 ## Does clearing context help a long-running agent?
 
@@ -51,34 +85,8 @@ The [context resets synthesis](../syntheses/do-context-resets-help-long-running-
 - [Do as I Say, Not as I Do](../library/camassa-2026-instruction-induction-conflict.md) shows contrary examples in chat history overriding an instruction in at least some conditions for every model tested.
 - [Evaluating Goal Drift](../library/arike-2025-goal-drift.md) measures drift through actions and through inaction in a simulated trading agent.
 - Vendor guidance: [Anthropic on compaction, notes and sub-agents](../library/rajasekaran-2025-effective-context-engineering.md), without measurements.
+- Breunig's reset hypothesis has no independent test here: an Advance [review of the hypothesis](../library/advance/retrieval/context-inertia.md) reads the same talk and discussion, not his cited studies, and finds no validated threshold.
 
-## Advance v2 (December 2026)
-
-The [Advance v2 batch](../inbox/advance-v2.md) brings together research and first-hand design history, not Atlas decisions.
-
-Research: [context files: runtime versus total tokens](../library/advance/briefs/context-files.md);
-[missed gold files](../library/advance/briefs/retrieval-errors.md);
-[graph search cost and edit outcomes](../library/advance/briefs/decision-ready-evidence.md);
-[unrun rule-delivery evaluation](../library/advance/briefs/seeded-constraint-evaluation.md);
-[rule-loading formats](../library/advance/governance/schema-precedents.md);
-[instruction count versus file size](../library/advance/governance/transfer-screen.md);
-[delivery, scope and obedience](../library/advance/governance/constraint-delivery.md);
-[Charcoal intent elicitation](../library/advance/intent/advance-intent-charcoal.md).
-
-Retrieval research: [one-repository code-map limits](../library/advance/retrieval/code-map-measurement.md);
-[context fitness beyond brevity](../library/advance/retrieval/cafes-review.md);
-[context reset hypothesis](../library/advance/retrieval/context-inertia.md);
-[static index paths](../library/advance/retrieval/static-organization.md);
-[sufficient and faithful context](../library/advance/retrieval/context-quality.md);
-[retrieval failure modes](../library/advance/retrieval/graph-retrieval.md).
-
-First-hand design history: [stale permission in the instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror);
-[code-map pilot design, not result](../experiences/advance-retrieval-organization-and-code-map.md#example-a-pilot-design-not-a-pilot-result);
-[Intent Contract elicitation](../experiences/advance-intent-contract-elicitation.md);
-[leading context measure and elicitation](../experiences/advance-agreements.md#example-context-cost-and-elicitation);
-[architecture context budget](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness);
-[context-selection hypotheses (H06, H07)](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers);
-[foundational questions](../experiences/advance-questions.md#foundational-questions-crosswalk).
 
 ## Adjacent guides
 

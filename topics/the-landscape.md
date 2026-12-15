@@ -15,15 +15,26 @@ Start with [Charcoal’s guide to agentic coding context](../library/charcoal/RE
 - First-hand case: [OpenCode host tuning across a major upgrade](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lesson: [recheck harness tuning after a major upgrade](../lessons/recheck-harness-tuning-after-a-major-upgrade.md).
 - [Why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md) compares selected first-hand cases and their limits.
+- [MCP 2026-07-28](../library/mcp-2026-07-28.md) records the revision's tool-definition, schema, ordering and caching changes; it supersedes the [2025-11-25 record](../library/mcp-tools-2025-11-25.md) for the newer revision.
+- Product documentation: [Beads](../library/beads.md) (agent issue graph) and [Oh My Pi](../library/oh-my-pi.md) (curated memory and subagent prompts); neither is an evaluation.
+- A [source comparison of OpenCode and omp](../library/advance/harness/comparison.md) examines hooks and prompt templates without running either harness. The [omp hook inventory](../library/advance/harness/hooks.md) describes a later version's documented coverage, not a runtime test or process isolation.
+- A [Concord source review](../library/advance/harness/concord-review.md) reports mechanisms and their trade-offs; the author did not run Concord or independently validate outcomes.
+- A [Pi package audit](../library/advance/harness/package-audit.md) probes extension loading in omp, not task value. The vendor cost and retrieval claims it relays were not independently verified.
+- Concord report: [Mechanism hardening](../library/concord/mechanism-hardening.md) compares documented durable-execution and state mechanisms without treating product adoption as proof.
+- Concord report: [Code Mode discovery benchmark](../library/concord/code-mode-benchmark.md) measures one host's request bytes for direct and scripted tool calls.
 
-## Advance v2 (December 2026)
+## What does a harness add to a request?
 
-[Advance v2 batch entry point](../inbox/advance-v2.md).
+- [First-request measurements across harnesses](../library/advance/harness/first-requests.md) combine single stub captures with separately constructed requests. The methods are not a controlled comparison; token conversions are estimates, not measured costs or task outcomes.
+- The [restricted-tool omp baseline](../library/advance/harness/baseline.md) and [first-hand case](../experiences/advance-harness-baseline.md) report fewer constructed request characters with four tools in an empty project, not provider tokens or accepted results. The repeated baseline is not an independent reproduction.
 
-These research reports and first-hand design history inform Advance v2 decisions, not Atlas decisions.
+## What do shipped harnesses share, and does it show what works?
 
-- Research: [OpenCode and omp comparison](../library/advance/harness/comparison.md); [Concord mechanisms and trade-offs](../library/advance/harness/concord-review.md); [omp hooks](../library/advance/harness/hooks.md); [package audit](../library/advance/harness/package-audit.md); [omp restricted-tool baseline](../library/advance/harness/baseline.md); [first-request captures across harnesses](../library/advance/harness/first-requests.md).
-- First-hand: [restricted omp tool set](../experiences/advance-harness-baseline.md). The probe counted constructed request characters, not task outcomes.
+Start with the [landscape synthesis](../syntheses/what-does-harness-convergence-show.md) and its [open question](../questions/questions.md#does-convergence-among-production-harnesses-indicate-which-designs-work).
+
+- Eleven harnesses read at source: [Barbaste et al.](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md) (no frameworks or code embeddings, on-demand skills, memory write paths, isolation).
+- Many agents on one repository: [Cursor's scaling report](../library/the-landscape/lin-2026-cursor-scaling-agents.md), with outside checks of its browser by [Willison](../library/the-landscape/willison-2026-fastrender-build.md) and [SIG](../library/the-landscape/heijstek-2026-fastrender-maintainability.md).
+- Documentation against wiring: [Gas Town's merge queue](../library/the-landscape/gastown-2026-source-reading.md).
 
 ## Adjacent guides
 

@@ -18,6 +18,9 @@ work, so the question is open. Within narrower scopes:
   as context reached 55.0% compliance and retrieving only the relevant ones
   54.0%
   ([TellOnce](../library/decision-governance/zhou-2026-tellonce.md#rules-given-as-context-left-many-past-corrections-unfollowed-scoped-rules-with-checks-did-better)).
+  The [agent rules synthesis](which-agent-rules-help.md#availability-is-not-compliance)
+  reaches the same caution from clarification-prompting and
+  instruction-conflict studies, and covers which rules to keep in a file.
 - **Rules delivered at the point of action, or checked there, were followed
   more often.** With the same learned rules, run-time checking cut
   violations well beyond selecting rules as text in one simulated-user
@@ -140,3 +143,5 @@ and [When do repository context files improve accepted results per unit cost?](.
 ## Revisions
 
 - 2026-12-15: created from the first decision governance batch.
+- 2026-12-15: linked the agent rules synthesis, which main added while this
+  batch was open.

@@ -61,7 +61,14 @@
   note that enforcement and wording have not been compared directly.
 - Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md)
   now links the primary record and carries the corrected recovery figures.
-- Reading guide: one new section in [decision governance](../topics/decision-governance.md).
+- Reading guides: each record is listed in the guide of every topic it
+  carries, under existing question headings: durable guidance, authority and
+  checking in [decision governance](../topics/decision-governance.md); what
+  reaches an agent and how context is loaded in [context](../topics/context.md);
+  [verification](../topics/verification.md#interpret-checks-and-their-limits);
+  constraints over sessions in [intent](../topics/intent.md#do-constraints-survive-compaction-and-handoff);
+  rule tokens in [cost and models](../topics/cost-and-models.md#context-tools-and-task-setup);
+  and memory oversight in [human supervision](../topics/human-supervision.md#what-does-human-judgment-add-or-lose).
 - Glossary: no change needed.
 - Remaining gaps: no coding study compares the same rule as text, triggered
   injection and check at matched cost; no retirement method is tested; no

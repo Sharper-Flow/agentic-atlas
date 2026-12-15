@@ -52,8 +52,9 @@ Shared by all claims below.
   approaches, the rubrics and the AWM and Memp adaptations, and say so
   (§8); 71 scenarios in two non-coding domains; the progression is
   cumulative and does not isolate components. The authors are at the
-  Georgian AI Lab (georgian.io); whether the system is tied to a product is
-  not stated, and product interest is unknown.
+  Georgian AI Lab (georgian.io), and a title-page note says the first author
+  is now at PwC; whether the system is tied to a product is not stated, and
+  product interest is unknown.
 - Artifacts and reproduction: code and benchmark at
   github.com/NimaVahdat/decision-context-memory and
   github.com/NimaVahdat/decision-context-benchmark; functionality and

@@ -65,7 +65,9 @@ Shared by the controlled-study claims below.
   power analysis (111 needed), but crowd participants on two similar
   benchmark projects for about two hours, one model, and a whole-system
   comparison that cannot separate mechanisms (§8.5). Authors are at the Hong
-  Kong University of Science and Technology; funding is not stated in the
+  Kong University of Science and Technology, with one each at Peking
+  University and the Institute of Software, Chinese Academy of Sciences;
+  funding is not stated in the
   text read, and product interest is unknown.
 - Artifacts and reproduction: open source at github.com/SLEEPYBQ/MemoSync;
   functionality and independent reproduction are unknown.
@@ -81,7 +83,7 @@ Shared by the controlled-study claims below.
   Between the last two sessions MemoSync rose 3.8 points while Auto fell 9.3
   (p = .010) and Static 5.9 (p = .075). Memory alignment on content was
   88.0% against 77.6% and 66.2% (§6.1, finding 1); on scope and on content
-  plus scope MemoSync beat Static but not Auto.
+  plus scope MemoSync was significantly above Static but not Auto.
 - Source quality and rationale: limited. Task scores come from an LLM
   evaluator on the benchmark rubric; the comparison is of whole systems.
 - Independent reproduction: unknown.

@@ -73,3 +73,5 @@ warrant reassessment.
 ## Derived lessons
 
 Digest-only updates relabeled historical runs without a new measurement, supporting both [checking the grader's tested version](../lessons/check-the-grader.md#observations-and-explanation) and [binding evidence identity to its actual subject](../lessons/transport-evidence-identity.md#observations-and-explanation). The correction still did not restore the original run's digest.
+
+The [check-label anti-pattern](../anti-patterns/treating-a-check-label-as-sufficient-proof.md#cases-and-evidence) compares this case with a rubric omission.
