@@ -11,9 +11,9 @@ Start with [repository structure](../library/charcoal/05-repository-structure.md
 - [Context quality and placement](../library/charcoal/17-context-quality-cafes.md)
 - [Meta's precomputed context files](../library/ganeriwal-2026-meta-precomputed-context-files.md)
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
-- Advance's [folder responsibility comparison](../library/advance/retrieval/folder-responsibility.md) distinguishes a path predicate from authority; the mechanism is a proposal, not a demonstrated security boundary.
-- The [foundation design](../experiences/advance-foundation.md#context) separated agreements from proposals in its records. Its labels document design history, not implementation or effectiveness.
-- Advance's [architecture account](../experiences/advance-architecture-design.md#components-stores-and-boundaries) distinguishes logical stores and proposed boundaries, leaving physical arrangement open.
+- A folder can trigger rule delivery without granting authority, argues a [folder, role and task responsibility comparison](../library/advance/retrieval/folder-responsibility.md); its proposed mechanism is not a demonstrated security boundary.
+- Separating agreements from proposals, hypotheses and open questions was a record-keeping choice in [Advance's foundation design](../experiences/advance-foundation.md#context); the labels document design history, not implementation or effectiveness.
+- Logical stores can be named before their physical arrangement is chosen: a proposed [architecture](../experiences/advance-architecture-design.md#components-stores-and-boundaries) distinguishes seven stores and boundaries but leaves their layout open.
 
 ## How does a reader find and assess the right material?
 
@@ -23,17 +23,17 @@ Start with [repository structure](../library/charcoal/05-repository-structure.md
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
 - [Charcoal's source register and verification limits](../library/charcoal/sources.md)
 - First-hand case: [manual cleanup](../experiences/advance-manual-cleanup.md).
-- Advance's [naming review](../library/advance/retrieval/naming.md) surveys navigation aids and identifies gaps in evidence for grouping conventions. It is secondary evidence; some reported figures remain unresolved.
-- Its [CAFE(S) review](../library/advance/retrieval/cafes-review.md) treats findability and context fitness as a conceptual lens, not a validated score. Its [context-quality interpretation](../library/advance/retrieval/context-quality.md) warns that short context can omit necessary information.
-- A [static index demonstration](../library/advance/retrieval/static-organization.md) estimates paths in one snapshot; it does not measure agent lookup. Advance's [organization hypotheses](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) propose comparisons, not established outcomes.
-- The [schema precedents review](../library/advance/governance/schema-precedents.md) compares provenance and verification formats, not an integrated validated schema. A [design case](../experiences/advance-governance-design.md#example-a-schema-developed-an-internal-inconsistency) documents inconsistent schema counts and illustrative token estimates.
-- Advance's [result-synthesis review](../library/advance/briefs/result-synthesis.md) reports a synthetic study in which text similarity did not reliably identify shared evidence ancestry; the review uses secondary summaries.
+- Misleading identifiers hurt code tasks more than anonymous names, and no evidence shows that grouping by feature beats technical layers, according to a secondary [naming review](../library/advance/retrieval/naming.md); some reported figures remain unresolved.
+- Findability and fitness matter beyond brevity. The [CAFE(S) review](../library/advance/retrieval/cafes-review.md) offers a conceptual lens, not a validated score, and a [context-quality review](../library/advance/retrieval/context-quality.md) warns that short context can omit necessary information.
+- Static index paths do not measure agent lookup: a [static index demonstration](../library/advance/retrieval/static-organization.md) estimates paths in one snapshot. Advance's [organization hypotheses](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) propose comparisons, not established outcomes.
+- Provenance and verification links have precedents but no integrated, validated schema, according to a [schema precedents review](../library/advance/governance/schema-precedents.md). A [schema design case](../experiences/advance-governance-design.md#example-a-schema-developed-an-internal-inconsistency) documents inconsistent schema counts and illustrative token estimates.
+- Similar text did not reliably identify shared evidence ancestry in a synthetic study, as summarized secondhand by a [result-synthesis review](../library/advance/briefs/result-synthesis.md).
 
 ## How do retrieval methods compare?
 
-- Advance's [retrieval survey](../library/advance/briefs/retrieval-errors.md) reports missed benchmark-relevant files; its [graph review](../library/advance/retrieval/graph-retrieval.md) describes method-dependent failures. The surveys share some underlying studies, not independent confirmation.
-- A [small graph-search comparison](../library/advance/briefs/decision-ready-evidence.md) reports exploration cost and missed facts, not accepted engineering outcomes. A separate [code-map measurement](../library/advance/retrieval/code-map-measurement.md) covers three symbols in one repository and no agent tasks.
-- Advance's [code-map design case](../experiences/advance-retrieval-organization-and-code-map.md) records selection reasoning and an unrun pilot, not proof that the map improves results.
+- Agents sometimes never open benchmark-relevant files, a [retrieval survey](../library/advance/briefs/retrieval-errors.md) reports, and a [graph retrieval review](../library/advance/retrieval/graph-retrieval.md) finds that no retrieval family wins across tasks. The two reviews share some underlying studies, so they are not independent confirmation.
+- A graph was not cheaper than disciplined search in a [small graph-search comparison](../library/advance/briefs/decision-ready-evidence.md), which measured exploration cost and missed facts, not accepted engineering outcomes. A separate [code-map measurement](../library/advance/retrieval/code-map-measurement.md) covers three symbols in one repository and no agent tasks.
+- Choosing a code map rested on selection reasoning and an unrun pilot in an Advance [code-map design case](../experiences/advance-retrieval-organization-and-code-map.md), not on evidence that the map improves results.
 
 ## Adjacent guides
 
