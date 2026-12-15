@@ -25,6 +25,8 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - An Advance [gap-analysis report](../library/advance/intent/advance-intent-gap-analysis.md) summarizes omission detection and proposes an unrun comparison; its companion [design history](../experiences/advance-intent-gap-finding.md) explains why similarity needs a reference.
 - Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md) separates rule delivery from obedience and proposes counting all attempts against accepted outcomes.
 - The [constraint-delivery design note](../library/advance/governance/constraint-delivery.md) proposes testing the checker itself; a traceability link alone cannot prove a predicate is correct.
+- Concord report: [Obligation bands](../library/concord/obligation-bands.md) proposes evidence obligations by maturity and audience commitment.
+- Concord report: [Binding goals to outcomes](../library/concord/goal-to-outcome-binding.md) separates an objective, its checks and revisable candidates.
 
 ## Clarify before generating, and check more than the outcome
 
@@ -45,6 +47,7 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)
 - [Charcoal’s source register and verification limits](../library/charcoal/sources.md)
 - Contracts: [GNU grep exit status](../library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception) and [MCP error channels](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors).
+- Contract revision: [MCP 2026-07-28](../library/mcp-2026-07-28.md#tool-definitions-permit-expressive-schemas-but-do-not-prove-correct-use) keeps output-schema validation guidance and broadens schemas; it supersedes the 2025-11-25 record for that revision.
 - Proposal: [interpret a CLI nonzero exit](../patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation).
 - Check symptoms: [apparent success](../patterns/agent-pitfalls.md#check-apparent-success-does-not-establish-a-pass) and [real evidence rejected as missing](../patterns/agent-pitfalls.md#handoff-real-evidence-is-rejected-as-missing). The [check-label anti-pattern](../anti-patterns/treating-a-check-label-as-sufficient-proof.md) compares the risks.
 - Proposal: [diagnose repeated agent mistakes](../patterns/agent-pitfalls.md#diagnose-repeated-agent-mistakes), including grader errors.
@@ -115,6 +118,7 @@ The [independent verification synthesis](../syntheses/independent-verification.m
 The [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-content-hold.md) compares these studies with injection defenses.
 
 - [EvilGenie](../library/security-and-trust/gabor-2025-evilgenie.md) and [escalation channels](../library/security-and-trust/gomez-2026-escalation-channels.md): reward hacking against editable and defective tests. [Nasr et al.](../library/security-and-trust/nasr-2025-attacker-moves-second.md) on evaluating defenses against adaptive attackers.
+
 
 ## Adjacent guides
 

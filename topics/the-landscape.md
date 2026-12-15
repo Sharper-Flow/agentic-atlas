@@ -15,9 +15,13 @@ Start with [Charcoal’s guide to agentic coding context](../library/charcoal/RE
 - First-hand case: [OpenCode host tuning across a major upgrade](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lesson: [recheck harness tuning after a major upgrade](../lessons/recheck-harness-tuning-after-a-major-upgrade.md).
 - [Why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md) compares selected first-hand cases and their limits.
+- [MCP 2026-07-28](../library/mcp-2026-07-28.md) records the revision's tool-definition, schema, ordering and caching changes; it supersedes the [2025-11-25 record](../library/mcp-tools-2025-11-25.md) for the newer revision.
+- Product documentation: [Beads](../library/beads.md) (agent issue graph) and [Oh My Pi](../library/oh-my-pi.md) (curated memory and subagent prompts); neither is an evaluation.
 - A [source comparison of OpenCode and omp](../library/advance/harness/comparison.md) examines hooks and prompt templates without running either harness. The [omp hook inventory](../library/advance/harness/hooks.md) describes a later version's documented coverage, not a runtime test or process isolation.
 - A [Concord source review](../library/advance/harness/concord-review.md) reports mechanisms and their trade-offs; the author did not run Concord or independently validate outcomes.
 - A [Pi package audit](../library/advance/harness/package-audit.md) probes extension loading in omp, not task value. The vendor cost and retrieval claims it relays were not independently verified.
+- Concord report: [Mechanism hardening](../library/concord/mechanism-hardening.md) compares documented durable-execution and state mechanisms without treating product adoption as proof.
+- Concord report: [Code Mode discovery benchmark](../library/concord/code-mode-benchmark.md) measures one host's request bytes for direct and scripted tool calls.
 
 ## What does a harness add to a request?
 

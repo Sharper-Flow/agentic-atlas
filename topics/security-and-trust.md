@@ -16,6 +16,8 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 - An Advance [brownfield research review](../library/advance/intent/advance-intent-brownfield-research.md) treats recovered repository behavior as evidence, not complete intent. Its external studies were read as summaries.
 - The related [brownfield design history](../experiences/advance-intent-brownfield-start.md) proposes evaluating found authority claims and preserving behavior; its worked case and effort estimates are illustrative, not a bring-up.
 - [ImpossibleBench](../library/verification/zhong-2025-impossiblebench.md) measures agents exploiting tests that contradict the specification; prompts, read-only tests, an abort option and monitors each left some cheating, and hiding tests cut it to near zero at a cost in legitimate performance.
+- Source reading: [OpenCode v2.5.1 permission evaluation](../library/opencode-v2-5-1-source.md#permission-evaluation-uses-the-last-matching-rule-within-an-override-layer) uses the last matching rule within a layer; a deny pattern guards only the resources the host constructs.
+- Concord report: [Obligation bands](../library/concord/obligation-bands.md) compares proposed threat-model obligations with Microsoft's narrower SDL-LOB guidance.
 
 ## Do prohibitions hold after compaction or handoff?
 
@@ -56,6 +58,7 @@ Start with the [boundaries synthesis](../syntheses/where-do-boundaries-against-u
 
 - [EvilGenie](../library/security-and-trust/gabor-2025-evilgenie.md) measures hardcoding and test edits by three coding agents.
 - [Escalation channels](../library/security-and-trust/gomez-2026-escalation-channels.md) test a reporting tool and policy on defective problems.
+
 
 ## Adjacent guides
 
