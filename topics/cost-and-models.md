@@ -4,14 +4,18 @@
 
 Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-acceptance.md#count-accepted-outcomes-not-just-passing-checks) and the [human-supervision synthesis](../syntheses/human-supervision.md). The latter does not establish a delegation threshold: the [question of human time per independently accepted change](../questions/questions.md#when-does-another-concurrent-coding-agent-stop-saving-human-time-per-independently-accepted-change-at-equal-quality) remains open.
 
-Also start with the [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md), which separates findings from open questions.
-
 ## Delegation and operator effort
 
 - First-hand case: [delegation cutoff and coordination cost](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope). One workflow replaced a line-count rule with a scope test. The report does not say how much time, if any, that saved.
 - Lesson: [count operator work](../lessons/count-operator-work.md).
 - First-hand case: [registry cost](../experiences/concord-registry-cost.md).
 - Research: [cross-model review cost and regressions](../library/code-review/xiang-2026-cross-model-code-review.md).
+- Synthesis: [delegation and verification](../syntheses/advance-delegation-and-verification.md) separates findings from open questions.
+- Research: an Advance report summarizes a study in which a [decision controller raised cost per attempt by 19% without raising the pass rate](../library/advance/briefs/controller-cost.md#a-decision-controller-increased-cost-without-increasing-pass-rate-in-one-test) on 21 Terminal-Bench tasks.
+- Research: an Advance survey relays a press account of a support-desk audit in which [forcing review or a specialist subagent raised cost](../library/advance/briefs/decision-ready-evidence.md#forcing-review-or-a-specialist-subagent-raised-cost-in-a-planted-pattern-audit); the task was not coding, and Anthropic called the results illustrative.
+- Research: an Advance source check found [no matched comparison of single-writer and multi-writer strategies](../library/advance/briefs/source-verification.md#a-matched-writer-strategy-comparison-remains-missing).
+- Proposal: Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts) counts failed attempts, rework and escalation in cost per accepted result.
+- Model choice for checks: [Correlated errors](../library/verification/kim-2025-correlated-errors.md) found that different models often chose the same wrong answer on multiple-choice questions; [TestSuiteBench](../library/verification/egashira-2026-testsuitebench.md#higher-reasoning-effort-raised-mutation-score-at-higher-cost) reports one model's mutation score rising with reasoning effort, from $0.45 to $2.40 per instance.
 
 ## Context, tools and task setup
 
@@ -27,6 +31,11 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - Vendor guidance: [Anthropic on feedback, agent cost and stopping](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents).
 - Proposal: [capability design costs per accepted result](../patterns/capability-design.md#trade-offs-and-cost-per-accepted-result).
 - For context-file cost, see the [scoped research question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost) and its [synthesis](../syntheses/do-repository-context-files-help-coding-agents.md).
+- Research: Advance's context-file recheck summarizes a paired study in which [a root `AGENTS.md` cut runtime but not total tokens](../library/advance/briefs/context-files.md#lower-runtime-did-not-mean-lower-total-tokens-or-proven-correctness); correctness was not measured.
+- Measurements: the Advance authors report that [restricting omp's tools cut constructed first-request characters](../library/advance/harness/baseline.md#restricting-tools-reduced-constructed-first-request-characters) ([case](../experiences/advance-harness-baseline.md)), and compared four harnesses with [single stub captures](../library/advance/harness/first-requests.md#four-single-stub-captures-measured-main-request-characters). These are character counts, not token cost, model use or task quality.
+- Research: Advance's package audit found that [loading an extension added prompt characters without showing task value](../library/advance/harness/package-audit.md#loading-an-extension-did-not-demonstrate-its-task-value), and relays [vendor-reported graph-retrieval savings alongside more retained context](../library/advance/harness/package-audit.md#graph-retrieval-can-trade-lower-reported-cost-for-retained-context).
+- Estimated context peaks: Advance's [first](../library/advance/checks/advance-checks-first-walks.md#simulations-expose-joins-between-intent-and-enforcement) and [second](../library/advance/checks/advance-checks-second-walks.md#combined-proposals-introduce-new-contradictions) paper walkthroughs, which share scenarios, and the [design-walk case](../experiences/advance-checks-design-walks.md#outcome-and-cost) estimate context without running a system. Lesson drawn from them: [narrow dependency checks save work but can miss changes in scope](../lessons/advance-scope-changes.md).
+- First-hand proposal: Advance's [context budget](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness) defined request measures with illustrative caps, not accepted thresholds.
 - Organization and cost: [code cleanliness](../library/trivedi-2026-code-cleanliness-coding-agents.md), [progressive disclosure](../library/cochran-2026-progressive-disclosure-wiki.md) and [RepoRepair](../library/pan-2026-reporepair.md), compared in the [organization synthesis](../syntheses/does-organizing-code-and-records-change-agent-cost-or-correctness.md).
 
 ## Resets and spend
@@ -34,6 +43,9 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md#from-the-same-plateaued-state-forgetting-gained-more-per-proposal-than-continuing-at-lower-spend): over the same 30 proposals on one task, forgetting gained more and spent less than continuing; matched on proposals, not spend.
 - [Fork-and-Flush](../library/cai-2026-fork-and-flush.md) matches budgets in credits, which meter model tokens, not time.
 - [Do as I Say, Not as I Do](../library/camassa-2026-instruction-induction-conflict.md): susceptibility to contrary history varies by model and tracks capability benchmarks only loosely.
+- Research: an Advance brief reports that [learned stopping saved tokens with KV-cache forking but cost more under repeated prefilling](../library/advance/briefs/budgets-and-stopping.md#stopping-savings-depend-on-the-serving-regime), on math and science benchmarks.
+- Research: Advance reports summarize a preprint in which [per-query generated workflows beat fixed ones at higher cost](../library/advance/execution/dynamic-orchestration.md#executing-and-choosing-a-plan-are-different-problems), and one network-operations team's preprint in which [promoting repeated model steps to rules cut per-incident agent cost](../library/advance/execution/model-slots.md#crystallization-has-an-uncontrolled-operational-precedent) without a controlled comparison.
+- First-hand proposal: Advance recommended [strong models by default and cheaper tiers tested per slot](../experiences/advance-execution-design.md#dynamic-route-and-protected-fence); its paper [budget-exhaustion walkthrough](../experiences/advance-checks-walkthrough-cases.md#8-search-investigation-exhausts-its-budget) proposes stopping and recording exhaustion instead of silently downgrading.
 
 ## Cache accounting and harness upgrades
 
@@ -42,18 +54,6 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - First-hand case: [OpenCode host tuning across a major upgrade](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lessons: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md) and [recheck harness tuning after a major upgrade](../lessons/recheck-harness-tuning-after-a-major-upgrade.md).
 - Vendor rationale: [OpenCode Reloaded](../library/opencode-reloaded.md#the-author-names-hot-reload-without-cache-busting-as-the-goal) names avoiding cache invalidation as a goal of hot reload. The post reports no measurement.
-
-## Advance v2 (December 2026)
-
-[Advance v2 batch entry point](../inbox/advance-v2.md).
-
-Advance v2 decisions and proposals are first-hand design history, not Atlas decisions or evidence of an implemented system.
-
-- Research: [extension load and vendor graph-cost claims](../library/advance/harness/package-audit.md); [omp restricted-tool baseline](../library/advance/harness/baseline.md); [stub-captured first requests, not actual model use](../library/advance/harness/first-requests.md); [promoting model steps to rules](../library/advance/execution/model-slots.md); [generated-workflow cost](../library/advance/execution/dynamic-orchestration.md).
-- Research: [controller cost without a pass-rate gain](../library/advance/briefs/controller-cost.md); [context files: runtime versus total tokens](../library/advance/briefs/context-files.md); [forced review and specialist cost](../library/advance/briefs/decision-ready-evidence.md); [stopping savings and the serving regime](../library/advance/briefs/budgets-and-stopping.md); [proposed cost per accepted result](../library/advance/briefs/seeded-constraint-evaluation.md); [missing writer-strategy comparison](../library/advance/briefs/source-verification.md).
-- Paper simulations, with estimated context peaks only: [first pass](../library/advance/checks/advance-checks-first-walks.md); [second pass](../library/advance/checks/advance-checks-second-walks.md).
-- First-hand: [restricted omp tool set](../experiences/advance-harness-baseline.md); [model tiers per slot](../experiences/advance-execution-design.md#dynamic-route-and-protected-fence); [walkthrough budget exhaustion](../experiences/advance-checks-walkthrough-cases.md#8-search-investigation-exhausts-its-budget); [estimated peak context in design walks](../experiences/advance-checks-design-walks.md#outcome-and-cost); [architecture context budget](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness). The walkthroughs are paper simulations, not observed production failures.
-- Lesson: [scope changes](../lessons/advance-scope-changes.md) draws a design-review caution from paper walkthroughs, not a measured failure rate.
 
 ## What does plan-first isolation cost?
 

@@ -75,15 +75,28 @@ Copy this form into the register; replace prompts with supported details.
   [review placement synthesis](../syntheses/review-placement.md) covers who
   reviews and where, for the narrower
   [review placement question](#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent).
+  The [independent verification synthesis](../syntheses/independent-verification.md)
+  compares the primary studies: in
+  [one small registered study](../library/verification/sion-2026-who-verifies-the-builder.md#a-fresh-context-verifier-detected-more-seeded-faults-than-the-builders-own-tests)
+  a fresh-context verifier found more seeded faults than the builder's tests,
+  and a [verifier from another provider](../library/verification/sion-2026-who-verifies-the-builder.md#a-verifier-from-another-provider-detected-fewer-faults-than-the-same-model-verifier),
+  used as a replacement, found fewer.
   [Did the tool run?](../syntheses/did-the-tool-run.md) separates action from turn exit and check timing.
   [Overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md#cases-and-evidence)
   traces tool statuses that promised more than the next reader could check.
 - Evidence needed: matched checker evaluations with known faults, ambiguous
   requirements, false acceptances and rejections, version changes and unavailable
   owners; include source claims, actual escalation outcomes and independent
-  adjudication, with their scope and limitations.
-- Reopen if: new evidence or changed conditions materially challenge a
-  scoped answer.
+  adjudication, with their scope and limitations. In particular, on
+  repository-scale tasks where builders make real errors, compare the
+  builder's tests, a fresh-context verifier writing from the specification,
+  and a verifier from another model, both as a replacement and as an
+  addition, with the builder unable to see or edit the verifier's checks.
+  Count escaped defects, false blocks, all attempts and human review time
+  against accepted results.
+- Reopen if: such a comparison reverses the fresh-context or cross-provider
+  result, or a new model or harness changes how often builders game visible
+  checks.
 
 ## When does moving evidence help more than shortening the input?
 
@@ -223,6 +236,28 @@ Copy this form into the register; replace prompts with supported details.
   merge strategy), with accepted changes, total cost and attempts counted.
 - Reopen if: a scoped answer is recorded and a later source study or
   outcome comparison changes which designs are shared or which perform.
+
+## Should agent adoption on an existing project start with an inventory or per change?
+
+- Topic: [Adoption](../TOPICS.md#adoption),
+  [Decision governance](../TOPICS.md#decision-governance)
+- Status: open.
+- Evidence: the [adoption synthesis](../syntheses/what-can-be-recovered-when-agents-join-an-existing-project.md).
+  Recovery from code is incomplete
+  ([UCRBench](../library/adoption/xiao-2025-ucrbench-use-case-recovery.md#models-left-44-to-65-of-user-goal-use-cases-unmatched));
+  owner files are rare and weakly followed
+  ([CODEOWNERS](../library/adoption/lulla-2025-codeowners-review-assignments.md#designated-owners-took-part-in-a-minority-of-pull-requests));
+  Google's static analysis
+  [adopts per change](../library/adoption/sadowski-2018-static-analysis-lessons.md#google-shows-findings-only-on-code-being-changed-and-enforces-a-check-only-after-cleanup).
+  No curated source compares the two orders for agents; that is missing
+  evidence, not a negative result.
+- Evidence needed: matched adoptions on existing repositories, one starting
+  with an inventory of rules, owners and conventions and one adopting per
+  area on first change, measuring owner hours, rejected or reworked agent
+  changes and accepted changes per unit cost; recovery studies that report
+  precision and recall on undocumented code.
+- Reopen if: a scoped answer is recorded and recovery recall, repository
+  size or the cost of owner review changes materially.
 
 ## When does reorganizing code or records lower cost per accepted result without losing correctness?
 
