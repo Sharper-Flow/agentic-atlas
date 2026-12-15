@@ -11,9 +11,12 @@ establish which token classes the binding meter counts: uncached input, cache
 writes, cache reads and output. Then judge a context optimization by the
 classes it changes, not by the total tokens it removes.
 
-This applies when long prompts are cached by exact prefix, as Anthropic's are,
-and the binding constraint is a rate limit or plan limit rather than context
-length.
+This applies when long prompts are cached as prefixes and the binding
+constraint is a rate limit or plan limit rather than context length.
+Anthropic's [prompt caching documentation](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)
+("What invalidates the cache") orders the cache as tools, system, then
+messages. It states that "Changes at each level invalidate that level and all
+subsequent levels."
 
 ## Observations and explanation
 

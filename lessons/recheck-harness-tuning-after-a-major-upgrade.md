@@ -67,6 +67,12 @@ no error, so nothing prompts a recheck.
 Supports
 [host configuration changes what loads](../library/charcoal/charcoal-tool-surface.md#host-configuration-changes-what-loads):
 the Charcoal report asks for a host run before choosing a Code Mode setting,
-and this case shows why that run should be repeated after an upgrade. Revise
+and this case shows why that run should be repeated after an upgrade.
+
+Extends
+[retire duplicate controls by tracing what they protect](retire-duplicate-controls.md#insight-and-context):
+that lesson asks what a control protects before removing it. This case adds
+that after an upgrade the protected behavior may itself be gone, so a setting
+can protect nothing even though nothing duplicates it. Revise
 this lesson if other harness upgrades show tuning carried over correctly
 without a recheck, or if harnesses begin warning loudly about ignored settings.
