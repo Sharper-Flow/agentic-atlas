@@ -46,11 +46,25 @@ hypothesis, proposal or approved decision.
 ## Independent verification
 
 Checking a result separately from the agent that produced it; distinct from
-self-attestation.
+self-attestation. Separate execution does not by itself ensure independent
+requirements, evidence or judgment.
+
+- Grounding: [fresh-context seeded-fault study and limits](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider);
+  [shared-assumption risk](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers).
 
 ## Accepted result
 
 The outcome accepted for the work, against which cost and quality are judged,
 rather than an attempted result.
+
+- Grounding: [proposed acceptance and all-attempt cost](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts).
+
+## Peak request context
+
+The largest amount of information visible to a model in any one request in a
+specified run. It is distinct from total input across requests and attempts,
+and a lower peak alone does not establish a lower cost per accepted result.
+
+- Grounding: [Advance's proposed context measures](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness).
 
 See the [subject map](../TOPICS.md) and [evidence guide](../docs/evidence.md).

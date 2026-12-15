@@ -10,7 +10,7 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 
 ## Index
 
-No syntheses yet. Add links here when supported work exists.
+- [Delegation, context cost and independent checking](advance-delegation-and-verification.md) — conditions for a cheaper accepted change, checker limits and a proposed escalation example.
 
 ## Compact template
 

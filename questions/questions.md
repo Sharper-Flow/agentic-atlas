@@ -30,9 +30,27 @@ Copy this form into the register; replace prompts with supported details.
 
 ## How are results independently checked and escalated?
 
-- Topic: [Verification](../TOPICS.md#verification)
+- Topic: [Verification](../TOPICS.md#verification), [Decision governance](../TOPICS.md#decision-governance).
 - Status: open.
-- Evidence needed: source claims and practical evaluations of independent
-  checking and escalation, including their scope and limitations.
+- Evidence: [Advance synthesis](../syntheses/advance-delegation-and-verification.md#best-supported-answer)
+  compares a narrow seeded-fault study, judge errors and an untested escalation
+  design. Fresh context is not proof that requirements or evidence are correct.
+- Evidence needed: matched checker evaluations with known faults, ambiguous
+  requirements, false acceptances and rejections, version changes and unavailable
+  owners; include actual escalation outcomes and independent adjudication.
 - Reopen if: new evidence or changed conditions materially challenge a
   scoped answer.
+
+## When does delegation or reduced peak context reduce cost per accepted change?
+
+- Topic: [Cost and models](../TOPICS.md#cost-and-models),
+  [Context](../TOPICS.md#context), [Orchestration](../TOPICS.md#orchestration).
+- Status: open.
+- Evidence: the [Advance synthesis](../syntheses/advance-delegation-and-verification.md#sources-dependencies-and-competing-evidence)
+  contrasts a model-free prompt-size probe with mixed orchestration and serving
+  results. None measures the complete accepted-change cost for Advance.
+- Evidence needed: matched single-loop, parallel-reader and parallel-writer
+  comparisons with equal acceptance criteria, actual request sizes and serving
+  costs, all attempts, integration, verification, rework and human effort.
+- Reopen if: a different model, serving regime, task mix or acceptance standard
+  challenges a scoped answer.
