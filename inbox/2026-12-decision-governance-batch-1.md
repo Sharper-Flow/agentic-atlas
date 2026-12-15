@@ -2,7 +2,7 @@
 
 - Origin: supplied. Sources cited in the TurboGoost project's research notes
   on decision governance (2026-12-11), sources the Intent batch deferred to
-  decision governance (`inbox/2026-12-intent-batch.md`, in review), and
+  decision governance ([intent batch](2026-12-intent-batch.md)), and
   sources Advance's governance notes summarize secondhand. Not a search.
 - Retrieval: each curated paper was read on 2026-12-15 from its public arXiv
   HTML page and abstract record by direct fetch. Titles of deferred papers

@@ -149,6 +149,14 @@ Copy this form into the register; replace prompts with supported details.
   [combined-change proposal](../patterns/check-the-combined-change.md#trade-offs-and-cost-per-accepted-result)
   adds integration checks to parallel writing; its cost per accepted result is
   unknown.
+  On one synthetic sequential task, fresh agents passing notes beat one
+  long-context agent at matched per-step budgets
+  ([Anchan and Sen](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md#a-chain-of-fresh-agents-beat-one-long-context-agent-on-a-20--to-100-step-ledger-task)),
+  and a code-run manager and worker loop raised coding pass rates at about
+  three times the cost
+  ([GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#the-scaffold-roughly-tripled-cost-but-some-scaffolded-cheaper-models-matched-a-frontier-single-call-at-lower-cost));
+  neither counts accepted changes. See the
+  [orchestration structure synthesis](../syntheses/orchestration-structure.md#agreement-and-conflict).
   In billed Claude Code runs, compressing tool output by 38% raised cost by
   6.8%, because cache traffic dominated the bill and trajectories changed
   ([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-most-aggressive-compression-cut-tool-output-38-and-raised-billed-cost-68)).
@@ -267,6 +275,11 @@ Copy this form into the register; replace prompts with supported details.
   and scope constraints more often than feature requirements
   ([primary analysis](../library/salle-2026-compaction.md#swe-chat-summaries-omit-process-and-scope-constraints-more-often));
   omission is not itself a violation, and this measures retention, not resets.
+  In synthetic worlds, writing each note from the previous note caused most
+  of the hand-over loss for two of three models, while a note written from the full record regained
+  most of that loss
+  ([Liu](../library/liu-2026-agents-cannot-hand-over.md#writing-each-note-from-the-previous-note-caused-most-of-the-loss-changing-the-agent-caused-none)),
+  which bears on what a carried-over note is written from.
   No source covers human-accepted
   engineering work.
 - Evidence needed: matched-budget comparisons on software engineering tasks
@@ -375,6 +388,53 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: a scoped answer is recorded and an adaptive attack, a
   non-tree topology or a new model family changes the attack-success or
   utility trade-off.
+
+## Should the structure of agent work be held in code, written by the model, or evolved?
+
+- Topic: [Orchestration](../TOPICS.md#orchestration),
+  [Cost and models](../TOPICS.md#cost-and-models).
+- Status: open.
+- Evidence: the [orchestration structure synthesis](../syntheses/orchestration-structure.md#best-supported-answer).
+  With mid-size models, structure held in an executor was kept and helped
+  more than a plan given as context, but the models chose planning modes no
+  better than a fixed preference. Per-query generated workflows beat fixed
+  ones with strong models and lost with a weak one, without a described
+  held-out split. Evolved harnesses gained on the tasks used to select them
+  and lost much of that performance when evolution moved to another task
+  type. All results are benchmark scores; none counts accepted changes.
+- Evidence needed: on held-out repository tasks, a comparison of a fixed
+  code-held workflow, a model-written per-task workflow and an evolved
+  workflow, with the same models and acceptance criteria, counting all
+  attempts, cost and human review; and a test of whether rules an evolving
+  harness promotes from one task type harm others.
+- Reopen if: a model-written or evolved workflow beats a fixed one on
+  held-out professional tasks at equal or lower cost per accepted change.
+
+## How often do parallel coding agents produce changes that pass alone but fail together before review, and what information prevents it?
+
+- Topic: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery),
+  [Verification](../TOPICS.md#verification)
+- Status: open.
+- Evidence: [synthesis](../syntheses/what-keeps-parallel-agent-work-correct-when-merged.md).
+  Constructed interface changes on real Django helpers failed together in 105
+  of 108 runs, against 1 of 834 runs mined from reviewed pull-request pairs
+  ([Xia et al.](../library/xia-2026-passes-alone-fails-together.md#constructed-interface-changes-on-real-django-helpers-caused-interference-in-97-of-runs));
+  a message describing the completed change recovered 82% of the constructed
+  runs ([Xia et al.](../library/xia-2026-passes-alone-fails-together.md#a-message-describing-the-completed-change-recovered-82-of-constructed-runs)),
+  and exact contract changes given up front recovered a breaking change that
+  a vague warning did not
+  ([Muku](../library/muku-2026-np-bench-coordination-planner.md#given-exact-contract-changes-up-front-live-agents-integrated-a-breaking-change-that-both-baselines-missed)).
+  Disjoint authored files did not prevent 47.3% of sampled textual conflicts
+  ([Subramanian et al.](../library/subramanian-2026-mergegym-lineage.md#nearly-half-of-textual-conflicts-occurred-between-pull-requests-with-disjoint-authored-files)).
+  No source measures the rate in parallel agent work before review.
+- Evidence needed: execution records of parallel agents captured before
+  review, with the combined result built and tested; messages written by the
+  agents during work rather than supplied after it; and the cost of all
+  attempts and checks per accepted change.
+- Reopen if: not applicable while open. Revisit when a study reports the
+  pass-alone, fail-together rate on unreviewed parallel agent work with the
+  combined result built and tested, or compares agent-written messages with
+  supplied ones on the same tasks.
 
 ## When does trying a cheaper model first, or showing the agent its budget, lower cost per accepted change?
 

@@ -31,6 +31,11 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 
 - [Evaluating Goal Drift](../library/arike-2025-goal-drift.md): every model drifted under adversarial messages to some degree; a reinforced system prompt reduced it.
 
+## Generated and self-modifying code
+
+- Vendor guidance: Anthropic's [code execution with MCP](../library/orchestration/anthropic-2025-code-execution-with-mcp.md) says agent-generated code needs sandboxing, resource limits and monitoring.
+- [SICA](../library/orchestration/robeyns-2025-self-improving-coding-agent.md#proposals) let an agent edit its own codebase under a model overseer; its authors propose observability and safety evaluations as mitigations, untested.
+
 ## Execution and enforcement boundaries
 
 - Advance's [OpenCode and omp source comparison](../library/advance/harness/comparison.md) found tool hooks do not establish process isolation; it did not run an adversarial test.
