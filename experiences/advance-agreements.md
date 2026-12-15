@@ -1,0 +1,131 @@
+# Advance's agreement and orchestration design
+
+Topics: [Decision governance](../TOPICS.md#decision-governance), [Orchestration](../TOPICS.md#orchestration), [Verification](../TOPICS.md#verification), [Context](../TOPICS.md#context), [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
+
+## Context
+
+In December 2026, Advance developed governance and orchestration agreements
+for the proposed TurboGoost harness. The [agreements index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/README.md#L1-L8)
+reserved agreement status for owner-approved material. Its [derived overview](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/agreements-at-a-glance.md#L1-L40)
+deferred to the detailed principles when inconsistent. The
+[foundation experience](advance-foundation.md#choices-and-rationale)
+describes the design's starting point. This note records a design attempt,
+not a functioning system or an Atlas decision.
+
+## Choices and rationale
+
+The [principles](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L5-L32)
+treated engineering as iterative discovery; executable, evolving
+orchestration was a research direction rather than a fixed pipeline.
+Concord was a source of ideas, not an authorized redesign or chosen base;
+omp.sh was a working assumption, not a commitment. Investigate before
+reinventing, verify independently, and capture evidence rather than depend on
+agent narration. Architectural discoverability was a goal, not an established
+effect of file size or proximity.
+
+The [governance and context design](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L34-L67)
+distinguished user-owned intent from agent-owned engineering and required
+reliable scoped delivery of mandatory constraints. Its
+[fourteen concerns](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L69-L87)
+covered decomposition, isolation, adaptive coordination, delegation,
+replanning, model interaction, verification, intent preservation, synthesis,
+durable state, concurrency, budgets, evaluation and security. These were
+questions to answer, not a mandate for fourteen services.
+
+## Example: bounded authority and promotion
+
+The [P1–P8 and P10 approvals](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L89-L99)
+described a closed list of human-reserved decisions, independent agent approval
+of eligible plan changes, parking when an approver is unavailable, owner
+waivers and evidence-backed stops. Exploratory work would normally promote
+findings rather than code; copying required provenance and the production
+gate. Rules would have separate strength and enforcement, versioned records,
+stale-result detection and staged promotion. Folders could scope rules and
+request tools but could not grant authority; roles and external controls would
+set capability limits. The source labels no separate P9 entry.
+
+The [further approvals](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L101-L108)
+treated a sixteen-piece design as a revisable skeleton and proposed serialized,
+test-gated merging of verified increments. Parked or unverified work would stay
+outside the merge. Concord elements were accepted as design inputs, qualified
+later as elements rather than practices to copy; fixed workflow sequences and
+other listed mechanisms were not adopted. A later answer removed the maturity
+ladder from the kept list. The earlier experiment clearance was superseded by
+the no-pilot answer.
+
+## Example: context cost and elicitation
+
+The [context and ownership agreement](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L110-L123)
+made the amount visible to a model at once the leading context measure, while
+retaining correctness and completeness as prerequisites. Total tokens still
+mattered but were not the leading measure. Who decides a silent-contract
+question depended on domain ownership; unclear or overlapping ownership still
+needed a mechanism. Extensive early elicitation of user-owned choices was a
+goal, not proof that an elicitation mechanism worked.
+
+The [elicitation direction](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L125-L132)
+proposed questions presented one at a time but batched for the agent, with no
+early question cap. Vector-based gap finding remained an inclination, not a
+selection; separately delivered pieces were a direction, not an approved
+service decomposition.
+
+## Later answers and working proposals
+
+The [decision-card answers](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L134-L155)
+identified semantic organization as the second principle (D-01); builders would
+see clauses and confirmed examples, not hidden executable tests (D-86,
+replacing D-32). D-14 initially chose direct host execution with hooks rather
+than a disposable container; D-72 restricted work triggers; D-75 relied on
+host branch protection. D-97 placed the scripted hidden-test gate before local
+merge, and D-99 favored a simple, fast protection mechanism without naming
+one. This creates a material protection question: hooks alone need not prevent
+shell bypass, and the source does not demonstrate that hidden tests are
+protected. The record narrows P8's repository protection to intent and
+clause-level statements, not the hidden executable suite. D-18 stopped pilots
+and experiments despite the earlier clearance.
+
+The [later answers and three approval rounds](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L156-L170)
+kept the design theoretical and called for challenging assumptions. D-114
+treated constrained experimentation as already established; D-118 avoided
+dependence on one model provider; D-115 assumed Linux rather than requiring
+cross-platform support; D-133 required tolerance of concurrent manual edits;
+D-119 avoided making the design depend on a single user.
+
+The owner approved provisional working proposals: a short harness-owned prompt
+(D-129), semantic lookup when needed (D-106), investigators for large or
+untrusted reads (D-08), bounded dynamic orchestration (D-110), and CAFE(S)
+context properties. A second round reframed D-14 through fence and route
+(D-111), defaulted to one loop (D-113), dropped the maturity ladder (D-112),
+limited the code map to code and records (D-105), put critical answers before
+recommendations (D-56), and kept intent and rules beside code while isolating
+the hidden set (D-102). A third round restricted models to drafting or
+flagging in authority paths and put checks before calls (D-45, D-19), selected
+task-specific exact resolution (D-107), pinned outside tools behind owned
+verbs (D-108), and tied self-evolution to building evidence (D-95). It adopted
+D-96 deferrals, set building as the pilot trigger and deferred Concord
+comparison (D-120, D-121), accepted the plan's completion definition (D-123),
+preferred card-style questions with terminal fallback (D-122), and used the
+needs inventory as the harness checklist (D-128). These are working proposals
+open to evidence, not proof of implementation.
+
+## Outcome and cost
+
+The [reconciliation](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L171-L176)
+distinguished executable coordination as a research direction from tiered
+context orchestration as an unvalidated hypothesis. The records show design
+approval and revisions, not an accepted operational result. Number of
+implementation attempts, acceptance outcomes, human effort and total cost are
+unknown.
+
+## Uncertainty and follow-up
+
+The project's own documents support what the designers recorded and why, not
+independent effectiveness or adoption. Independent reproduction is unknown.
+The local-gate protection, reliable constraint delivery, orchestration and
+context-cost tradeoffs remain to be evaluated. Revisit with later source
+revisions and actual measurements; this account is pinned to one revision.
+
+## Derived lessons
+
+None yet: documented intentions and unresolved protections do not establish
+operational outcomes.
