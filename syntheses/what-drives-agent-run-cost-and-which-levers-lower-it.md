@@ -64,8 +64,8 @@ No study measures cost per accepted change in the collection's sense.
   in one unit and expensive in another: the Headroom proxy raised billed
   cost 48% on Claude Code and lowered reconstructed cost about 12% on Codex
   ([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-same-proxy-raised-cost-on-claude-code-and-lowered-it-on-codex)).
-- **Trajectories, not single calls, set cost.** Compression added turns
-  (Weinberger and Hozez); SWE-Effi's costliest configuration made 181 calls
+- **Trajectories, not single calls, set cost.** Compression added turns,
+  the authors report (Weinberger and Hozez); SWE-Effi's costliest configuration made 181 calls
   and resent its history each time (Fan et al.); plain search agents quit
   early with budget left (Liu et al.). All three point at the number and
   length of steps rather than the size of any one step.

@@ -123,8 +123,6 @@ Copy this form into the register; replace prompts with supported details.
   [combined-change proposal](../patterns/check-the-combined-change.md#trade-offs-and-cost-per-accepted-result)
   adds integration checks to parallel writing; its cost per accepted result is
   unknown.
-
-  examines the human-time component separately.
   In billed Claude Code runs, compressing tool output by 38% raised cost by
   6.8%, because cache traffic dominated the bill and trajectories changed
   ([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-most-aggressive-compression-cut-tool-output-38-and-raised-billed-cost-68)).
