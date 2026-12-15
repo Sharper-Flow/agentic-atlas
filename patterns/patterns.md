@@ -8,6 +8,9 @@ Link relevant [lessons](../lessons/lessons.md) and
 [anti-patterns](../anti-patterns/anti-patterns.md); keep cautions in lessons
 or patterns.
 
+- [Agent and tool pitfalls](agent-pitfalls.md): symptoms, safe recovery and
+  proposed regression probes for agents, skills, CLI and MCP tools.
+
 ## Template
 
 Copy this template into a new Markdown file in `patterns/` and link the

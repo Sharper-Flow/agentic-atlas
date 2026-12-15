@@ -52,6 +52,9 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Constraints by role: design choices and local obligations](library/charcoal/12-constraints-by-role.md)
 - [Test strategy: separate implementation feedback from acceptance](library/charcoal/15-test-strategy.md)
 - [Multi-agent failures: distinguish handoff loss, stopping and bad verification](library/charcoal/18-multi-agent-failures.md)
+- [Python SDK parallel input checks](library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
+- [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
+- [Agent pitfall and recovery proposal](patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call)
 
 ## Verification
 
@@ -68,6 +71,9 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Multi-agent failures: distinguish handoff loss, stopping and bad verification](library/charcoal/18-multi-agent-failures.md)
 - [OpenCode 2.4.1: what a before-tool hook actually stopped](library/charcoal/opencode-v2-tool-hook.md)
 - [Charcoal’s source register and verification limits](library/charcoal/sources.md)
+- [GNU grep exit status](library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception)
+- [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
+- [CLI pitfall proposal](patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation)
 
 ## Information organization
 
@@ -79,6 +85,8 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Context quality: judge what an agent receives](library/charcoal/17-context-quality-cafes.md)
 - [How a cited finding can miss the decision it should inform](library/charcoal/concern-and-evidence-linkage.md)
 - [Charcoal’s source register and verification limits](library/charcoal/sources.md)
+- [Skill metadata](library/agent-skills-specification.md#skill-metadata-precedes-body-instructions)
+- [Skill discovery pitfall proposal](patterns/agent-pitfalls.md#skill-the-relevant-instruction-is-never-loaded)
 
 ## State, concurrency and recovery
 
@@ -86,6 +94,8 @@ and the [glossary](concepts/glossary.md) alongside this map.
 
 - [Session compaction: preserve decisions that cannot be recovered](library/charcoal/16-session-compaction.md)
 - [Multi-agent failures: distinguish handoff loss, stopping and bad verification](library/charcoal/18-multi-agent-failures.md)
+- [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
+- [MCP recovery proposal](patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry)
 
 ## Cost and models
 
@@ -104,6 +114,7 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Session compaction: preserve decisions that cannot be recovered](library/charcoal/16-session-compaction.md)
 - [Context quality: judge what an agent receives](library/charcoal/17-context-quality-cafes.md)
 - [OpenCode 2.4.1: what a before-tool hook actually stopped](library/charcoal/opencode-v2-tool-hook.md)
+- [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 
 ## Adoption
 
