@@ -41,6 +41,27 @@ recovery path where capabilities overlap, but retain escalation for ambiguous
 or destructive actions. A rarely used control may be essential for a rare,
 high-impact event; keeping it has maintenance and cognitive costs.
 
+### Test what the second check adds
+
+Suppose a replacement reviewer is different from the implementer but is not
+the reviewer requested. In a replay of the [routing example](../experiences/concord-coordination-scope.md#example-host-routing-replaces-named-providers),
+a distinctness check can pass that case while a substitution check flags it.
+The checks agree on routine assignments but protect different properties.
+
+For a proposed retirement, compare both checks with the survivor alone on
+matched, isolated cases. [Check the grader](check-the-grader.md#grade-the-outcome-and-each-requirement-separately)
+against known violations and legitimate exceptions. Count failures only the
+second check catches, compliant actions it blocks and failures both miss.
+No unique catches in a sample that omits the rare failure tells little about
+coverage.
+
+Hold acceptance criteria fixed. Compare
+[cost per accepted result](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts)
+including failed attempts, rework, maintenance and human review. If none
+qualify, report total cost and zero accepted results. This is a proposed
+test for [independent checks](../questions/questions.md#how-are-results-independently-checked-and-escalated),
+not a measured saving or a threshold for removing one.
+
 ## Evidence and confidence
 
 These project-authored cases show local reports and changes, not independently

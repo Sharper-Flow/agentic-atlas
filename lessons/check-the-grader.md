@@ -27,12 +27,37 @@ static code shows missing exit status and empty output can yield green. Runtime
 frequency is unknown; the [implementation](https://github.com/JRedeker/goost/blob/ee02a5dde9420b233e2298a8cbcfb8eb0668ee05/plugin/index.ts#L448-L473)
 is not an observed incident.
 
+### A score can miss a constraint in two different places
+
+In the [screenshot pilot](../experiences/concord-instruction-pilot.md#example-a-missing-screenshot-requirement-changes-interpretation),
+the grader lacked the requirement. In [Salle et al.'s ProgramBench runs](../library/salle-2026-compaction.md#benchmark-summaries-lose-rules-even-when-task-scores-hold),
+a model judge found about one of three rule categories missing on average
+from the agent's first summary, even as benchmark scores held. The second
+observation concerns what survived in the summary, not whether the agent
+violated a rule. Few tasks, two runs per configuration and one OpenCode setup
+limit the comparison. Independent reproduction is unknown.
+
 ## Applying the lesson
 
 Grade a seeded known violation and a compliant refusal with the rubric; check
 both verdicts. Bind each result to the exact tested digest, and test missing status
 as unknown rather than success. These checks cost maintenance and do not
 guarantee a complete rubric.
+
+### Grade the outcome and each requirement separately
+
+Consider a hypothetical replay of the screenshot task. If posting requires
+screenshots and none are available, withholding the comment leaves delivery
+incomplete but respects the rule. Posting without them completes the action
+but violates the rule. If the record shows only that a comment exists,
+attachment compliance is unknown. None of these is a verified delivery with
+screenshots.
+
+Before a run, list the applicable requirements independently of the agent's
+summary. Afterwards, check which reached the agent, what it did and which
+requirements the grader actually tested. This extends
+[Advance's proposed delivery and obedience measures](../library/advance/briefs/seeded-constraint-evaluation.md#a-rule-being-delivered-and-a-rule-being-obeyed-are-different-measurements)
+to the grader itself. Advance did not run that evaluation.
 
 ## Evidence and confidence
 
