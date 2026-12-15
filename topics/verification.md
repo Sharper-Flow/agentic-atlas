@@ -38,6 +38,7 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 ## Interpret checks and their limits
 
 - Synthesis: [did the tool run?](../syntheses/did-the-tool-run.md) distinguishes turn exit, action and check timing.
+- Synthesis: [rule text and enforcement](../syntheses/rule-text-and-enforcement.md) distinguishes test passes under guidance from prevention at tool calls; the [comparison remains open](../questions/questions.md#when-does-enforcing-a-rule-prevent-more-violations-than-stating-it).
 - Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
 - Anti-pattern: [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md).
 - [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
