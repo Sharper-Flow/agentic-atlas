@@ -1,8 +1,9 @@
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
 
-from atlas.search import IndexError, build_index, search
+from atlas.search import SearchIndexError, build_index, search
 
 
 class IndexInterfaceTests(unittest.TestCase):
@@ -17,7 +18,7 @@ class IndexInterfaceTests(unittest.TestCase):
         self.assertEqual(build_index([], self.index), 0)
 
     def test_missing_index_explains_how_to_recover(self):
-        with self.assertRaisesRegex(IndexError, "build the index"):
+        with self.assertRaisesRegex(SearchIndexError, "build the index"):
             search(self.index, "x")
 
     def test_invalid_query_arguments_are_rejected(self):
@@ -29,8 +30,18 @@ class IndexInterfaceTests(unittest.TestCase):
     def test_invalid_index_explains_how_to_recover(self):
         self.index.parent.mkdir()
         self.index.write_bytes(b"not a database")
-        with self.assertRaisesRegex(IndexError, "rebuild"):
+        with self.assertRaisesRegex(SearchIndexError, "rebuild"):
             search(self.index, "x")
+        with self.assertRaisesRegex(SearchIndexError, "rebuild"):
+            build_index([], self.index)
+
+    def test_malformed_record_is_rejected_without_replacing_the_index(self):
+        build_index([], self.index)
+        record = SimpleNamespace(id="a", title="t", source="s", kind="k", date="d",
+                                 topics="t", related=(), body="b", path="p")
+        with self.assertRaisesRegex(ValueError, "topics"):
+            build_index([record], self.index)
+        self.assertEqual(search(self.index, "x"), [])
 
 
 if __name__ == "__main__":
