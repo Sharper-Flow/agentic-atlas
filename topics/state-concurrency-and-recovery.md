@@ -9,7 +9,7 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - [Session compaction: preserve decisions that cannot be recovered](../library/charcoal/16-session-compaction.md)
 - [Multi-agent failures: handoffs, stopping and verification](../library/charcoal/18-multi-agent-failures.md)
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
-- [Do context resets help long-running agents?](../syntheses/do-context-resets-help-long-running-agents.md) compares fixed-schedule resets that retain a best candidate or workspace.
+- [Do context resets help long-running agents?](../syntheses/do-context-resets-help-long-running-agents.md) compares fixed-schedule resets that retain a best candidate or workspace. The [reset question](../questions/questions.md#when-should-an-agent-clear-its-context-and-what-must-carry-over) asks when to reset and what must carry over; it remains under investigation.
 - Reset studies: [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) and [Fork-and-Flush](../library/cai-2026-fork-and-flush.md).
 - Vendor guidance: [Effective context engineering for AI agents](../library/rajasekaran-2025-effective-context-engineering.md) describes external notes and compaction without a reported evaluation.
 - First-hand cases: [workflow store](../experiences/advance-workflow-store.md), [archive state disagreement](../experiences/advance-archive-state.md), [parallel migration](../experiences/concord-parallel-migration.md), [Advance to Concord](../experiences/advance-to-concord.md).
