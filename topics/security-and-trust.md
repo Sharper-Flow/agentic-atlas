@@ -47,6 +47,7 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 - A [local-gate design history](../experiences/advance-checks-design-walks.md#example-a-local-gate-changes-the-trust-boundary) proposes a separate gate account; it does not demonstrate isolation. The [check-integrity walkthrough](../experiences/advance-checks-walkthrough-cases.md#6-rejected-rate-limiter-and-check-integrity) is a paper simulation, not an observed attack.
 - Advance's [enforcement and shell-interpreter hypotheses](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) name possible disconfirmers without reporting a validation.
 - The [architecture history](../experiences/advance-architecture-design.md#contradictions-and-stale-views) traces conflicts between older isolation assumptions and a later hooks-only choice; neither establishes protection.
+- [User-authored permission policies](../library/human-supervision/yan-2026-permission-policies.md) blocked less simulated overreach than per-action approval in one preprint study.
 
 ## Does a boundary hold when content is untrusted?
 

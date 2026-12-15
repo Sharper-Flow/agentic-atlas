@@ -61,6 +61,7 @@ The [constraints synthesis](../syntheses/do-constraints-survive-compaction-and-h
 - [Do as I Say, Not as I Do](../library/camassa-2026-instruction-induction-conflict.md): contrary examples in hardcoded chat histories drew tested models away from explicit instructions in some conditions, with substantial differences by model and task.
 - Synthesis: [Which agent rules help?](../syntheses/which-agent-rules-help.md#availability-is-not-compliance)
 - A [design walkthrough](../experiences/advance-architecture-design.md#example-one-work-item-through-proposed-act-points) explores keeping the required outcome fixed while changing how agents split and order the work. It illustrates a proposal, not a successful run.
+- First-hand case: Concord's [goal binding](../experiences/concord-goal-binding.md) names goal displacement and verb dilution as ways work closes as complete while delivering something else.
 
 
 ## Adjacent guides

@@ -4,11 +4,11 @@ Topics: [Context](../TOPICS.md#context), [State, concurrency and recovery](../TO
 
 ## Context
 
-From October to November 2026 Concord changed what agents could recover when
+From August to November 2026 and in subsequent amendments, Concord changed what agents could recover when
 resuming work, balancing bounded context against access to evidence, plans
 and next actions. Acceptance criteria and who applied them are unknown. The
-behavior below describes Concord at the time of each pull request, not its
-current state.
+pull-request examples describe Concord at the time of each change; the
+decision example identifies the later revision it cites.
 
 ## Choices and rationale
 
@@ -86,6 +86,31 @@ PR 2498 reports regressions failing before and passing
 after the change for the documents view and diagnosis, and 272 local adapter
 tests. Those reports do not establish independent reproduction.
 
+## Example: Core-derived boot replaces summary-carried authority
+
+### Situation
+
+[CD-0016](https://github.com/Sharper-Flow/concord/blob/4c2fd90bd35de14dc169b5aa6170df5ad7c8afad/.concord/law/decisions/CD-0016-context-continuity.md#L24-L41),
+dated August 11, 2026 and subsequently revised, states: “Product and workflow
+authority is never carried by a model summary. Summaries are advisory and lossy.”
+The inferred pressure was to resume current work without trusting a lossy
+summary as authority.
+
+### Action
+
+The current decision retires continuity snapshots, `checkpoint_context`,
+`cross_context_boundary` and their two context tables.
+[CD-0252](https://github.com/Sharper-Flow/concord/blob/4c2fd90bd35de14dc169b5aa6170df5ad7c8afad/.concord/law/decisions/CD-0252-session-boot-renders-the-resume-plan-and-handoff.md#L19-L79)
+specifies a core-derived boot packet for explicitly selected work, containing
+the resume plan and addressed handoff frontier from one store revision.
+
+### Observed consequence
+
+The packet must fit 65,536 bytes; oversized documents become references to
+canonical reads rather than truncated text. References must be reconstructed
+and checked, and consequential actions reread current state. These are current
+decision requirements, not a measured resumption success rate.
+
 ## Outcome and cost
 
 The PRs report test results, not a count of human-accepted outcomes. Acceptance
@@ -95,9 +120,13 @@ unknown. The access changes do not establish adoption or user impact.
 ## Uncertainty and follow-up
 
 These are author-reported changes and tests, not independently reproduced
-results. The evidence does not show why access was restored after PR 2317.
-Review usage evidence before inferring a causal failure or user rate.
+results. The [planning store case](concord-planning-store-choice.md#example-retain-the-authority-and-repair-the-planning-path)
+records the reported reason for restoring access: implementers and reviewers
+could not read stored plans and clarification answers. The records do not
+establish how often missing access caused a user-visible failure.
 
 ## Derived lessons
 
-The step view, explicit over-limit refusal and later documents view illustrate [the distinction between bounded next steps and accessible working state](../lessons/restore-working-state.md#observations-and-explanation). The reports do not establish why document access was restored or whether its absence caused a user-visible failure.
+The step view, explicit over-limit refusal, later documents view and
+core-derived boot packet illustrate [the distinction between bounded next
+steps and accessible working state](../lessons/restore-working-state.md#observations-and-explanation).

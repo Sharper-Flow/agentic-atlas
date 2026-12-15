@@ -19,6 +19,10 @@ not an owner-approved decision.
 
 ## Index
 
+### Decision governance
+
+- [Proving the document instead of the behaviour](proving-the-document-instead-of-the-behaviour.md)
+
 ### Orchestration
 
 - [Compressing away control flow](compressing-away-control-flow.md)
@@ -27,6 +31,7 @@ not an owner-approved decision.
 
 - [Treating a check label as sufficient proof](treating-a-check-label-as-sufficient-proof.md)
 - [Overclaiming an acknowledgement](overclaiming-an-acknowledgement.md)
+- [Proving the document instead of the behaviour](proving-the-document-instead-of-the-behaviour.md)
 
 ### State, concurrency and recovery
 

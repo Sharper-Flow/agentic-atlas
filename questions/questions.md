@@ -207,10 +207,18 @@ Copy this form into the register; replace prompts with supported details.
   Stale files add a maintenance question: agents often followed a stale test
   command, task success was essentially unchanged and no run corrected the file
   ([lesson](../lessons/recovery-does-not-correct-instructions.md#observations-and-explanation)).
+  Per-role standing instructions raise the same question inside a harness:
+  Concord cut its implement helper's measured load from 28,726 to 19,068
+  tokens, but measured no task outcome, and review restored five weakened
+  obligations ([helper load](../experiences/concord-standing-load.md#example-helper-loads-shrink-and-profile-growth-is-bounded)).
+  Advance reported byte and line reductions and removed a line guard at the
+  owner's request ([instruction budget](../experiences/advance-instruction-budget.md#example-repeated-compression-and-a-removed-line-guard)).
 - Evidence needed: matched tasks comparing no file, always-loaded and opt-in
   files while varying how much other documentation is available; count all
   attempts and their cost, and state what qualifies as an accepted result
-  (passing tests, human review or merge).
+  (passing tests, human review or merge). For harness instructions, compare
+  a shared instruction set with role-partitioned budgets, measuring
+  obligations kept, accepted results and cost.
 - Reopen if: a new model, loading policy or level of existing documentation
   changes the success and cost trade-off.
 
@@ -504,3 +512,43 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: a rule kept only as text is followed as reliably as a checked
   one on coding tasks, or a retirement method removes rules without
   regressions.
+
+## Does narrowing operator approval to a few classes preserve oversight quality, or does familiarity erode it?
+
+- Topic: [Human supervision](../TOPICS.md#human-supervision),
+  [Decision governance](../TOPICS.md#decision-governance)
+- Status: open.
+- Evidence: Concord reserved six decision classes for the operator and made
+  per-item coordinator approval optional
+  ([approval boundary](../experiences/concord-approval-boundary.md#example-investigation-and-coordination-do-not-substitute-for-approval));
+  no decision-quality measure exists. Repeated dialogs reduced responses to a
+  changed instruction in one experiment
+  ([Bravo-Lillo et al.](../library/human-supervision/bravo-lillo-2014-pop-up-fatigue.md#repeated-control-dialogs-reduced-responses-to-a-changed-instruction)).
+  In a simulated agent study, user-authored policies cut prompts but blocked
+  less overreach and did not reliably cut intervention time
+  ([Yan](../library/human-supervision/yan-2026-permission-policies.md#user-authored-policies-blocked-less-simulated-overreach)).
+  Experience did not remove observed complacency
+  ([Parasuraman and Manzey](../library/human-supervision/parasuraman-manzey-2010-complacency-and-bias.md#experience-and-ordinary-practice-did-not-eliminate-observed-complacency)).
+  None of these studies tests coding-agent approval classes.
+- Evidence needed: observed coding-agent decisions under per-action approval,
+  policy rules and reserved classes, counting missed and unnecessary
+  approvals, review depth and operator time.
+- Reopen if: a study measures review quality for a small set of recurring
+  approvals in coding work.
+
+## After a refusal or failed gate, how often does the documented recovery path work without the failed component?
+
+- Topic: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
+- Status: open.
+- Evidence: Advance recovery could hang querying the workflow it needed to
+  recover ([workflow store](../experiences/advance-workflow-store.md#example-recovery-queried-the-workflow-it-needed-to-recover)).
+  The [recovery lesson](../lessons/recover-after-refusal.md#observations-and-explanation)
+  collects cases where a refusal or guard trapped the next operation. Rae et
+  al. describe rules that left no compliant way to complete a task
+  ([no compliant path](../library/rae-2018-safety-clutter.md#rules-can-leave-no-compliant-way-to-complete-a-task)).
+  These are cases, not a rate.
+- Evidence needed: a count of refusals and failed gates in real runs, and of
+  how each was recovered: by the documented route, by manual repair or not
+  at all.
+- Reopen if: recovery routes are shown to run independently of the guarded
+  component in practice.

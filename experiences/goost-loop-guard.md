@@ -103,4 +103,4 @@ interference mechanism or loop outcomes.
 
 The reported Bash interference qualifies [guard and recovery design](../lessons/recover-after-refusal.md#observations-and-explanation): a control can obstruct ordinary work. The evidence does not distinguish an unsuitable guard idea from a faulty hook scope.
 
-The confirmation episode is one reversal of an approval shortcut, with stated friction but no measured outcome, so it does not yet warrant its own lesson.
+The confirmation episode, with the later Concord and host approval cases, supports [naming the operator's checkpoints and letting agents work between them](../lessons/keep-autonomy-between-checkpoints.md#observations-and-explanation); on its own it has stated friction but no measured outcome.

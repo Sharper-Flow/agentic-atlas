@@ -23,6 +23,9 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 - Concord report: [Obligation bands](../library/concord/obligation-bands.md) separates an accepted rigor policy from evidence that it works.
 - Concord report: [Binding goals to outcomes](../library/concord/goal-to-outcome-binding.md) records outcome-proxy and revision risks.
 - Concord report: [Architecture reference and architectural plans](../library/concord/architecture-docs-model.md) proposes where architectural decisions become lasting reference.
+- Removing controls: first-hand cases of [Advance's mechanism culls](../experiences/advance-mechanism-culls.md), [Concord's subtraction wave](../experiences/concord-subtraction-wave.md) and [host removal records](../experiences/host-removal-records.md) record reasons and successor criteria; none shows that a recorded reason prevented a revival. [Safety clutter](../library/rae-2018-safety-clutter.md) describes controls that are easier to add than to remove.
+- Anti-pattern: [proving the document instead of the behaviour](../anti-patterns/proving-the-document-instead-of-the-behaviour.md).
+- Synthesis: [what the harness evolution selected for](../syntheses/what-the-harness-evolution-selected-for.md) traces what Goost, Advance, Concord and their host layer added, removed and kept.
 
 ## Who decides, and how is authority bounded?
 
@@ -31,6 +34,7 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 - The [governance design case](../experiences/advance-governance-design.md) examines authority, schema inconsistencies and untested joins. Its examples are design artifacts, not implementation evidence.
 - [MemoSync](../library/decision-governance/zhang-2026-memosync.md) let developers review and scope what a coding agent remembered; reviewed memory did better than automatic memory in one short study.
 - [Decision rounds and status](../experiences/advance-questions.md#decision-rounds-and-status) distinguish approved working proposals from validation and a later proposed reclassification.
+- Which decisions stay with the operator? Concord's [approval boundary case](../experiences/concord-approval-boundary.md) names six reserved classes and a host session whose rules the owner tightened; the lesson [name the operator's checkpoints and let agents work between them](../lessons/keep-autonomy-between-checkpoints.md) bounds failures in both directions without measuring decision quality. See the [approval-class question](../questions/questions.md#does-narrowing-operator-approval-to-a-few-classes-preserve-oversight-quality-or-does-familiarity-erode-it).
 
 ## How can guidance and review be checked?
 
