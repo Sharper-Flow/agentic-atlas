@@ -1,6 +1,8 @@
 # Subject map
 
-Choose a question below or follow a subject to its reading guide. Browse
+Choose a question below or follow a subject to its reading guide. Each
+backticked slug is a stable `topics` value; link notes to its heading, and list
+new notes in the subject's reading guide, not here. Browse
 [open questions](questions/questions.md), [syntheses](syntheses/syntheses.md),
 and the [glossary](concepts/glossary.md) alongside the map.
 

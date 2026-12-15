@@ -13,7 +13,8 @@ a third-party repository, follows [source intake](../inbox/intake.md).
 [lessons](../lessons/lessons.md) and
 [anti-patterns](../anti-patterns/anti-patterns.md) derive insights from linked
 examples. These notes use descriptive stable filenames and heading links, not
-source metadata or source-record IDs. Link their indexes and relevant topics.
+source metadata or source-record IDs. Link each note to its subject map
+headings, and list it in its index and the matching reading guides in `topics/`.
 Cautions belong in lessons or patterns.
 
 ## Create a record
@@ -41,12 +42,11 @@ the collection. Give `source` a canonical citation or provenance sufficient to
 locate the original. The H1 is the human-readable title.
 
 Choose `topics` from the canonical [subject map](../TOPICS.md). Link each note
-to the appropriate map heading using a relative Markdown link; add links to
-new records from the relevant subject reading guides, not the root map. Use
+to the appropriate map heading using a relative Markdown link. List each new
+record in the matching reading guides in `topics/`, not in the root map. Use
 `related` for existing record IDs with supported source-to-source relationships.
-In the body use directed
-[claim relations](evidence.md#claim-relations) with links and reasons; IDs
-alone do not provide navigable context.
+In the body use directed [claim relations](evidence.md#claim-relations) with
+links and reasons; IDs alone do not provide navigable context.
 
 Separate quotations and observations in **Evidence**, with page, section,
 timestamp or other source locators, from interpretation. For each claim assess
@@ -64,8 +64,9 @@ claims, approvals or relationships.
 
 When warranted, update a [synthesis](../syntheses/syntheses.md), an
 [open question](../questions/questions.md), or the
-[glossary](../concepts/glossary.md). If the new source changes none, say so
-in the intake disposition rather than making a token edit.
+[glossary](../concepts/glossary.md), and list a new synthesis in the matching
+reading guides. If the new source changes none, say so in the intake
+disposition rather than making a token edit.
 
 See also: [transferable proposals](../patterns/patterns.md) and
 [manual retrieval checks](retrieval.md).
