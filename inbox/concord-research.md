@@ -72,8 +72,8 @@
 
 ## Knowledge changes
 
-Topic reading guides gained a "Concord research reports" section where
-relevant, and the primary sources joined their thematic sections. No
+Topic reading guides list the primary sources and the Concord reports in
+their thematic sections; each Concord entry is labelled "Concord report". No
 synthesis, question or glossary entry changed: the new records add mechanisms
 and proposals, not results that alter an existing answer.
 

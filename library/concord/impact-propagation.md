@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/concord/blob/b495a3b39fdb54358fe1a9d0d
 kind = "research report"
 date = "2026-08-06"
 topics = ["orchestration", "state-concurrency-and-recovery", "information-organization"]
-related = []
+related = ["advance-retrieval-graph-retrieval"]
 +++
 
 # Concord research on cross-workflow impact propagation
@@ -18,7 +18,9 @@ The report records acceptance on 2026-08-06; a separate publication date is unkn
 
 ### Declared edges bound the downstream impact query
 
-The [report](https://github.com/Sharper-Flow/concord/blob/b495a3b39fdb54358fe1a9d0dfd25bf75d7f47db/.concord/docs/research/R3-impact-propagation.md#L17-L36) proposes that workflows declare changed entities and hard or soft dependencies, then compute affected downstream workflows by reverse-edge query at completion. [Bazel's query guide](https://bazel.build/query/guide#reverse-dependencies) describes `rdeps(u, x)` within a specified universe. The guide also describes implicit rule dependencies, contrary to the report's claim that precision comes entirely from explicit BUILD-file edges. Neither a declared edge nor a reverse query proves that all real dependencies have been declared or that every returned dependency breaks. The report is a design synthesis and the guide is primary documentation, not a test of Concord. Independent reproduction, declaration completeness and end-to-end effectiveness are unknown.
+The [report](https://github.com/Sharper-Flow/concord/blob/b495a3b39fdb54358fe1a9d0dfd25bf75d7f47db/.concord/docs/research/R3-impact-propagation.md#L17-L36) proposes that workflows declare changed entities and hard or soft dependencies, then compute affected downstream workflows by reverse-edge query at completion. [Bazel's query guide](https://bazel.build/query/guide#reverse-dependencies) describes `rdeps(u, x)` within a specified universe. The guide also describes implicit rule dependencies, contrary to the [report's claim](https://github.com/Sharper-Flow/concord/blob/b495a3b39fdb54358fe1a9d0dfd25bf75d7f47db/.concord/docs/research/R3-impact-propagation.md#L70-L73) that precision comes entirely from explicit BUILD-file edges. Neither a declared edge nor a reverse query proves that all real dependencies have been declared or that every returned dependency breaks. The report is a design synthesis and the guide is primary documentation, not a test of Concord. Independent reproduction, declaration completeness and end-to-end effectiveness are unknown.
+
+This proposal **extends** [Advance's comparison of retrieval families](../advance/retrieval/graph-retrieval.md#retrieval-families-have-different-failure-modes) from finding code or text to change-impact propagation over declared workflow edges. The Advance review reports that structural tools can surface hidden multi-hop dependencies but carry query cost, and agents can skip them when they are optional; the report instead makes the reverse query mandatory at boundaries and confines inferred overlap to suggestions. Neither source measures how many real dependencies declared edges miss.
 
 ### Breaking verdicts and boundary checks limit blocking
 

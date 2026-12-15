@@ -24,6 +24,6 @@ Report dated 2026-08-11; last checked 2026-12-15. The report proposes a worker c
 
 [Concord](https://github.com/Sharper-Flow/concord/blob/b495a3b39fdb54358fe1a9d0dfd25bf75d7f47db/.concord/docs/research/R6-typed-workers-and-model-routing.md#L165-L183) proposes paired seeded-defect comparisons and reports no Concord comparison at the time. Different model identities alone do not prove independent errors or improved review. Artifact functionality and independent reproduction are unknown; application to other systems and models is uncertain.
 
-## Decision
+## Decisions
 
 The [accepted decision](https://github.com/Sharper-Flow/concord/blob/b495a3b39fdb54358fe1a9d0dfd25bf75d7f47db/.concord/docs/decisions/CD-0017-typed-workers-and-model-routing.md#L20-L47) differs materially from the report: lane definitions are model-neutral and the host resolves the model; the adapter does not pin it. [Readback](https://github.com/Sharper-Flow/concord/blob/b495a3b39fdb54358fe1a9d0dfd25bf75d7f47db/.concord/docs/decisions/CD-0017-typed-workers-and-model-routing.md#L68-L86) records the executing identity but does not detect substitution against an intended model. Current [OpenCode documentation](https://opencode.ai/docs/agents/) says an unconfigured subagent inherits the parent model; this does not establish historical behavior. Acceptance is not evidence of effect.

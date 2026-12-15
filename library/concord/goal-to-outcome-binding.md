@@ -28,6 +28,6 @@ Concord also invokes Goodhart's law: a path-absence check can pass after relocat
 
 Concord proposes separating premise, required end-state and revisable candidate set, plus traceability from assertion to check and independent evaluation ([report](https://github.com/Sharper-Flow/concord/blob/b495a3b39fdb54358fe1a9d0dfd25bf75d7f47db/.concord/docs/research/R5-goal-to-outcome-binding.md#L227-L252), [recommendation](https://github.com/Sharper-Flow/concord/blob/b495a3b39fdb54358fe1a9d0dfd25bf75d7f47db/.concord/docs/research/R5-goal-to-outcome-binding.md#L399-L436)). The claim that an unchangeable candidate list can lock in a framing error is reasoned counterexample, not a quantified comparison. Traceability sources were not independently checked. No independent reproduction or implementation effect is established. This **extends** [task-brief guidance](../charcoal/01-task-briefs.md#give-a-runnable-check) with explicit revision and verification boundaries.
 
-## Decision
+## Decisions
 
 The operator accepted the three-part contract in [the decision](https://github.com/Sharper-Flow/concord/blob/b495a3b39fdb54358fe1a9d0dfd25bf75d7f47db/.concord/docs/decisions/CD-0012-bind-stated-goals-to-delivered-outcomes.md#L71-L90). The pinned decision notes later amendments. Acceptance is not evidence of implementation or effect.
