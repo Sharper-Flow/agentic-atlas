@@ -55,6 +55,9 @@ When warranted, update a [synthesis](../syntheses/syntheses.md), an
 [glossary](../concepts/glossary.md). If the new source changes none, say so
 in the intake disposition rather than making a token edit.
 
+See also: [transferable proposals](../patterns/patterns.md) and
+[manual retrieval checks](retrieval.md).
+
 ## Check the collection
 
 Review source records manually: check required metadata, dates and topic slugs;
