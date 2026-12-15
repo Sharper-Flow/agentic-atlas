@@ -9,6 +9,7 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Plans versus durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
+- For deciding which rules to retain, see the [agent rules synthesis](../syntheses/which-agent-rules-help.md) and the [repository instruction design proposal](../patterns/designing-agents-md.md).
 - Lesson: [retire duplicate controls](../lessons/retire-duplicate-controls.md).
 
 ## Advance v2 (December 2026)

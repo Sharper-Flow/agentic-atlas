@@ -17,6 +17,7 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - [Test strategy: implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
 - [Static checks: diagnostic feedback](../library/charcoal/13-static-checks.md)
 - Requirement inputs and benchmark outcomes: [ReqClarifyBench](../library/chen-2026-reqclarifybench.md), [SWE-Clar](../library/li-2026-swe-clar.md) and [Specify First, Code Later](../library/sacouto-2026-spec-driven-coding.md).
+- Syntheses: [when to clarify requirements](../syntheses/when-to-clarify.md) and [which agent rules help](../syntheses/which-agent-rules-help.md).
 - Test provenance and exposure: [Investigating Test Overfitting](../library/ahmed-2026-test-overfitting.md), [NL2Repo-Bench](../library/ding-2026-nl2repo-bench.md) and [ExecCritic](../library/tao-2026-execcritic.md).
 - Feedback timing and repair: [Barber’s submission gate](../library/barber-2026-language-server-feedback.md), [Pyrefly’s vendor report](../library/nilsen-2026-pyrefly-feedback.md), [Type-Error Ablation](../library/krishnamurthi-2026-type-error-ablation.md) and [Generative Compilation](../library/mundler-sasahara-2026-generative-compilation.md).
 - [Jain’s Java experiment](../library/jain-2026-harness-cost.md) defines test acceptance separately from the bundled implementation feedback.
@@ -31,6 +32,8 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - [Charcoal’s source register and verification limits](../library/charcoal/sources.md)
 - Contracts: [GNU grep exit status](../library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception) and [MCP error channels](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors).
 - Proposal: [interpret a CLI nonzero exit](../patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation).
+- Check symptoms: [apparent success](../patterns/agent-pitfalls.md#check-apparent-success-does-not-establish-a-pass) and [real evidence rejected as missing](../patterns/agent-pitfalls.md#handoff-real-evidence-is-rejected-as-missing). The [check-label anti-pattern](../anti-patterns/treating-a-check-label-as-sufficient-proof.md) compares the risks.
+- Proposal: [diagnose repeated agent mistakes](../patterns/agent-pitfalls.md#diagnose-repeated-agent-mistakes), including grader errors.
 - Practitioner guidance: [CLI output streams](../library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams), [exit codes](../library/cli-interface-guidelines.md#cli-guidelines-recommend-success-and-failure-exit-codes) and [noninteractive input](../library/cli-interface-guidelines.md#cli-guidelines-recommend-noninteractive-input-behavior). These recommendations are not universal command contracts.
 - Capability-design proposals: [choosing a CLI tool](../patterns/capability-design.md#cli-tool) and [choosing an MCP tool](../patterns/capability-design.md#mcp-tool).
 

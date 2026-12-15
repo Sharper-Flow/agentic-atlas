@@ -10,6 +10,7 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 
 - Anthropic's vendor guidance distinguishes [fixed workflows from model-directed agents](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents) and cautions that [framework abstraction can hide prompts and invite complexity](../library/anthropic-building-effective-agents.md#anthropic-cautions-that-framework-abstraction-can-hide-prompts-and-invite-complexity).
 - Proposal: [choosing an agent](../patterns/capability-design.md#agent).
+- Worked proposals: [code or model judgment](../patterns/capability-design.md#worked-decision-deterministic-code-or-model-judgment) and [whether a tool or skill earns its complexity](../patterns/capability-design.md#worked-decision-does-a-tool-or-skill-earn-its-complexity).
 
 ## How should work and checks be ordered?
 
@@ -17,6 +18,7 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - [Foundation order](../library/charcoal/04-foundation-order.md)
 - [Research and elicitation loops](../library/charcoal/08-research-and-elicitation-loops.md)
 - [Ambig-SWE](../library/vijayvargiya-2026-ambig-swe.md) distinguishes deciding when to ask from resolving a task after a prompted interaction.
+- Synthesis: [when should a coding agent clarify?](../syntheses/when-to-clarify.md).
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
@@ -45,6 +47,8 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 ## What does delegation cost?
 
 The first-hand [coordination scope case](../experiences/concord-coordination-scope.md) includes a [delegation cutoff](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope). The case does not measure universal time savings or cost per accepted result. The [human-supervision comparison](../syntheses/human-supervision.md) likewise leaves the accepted-change cost threshold unknown; its [open question](../questions/questions.md#when-does-another-concurrent-coding-agent-stop-saving-human-time-per-independently-accepted-change-at-equal-quality) describes the missing measurement.
+
+For a worked proposal, [compare delegation with direct work](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs).
 
 ## Advance v2 (December 2026)
 
