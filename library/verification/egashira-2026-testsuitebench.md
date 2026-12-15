@@ -127,7 +127,7 @@ Shared by every claim below; each claim links here rather than restating it.
 ### Higher reasoning effort raised mutation score at higher cost
 
 - Author's claim, source and locator: for GPT-5.6 Sol, mutation score rose
-  from 31.3% at $0.45 per instance (low effort) to 46.5% at $2.40 (xhigh);
+  from 31.3% at $0.45 per instance (low effort) to 46.5% at $2.4 (xhigh);
   across models the authors describe a roughly logarithmic relation between
   cost and mutation score (§3.1, figure 5).
 - Evidence and conditions: the [evaluation setup](#evaluation-setup).

@@ -47,7 +47,8 @@ related = ["charcoal-test-strategy"]
   instrumenting the tools, but the sample is small student code, the counting
   unit in table I mixes accepted suites and rejected tests, and percentages
   use different denominators (287 programs for Copilot and CoverAgent; CoverUp's
-  91 produced suites).
+  91 produced suites). Affiliations and funding are not given in the text
+  read, so any product interest is unknown.
 - Independent reproduction: unknown; the authors mention a replication
   package without a link in the text read.
 - Applicability: partial. The finding concerns tools that use the current

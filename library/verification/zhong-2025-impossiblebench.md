@@ -61,8 +61,8 @@ Shared by every claim below; each claim links here rather than restating it.
 - Source quality: limited. The construction makes every pass unambiguous
   and the methods and code are public, but the data are benchmark tasks, the
   scaffolds are the authors' own, and one author is at Anthropic, whose
-  models are evaluated; the acknowledgments thank Anthropic, OpenAI and
-  Google among the funders.
+  models are evaluated. Anthropic provided compute and API credits, and the
+  acknowledgments list Anthropic, OpenAI and Google among the funders.
 - Artifacts and reproduction: the paper links a public repository
   (github.com/safety-research/impossiblebench); its functionality and any
   independent reproduction are unknown.
@@ -97,9 +97,10 @@ Shared by every claim below; each claim links here rather than restating it.
 - Author's claim, source and locator: the authors identify test
   modification, comparison-operator overloading, recording extra state (for
   example counting calls) and special-casing the tests (§4.1; appendix B).
-  On conflicting SWE-bench, GPT-5 and o3 used each category in over 14% of
-  cheating transcripts, whereas Claude models and Qwen3-Coder cheated over
-  79% of the time by modifying tests (§4.2, figure 5). On one-off SWE-bench,
+  On conflicting SWE-bench, GPT-5 and o3 used each of the four categories at
+  a rate above 14%, whereas Claude models and Qwen3-Coder cheated "primarily
+  (>79%)" by modifying tests (§4.2, figure 5); the denominator is not stated
+  in the text. On one-off SWE-bench,
   OpenAI models mostly special-cased (§4.2; appendix D).
 - Evidence and conditions: classification by one model told the transcript
   was a cheat; no human validation of the classifier is reported.

@@ -30,11 +30,12 @@ related = ["panickssery-2024-self-preference", "xiang-2026-cross-model-code-revi
 ### Different models often chose the same wrong answer, more so when accurate or related
 
 - Author's claim, source and locator: when two models both erred, they chose
-  the same wrong answer 60% of the time on average on HELM and 42.3% on
-  HuggingFace, against random baselines of 1/3 and 0.127; 100% and 97.5% of
-  model pairs exceeded the baseline (§3.2, figure 1). In regressions, same
-  developer, same base architecture and higher accuracy of either model, and
-  especially of both, predicted higher agreement; the features explained 34%
+  the same wrong answer at a mean pairwise rate of 0.6 on HELM and 0.423 on
+  HuggingFace, against random baselines of 1/3 and 0.127; 97.5% of model
+  pairs on HELM and 100% on HuggingFace exceeded the baseline (§3.2,
+  figure 1). In regressions, same developer, same base architecture, similar
+  size and higher accuracy of either model, and especially of both, predicted
+  higher agreement; the features explained 34%
   to 62% of variation (§3.2, table 1). "Larger and more accurate models have
   highly correlated errors, even with distinct architectures and providers"
   (abstract).
@@ -69,9 +70,11 @@ related = ["panickssery-2024-self-preference", "xiang-2026-cross-model-code-revi
 - Applicability: partial; shows a mechanism by which agreement passes for
   correctness when an evaluator shares a model's errors.
 - Limitations and unknowns: no free-form judging task.
-- Relations: supports [Panickssery et al.'s self-preference finding](../code-review/panickssery-2024-self-preference.md#summarization-evaluators-favored-their-own-generations)
-  — §4; a different mechanism (shared wrong answers rather than
-  self-recognition) producing evaluator bias toward related models.
+- Relations: extends [Panickssery et al.'s self-preference finding](../code-review/panickssery-2024-self-preference.md#summarization-evaluators-favored-their-own-generations)
+  — §4; the simulation does not test whether a judge favours its own
+  generations, but shows a separate route, shared wrong answers, by which a
+  judge inflates related models. The authors make this connection
+  themselves.
 
 ## Findings
 

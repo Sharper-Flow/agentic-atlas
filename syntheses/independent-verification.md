@@ -108,7 +108,8 @@ split, the cost in tokens and the four other studies above.
 
 ## Interpretation and limits
 
-Atlas inference: the evidence favours checks whose author did not see the
+Atlas inference, resting on one small study and three studies of mechanism:
+the evidence leans towards checks whose author did not see the
 builder's reasoning or tests and whose output the builder cannot edit or
 rerun freely. It does not show that a different model adds independence, and
 one study suggests it may not. Every direct measurement uses seeded faults,
