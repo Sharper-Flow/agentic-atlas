@@ -77,6 +77,11 @@ class RecordsTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "a.md.*frontmatter"):
             load_records(self.root)
 
+    def test_blank_required_field_is_invalid(self):
+        write(self.root, "a.md", ident="")
+        with self.assertRaisesRegex(ValueError, "id must be a nonempty string"):
+            load_records(self.root)
+
     def test_ignores_unrelated_files_and_symlinks(self):
         write(self.root, "a.md")
         (self.root / "other.txt").write_text("not a record", encoding="utf-8")

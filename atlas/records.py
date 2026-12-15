@@ -74,8 +74,10 @@ def load_records(root: Path) -> list[Record]:
     if root.is_symlink() or not root.is_dir():
         raise ValueError(f"{root}: collection root must be an existing non-symlink directory")
 
+    errors: list[str] = []
+
     def walk_error(exc: OSError) -> None:
-        raise ValueError(f"{exc.filename or root}: cannot browse collection: {exc}") from exc
+        errors.append(f"{exc.filename or root}: cannot browse collection: {exc}")
 
     files = []
     for directory, dirs, names in os.walk(root, followlinks=False, onerror=walk_error):
@@ -84,18 +86,26 @@ def load_records(root: Path) -> list[Record]:
         files.extend(base / name for name in sorted(names)
                      if name.lower().endswith(".md") and not (base / name).is_symlink()
                      and (base / name).is_file())
-    records = [_read_record(file, root) for file in files]
+    records = []
+    for file in files:
+        try:
+            records.append(_read_record(file, root))
+        except ValueError as exc:
+            errors.append(str(exc))
     ids: dict[str, Record] = {}
     sources: dict[str, Record] = {}
     for record in records:
         for label, value, seen in (("id", record.id, ids), ("source", record.source, sources)):
             if value in seen:
-                raise ValueError(f"{root / record.path}: duplicate {label} {value!r}; also in {root / seen[value].path}")
-            seen[value] = record
+                errors.append(f"{root / record.path}: duplicate {label} {value!r}; also in {root / seen[value].path}")
+            else:
+                seen[value] = record
     for record in records:
         for target in record.related:
             if target not in ids:
-                raise ValueError(f"{root / record.path}: related ID {target!r} does not exist")
+                errors.append(f"{root / record.path}: related ID {target!r} does not exist among valid records")
+    if errors:
+        raise ValueError("\n".join(errors))
     records.sort(key=lambda record: record.id)
     records.sort(key=lambda record: record.date, reverse=True)
     return records
