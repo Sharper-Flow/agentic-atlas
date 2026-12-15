@@ -22,7 +22,9 @@ observed 16 developers in 20-minute task blocks; throughput rose from 0.272 to
 0.445 tickets/minute with bundled planning, logging and dashboard support,
 compared with a baseline that also permitted parallel sessions. Mean peak
 concurrency rose from 2.31 to 3.25.
-The implementation check did not establish independent acceptance or quality.
+The authors checked completions only against recordings and resulting code;
+participants were not required to review code or merge, so independent
+acceptance and quality are unknown.
 The [tracking and intervention ratings](../library/human-supervision/long-parallelpilot.md#tracking-effort-fell-without-a-significant-intervention-success-improvement)
 were self-reported: tracking effort fell, while perceived intervention success
 did not significantly improve.

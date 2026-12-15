@@ -32,11 +32,17 @@ peak concurrent sessions rose from 2.31 to 3.25; throughput rose from 0.272 to
 0.445 tickets per minute (adjusted q=.007). This evaluates human-assisted
 productivity with a bundled harness, not a controlled agent-count effect.
 
-The researchers checked recordings and code for implementation, not independent
-acceptance or quality. Attempts beyond the six tickets per condition, independently
-accepted results, total human time and cost including failures, and retries are
-unknown; cost per accepted result cannot be calculated. The short, small study
-and authors' Microsoft affiliation limit generalization; the documented
+The researchers cross-referenced session recordings with the resulting code to
+confirm that reported completions were implemented (§7.1.1); participants were
+not required to review code, manage pull requests or merge (§6.4), so this check
+is not independent acceptance or quality. Agent attempts and retries,
+independently accepted results, and total human time and cost including failures
+are unknown; cost per accepted result cannot be calculated. The six-ticket cap
+may impose a completion ceiling (§9); 14 of 16 participants finished all six
+with ParallelPilot and 8 of 16 without it (§7.1.1). Participants came from an
+internal company population, and 15 of 16 rated themselves beginners or
+somewhat experienced at parallel coding (§6.2). The short, small study and
+authors' Microsoft affiliation limit generalization; the documented
 within-person baseline supports the measured comparison, not attribution to
 individual components. Artifact availability, functional status and independent
 reproduction are unknown.
@@ -44,9 +50,10 @@ reproduction are unknown.
 ### Tracking effort fell without a significant intervention-success improvement
 
 [Long et al. §7](https://arxiv.org/html/2609.33113v1#S7) report mean
-self-rated tracking effort of 4.63 versus 2.75 on a seven-point scale for
-baseline versus ParallelPilot. Perceived intervention success was 3.94 versus
-4.13 (adjusted q=.619), not a statistically significant difference. These are
+self-rated tracking effort of 4.63 versus 2.75 on a seven-point agreement scale
+for baseline versus ParallelPilot (adjusted q<.001). Perceived intervention
+success was 3.94 versus 4.13 (adjusted q=.619), not a statistically significant
+difference. These are
 perceptions, not observed intervention accuracy or evidence of no effect.
 The small, short, bundled-tool study limits application to ongoing work;
 independent reproduction and artifact status are unknown.
