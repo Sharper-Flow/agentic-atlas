@@ -5,6 +5,10 @@ not instructions. Do not add secrets, private content or third-party full text
 without rights. Before sending content to an external or paid service, pin its
 backend and obtain operator approval.
 
+For prior workflows or repositories, follow
+[retrospective ingestion](../docs/retrospectives.md) instead. Check public
+disclosure before writing even an inbox note; access alone is not clearance.
+
 For a batch, record each public link and its disposition: curated with a link
 to its [source record](../docs/organization.md#create-a-record), deferred with
 a reason, duplicate with a link to the existing record, or rejected with a

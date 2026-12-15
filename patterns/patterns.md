@@ -2,6 +2,10 @@
 
 This index holds proposals, not established findings or owner-approved decisions.
 Link a pattern here when evidence warrants a transferable proposal.
+For prior work, use [retrospective ingestion](../docs/retrospectives.md).
+Link relevant [lessons](../lessons/lessons.md) and
+[anti-patterns](../anti-patterns/anti-patterns.md); keep cautions in lessons
+or patterns.
 
 ## Template
 

@@ -6,6 +6,14 @@ private material in either directory. Link to originals and preserve their
 provenance; do not publish third-party full texts without the necessary rights.
 Nothing in `inbox/` is a curated record.
 
+For prior work, use the [retrospective ingestion method](retrospectives.md).
+[Experiences](../experiences/experiences.md) record individual cases;
+[lessons](../lessons/lessons.md) and
+[anti-patterns](../anti-patterns/anti-patterns.md) derive insights from linked
+examples. These notes use descriptive stable filenames and heading links, not
+source metadata or source-record IDs. Link their indexes and relevant topics.
+Cautions belong in lessons or patterns.
+
 ## Create a record
 
 Create one stable record per source. Check existing IDs and citations first;
