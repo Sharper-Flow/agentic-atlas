@@ -39,6 +39,16 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - First-hand cases: [instruction budget](../experiences/goost-instruction-budget.md), [truncated report](../experiences/advance-report-truncation.md), [resume context](../experiences/concord-resume-context.md), and [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [preserve executable instructions](../lessons/preserve-executable-instructions.md) and [restore working state](../lessons/restore-working-state.md).
 
+## Does clearing context help a long-running agent?
+
+The [context resets synthesis](../syntheses/do-context-resets-help-long-running-agents.md) separates combined strategies from reset-only tests; its [research question](../questions/questions.md#when-should-an-agent-clear-its-context-and-what-must-carry-over) asks when to reset and what must carry over.
+
+- [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) reports a communicating team with resets leading on four optimization tasks, and a same-state test favouring forgetting on one.
+- [Fork-and-Flush](../library/cai-2026-fork-and-flush.md) reports fresh-context branches beating single runs on 12 of 13 graded tasks; clearing context alone helped on average but lost on five of 11.
+- [Do as I Say, Not as I Do](../library/camassa-2026-instruction-induction-conflict.md) shows contrary examples in chat history overriding an instruction in at least some conditions for every model tested.
+- [Evaluating Goal Drift](../library/arike-2025-goal-drift.md) measures drift through actions and through inaction in a simulated trading agent.
+- Vendor guidance: [Anthropic on compaction, notes and sub-agents](../library/rajasekaran-2025-effective-context-engineering.md), without measurements.
+
 ## Advance v2 (December 2026)
 
 The [Advance v2 batch](../inbox/advance-v2.md) brings together research and first-hand design history, not Atlas decisions.

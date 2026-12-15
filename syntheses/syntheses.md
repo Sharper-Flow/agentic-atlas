@@ -25,6 +25,7 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [Where should review sit in an agentic workflow, and what makes it independent?](review-placement.md) —
   [verification](../TOPICS.md#verification) and [orchestration](../TOPICS.md#orchestration);
   placement remains unresolved.
+- [Do context resets help long-running agents?](do-context-resets-help-long-running-agents.md) — [Context](../TOPICS.md#context) and [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
 
 ## Compact template
 
