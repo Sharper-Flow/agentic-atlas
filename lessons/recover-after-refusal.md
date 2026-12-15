@@ -27,6 +27,9 @@ guard idea itself was unsuitable remain unknown.
 instead retained the refusal while clearing replayable pending parts; its
 [probe](https://github.com/Sharper-Flow/concord/pull/1865) reported that
 follow-up prompts completed without creating a worker.
+The [dispatch timeout case](../experiences/concord-dispatch-timeout-replay.md#example-a-timeout-replayed-an-already-consumed-native-subtask)
+adds an upstream trigger: preventing the replay did not itself repair persisted
+session history.
 
 In Concord's [stale-registry case](../experiences/concord-refusal-replay.md#example-a-stale-registry-blocked-its-own-recovery),
 [issue 1408](https://github.com/Sharper-Flow/concord/issues/1408) reported a
@@ -39,6 +42,12 @@ did not offer it, so callers had to know to request it. A
 reported about 17 such dead ends in four days and traced them to admission
 rules maintained by hand in four or more places. It does not establish that
 issue 1408 was among them.
+
+In Concord's [retry investigation](../experiences/concord-effect-aware-retry.md#example-host-cancellations-exhausted-the-investigations-own-limit),
+three host-cancelled research dispatches exhausted the attempt limit meant to
+stop non-progress. The installed instruction to retry with an unchanged
+contract no longer worked at that limit. The proposed recovery through a host
+change was not tested.
 
 ## Applying the lesson
 

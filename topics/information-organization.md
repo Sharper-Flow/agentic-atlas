@@ -15,6 +15,7 @@ Start with [repository structure](../library/charcoal/05-repository-structure.md
 - Separating agreements from proposals, hypotheses and open questions was a record-keeping choice in [Advance's foundation design](../experiences/advance-foundation.md#context); the labels document design history, not implementation or effectiveness.
 - Logical stores can be named before their physical arrangement is chosen: a proposed [architecture](../experiences/advance-architecture-design.md#components-stores-and-boundaries) distinguishes seven stores and boundaries but leaves their layout open.
 - Concord report: [Architecture reference and architectural plans](../library/concord/architecture-docs-model.md) proposes routing lasting outputs without making plans permanent reference.
+- First-hand case: Concord kept Linear and repaired plan readback, structure and review sequencing in its [planning store choice](../experiences/concord-planning-store-choice.md).
 
 ## How does a reader find and assess the right material?
 
@@ -47,7 +48,7 @@ Start with the [synthesis](../syntheses/does-organizing-code-and-records-change-
 - Agents sometimes never open benchmark-relevant files, a [retrieval survey](../library/advance/briefs/retrieval-errors.md) reports, and a [graph retrieval review](../library/advance/retrieval/graph-retrieval.md) finds that no retrieval family wins across tasks. The two reviews share some underlying studies, so they are not independent confirmation.
 - A graph was not cheaper than disciplined search in a [small graph-search comparison](../library/advance/briefs/decision-ready-evidence.md), which measured exploration cost and missed facts, not accepted engineering outcomes. A separate [code-map measurement](../library/advance/retrieval/code-map-measurement.md) covers three symbols in one repository and no agent tasks.
 - Choosing a code map rested on selection reasoning and an unrun pilot in an Advance [code-map design case](../experiences/advance-retrieval-organization-and-code-map.md), not on evidence that the map improves results.
-
+- First-hand case: Concord's [law-lookup measurement](../experiences/concord-law-lookup-measurement.md) found route defects and incomplete agent searches; it did not establish that a replacement format would help.
 
 ## Adjacent guides
 

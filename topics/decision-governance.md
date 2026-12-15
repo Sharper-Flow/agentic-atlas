@@ -37,7 +37,7 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 - A [source-based review of Concord](../library/advance/harness/concord-review.md) distinguishes review records from independent review; the assessment was not a runtime test and may not describe current Concord.
 - [Constraint-delivery research](../library/advance/governance/constraint-delivery.md) separates delivery, correct scope and obedience. Its checks are proposals, not implemented guarantees; most adjacent evidence came from summaries.
 - In real commits, measurable context-file instructions were mostly followed always or never ([context-file adherence](../library/decision-governance/voria-2026-context-file-adherence.md)). Learned rules checked at run time ([TellOnce](../library/decision-governance/zhou-2026-tellonce.md)) or injected when their trigger fired ([Decision Context](../library/decision-governance/vahdat-2026-decision-context.md)) were followed more than rules or corrections given as text, in simulated-user and non-coding benchmarks.
-
+- First-hand case: Concord made [plan review insertable before implementation](../experiences/concord-planning-store-choice.md#example-retain-the-authority-and-repair-the-planning-path), without making it mandatory for every item.
 
 ## Adjacent guides
 
