@@ -3,7 +3,7 @@ id = "advance-governance-schema-precedents"
 title = "Advance: precedents for governance record schemas"
 source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/record-schema-precedents/01-precedents.md"
 kind = "research note"
-date = ""
+date = "2026-12-11"
 topics = ["information-organization", "decision-governance", "context"]
 related = ["advance-governance-constraint-delivery"]
 +++
@@ -12,7 +12,9 @@ related = ["advance-governance-constraint-delivery"]
 
 ## Scope and currency
 
-Advance's undated research note reports source reads on 2026-12-11; checked
+The [Advance index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/README.md#L24) dates this report series to 2026-12-11. The individual publication date is unknown.
+
+Advance's research note reports source reads on 2026-12-11; checked
 2026-12-14 at the pinned revision above. Revisit when the named formats or
 standards change. Topics:
 [Information organization](../../../TOPICS.md#information-organization),

@@ -3,7 +3,7 @@ id = "advance-execution-parallel-merging"
 title = "Advance research on parallel agents and merging"
 source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/parallel-agents-merging/01-findings.md"
 kind = "research report"
-date = ""
+date = "2026-12-11"
 topics = ["orchestration", "state-concurrency-and-recovery", "verification"]
 related = []
 +++
@@ -12,7 +12,9 @@ related = []
 
 ## Scope and currency
 
-Source date unknown; checked 2026-12-14 at the pinned revision. The report used targeted summaries and includes human-team studies and agent benchmarks. Revisit with pre-review agent execution data. Topics: [Orchestration](../../../TOPICS.md#orchestration), [State, concurrency and recovery](../../../TOPICS.md#state-concurrency-and-recovery), [Verification](../../../TOPICS.md#verification).
+The [Advance index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/README.md#L15) dates this report series to 2026-12-11. The individual publication date is unknown.
+
+Checked 2026-12-14 at the pinned revision. The report used targeted summaries and includes human-team studies and agent benchmarks. Revisit with pre-review agent execution data. Topics: [Orchestration](../../../TOPICS.md#orchestration), [State, concurrency and recovery](../../../TOPICS.md#state-concurrency-and-recovery), [Verification](../../../TOPICS.md#verification).
 
 ## Evidence
 

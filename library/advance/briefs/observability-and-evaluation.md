@@ -3,7 +3,7 @@ id = "advance-briefs-observability-and-evaluation"
 title = "Advance research on observability and evaluation"
 source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/briefs/topics/13-observability-and-evaluation.md"
 kind = "research overview"
-date = ""
+date = "2026-12-09"
 topics = ["verification", "orchestration"]
 related = []
 +++
@@ -12,7 +12,9 @@ related = []
 
 ## Scope and currency
 
-The report surveys agent traces and evaluations; its publication date is unknown. This record checked the pinned report on 2026-12-14. The report used model-written extracts of stored papers, not verified full texts. New models, harnesses, benchmark versions or full-text checks could change the findings. Topics: [verification](../../../TOPICS.md#verification), [orchestration](../../../TOPICS.md#orchestration).
+The [Advance index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/README.md#L8) dates this report series to 2026-12-09. The individual publication date is unknown.
+
+The report surveys agent traces and evaluations; this record checked the pinned report on 2026-12-14. The report used model-written extracts of stored papers, not verified full texts. New models, harnesses, benchmark versions or full-text checks could change the findings. Topics: [verification](../../../TOPICS.md#verification), [orchestration](../../../TOPICS.md#orchestration).
 
 ## Evidence
 

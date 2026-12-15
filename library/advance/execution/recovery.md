@@ -3,7 +3,7 @@ id = "advance-execution-recovery"
 title = "Advance research on recovery and safe concurrency"
 source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/recovery-and-safe-concurrency/01-external-evidence.md"
 kind = "research report"
-date = ""
+date = "2026-12-11"
 topics = ["state-concurrency-and-recovery", "orchestration"]
 related = []
 +++
@@ -12,7 +12,9 @@ related = []
 
 ## Scope and currency
 
-Source date unknown; checked 2026-12-14 at the pinned revision. External evidence was extracted through a tool, with some sources paraphrased or summarized. Revisit when the recovery design is tested or the source changes. Topics: [State, concurrency and recovery](../../../TOPICS.md#state-concurrency-and-recovery), [Orchestration](../../../TOPICS.md#orchestration).
+The [Advance index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/README.md#L30) dates this report series to 2026-12-11. The individual publication date is unknown.
+
+Checked 2026-12-14 at the pinned revision. External evidence was extracted through a tool, with some sources paraphrased or summarized. Revisit when the recovery design is tested or the source changes. Topics: [State, concurrency and recovery](../../../TOPICS.md#state-concurrency-and-recovery), [Orchestration](../../../TOPICS.md#orchestration).
 
 ## Evidence
 

@@ -3,7 +3,7 @@ id = "advance-governance-promotion-staleness"
 title = "Advance: promotion, rollback and stale records"
 source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/governance-mechanics/02-promotion-rollback-and-stale-records.md"
 kind = "research note"
-date = ""
+date = "2026-12-11"
 topics = ["decision-governance", "state-concurrency-and-recovery"]
 related = []
 +++
@@ -12,7 +12,9 @@ related = []
 
 ## Scope and currency
 
-Advance's undated research note distinguishes evidence, inference and
+The [Advance index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/README.md#L10) dates this report series to 2026-12-11. The individual publication date is unknown.
+
+Advance's research note distinguishes evidence, inference and
 proposals; last checked 2026-12-14 at the source revision above. Revisit if
 primary studies or the proposed mechanisms change. Topics:
 [Decision governance](../../../TOPICS.md#decision-governance) and

@@ -3,7 +3,7 @@ id = "advance-governance-transfer-screen"
 title = "Advance: evidence corrections and transfer screen"
 source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-closure-round8/R8-E-full-text-reads-and-transfer-screen.md"
 kind = "research note"
-date = ""
+date = "2026-12-11"
 topics = ["verification", "orchestration", "context"]
 related = ["advance-execution-verification"]
 +++
@@ -12,7 +12,9 @@ related = ["advance-execution-verification"]
 
 ## Scope and currency
 
-Advance's undated round-eight research note was checked 2026-12-14 at the
+The [Advance index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/README.md#L19) dates this report series to 2026-12-11. The individual publication date is unknown.
+
+Advance's round-eight research note was checked 2026-12-14 at the
 pinned revision above. Its external reads were
 [summaries, not raw full texts](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-closure-round8/R8-E-full-text-reads-and-transfer-screen.md#L5-L15);
 several figures and appendices remained unavailable. Revisit with full primary
