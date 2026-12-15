@@ -44,6 +44,20 @@ that would warrant reconsideration. Distinguish a known cause from conjecture.
 Missing evidence is not evidence of a negative result. For a hypothesis, seek
 counterevidence and state what would change the conclusion.
 
+## Reasoned design cases
+
+Sound theory and hypothetical cases can inform a proposal without an experiment
+for every idea. Link premises to relevant evidence or mark them as assumptions.
+Reason through branches, counterexamples and limits, including what changed
+premise would change the choice. Label proposals and hypothetical outcomes as
+such, not findings.
+
+Run targeted empirical checks when material uncertainty could change a
+consequential design choice. Such checks are not a prerequisite for recording
+sound reasoning. Apply the claim rubric to empirical claims, and verify actual
+implementations and their effect boundaries; a reasoned case does not establish
+that a system works.
+
 ## Evaluations
 
 When an evaluation is material, name which of five targets it measures: the
