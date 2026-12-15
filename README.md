@@ -42,20 +42,23 @@ Research should actively seek evidence that would change our conclusions, not me
 
 ## Working hypotheses
 
-These recurring themes are working hypotheses, not findings. Evidence could
-change them:
+These are predictions to test, not findings. Each names the evidence that would
+count against it:
 
-- The system owns control and permissions, and the model proposes. A reliably
-  safe, accountable model-controlled permission system would challenge this.
-- Structured records hold up better than free-text summaries. A comparison
-  showing summaries preserve and retrieve relevant evidence more accurately
-  at comparable cost would challenge this.
-- Delegation, extra agents and extra context have to earn their cost. An
-  evaluation showing consistent net benefit without task-specific cost checks
-  would challenge this.
-- Rules that matter are enforced by the environment, not by prompts. A
-  reproducible adversarial evaluation showing prompt-only enforcement holds
-  under comparable conditions would challenge this.
+- Agents act more safely and accountably when the system owns control and
+  permissions and the model only proposes. A model-controlled permission
+  system that is as safe and accountable under the same tests would count
+  against this prediction.
+- Structured records preserve and retrieve relevant evidence more accurately
+  than free-text summaries. Summaries that do so at least as accurately at
+  comparable cost would count against this prediction.
+- Whether delegation, more agents or extra context reduce cost per accepted
+  result depends on the task. Consistent savings across task types at equal
+  quality would count against this prediction.
+- Rules enforced by the environment hold more reliably than rules stated only
+  in prompts. A reproducible adversarial evaluation in which prompt-only rules
+  hold as reliably under comparable conditions would count against this
+  prediction.
 
 ## What you will not find
 
@@ -63,9 +66,7 @@ A finished framework, a product recommendation or settled answers. The research 
 
 ## Browse and contribute
 
-This collection does not yet substantiate the recurring themes above; check
-them against incoming evidence. The index is linked Markdown. Each topic above
-links to its entry in the
+The index is linked Markdown. Each topic above links to its entry in the
 [subject map](TOPICS.md).
 
 Start with [intake](inbox/intake.md) for public links, then use the

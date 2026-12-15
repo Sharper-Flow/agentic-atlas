@@ -5,7 +5,8 @@ Link a pattern here when evidence warrants a transferable proposal.
 
 ## Template
 
-Copy this template into a new pattern and link the pattern from this index.
+Copy this template into a new Markdown file in `patterns/` and link the
+pattern from this index.
 
 ```markdown
 # [Pattern name]
