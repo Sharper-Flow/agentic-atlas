@@ -63,7 +63,8 @@
   skipped as a duplicate; [Charcoal's multi-agent failures chapter](../library/charcoal/18-multi-agent-failures.md)
   already traces the v3 text, including the intervention case studies.
 - Deferred to a later orchestration batch (harness search and
-  self-improvement methods, several reimplemented by Zhao et al.):
+  self-improvement methods, several reimplemented by Zhao et al.); see
+  [batch 2](2026-12-orchestration-batch-2.md) for their dispositions:
   [Lee et al., Meta-Harness, arXiv 2603.28052](https://arxiv.org/abs/2603.28052);
   [Lin et al., Agentic Harness Engineering, arXiv 2604.25850](https://arxiv.org/abs/2604.25850);
   [Shah et al., Harnesses That Improve Themselves, arXiv 2611.22299](https://arxiv.org/abs/2611.22299);

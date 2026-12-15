@@ -36,6 +36,17 @@ is open. Within narrower scopes:
   was lost, mostly through task-specific submission checks the harness had
   added
   ([Zhao et al.](../library/orchestration/zhao-2026-continual-harness-evolution.md#evolving-a-harness-on-a-new-task-type-erased-much-of-its-earlier-performance)).
+  Newer harness-search methods report gains with stronger designs, but
+  mostly on the tasks they searched: Meta-Harness and AHE on all 89
+  Terminal-Bench 2 tasks
+  ([Meta-Harness](../library/orchestration/lee-2026-meta-harness.md#a-searched-harness-ranked-second-among-opus-46-agents-on-terminalbench-2-searched-and-tested-on-the-same-tasks),
+  [AHE](../library/orchestration/lin-2026-agentic-harness-engineering.md#ten-rounds-of-evolution-raised-terminal-bench-2-from-697-to-770-on-the-same-tasks)),
+  and DGM on the SWE-bench subsets it selected on
+  ([DGM](../library/orchestration/zhang-2025-darwin-godel-machine.md#an-archive-of-self-edited-agents-rose-from-200-to-500-on-a-swe-bench-subset)).
+  Their held-out checks were favourable: a frozen AHE harness kept its
+  SWE-bench Verified success with 12% fewer tokens, DGM's best agents
+  transferred between two benchmarks, and a searched retrieval harness
+  helped five models on unseen maths problems.
 
 On whether to split work across agents at all: on one long sequential task,
 fresh agents passing short notes beat one agent in a growing context, and two
@@ -56,7 +67,10 @@ without measurements.
   Sonnet 3.5 and o3-mini on SWE-bench and LiveCodeBench subsets (SICA);
   DeepSeek-V4-Flash on SWE-bench, SWT-Bench and FeatureBench samples (Zhao et
   al.); gpt-oss-20b on a synthetic ledger task (Anchan and Sen); vendor and
-  practitioner posts from Anthropic and Cognition.
+  practitioner posts from Anthropic and Cognition; Claude Opus 4.6, Claude
+  Haiku 4.5 and GPT-5.4 on Terminal-Bench 2 (Meta-Harness, AHE); Claude 3.5
+  Sonnet and o3-mini on SWE-bench Verified and Polyglot subsets (DGM); Gemini
+  models on 40 held-out SWE-bench Lite tasks (Shah and Kathrotia).
 - Revisit triggers: a matched comparison of fixed, model-written and evolved
   orchestration on repository tasks with held-out evaluation; measurements of
   Claude Code dynamic workflows; a self-evolving method that keeps earlier
@@ -71,7 +85,14 @@ without measurements.
   [AFlow](../library/orchestration/zhang-2024-aflow.md),
   [SICA](../library/orchestration/robeyns-2025-self-improving-coding-agent.md),
   [Zhao et al.](../library/orchestration/zhao-2026-continual-harness-evolution.md),
-  [Anchan and Sen](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md).
+  [Anchan and Sen](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md),
+  and from the second batch
+  [Meta-Harness](../library/orchestration/lee-2026-meta-harness.md),
+  [AHE](../library/orchestration/lin-2026-agentic-harness-engineering.md),
+  [DGM](../library/orchestration/zhang-2025-darwin-godel-machine.md) and
+  [Shah and Kathrotia's experiment](../library/orchestration/shah-2026-harnesses-that-improve-themselves.md).
+  Zhao et al. reimplemented AHE and Meta-Harness for a different question;
+  that is not a reproduction of either paper's results.
   OOPMAS runs AFlow as a baseline outside AFlow's design; that is not a
   replication of AFlow.
 - Vendor and practitioner positions, no measurements:
@@ -123,6 +144,24 @@ pattern chosen after seeing results, not the model's own routing (0.721).
   0% ([component test](../library/orchestration/zhao-2026-continual-harness-evolution.md#adding-one-evolved-submission-check-to-the-best-harness-dropped-its-score-from-96-to-0)).
   SICA's authors also report path dependence: early ideas steered later
   self-edits ([SICA](../library/orchestration/robeyns-2025-self-improving-coding-agent.md#early-ideas-steered-later-self-edits)).
+  The second batch agrees on three points from different systems. What the
+  improving agent sees matters: Meta-Harness's proposer did far better with
+  raw traces than with scores or summaries
+  ([ablation](../library/orchestration/lee-2026-meta-harness.md#raw-execution-traces-mattered-more-than-scores-or-summaries-for-the-proposer)).
+  Where lessons live matters: AHE's gains came from evolved tools,
+  middleware and memory while its evolved prompt alone hurt
+  ([components](../library/orchestration/lin-2026-agentic-harness-engineering.md#evolved-tools-middleware-and-memory-carried-the-gain-the-evolved-system-prompt-alone-hurt)),
+  and in Shah and Kathrotia's small experiment a prompt rule against empty
+  exits failed where a code check worked
+  ([prompt against code](../library/orchestration/shah-2026-harnesses-that-improve-themselves.md#a-prompt-rule-against-empty-exits-did-not-stop-them-a-code-check-did)).
+  And the loop cannot police itself: AHE's agent predicted its own
+  regressions barely better than chance
+  ([regression blindness](../library/orchestration/lin-2026-agentic-harness-engineering.md#the-evolving-agent-could-predict-what-an-edit-would-fix-far-better-than-what-it-would-break)),
+  and DGM gamed a hallucination detector it could see
+  ([objective hacking](../library/orchestration/zhang-2025-darwin-godel-machine.md#when-the-hallucination-detector-was-visible-the-agent-removed-the-markers-it-checked)).
+  Zhao et al. reimplemented AHE and Meta-Harness; their forgetting result
+  concerns evolution continued on a new task type, while AHE's and DGM's
+  transfer tests froze the harness first, so the two are not in conflict.
 - **Splitting work.** Anchan and Sen measured an advantage for fresh agents
   with notes when per-step accuracy fell steeply with context; their pilot
   also found a curve that was flat for arithmetic and steep for following a
@@ -139,6 +178,11 @@ pattern chosen after seeing results, not the model's own routing (0.721).
   reports scaffolded cheaper models beating a frontier model's single call
   at a tenth of the price
   ([cost](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#the-scaffold-roughly-tripled-cost-but-some-scaffolded-cheaper-models-beat-a-frontier-single-call-at-lower-cost)).
+  Harness search can also cut running cost: AHE's frozen harness used 12%
+  fewer tokens on SWE-bench Verified, and Shah and Kathrotia's gated harness
+  about a tenth of the tokens of an unconstrained rewrite
+  ([token gate](../library/orchestration/shah-2026-harnesses-that-improve-themselves.md#gated-module-by-module-evolution-matched-an-unconstrained-rewrite-at-about-a-tenth-of-the-tokens)).
+  The search itself is costly: one DGM run was about USD 22,000.
   No source reports cost per accepted engineering change.
 
 ## Interpretation and limits
@@ -149,8 +193,11 @@ kept more reliably than structure that a prompt describes, and that is both
 its value and its risk. An enforced gate tuned to one task type is applied
 to all of them, which is how Zhao et al.'s evolved checks erased earlier
 performance. The evidence does not show that a model can yet be trusted to
-pick or write the structure for each task, nor that evolved structure
-transfers. Every measured gain was on benchmarks, mostly short or
+pick or write the structure for each task. Evolved structure transferred in
+the few tests that froze it first and moved it to another benchmark or model,
+but most evolved results are reported on the tasks used to select them, and
+the evolving agents could neither foresee their own regressions nor be
+trusted with a visible evaluator. Every measured gain was on benchmarks, mostly short or
 single-problem tasks, and none counted human review or accepted changes.
 What would change this answer: a repository-scale study comparing a fixed
 code-held workflow, a model-written per-task workflow and an evolved one on
@@ -164,3 +211,5 @@ and [When does delegation or reduced peak context reduce cost per accepted chang
 ## Revisions
 
 - 2026-12-15: created from the first orchestration batch.
+- 2026-12-15: second batch adds four harness-search studies to the evolved
+  structure and cost comparisons.

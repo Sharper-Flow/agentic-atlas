@@ -288,7 +288,10 @@ Copy this form into the register; replace prompts with supported details.
   ones with strong models and lost with a weak one, without a described
   held-out split. Evolved harnesses gained on the tasks used to select them
   and lost much of that performance when evolution moved to another task
-  type. All results are benchmark scores; none counts accepted changes.
+  type. Newer harness-search methods mostly report on the tasks they
+  searched; frozen harnesses transferred in a few held-out tests, and one
+  evolving agent could not foresee its own regressions. All results are
+  benchmark scores; none counts accepted changes.
 - Evidence needed: on held-out repository tasks, a comparison of a fixed
   code-held workflow, a model-written per-task workflow and an evolved
   workflow, with the same models and acceptance criteria, counting all
