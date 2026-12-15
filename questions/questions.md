@@ -95,7 +95,7 @@ Copy this form into the register; replace prompts with supported details.
   ([Anchan and Sen](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md#a-chain-of-fresh-agents-beat-one-long-context-agent-on-a-20--to-100-step-ledger-task)),
   and a code-run manager and worker loop raised coding pass rates at about
   three times the cost
-  ([GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#the-scaffold-roughly-tripled-cost-but-some-scaffolded-cheaper-models-beat-a-frontier-single-call-at-lower-cost));
+  ([GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#the-scaffold-roughly-tripled-cost-but-some-scaffolded-cheaper-models-matched-a-frontier-single-call-at-lower-cost));
   neither counts accepted changes. See the
   [orchestration structure synthesis](../syntheses/orchestration-structure.md#agreement-and-conflict).
 - Evidence needed: matched single-loop, parallel-reader and parallel-writer

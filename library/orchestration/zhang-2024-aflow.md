@@ -42,10 +42,11 @@ related = []
   (table 1). The cost of the search itself is not reported in the text read.
 - Source quality: limited. Short benchmarks, one optimizer model and no
   search-cost accounting; strengths are a held-out test split and a public
-  implementation. Affiliations are not given in the text read; the code is
-  published by the FoundationAgents organization and funding is from Chinese
-  public research foundations (acknowledgements). Product interest is
-  unknown.
+  implementation. Several authors, including a corresponding author, are at
+  DeepWisdom, a company; others are at HKUST (Guangzhou) and other
+  universities. The code is published by the FoundationAgents organization
+  and funding is from Chinese public research foundations
+  (acknowledgements). Product interest is possible.
 - Artifacts and reproduction: github.com/FoundationAgents/AFlow;
   functionality and independent reproduction are unknown.
 
@@ -94,7 +95,10 @@ related = []
   outperform GPT-4o on specific tasks at 4.55% of its inference cost in
   dollars" (abstract; §5.2, figure 4, appendix D).
 - Evidence and conditions: cost is the expense of running the HumanEval test
-  split, excluding the search.
+  split, excluding the search. Appendix D words the 4.55% case more weakly
+  than the abstract: GPT-4o-mini's workflow run with DeepSeek-V2.5 reached
+  parity with GPT-4o's single call at 4.55% of the cost; the two runs that
+  outperformed it cost 5.92% and 8.05%.
 - Source quality and rationale: limited; one benchmark and inference cost
   only.
 - Independent reproduction: unknown.

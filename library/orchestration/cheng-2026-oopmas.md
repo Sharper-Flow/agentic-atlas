@@ -100,7 +100,13 @@ related = ["advance-execution-dynamic-orchestration", "zhang-2024-aflow"]
 - Applicability: partial; suggests that letting a model write its own
   orchestration depends on the model's ability to write reliable code.
 - Limitations and unknowns: the meta-agent and worker are the same model in
-  this study, so meta-agent and worker strength are not separated.
+  this study, so meta-agent and worker strength are not separated. AFlow's
+  65.4% with GPT-5-nano here is far above its 30.0% with GPT-5 in table 1;
+  the model-swap study reran AFlow from scratch, and the paper does not
+  reconcile the two results. The authors list dependence on a strong
+  meta-agent, a skill library that does not persist across runs, higher
+  inference cost and benchmark-only evaluation as limitations (§6,
+  "Limitation").
 - Relations: none.
 
 ## Findings

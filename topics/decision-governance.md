@@ -9,6 +9,7 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Plans versus durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
+- [Continual harness evolution](../library/orchestration/zhao-2026-continual-harness-evolution.md#most-of-the-loss-came-from-task-specific-checks-the-harness-added-for-submissions) traces lost performance to task-specific rules a self-evolving harness promoted.
 - Lesson: [retire duplicate controls](../lessons/retire-duplicate-controls.md).
 
 ## Advance v2 (December 2026)

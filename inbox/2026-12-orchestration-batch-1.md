@@ -10,8 +10,8 @@
   execution post from its public page. The Anthropic dynamic-workflows post
   and the two Cognition posts could not be fetched directly from this
   environment and were read through a page-fetch tool that returns a model
-  summary of a stored copy; those records say so and quote only short
-  phrases. Titles of deferred papers were taken from their public arXiv
+  summary of a stored copy. Review later the same day read all three pages
+  in full by direct fetch and corrected the records against them. Titles of deferred papers were taken from their public arXiv
   abstract pages the same day. Only public URLs were sent. The operator
   approved web search and direct page fetch as the backends for these
   batches.
@@ -55,7 +55,7 @@
   curated as [anthropic-2026-dynamic-workflows](../library/orchestration/anthropic-2026-dynamic-workflows.md);
   vendor guidance without measurements.
 - [Cognition, Don't Build Multi-Agents](https://cognition.com/blog/dont-build-multi-agents)
-  and [Cognition, Multi-agents working](https://cognition.com/blog/multi-agents-working):
+  and [Cognition, Multi-Agents: What's Actually Working](https://cognition.com/blog/multi-agents-working):
   curated as [cognition-2025-dont-build-multi-agents](../library/orchestration/cognition-2025-dont-build-multi-agents.md)
   and [cognition-2026-multi-agents-working](../library/orchestration/cognition-2026-multi-agents-working.md);
   practitioner positions without measurements.
@@ -105,7 +105,12 @@
   prompted-compliance claim from a different study; Anchan and Sen
   **qualify** the [budgets brief's](../library/advance/briefs/budgets-and-stopping.md#equal-budget-comparisons-did-not-favor-adding-agents)
   equal-budget claim.
-- Reading guide: one new section in [orchestration](../topics/orchestration.md).
+- Reading guides: new sections in [orchestration](../topics/orchestration.md),
+  [cost and models](../topics/cost-and-models.md) and
+  [security and trust](../topics/security-and-trust.md); entries in
+  [context](../topics/context.md), [verification](../topics/verification.md),
+  [decision governance](../topics/decision-governance.md) and
+  [state, concurrency and recovery](../topics/state-concurrency-and-recovery.md).
 - Glossary: no change needed.
 - Remaining gaps: no source compares fixed, model-written and evolved
   orchestration on held-out repository tasks, and none counts cost per

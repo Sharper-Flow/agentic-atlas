@@ -4,7 +4,7 @@ title = "Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declar
 source = "Oota, S. R., Herrera, F., Cabot Sagrera, J., López de Prado, M., Khan, S. Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution. arXiv:2609.38108, 2026. https://arxiv.org/abs/2609.38108"
 kind = "preprint"
 date = "2026-09-29"
-topics = ["orchestration", "verification"]
+topics = ["orchestration"]
 related = ["advance-execution-dynamic-orchestration", "advance-execution-model-slots"]
 +++
 
@@ -20,8 +20,7 @@ related = ["advance-execution-dynamic-orchestration", "advance-execution-model-s
   [evaluation setup](#evaluation-setup).
 - Stale triggers: frontier models; mode switching during a task; selection
   tested on held-out tasks.
-- Topics: [Orchestration](../../TOPICS.md#orchestration),
-  [Verification](../../TOPICS.md#verification).
+- Topics: [Orchestration](../../TOPICS.md#orchestration).
 - Secondary account: Advance's
   [dynamic orchestration report](../advance/execution/dynamic-orchestration.md#executing-and-choosing-a-plan-are-different-problems)
   summarizes this study. Its "0.48 to 0.92" is the strongest single pattern

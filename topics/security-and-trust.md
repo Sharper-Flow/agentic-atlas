@@ -12,6 +12,11 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 - [Context quality: judge what an agent receives](../library/charcoal/17-context-quality-cafes.md)
 - [CAFE(S)](../library/houck-2026-cafes-context-quality.md)
 
+## Generated and self-modifying code
+
+- Vendor guidance: Anthropic's [code execution with MCP](../library/orchestration/anthropic-2025-code-execution-with-mcp.md) says agent-generated code needs sandboxing, resource limits and monitoring.
+- [SICA](../library/orchestration/robeyns-2025-self-improving-coding-agent.md#proposals) let an agent edit its own codebase under a model overseer; its authors propose observability and safety evaluations as mitigations, untested.
+
 ## Advance v2 (December 2026)
 
 Start the batch at [Advance v2 intake](../inbox/advance-v2.md).

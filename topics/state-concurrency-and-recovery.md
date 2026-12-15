@@ -10,6 +10,7 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) compares what runs recover with what summaries actually contain.
 - [Multi-agent failures: handoffs, stopping and verification](../library/charcoal/18-multi-agent-failures.md)
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
+- [GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md) coordinates a manager and fresh-context workers only through a plan, task list, notes and solution on disk.
 - First-hand cases: [workflow store](../experiences/advance-workflow-store.md), [archive state disagreement](../experiences/advance-archive-state.md), [parallel migration](../experiences/concord-parallel-migration.md), [Advance to Concord](../experiences/advance-to-concord.md).
 - First-hand case: [OpenCode host tuning across a major upgrade](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lesson: [one writer per fact](../lessons/one-writer-per-fact.md).

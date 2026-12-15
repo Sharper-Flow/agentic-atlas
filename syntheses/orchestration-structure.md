@@ -42,7 +42,8 @@ fresh agents passing short notes beat one agent in a growing context, and two
 measured quantities predicted the winner
 ([Anchan and Sen](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md#a-chain-of-fresh-agents-beat-one-long-context-agent-on-a-20--to-100-step-ledger-task)).
 Cognition's practitioner position moved from "don't build multi-agents" to
-read-only or advisory agents with a single writer
+reviewer and advisor agents around a single writer, and a manager that
+delegates to child agents
 ([Cognition, 2026](../library/orchestration/cognition-2026-multi-agents-working.md#cognition-now-reports-multi-agent-setups-working-when-writes-stay-single-threaded)),
 without measurements.
 
@@ -135,10 +136,11 @@ pattern chosen after seeing results, not the model's own routing (0.721).
   are not directly comparable.
 - **Cost.** Every measured gain came with more spend: GVS5H about three
   times the tokens; OOPMAS $35 against $15 and $271 against $25; AFlow's
-  search cost unreported; SICA's 15-iteration run about $7,000. GVS5H
-  reports scaffolded cheaper models beating a frontier model's single call
-  at a tenth of the price
-  ([cost](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#the-scaffold-roughly-tripled-cost-but-some-scaffolded-cheaper-models-beat-a-frontier-single-call-at-lower-cost)).
+  search cost unreported; SICA's 15-iteration run about $7,000. In GVS5H,
+  scaffolded Qwen3.8-Flash-Next scored 93.0 against a frontier model's
+  single call at 90.4, a difference that was not significant (p = 0.56),
+  at under a tenth of the price
+  ([cost](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#the-scaffold-roughly-tripled-cost-but-some-scaffolded-cheaper-models-matched-a-frontier-single-call-at-lower-cost)).
   No source reports cost per accepted engineering change.
 
 ## Interpretation and limits

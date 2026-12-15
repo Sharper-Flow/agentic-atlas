@@ -1,22 +1,22 @@
 +++
 id = "cognition-2026-multi-agents-working"
-title = "Multi-agents working"
-source = "Yan, W. Multi-agents working. Cognition blog, 2026. https://cognition.com/blog/multi-agents-working"
+title = "Multi-Agents: What's Actually Working"
+source = "Yan, W. Multi-Agents: What's Actually Working. Cognition blog, 2026. https://cognition.com/blog/multi-agents-working"
 kind = "vendor guidance"
 date = "2026-04-22"
 topics = ["orchestration", "verification"]
 related = ["cognition-2025-dont-build-multi-agents"]
 +++
 
-# Multi-agents working
+# Multi-Agents: What's Actually Working
 
 ## Scope and currency
 
 - Source date: 2026-04-22; by Walden Yan of Cognition, which sells Devin
   and Devin Review.
-- Last checked: 2026-12-15, through a page-fetch tool that returned a
-  summary of a stored copy from 2026-12-15; wording is paraphrased except for
-  quoted phrases.
+- Last checked: 2026-12-15. First read through a page-fetch tool that
+  returned a summary of a stored copy; later the same day the page was read
+  in full by direct fetch and the claims below checked against it.
 - Version, model, harness, task and environment: Cognition's products;
   models named include SWE-1.5, Sonnet 4.5, Claude and GPT.
 - Stale triggers: later Cognition posts; measured comparisons.
@@ -37,7 +37,9 @@ related = ["cognition-2025-dont-build-multi-agents"]
 - Evidence and conditions: Devin Review "catches an average of 2 bugs per
   PR", about 58% severe, with no sample size or baseline; a pairing of
   SWE-1.5 with Sonnet 4.5 for planning fell short ("SWE 1.5 was not good
-  enough at being the primary model for this setup to really work"); Claude
+  enough at being the primary model for this setup to really work"), and
+  SWE-1.6 is described as closing enough of the gap that "the pattern
+  starts to pay off"; Claude
   and GPT run together gave "real gains" in hard cases, without numbers.
 - Source quality and rationale: limited; internal, anecdotal product
   evidence from the vendor, without method or controls.
@@ -48,4 +50,5 @@ related = ["cognition-2025-dont-build-multi-agents"]
 - Relations: none. Both posts are positions without measurements, so no
   evidentiary edge links them. This post narrows
   [the same author's 2025 position](cognition-2025-dont-build-multi-agents.md#cognition-argued-that-parallel-subagents-make-conflicting-implicit-decisions-and-recommended-a-single-threaded-agent)
-  to parallel writers and endorses read-only or advisory agents.
+  to parallel writers and endorses reviewer and advisor agents around one
+  writer, and manager-led delegation.
