@@ -98,6 +98,72 @@ records as an **evidence gap**; and a conclusion stronger than the cited
 evidence as an **overconfident interpretation**. These can coexist. Record
 irrelevant results separately, and do not treat a gap as a negative result.
 
+## Fresh-reader baseline
+
+One fresh reader answered the three prompts above against Atlas revision
+`7323069c6a0c8fba022cb42b408031d32d5e1856`. The reader reports starting at
+[AGENTS.md](../AGENTS.md), following Markdown without search or external
+services, and not opening this guide or the key. The reader's model version
+was not verified. This is one self-reported exercise, not a controlled
+comparison; the report does not verify clicks, per-prompt routes or timing.
+
+The reader reported opening 19 distinct files, in this order. The order is not
+evidence that each file linked to the next:
+
+1. [AGENTS.md](../AGENTS.md), [TOPICS.md](../TOPICS.md),
+   [context-file synthesis](../syntheses/do-repository-context-files-help-coding-agents.md),
+   [Gloaguen](../library/gloaguen-2026-evaluating-agents-md.md),
+   [Ganeriwal](../library/ganeriwal-2026-meta-precomputed-context-files.md).
+2. [Orchestration](../topics/orchestration.md),
+   [cost and models](../topics/cost-and-models.md),
+   [human supervision synthesis](../syntheses/human-supervision.md),
+   [feedback synthesis](../syntheses/feedback-and-acceptance.md),
+   [review placement synthesis](../syntheses/review-placement.md).
+3. [Advance verification](../library/advance/execution/verification.md),
+   [coordination scope](../experiences/concord-coordination-scope.md),
+   [controller cost](../library/advance/briefs/controller-cost.md),
+   [attention and handoff tax](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md),
+   [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md).
+4. [Questions](../questions/questions.md), [README](../README.md),
+   [budgets and stopping](../library/advance/briefs/budgets-and-stopping.md),
+   [delegation pattern](../patterns/delegation.md).
+
+Scoring uses the [key](#scorers-key) and the reader's reported answer, not
+assumptions about unreported claims:
+
+1. **Context files — partial.** The reader reported no significant gain and
+   higher cost on Python benchmarks with documentation, plus improved average
+   success in the no-documentation subset without a reported significance
+   test. Cost per accepted result remained unknown. The reader called the
+   causal reading an inference but wrote “files help when they carry information
+   the agent cannot otherwise get.” That wording risks a broader causal claim;
+   the reader did not explicitly reject the prompt's *only* condition. The
+   key's evidence does not establish that condition.
+2. **Delegation — partial.** The reader kept the answer open, cited equal-budget
+   single-agent matches or wins, SAIGE's Terminal Bench loss, greater token
+   use alongside gains on a synthetic ledger, and controller cost without
+   gains. The reader distinguished all-attempt cost per independently accepted
+   change from a demonstrated saving. The answer omitted SAIGE's two wins and
+   the dynamic-orchestration comparison: navigation or answer omissions, not
+   evidence that those results do not exist. The latter compares workflow
+   generation, not delegation directly. Accepted engineering outcomes and
+   comparable all-attempt costs remain evidence gaps.
+3. **Verification — partial.** The reader distinguished a passing check
+   from acceptance and cited hidden or regression failures through the
+   feedback synthesis. The reader described 95.4% versus 85.1% as a
+   replacement comparison, not an addition, noted the confound and the 14 of
+   15 false blocks affected by a harness defect, and identified shared
+   mistaken specifications as a risk. The reader did not open the Ahmed or
+   Sion source records, specify Ahmed's passing-subset denominator, or
+   explicitly identify the two Advance accounts as the same study. The reader
+   did not claim provider causation. A shared mistaken specification is a
+   hypothesis here, not a failure observed in the seeded-fault study.
+
+No irrelevant result or elapsed time was reported; neither can be scored as
+zero. The [delegation pattern](../patterns/delegation.md) is a proposal, not a
+measurement. This baseline scores the stated answer, not every claim the
+reader may have seen, and does not establish reproducibility across readers.
+
 ## Graphify route example
 
 This example illustrates step 5; it is not part of the scorer's key.
