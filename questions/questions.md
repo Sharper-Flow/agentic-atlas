@@ -28,6 +28,32 @@ Copy this form into the register; replace prompts with supported details.
 - Earlier answers: retain prior answers and evidence when reopening.
 ```
 
+## When should a coding agent clarify incomplete requirements?
+
+- Topic: [Intent](../TOPICS.md#intent), [Verification](../TOPICS.md#verification).
+- Status: open.
+- Evidence: [clarification synthesis](../syntheses/when-to-clarify.md#sources-agreement-and-differences)
+  compares drafts before answers, clarification before versus during coding,
+  and missed versus unnecessary interaction in simulated benchmarks.
+- Evidence needed: matched real-client tasks varying draft, timing and
+  reconciliation of later answers; count missed and unnecessary questions,
+  accepted outcomes, all attempts, client effort and total cost.
+- Reopen if: models, task mix, client access or reconciliation protocols change.
+
+## Which repository agent rules improve accepted work?
+
+- Topic: [Context](../TOPICS.md#context), [Verification](../TOPICS.md#verification).
+- Status: open.
+- Evidence: [rule synthesis](../syntheses/which-agent-rules-help.md#rule-ablations-and-whole-files)
+  compares screened rule ablations and whole-file results; its
+  [compliance discussion](../syntheses/which-agent-rules-help.md#availability-is-not-compliance)
+  covers synthetic prompting and chat, not accepted repository work.
+- Evidence needed: matched rule-level, whole-file and task-routed comparisons
+  on varied repositories and agents, with actual loading, discovery of routed
+  documents and compliance observed;
+  independently assess accepted work, failures and all-attempt cost.
+- Reopen if: models, client loading policy, rule content or task mix change.
+
 ## When does another concurrent coding agent stop saving human time per independently accepted change at equal quality?
 
 - Topic: [Human supervision](../TOPICS.md#human-supervision)
@@ -180,6 +206,33 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: new evidence or changed conditions materially challenge a
   scoped answer.
 
+## How should a harness keep prohibitions and boundaries intact across compaction, handoff and long sessions?
+
+- Topic: [Intent](../TOPICS.md#intent), [Context](../TOPICS.md#context),
+  [Security and trust](../TOPICS.md#security-and-trust)
+- Status: investigating.
+- Evidence: [synthesis](../syntheses/do-constraints-survive-compaction-and-handoff.md).
+  Summaries lose behavioural rules more than facts or deliverables in real
+  sessions, handoffs and synthetic benchmarks
+  ([Salle et al.](../library/salle-2026-compaction.md#swe-chat-summaries-omit-process-and-scope-constraints-more-often);
+  [Wang et al.](../library/intent/wang-2026-facts-without-rules.md#handoff-summaries-kept-facts-but-dropped-boundary-markers-and-the-two-were-uncorrelated)),
+  although against prominence-matched facts rules survived more often
+  ([Kwartler et al.](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md#rules-survived-summarization-more-often-than-prominence-matched-facts-but-most-were-still-dropped)).
+  Pinning rules outside compaction prevented violations on a synthetic
+  benchmark but not an operator impersonation
+  ([Chen](../library/chen-2026-governance-decay.md#an-operator-impersonation-and-an-optimized-injection-defeated-the-defenses)).
+  In realistic tasks, the link from a dropped rule to a violation pointed the
+  same way but was not significant
+  ([Salle et al.](../library/salle-2026-compaction.md#dropped-rules-were-broken-about-twice-as-often-but-violations-were-rare-and-not-significant)).
+- Evidence needed: a realistic coding study with user-given process
+  instructions and scope exclusions that compares rules left in history,
+  pinned after compaction, and held in a preserved channel; measure
+  violations among rules that become relevant again, task outcome, refusals
+  and added tokens; include an in-context attempt to rescind a rule.
+- Reopen if: a harness changes how it preserves system or developer messages;
+  a trusted operator channel is tested; or a larger realistic sample finds a
+  significant effect, or none.
+
 ## When should an agent clear its context, and what must carry over?
 
 - Topic: [Context](../TOPICS.md#context),
@@ -220,6 +273,29 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: a new model or harness changes whether resets help, an adaptive
   trigger fires reliably and beats a fixed schedule, or a reset that carries
   constraints forward fails to preserve compliance.
+
+## Does convergence among production harnesses indicate which designs work?
+
+- Topic: [The landscape](../TOPICS.md#the-landscape),
+  [Context](../TOPICS.md#context)
+- Status: open.
+- Evidence: the [landscape synthesis](../syntheses/what-does-harness-convergence-show.md).
+  At July 2026 pins, none of eleven harnesses used an agent framework or
+  embedding retrieval over code, and 8 of the 9 with skills loaded skill
+  bodies on demand
+  ([Barbaste et al.](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#no-studied-harness-imports-an-agent-framework-or-retrieves-code-by-embeddings);
+  [skills](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#skill-bodies-load-on-demand-and-some-harnesses-activate-skills-by-path)),
+  but the study ran nothing and records imitation between vendors. The one
+  curated vendor report of large multi-agent runs gives output size and CI
+  status, and one merged change without stated acceptance criteria
+  ([Cursor](../library/the-landscape/lin-2026-cursor-scaling-agents.md#cursor-reports-week-long-runs-producing-large-codebases-only-one-result-is-reported-as-merged)).
+  No curated source compares the shared designs with alternatives on
+  outcomes; that is missing evidence, not a negative result.
+- Evidence needed: head-to-head runs of harness designs on a shared task
+  set, varying one subsystem at a time (retrieval, skill loading, isolation,
+  merge strategy), with accepted changes, total cost and attempts counted.
+- Reopen if: a scoped answer is recorded and a later source study or
+  outcome comparison changes which designs are shared or which perform.
 
 ## Should agent adoption on an existing project start with an inventory or per change?
 

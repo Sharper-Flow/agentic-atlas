@@ -13,6 +13,7 @@ For peak context versus cost per accepted change, see the [delegation and verifi
 - [Document where to change and what must remain true](../library/charcoal/06-architecture-documentation.md)
 - [Select rules for standing attention](../library/charcoal/09-agent-rules.md)
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) compares rule sets and individual rules in one screened Python benchmark.
+- Synthesis: [Which agent rules help?](../syntheses/which-agent-rules-help.md) Proposal: [design repository agent instructions](../patterns/designing-agents-md.md#worked-example).
 - [Separate plans from durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [Charcoal's guide to coding context](../library/charcoal/README.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
@@ -25,6 +26,7 @@ For peak context versus cost per accepted change, see the [delegation and verifi
 - [Lost in the Middle](../library/liu-2024-lost-in-the-middle.md) reports lower performance when relevant information sits in the middle of a long input.
 - [Context Rot](../library/hong-2025-context-rot.md) reports uneven degradation as input length grows, but no notable needle-position effect on one task.
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md) proposes context failure modes and hypothesizes context inertia in long-running agents.
+- [LLMs Get Lost In Multi-Turn Conversation](../library/intent/laban-2025-lost-in-multi-turn-conversation.md): requirements spread over turns degraded results more than the same text in one turn.
 - Instruction-count effects in synthetic tests do not establish a universal file-size limit. A [transfer screen](../library/advance/governance/transfer-screen.md) contrasts them with a coding study of file length, read through summaries.
 
 ## How should context be judged and loaded?
@@ -34,6 +36,7 @@ For peak context versus cost per accepted change, see the [delegation and verifi
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
 - [Tool server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - Source reading: [OpenCode v2.5.1 tool placement and compaction](../library/opencode-v2-5-1-source.md).
+- Source study: of [eleven harnesses at July 2026 pins](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md), none retrieves code by embeddings, 8 of the 9 with skills load skill bodies on demand and seven compact at a threshold; it read code and measured no outcome.
 - Lesson: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md).
 - Vendor rationale: [why OpenCode lets models script tool calls](../library/opencode-2-0-announcement.md#let-models-compose-tools-without-loading-every-schema) and [why the compaction buffer can scale with the model window](../library/opencode-v1-migration-guide.md#a-compaction-buffer-set-as-a-share-of-the-model-window-fits-models-with-different-window-sizes).
 - A root context file lowered runtime without lowering total tokens, and correctness was not measured, according to a [context-file review](../library/advance/briefs/context-files.md). The review summarizes studies also cited elsewhere here, not independent replications.
@@ -53,10 +56,19 @@ For peak context versus cost per accepted change, see the [delegation and verifi
 - [Session compaction](../library/charcoal/16-session-compaction.md)
 - Original studies: [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) separates score stability from missed constraints; [Governance Decay](../library/chen-2026-governance-decay.md) measures rule survival and behavior in synthetic cases.
 - [Agents Cannot Hand Over What They Have Not Yet Understood](../library/liu-2026-agents-cannot-hand-over.md): in synthetic worlds, for two of three models most of the loss through a chain of 300-character notes came from writing each note from the previous note; a note written from the full record regained most of that loss.
+- [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): in a trading simulation, models that held their goal alone adopted another model's drift when they continued its trajectory; in a triage simulation most recovered.
 - First-hand cases: [instruction budget](../experiences/goost-instruction-budget.md), [truncated report](../experiences/advance-report-truncation.md), [resume context](../experiences/concord-resume-context.md), and [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [preserve executable instructions](../lessons/preserve-executable-instructions.md) and [restore working state](../lessons/restore-working-state.md).
 - An instruction mirror can keep a permission after its source is superseded. An Advance case of a [stale permission in the instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror) documents the conflicting guidance and a proposed correction, not proof of correction.
 - Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).
+
+## Which rules survive compaction?
+
+- [Constraints synthesis](../syntheses/do-constraints-survive-compaction-and-handoff.md): summaries keep deliverables and lose behavioural rules.
+- [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) and [Governance Decay](../library/chen-2026-governance-decay.md) measure rule loss in compaction; [Omission Constraints Decay](../library/intent/gamage-2026-omission-constraints-decay.md) measures it as a conversation grows without compaction.
+- [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md): handoff summaries kept facts but dropped boundary markers.
+- [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): a rule kept only as a vague residue often failed to stop the prohibited action.
+- [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): without compaction, agents under long policy documents usually failed at least one policy criterion.
 
 ## Does clearing context help a long-running agent?
 

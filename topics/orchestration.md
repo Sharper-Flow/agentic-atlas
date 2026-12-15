@@ -8,6 +8,7 @@ Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harn
 
 - Anthropic's vendor guidance distinguishes [fixed workflows from model-directed agents](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents) and cautions that [framework abstraction can hide prompts and invite complexity](../library/anthropic-building-effective-agents.md#anthropic-cautions-that-framework-abstraction-can-hide-prompts-and-invite-complexity).
 - Proposal: [choosing an agent](../patterns/capability-design.md#agent).
+- Worked proposals: [code or model judgment](../patterns/capability-design.md#worked-decision-deterministic-code-or-model-judgment) and [whether a tool or skill earns its complexity](../patterns/capability-design.md#worked-decision-does-a-tool-or-skill-earn-its-complexity).
 
 ## How should work and checks be ordered?
 
@@ -16,6 +17,7 @@ Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harn
 - [Foundation order](../library/charcoal/04-foundation-order.md)
 - [Research and elicitation loops](../library/charcoal/08-research-and-elicitation-loops.md)
 - [Ambig-SWE](../library/vijayvargiya-2026-ambig-swe.md) distinguishes deciding when to ask from resolving a task after a prompted interaction.
+- Synthesis: [When should a coding agent clarify?](../syntheses/when-to-clarify.md)
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
@@ -33,12 +35,20 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 - Synthesis: [delegation and verification](../syntheses/advance-delegation-and-verification.md) separates findings from open questions.
 - Reviewer independence: a [fresh-context verifier found more seeded faults than the builder's own tests](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider) in one small study. Advance's [reassessment](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence) notes that provider and model capability varied together.
 
+## What should a handoff carry?
+
+- [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md): typed audience fields prevented leaks that prose summaries caused.
+- [When "Must" Becomes "Maybe"](../library/intent/sun-2026-must-becomes-maybe.md): ownership deferral and multihop compression weakened blockers; direct state kept them.
+- [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): passing a drifted history passed on the drift in a trading simulation, but not in a simpler triage one.
+- Synthesis: [do constraints survive compaction and handoff?](../syntheses/do-constraints-survive-compaction-and-handoff.md)
+
 ## Do parallel teams and periodic restarts beat a single run?
 
 - [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) compares a single agent, parallel agents and a communicating team with resets at a matched dollar budget; the team led on all four tasks, but no full-budget matched team without resets was run.
 - [Fork-and-Flush](../library/cai-2026-fork-and-flush.md) forks fresh-context branches and continues the best; forking alone helped slightly more than clearing context alone.
 - Vendor guidance: [Anthropic on sub-agents with clean contexts](../library/rajasekaran-2025-effective-context-engineering.md).
 - [NP-Bench](../library/muku-2026-np-bench-coordination-planner.md) assigns disjoint scopes, exact contract changes and a merge order before parallel agents start; the scopes were written by hand, live samples are small, and the author built the system tested.
+- Vendor report: [Cursor's planners, workers and judge](../library/the-landscape/lin-2026-cursor-scaling-agents.md) ran hundreds of agents for weeks and still needed periodic fresh starts; no comparison was measured.
 - Equal budgets: on two multi-hop reasoning benchmarks, [single agents matched or beat teams given the same thinking-token budget](../library/advance/briefs/budgets-and-stopping.md#equal-budget-comparisons-did-not-favor-adding-agents).
 - Parallel writes: Advance found [no matched comparison of single-writer and mediated multi-writer designs](../library/advance/briefs/source-verification.md#a-matched-writer-strategy-comparison-remains-missing). In related studies, [reported parallel gains varied by model](../library/advance/governance/transfer-screen.md#protected-tests-and-parallelism-have-bounded-evidence).
 - Integration: [clean text merges do not establish a working integration](../library/advance/execution/parallel-merging.md#clean-text-merges-do-not-establish-a-working-integration), and [choosing among whole answers does not settle merging partial results](../library/advance/briefs/result-synthesis.md#selection-evidence-does-not-settle-partial-result-merging). First-hand proposal: Advance's [single serialized, test-gated integration point](../experiences/advance-architecture-design.md#enforcement-and-parallel-integration), with real overlap unmeasured.
@@ -61,6 +71,7 @@ The first-hand [coordination scope case](../experiences/concord-coordination-sco
 
 An Advance report summarizes one study in which a [decision controller raised cost per attempt without raising the pass rate](../library/advance/briefs/controller-cost.md#a-decision-controller-increased-cost-without-increasing-pass-rate-in-one-test); benchmark pass is not an accepted engineering outcome.
 
+- Worked proposal: [compare delegation with direct work](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs).
 - Vendor rationale: [why OpenCode made delegation asynchronous](../library/opencode-2-0-announcement.md#let-the-primary-agent-keep-working-during-delegation). The announcement reports no cost or outcome measurement.
 - [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md) measures one manager-and-engineers design against a single agent: higher scores at higher cost, without budgets matched; see [parallel merging](state-concurrency-and-recovery.md#integrate-parallel-work).
 

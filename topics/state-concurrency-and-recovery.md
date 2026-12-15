@@ -30,9 +30,14 @@ and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
 - [NP-Bench](../library/muku-2026-np-bench-coordination-planner.md): exact contract changes given up front recovered a breaking change; disjoint scopes removed conflicts in simulation.
 - [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md): separate worktrees beat a shared workspace, at higher cost than one agent.
 - An Advance [parallel-merging survey](../library/advance/execution/parallel-merging.md) describes clean merges that break builds or tests; its reported share has an unclear denominator and is not an agent failure rate.
+- Source reading: [Gas Town's merge queue](../library/the-landscape/gastown-2026-source-reading.md) is documented as batch-then-bisect, but at the pinned commit branches merge one at a time.
 - Advance's [agreement history](../experiences/advance-agreements.md#example-bounded-authority-and-promotion) records a serialized, test-gated merge direction, not evidence of an implemented queue.
 - The [architecture design history](../experiences/advance-architecture-design.md#enforcement-and-parallel-integration) separates workspace isolation, integration and enforcement; it reports no measured comparison of the parallel-work model.
 - The [recovery and merge questions](../experiences/advance-questions.md#decision-id-retrieval-crosswalk) preserve a design-time crosswalk, not current operational results.
+
+## What a summary keeps
+
+- [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md): work kept on disk survives compaction; rules stated only in conversation erode with each compaction.
 
 ## Restart with a fresh context
 
