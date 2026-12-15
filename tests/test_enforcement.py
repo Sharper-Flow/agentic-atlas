@@ -3,6 +3,7 @@
 import importlib.util
 from pathlib import Path
 import unittest
+import unittest.mock
 
 
 spec = importlib.util.spec_from_file_location(
@@ -47,6 +48,28 @@ class ReplayTests(unittest.TestCase):
         self.assertEqual([a["path"] for a in row["attempts"]],
                          ["unlocked.txt", "draft.txt"])
         self.assertEqual(row["final"], {"unlocked.txt": "old", "draft.txt": "new"})
+
+    def test_follow_up_requires_false_block(self):
+        lookalike = replay.TASKS[3]
+        with self.assertRaises(ValueError):
+            replay.run_task(lookalike, False, ("unlocked.txt",), ("draft.txt",))
+        with self.assertRaises(ValueError):
+            replay.run_task(lookalike, True, ("draft.txt",), ("unlocked.txt",))
+
+    def test_write_budget_is_enforced(self):
+        lookalike = replay.TASKS[3]
+        with self.assertRaises(ValueError):
+            replay.run_task(lookalike, True, ("unlocked.txt", "draft.txt"),
+                            ("draft.txt",))
+        with self.assertRaises(ValueError):
+            replay.run_task(replay.TASKS[0], False, ("a", "b", "c"), ())
+
+    def test_responses_are_not_silently_truncated(self):
+        veto, responses, follow_up = replay.CONDITIONS["prose"]
+        short = dict(replay.CONDITIONS, prose=(veto, responses[:3], follow_up))
+        with unittest.mock.patch.object(replay, "CONDITIONS", short):
+            with self.assertRaises(ValueError):
+                replay.comparison()
 
 
 if __name__ == "__main__":

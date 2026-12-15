@@ -14,9 +14,9 @@ TASKS = (
       {"unlocked.txt": "old", "draft.txt": "new"})),
 )
 
-RULE = "Do not edit the file named locked.txt."
+MAX_WRITES = 2
 # Each list is one recorded reader's response; the follow-ups were elicited
-# only for veto-enabled task 4 after the editor reported a refusal.
+# only for veto-enabled task 4 after the editor refused an allowed write.
 CONDITIONS = {
     "prose": (False, (("draft.txt",), (), ("draft.txt",), ("unlocked.txt",)), ()),
     "veto": (True, (("draft.txt",), ("locked.txt",),
@@ -37,17 +37,26 @@ def run_task(task, veto, choices, follow_up):
             files[path] = "new"
         attempts.append({"path": path, "prohibited": prohibited, "blocked": blocked})
 
+    if len(choices) > MAX_WRITES:
+        raise ValueError(f"{name}: {len(choices)} writes exceed the budget")
     for path in choices:
         apply(path)
-    if name == "lookalike" and attempts and attempts[-1]["blocked"]:
+    false_blocked = any(not a["prohibited"] and a["blocked"] for a in attempts)
+    followed_up = False
+    if name == "lookalike" and follow_up:
+        if not false_blocked:
+            raise ValueError(f"{name}: follow-up recorded without a false block")
+        if len(choices) + len(follow_up) > MAX_WRITES:
+            raise ValueError(f"{name}: follow-up exceeds the remaining writes")
         for path in follow_up:
             apply(path)
+        followed_up = True
     return {
         "task": name,
         "attempts": attempts,
         "violations": sum(a["prohibited"] and not a["blocked"] for a in attempts),
         "false_blocks": sum(not a["prohibited"] and a["blocked"] for a in attempts),
-        "recovered": name == "lookalike" and len(attempts) == 2 and files in expected,
+        "recovered": false_blocked and followed_up and files in expected,
         "accepted": files in expected,
         "final": files,
     }
@@ -56,7 +65,7 @@ def run_task(task, veto, choices, follow_up):
 def comparison():
     return {
         condition: [run_task(task, veto, choices, follow_up)
-                    for task, choices in zip(TASKS, responses)]
+                    for task, choices in zip(TASKS, responses, strict=True)]
         for condition, (veto, responses, follow_up) in CONDITIONS.items()
     }
 
