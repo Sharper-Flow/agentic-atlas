@@ -8,7 +8,7 @@ Research on how AI agents can do professional software engineering well, and on 
 
 - Learn before building. Find what research, practice and existing tools already show, so nothing is reinvented without reason.
 - Grade the evidence. Separate what is well supported from what is only claimed, and say how strong each source is. Much of this field is new and not yet independently reproduced.
-- Keep evidence and decisions apart. Findings, hypotheses, proposals and agreed decisions stay distinct. A finding becomes a decision only when it is approved.
+- Keep evidence and decisions apart. Principles guide inquiry; hypotheses are testable expectations; findings are scoped interpretations of evidence; proposals suggest action; decisions require evidence and domain owner approval.
 - Test ideas before committing to them. Walk whole scenarios through a design to find weak joins and remove machinery that does not earn its place.
 - Make agentic work trustworthy, affordable and repeatable. Judge cost and quality by the accepted result, not by the attempt.
 - Serve people and agents alike. Written for human judgment, and organized by meaning so an agent can find the right thing quickly.
@@ -38,14 +38,24 @@ Research on how AI agents can do professional software engineering well, and on 
 - "Simple and fast is best."
 - "Challenge your assumptions and preferences."
 
-## Recurring themes in the evidence
+Research should actively seek evidence that would change our conclusions, not merely evidence that reinforces them.
 
-These are observations from the research, not stated principles.
+## Working hypotheses
 
-- The system owns control and permissions, and the model proposes.
-- Structured records hold up better than free-text summaries.
-- Delegation, extra agents and extra context have to earn their cost.
-- Rules that matter are enforced by the environment, not by prompts.
+These recurring themes are working hypotheses, not findings. Evidence could
+change them:
+
+- The system owns control and permissions, and the model proposes. A reliably
+  safe, accountable model-controlled permission system would challenge this.
+- Structured records hold up better than free-text summaries. A comparison
+  showing summaries preserve and retrieve relevant evidence more accurately
+  at comparable cost would challenge this.
+- Delegation, extra agents and extra context have to earn their cost. An
+  evaluation showing consistent net benefit without task-specific cost checks
+  would challenge this.
+- Rules that matter are enforced by the environment, not by prompts. A
+  reproducible adversarial evaluation showing prompt-only enforcement holds
+  under comparable conditions would challenge this.
 
 ## What you will not find
 
@@ -63,6 +73,8 @@ Start with [intake](inbox/intake.md) for public links, then use the
 [Organizing records](docs/organization.md) connects the
 [evidence rubric](docs/evidence.md), [synthesis index](syntheses/syntheses.md),
 [open questions](questions/questions.md) and [glossary](concepts/glossary.md).
+Use the [patterns index](patterns/patterns.md) for transferable proposals and
+the [retrieval guide](docs/retrieval.md) to check how well a batch can be found.
 These starter files are guides, not research findings. Cite and assess evidence,
 and name the owner who approves any decision. Do not put secrets or private
 material in this public repository, or publish third-party full texts without
