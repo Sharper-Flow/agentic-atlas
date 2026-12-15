@@ -10,6 +10,8 @@ or patterns.
 
 - [Agent and tool pitfalls](agent-pitfalls.md): symptoms, safe recovery and
   proposed regression probes for agents, skills, CLI and MCP tools.
+- [Supervising concurrent agents](supervising-concurrent-agents.md): queue
+  indicators and proposed ways to protect human judgment.
 
 ## Template
 

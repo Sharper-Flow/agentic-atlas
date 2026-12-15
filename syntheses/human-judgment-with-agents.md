@@ -1,0 +1,99 @@
+# What human judgment is needed when working with agents?
+
+## Best-supported answer
+
+Human involvement alone does not guarantee better results than either party
+alone. In a [meta-analysis](../library/human-supervision/vaccaro-human-ai-combinations.md#combinations-beat-humans-alone-but-not-the-better-standalone-performer-on-average),
+combinations beat humans alone on average but not the better standalone
+performer. Combinations [did better](../library/human-supervision/vaccaro-human-ai-combinations.md#task-and-standalone-performance-were-associated-with-different-synergy)
+where humans outperformed AI alone, an observational association rather than an
+allocation rule. Incorrect assisted output was
+[rated more persuasive](../library/human-supervision/dellacqua-jagged-frontier.md#a-different-preselected-task-showed-lower-correctness-despite-more-persuasive-output),
+and participants [often agreed](../library/human-supervision/bucinca-cognitive-forcing.md#forcing-conditions-reduced-agreement-with-wrong-suggestions-but-did-not-restore-unaided-accuracy)
+with wrong suggestions. The [supervision proposal](../patterns/supervising-concurrent-agents.md)
+assigns people framing, evaluation where AI is unreliable and final selection;
+no cited study tests that allocation. Evidence on expert pattern recognition
+and the validity limits of intuition is not yet curated.
+
+## Scope and currency
+
+Checked 2026-12-15. Evidence spans mixed human–AI experiments, generative AI,
+novice code comprehension, prescribed interruption tasks and simulated robots.
+Models, populations and outcomes vary. Revisit for expert evaluations,
+independent replication or changed models and interfaces. See
+[Human supervision](../TOPICS.md#human-supervision) and the
+[concurrency synthesis](human-supervision.md).
+
+## Sources and dependencies
+
+[Vaccaro et al. 2024](../library/human-supervision/vaccaro-human-ai-combinations.md#combinations-beat-humans-alone-but-not-the-better-standalone-performer-on-average)
+covered mostly traditional AI; the same authors'
+[2026 analysis](../library/human-supervision/vaccaro-autoanalysis.md#augmentation-was-positive-while-synergy-was-negative-in-the-ai-alone-subset)
+uses a mostly non-overlapping generative-AI corpus and an automated pipeline.
+Shared authors and methods mean the latter is not an independent replication.
+Its AI-alone subset may not represent the full corpus.
+
+## Agreement and conflict
+
+Both reviews report positive average augmentation against humans alone and
+negative synergy against the better standalone performer, with heterogeneous
+outcomes. In the 2024 review, [creation and decision tasks differed](../library/human-supervision/vaccaro-human-ai-combinations.md#task-and-standalone-performance-were-associated-with-different-synergy),
+and pooled synergy was g=0.46 where humans performed better alone but −0.54
+where AI did. These moderator comparisons do not establish causal assignments.
+[Dell'Acqua et al.](../library/human-supervision/dellacqua-jagged-frontier.md#a-different-preselected-task-showed-lower-correctness-despite-more-persuasive-output)
+report correct recommendations from 84.5% of consultants without AI and 70.6%
+or 60% with GPT-4 on one preselected difficult task; graders rated assisted
+recommendations more persuasive even when incorrect. On a different
+[preselected innovation task](../library/human-supervision/dellacqua-jagged-frontier.md#gpt-4-assistance-improved-performance-on-preselected-product-innovation-tasks),
+assisted quality improved. Neither task establishes where every model's
+frontier lies.
+
+The [2024 review](../library/human-supervision/vaccaro-human-ai-combinations.md#explanations-and-predetermined-division-of-labor-were-inconclusive-moderators)
+found explanation an inconclusive moderator; the
+[2026 review](../library/human-supervision/vaccaro-autoanalysis.md#division-of-labor-and-explanations-were-associated-with-augmentation)
+associated explanations with higher augmentation, and division of labor with
+higher augmentation and synergy, where the 2024 review had only four
+predetermined division-of-labor effect sizes. Different corpora and
+observational methods prevent a direct contradiction or causal conclusion.
+
+In a simulated nutrition aid, [forcing conditions](../library/human-supervision/bucinca-cognitive-forcing.md#forcing-conditions-reduced-agreement-with-wrong-suggestions-but-did-not-restore-unaided-accuracy)
+reduced agreement with wrong suggestions from 0.64 to 0.48 compared with simple
+explanation conditions, as a category rather than one isolated intervention.
+Accuracy on those items stayed below unaided accuracy (0.27 against 0.49), and
+overall performance did not improve significantly.
+[Zi et al.](../library/human-supervision/zi-beginners-llm-code.md#beginners-often-predicted-intended-rather-than-actual-code-behavior)
+report that 29 of 32 beginning students at least once gave the intended rather
+than the actual behavior of generated code; this does not prove automation
+bias or generalize to experts.
+[Wu et al.](../library/human-supervision/wu-action-approval.md#reported-workload-reduction-coexisted-with-mental-demand)
+report that 101 of 203 surveyed agent users reported reduced workload
+alongside high mental demand in at least five of ten supervision activities.
+
+In a simulated robot search-and-rescue task,
+[Chien et al.](../library/human-supervision/chien-operator-attention-scheduling.md#queue-discipline-changed-missed-victims-and-false-positives-in-opposite-directions)
+found that queue designs differed on missed victims and false positives in
+different directions; identified victims did not differ significantly. In
+prescribed tasks,
+[Bailey and Iqbal](../library/human-supervision/bailey-iqbal-interruption-timing.md#lower-workload-boundaries-reduced-resumption-lag-in-three-prescribed-tasks)
+found shorter resumption lag at low-workload boundaries identified in advance,
+not proof that boundaries can be detected automatically in agent work.
+
+## Interpretation and limits
+
+Human judgment is particularly needed where correctness depends on context,
+consequences or criteria not captured by an output's fluency. This is an
+inference, not a demonstrated uniquely human faculty. Expertise, capacity to
+verify and attention may constrain that judgment. Robot-to-agent scheduling
+transfer is also inference. See the [supervision proposal](../patterns/supervising-concurrent-agents.md)
+for candidate interventions and counterevidence.
+
+## Open questions
+
+The [judgment question](../questions/questions.md#which-parts-of-agent-work-most-need-human-judgment-and-how-should-they-be-presented-to-avoid-over-reliance)
+needs direct comparisons of presentation and independently evaluated outcomes.
+Evidence on expert pattern recognition and the validity limits of intuition is
+not yet curated.
+
+## Revisions
+
+- 2026-12-15: Initial comparison of judgment, assistance and attention evidence.

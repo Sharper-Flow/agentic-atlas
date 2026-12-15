@@ -64,14 +64,17 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - [Agent pitfall and recovery proposal](patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call)
 - [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
+- [Scheduling Operator Attention for Multi-Robot Control](library/human-supervision/chien-operator-attention-scheduling.md)
 
 ## Human supervision
 
 `human-supervision` — When can one person follow several agents, spot trouble
 and intervene in time?
-See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
-[action approval](library/human-supervision/wu-action-approval.md), and the
-[comparison](syntheses/human-supervision.md).
+
+- Coding observation and experiments: [ParallelPilot](library/human-supervision/long-parallelpilot.md), [Wu](library/human-supervision/wu-action-approval.md), [UNAGI](library/human-supervision/savelieva-unagi.md), [Chou](library/human-supervision/chou-developers-as-managers.md), [He](library/human-supervision/he-review-mandate.md).
+- Supervisory control: [Crandall and Cummings journal](library/human-supervision/crandall-cummings-fan-out.md), [conference](library/human-supervision/crandall-cummings-hri-2007.md), [Perkins](library/human-supervision/perkins-fan-out-revisited.md), [Chien](library/human-supervision/chien-operator-attention-scheduling.md), [Bailey and Iqbal](library/human-supervision/bailey-iqbal-interruption-timing.md).
+- Judgment and collaboration: [Buçinca](library/human-supervision/bucinca-cognitive-forcing.md), [Zi](library/human-supervision/zi-beginners-llm-code.md), [Vaccaro 2024](library/human-supervision/vaccaro-human-ai-combinations.md), [Vaccaro 2026](library/human-supervision/vaccaro-autoanalysis.md), [Dell'Acqua](library/human-supervision/dellacqua-jagged-frontier.md).
+- Syntheses: [concurrent supervision](syntheses/human-supervision.md), [human judgment](syntheses/human-judgment-with-agents.md); proposal: [supervising concurrent agents](patterns/supervising-concurrent-agents.md).
 
 ## Verification
 
@@ -91,6 +94,12 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 - [GNU grep exit status](library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception)
 - [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
 - [CLI pitfall proposal](patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation)
+- [Developers as Managers of AI Agents](library/human-supervision/chou-developers-as-managers.md)
+- [AI Writes Faster Than Humans Can Review](library/human-supervision/he-review-mandate.md)
+- [To Trust or to Think](library/human-supervision/bucinca-cognitive-forcing.md)
+- [Beginners Struggle to Understand LLM-Generated Code](library/human-supervision/zi-beginners-llm-code.md)
+- [AutoAnalysis](library/human-supervision/vaccaro-autoanalysis.md)
+- [Navigating the Jagged Technological Frontier](library/human-supervision/dellacqua-jagged-frontier.md)
 
 ## Information organization
 
@@ -116,6 +125,7 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 - [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
 - [MCP recovery proposal](patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry)
 - [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
+- [Leveraging Changes in Mental Workload to Mitigate Interruption](library/human-supervision/bailey-iqbal-interruption-timing.md)
 
 ## Cost and models
 
