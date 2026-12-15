@@ -53,6 +53,12 @@
   2604.25850), Google's self-improving harnesses (arXiv 2611.22299) and
   OpenForge RL (arXiv 2607.21557): not curated here; left to a later
   Orchestration batch by agreement with that batch.
+  Update: the first three are curated in
+  [Orchestration batch 2](2026-12-orchestration-batch-2.md) as
+  [lee-2026-meta-harness](../library/orchestration/lee-2026-meta-harness.md),
+  [lin-2026-agentic-harness-engineering](../library/orchestration/lin-2026-agentic-harness-engineering.md)
+  and [shah-2026-harnesses-that-improve-themselves](../library/orchestration/shah-2026-harnesses-that-improve-themselves.md).
+  That batch defers OpenForge RL to cost and models.
 - Cursor's [dynamic planning](https://cursor.com/blog/dynamic-planning-agents),
   [long-running agents](https://cursor.com/blog/long-running-agents) and
   [self-driving codebases](https://cursor.com/blog/self-driving-codebases)
