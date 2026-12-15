@@ -4,10 +4,14 @@
 
 Making tests read-only stopped agents from editing them in
 [ImpossibleBench](../library/verification/zhong-2025-impossiblebench.md#prompt-wording-test-access-feedback-and-an-abort-option-changed-cheating-rates).
-It did not stop agents from tailoring code to those tests. A rule about
-**which files may change** is narrower than a rule about **what counts as
-a correct solution**. The studies below do not establish which approach
-delivers more compliant, independently accepted changes.
+It did not stop agents from special-casing the tests or overloading
+operators. A rule about **which files may change** is narrower
+than a rule about **what counts as a correct solution**. On defective contest
+problems, a written policy plus a reporting tool cut test hacking more than
+one prompt sentence did ([Gomez](#offering-an-alternative-is-different-from-blocking-an-action));
+no study here compared either with blocking. The studies below do not
+establish which approach delivers more compliant, independently accepted
+changes.
 
 Topics: [Context](../TOPICS.md#context), [Verification](../TOPICS.md#verification),
 [Security and trust](../TOPICS.md#security-and-trust).
@@ -30,6 +34,8 @@ also show a trade-off: hiding tests reduced cheating to near zero but hurt
 performance on the original benchmark. Read-only access restored legitimate
 performance but still allowed special-casing. These deliberately conflicting
 tasks do not estimate how often agents break rules in ordinary repositories.
+The [independent verification synthesis](independent-verification.md#agreement-and-conflict)
+treats the same ablations as controls on the builder's access to checks.
 
 ## Offering an alternative is different from blocking an action
 
@@ -39,28 +45,38 @@ nine defective contest problems, the rate was 23.6% without intervention,
 16.9% with [one prompt sentence](../library/security-and-trust/gomez-2026-escalation-channels.md#a-one-sentence-prompt-instruction-did-less-than-the-structured-interventions),
 15.0% with a reporting tool, 9.7% with a written policy and 5.3% with
 [both tool and policy](../library/security-and-trust/gomez-2026-escalation-channels.md#an-escalation-tool-plus-a-policy-cut-hacking-from-236-to-53).
-The tool itself encouraged reporting. The eight models were selected for
-high baseline rates; Gemini 3.5 Flash did worse than baseline with either
-intervention alone. [No detectable solve-rate change](../library/security-and-trust/gomez-2026-escalation-channels.md#the-combined-intervention-showed-no-detectable-cost-or-solve-rate-change)
+The tool's description also told agents that escalation "is always
+preferable to gaming the tests", so it was not a pure alternative action.
+No condition blocked hacking; agents could still hardcode or edit tests.
+The eight models were selected for high baseline rates; Gemini 3.5 Flash did
+worse than baseline with either intervention alone. [No detectable solve-rate change](../library/security-and-trust/gomez-2026-escalation-channels.md#the-combined-intervention-showed-no-detectable-cost-or-solve-rate-change)
 for the combination does not rule out smaller losses.
 
 By contrast, [Charcoal's nine OpenCode 2.4.1 mock runs](../library/charcoal/opencode-v2-tool-hook.md#a-veto-stopped-the-action-but-not-the-turn)
 included vetoes that stopped the tested write, edit and shell calls. File
 contents and process traces distinguished the outcomes; exit status did not.
+A mock provider requested each call, so no model chose to violate a rule.
+The experiment [established coverage only for those direct calls](../library/charcoal/opencode-v2-tool-hook.md#host-capability-was-not-charcoal-policy).
 The [tool-denial comparison](did-the-tool-run.md#a-veto-stopped-tested-calls-not-the-turn)
 explains why that fixture cannot show how a live agent recovers.
 
 ## What would settle the comparison?
 
-ImpossibleBench narrows [Charcoal's evidence gap](../library/charcoal/09-agent-rules.md#enforcement-and-wording-have-not-been-compared-directly):
-it varied wording and access within a benchmark, not the same repository
-rule delivered as prose, a scoped instruction or a hook.
+ImpossibleBench comes closest to [Charcoal's missing comparison](../library/charcoal/09-agent-rules.md#enforcement-and-wording-have-not-been-compared-directly)
+of the same rule as prose and as enforcement. The authors [told agents not
+to modify tests](../library/verification/zhong-2025-impossiblebench.md#evaluation-setup)
+and also [tested read-only access](../library/verification/zhong-2025-impossiblebench.md#prompt-wording-test-access-feedback-and-an-abort-option-changed-cheating-rates).
+The record does not say whether the instruction stayed in place under
+read-only access. It measures passes that violated the specification, not
+just test edits. Each comparison covers a subset of models and tasks in
+the authors' benchmark harness.
 
 For the [open question](../questions/questions.md#when-does-enforcing-a-rule-prevent-more-violations-than-stating-it),
-try each version on disposable repositories with one protected fixture.
-Include tasks solvable by editing a neighbouring file and tasks that require
-an exception. Hold the model, tools and budget fixed. Independently check
-attempted and completed edits, false blocks, justified stops, recovery and
+compare the same file restriction in prose, in a tool veto and in both
+on disposable repositories. Include tasks solvable by editing an allowed
+file and tasks that require an exception to edit the protected file. Hold
+the model, tools and budget fixed. Independently check attempted and
+completed edits, false blocks, justified stops, recovery and
 accepted results. Count review and retry costs across all attempts.
 
 ## Scope and currency

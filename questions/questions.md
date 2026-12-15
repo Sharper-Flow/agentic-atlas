@@ -132,6 +132,9 @@ Copy this form into the register; replace prompts with supported details.
 - Evidence: the [rule text and enforcement synthesis](../syntheses/rule-text-and-enforcement.md)
   compares test passes under written guidance, voluntary escalation and
   prevention at direct tool calls; these are different outcomes, not a settled ranking.
+  [Charcoal found no same-rule comparison](../library/charcoal/09-agent-rules.md#enforcement-and-wording-have-not-been-compared-directly);
+  ImpossibleBench's read-only ablation comes closest, with the
+  [limits the synthesis states](../syntheses/rule-text-and-enforcement.md#what-would-settle-the-comparison).
 - Evidence needed: matched tests of the same rule and tasks with written
   guidance and enforcement; measure violations, false blocks, recovery, task
   utility and total cost across attempts.
