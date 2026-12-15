@@ -10,6 +10,10 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 
 ## Index
 
+- [When should a coding agent clarify requirements?](when-to-clarify.md) —
+  timing, missed questions and unnecessary interaction.
+- [Which agent rules help?](which-agent-rules-help.md) — individual rule
+  ablations, whole files and compliance limits.
 - [When do delegation and independent checking improve an accepted change?](advance-delegation-and-verification.md) —
   [verification](../TOPICS.md#verification) and [cost per accepted result](../TOPICS.md#cost-and-models);
   checker limits and a hypothetical escalation example.
