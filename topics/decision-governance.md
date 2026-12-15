@@ -10,6 +10,7 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 - [Plans versus durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
 - Lesson: [retire duplicate controls](../lessons/retire-duplicate-controls.md).
+- Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).
 
 ## Advance v2 (December 2026)
 

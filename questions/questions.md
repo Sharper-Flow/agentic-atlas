@@ -73,12 +73,25 @@ Copy this form into the register; replace prompts with supported details.
   [review placement synthesis](../syntheses/review-placement.md) covers who
   reviews and where, for the narrower
   [review placement question](#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent).
+  [Did the tool run?](../syntheses/did-the-tool-run.md) separates action from turn exit and check timing.
 - Evidence needed: matched checker evaluations with known faults, ambiguous
   requirements, false acceptances and rejections, version changes and unavailable
   owners; include source claims, actual escalation outcomes and independent
   adjudication, with their scope and limitations.
 - Reopen if: new evidence or changed conditions materially challenge a
   scoped answer.
+
+## When does moving evidence help more than shortening the input?
+
+- Topic: [Context](../TOPICS.md#context), [Cost and models](../TOPICS.md#cost-and-models).
+- Status: open.
+- Evidence: the [long-input synthesis](../syntheses/long-input-position-and-length.md#position-effects-differ-across-tested-tasks)
+  compares position findings in different retrieval tasks and models; neither
+  establishes the best arrangement for a coding agent.
+- Evidence needed: matched engineering tasks comparing evidence movement at
+  fixed length with shortening at fixed position, preserving necessary evidence
+  and instructions; measure accepted outcomes and total cost across all attempts.
+- Reopen if: models, harnesses, tasks or acceptance standards change.
 
 ## When does delegation or reduced peak context reduce cost per accepted change?
 

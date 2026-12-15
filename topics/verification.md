@@ -23,6 +23,9 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 
 ## Interpret checks and their limits
 
+- Synthesis: [did the tool run?](../syntheses/did-the-tool-run.md) distinguishes turn exit, action and check timing.
+- Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
+- Anti-pattern: [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md).
 - [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) measures repository-rule effects in one agent setup, not enforcement.
 - [Agent tooling: selection and feedback](../library/charcoal/10-agent-tooling.md)

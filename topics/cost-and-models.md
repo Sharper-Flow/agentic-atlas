@@ -22,6 +22,7 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - [Charcoal’s tool surface: server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - [Lost in the Middle](../library/liu-2024-lost-in-the-middle.md)
 - [Context Rot](../library/hong-2025-context-rot.md)
+- Synthesis: [length, position and surrounding material](../syntheses/long-input-position-and-length.md) proposes comparing interventions through accepted outcomes and total cost.
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
 - Vendor guidance: [Anthropic on feedback, agent cost and stopping](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents).
 - Proposal: [capability design costs per accepted result](../patterns/capability-design.md#trade-offs-and-cost-per-accepted-result).
