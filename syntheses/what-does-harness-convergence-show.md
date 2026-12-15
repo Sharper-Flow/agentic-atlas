@@ -8,7 +8,7 @@ popularity.
 ## Best-supported answer
 
 Existing harnesses agree on several designs, but no curated source shows
-that the shared designs produce better accepted changes. At July 2026 pins,
+that the shared designs produce better accepted changes. A [Freehand study](../library/the-landscape/zeng-2026-freehand-paper.md#freehand-led-listed-baselines-on-benchmark-score-and-reported-cost-not-accepted-engineering-work) reports higher benchmark scores and lower costs than the listed harnesses, but not accepted engineering outcomes. Its author-built system and bundled interventions limit causal attribution. At July 2026 pins,
 none of eleven harnesses imported an agent framework or retrieved code by
 embeddings, most loaded skill bodies only on demand, and several large ones
 shipped no OS-level isolation
@@ -31,22 +31,23 @@ tests at the commit read
 - Last checked: 2026-12-15.
 - Version and scope: eleven harnesses at July 2026 pins; Cursor's January
   2026 internal runs and two outside checks of their browser; Gas Town at a
-  November 2026 commit.
+  November 2026 commit; Freehand's December 2026 benchmark paper and preview release.
 - Revisit triggers: a head-to-head study of harness designs on a shared
   task set with accepted outcomes; a later edition of the source study; a
   measured comparison of merge-queue strategies for agent branches.
 
 ## Sources and dependencies
 
-- One source-code study, one vendor blog post, two outside checks of the
-  vendor's output and one source reading. Only Cursor's post comes from a
-  studied system's maker; both outside checks concern one artifact, and
-  SIG sells the analysis product it used.
+- One source-code study, Cursor's vendor blog post, two outside checks of
+  Cursor's output and one source reading. Both outside checks concern one
+  artifact, and SIG sells the analysis product it used. The Freehand benchmark
+  is a separate comparison by the tested system's authors.
 - The source study was itself written with Claude Code's help and read
   Claude Code from a circulated snapshot, not a release.
 - Main's [Advance harness comparison](../library/advance/harness/comparison.md)
   and [OpenCode v2.5.1 reading](../library/opencode-v2-5-1-source.md) read
   later OpenCode releases than the study's v1.17.18.
+- The [Freehand paper](../library/the-landscape/zeng-2026-freehand-paper.md), [Microsoft summary](../library/the-landscape/microsoft-2026-freehand-summary.md) and [preview release](../library/the-landscape/microsoft-2026-freehand-release.md) are related reports and artifacts, not independent replications.
 
 ## Agreement and conflict
 
@@ -58,6 +59,7 @@ tests at the commit read
   measure different things and do not contradict each other.
 - Documentation versus code: Gas Town's README, changelog and design notes
   disagree with each other and with the wiring about its merge queue.
+- The Freehand authors' shared-task comparisons challenge the idea that common harness presets necessarily improve benchmark results. The strongest listed baseline narrows the average advantage, and a matched error-exclusion sensitivity reverses one comparison with Pi; the Freehand study does not measure accepted changes.
 
 ## Interpretation and limits
 
@@ -71,6 +73,7 @@ tests at the commit read
 - Inference: claims about a tool's behavior should be checked against its
   code at a pinned commit, since Gas Town's documentation drifted from its
   wiring; that is one case, not a measured rate.
+- Freehand's [bundled prompt and tools ablation](../library/the-landscape/zeng-2026-freehand-paper.md#ablations-vary-multiple-controls-and-do-not-isolate-each-cause) cannot assign the result to either component. Its paper retains host permission boundaries; it does not test removing safety controls.
 - What would change this: a shared-task comparison of harness designs that
   measures accepted changes and total cost.
 
@@ -81,3 +84,4 @@ tests at the commit read
 ## Revisions
 
 - 2026-12-15: created from [the landscape batch 1](../inbox/2026-12-the-landscape-batch-1.md).
+- 2026-12-15: added [Freehand](../inbox/2026-12-freehand.md), a benchmark comparison rather than a source-only audit.

@@ -47,6 +47,7 @@ Start with the [landscape synthesis](../syntheses/what-does-harness-convergence-
 
 ## Does the harness change what the same model achieves?
 
+- [Freehand's benchmark paper](../library/the-landscape/zeng-2026-freehand-paper.md) compares pinned harnesses and bundled interventions; the [Microsoft summary](../library/the-landscape/microsoft-2026-freehand-summary.md) matches an earlier cost figure, and the [preview release](../library/the-landscape/microsoft-2026-freehand-release.md) is not a replication.
 - A whole-harness comparison relayed in [Agent tooling](../library/charcoal/10-agent-tooling.md#the-same-model-can-perform-differently-across-harnesses) reports up to 44 percentage points between harnesses for the same model.
 - [Edit-tool format across 16 models](../library/boluk-2026-harness-problem.md#hashline-beat-patch-for-14-of-16-models-on-mutation-reversal-tasks): varying only omp's edit tool changed pass rates on single-file mutation fixes, most for the models that did worst with patch-style edits. The maintainer designed both format and benchmark; no independent run is known.
 

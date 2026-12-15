@@ -67,6 +67,7 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 
 ## What survives a handoff or compaction?
 
+- [Freehand's context ablation](../library/the-landscape/zeng-2026-freehand-paper.md#ablations-vary-multiple-controls-and-do-not-isolate-each-cause) compares model-managed transcript editing with threshold compaction; score equivalence was established on one of two benchmarks at the specified margin.
 - [Session compaction](../library/charcoal/16-session-compaction.md)
 - Practitioner position: Cognition's [Don't Build Multi-Agents](../library/orchestration/cognition-2025-dont-build-multi-agents.md) argues for sharing full agent traces, not just individual messages, without measurements.
 - Original studies: [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) separates score stability from missed constraints; [Governance Decay](../library/chen-2026-governance-decay.md) measures rule survival and behavior in synthetic cases.

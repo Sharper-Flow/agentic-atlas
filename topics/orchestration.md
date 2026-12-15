@@ -46,6 +46,7 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 
 ## Should structure be held in code, written by the model, or evolved?
 
+- [Freehand](../library/the-landscape/zeng-2026-freehand-paper.md#ablations-vary-multiple-controls-and-do-not-isolate-each-cause) compares model-directed strategy, execution and context with bundled presets; its ablations cannot isolate every mechanism or justify removing host permissions.
 The [orchestration structure synthesis](../syntheses/orchestration-structure.md) compares these; the [research question](../questions/questions.md#should-the-structure-of-agent-work-be-held-in-code-written-by-the-model-or-evolved) remains open.
 
 - Held in code: [Planning-as-Routing](../library/orchestration/oota-2026-planning-as-routing.md) found plans given as context were often not followed, while executors that held them were; [GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md) ran a manager and workers through files on disk.
