@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad
 kind = "research synthesis"
 date = ""
 topics = ["adoption", "intent", "cost-and-models"]
-related = ["charcoal-architecture-documentation", "gloaguen-2026-evaluating-agents-md", "hong-2025-context-rot", "chen-2026-reqclarifybench", "ding-2026-nl2repo-bench", "tao-2026-execcritic", "sacout-2026-spec-driven-coding", "jain-2026-harness-cost"]
+related = ["charcoal-architecture-documentation", "gloaguen-2026-evaluating-agents-md", "hong-2025-context-rot", "chen-2026-reqclarifybench", "ding-2026-nl2repo-bench", "tao-2026-execcritic", "sacouto-2026-spec-driven-coding", "jain-2026-harness-cost"]
 +++
 
 # Greenfield context: what to specify before the first slice
@@ -82,7 +82,7 @@ Charcoal reports that ProgramBench tested nine models on 200 programs and found 
 
 ### Partial credit can hide fewer completions
 
-[Sacout et al.](../sacout-2026-spec-driven-coding.md#staged-specifications-improved-average-exercise-scores-at-substantial-resource-cost) compared a Spec Kit-style
+[Sacouto et al.](../sacouto-2026-spec-driven-coding.md#staged-specifications-improved-average-exercise-scores-at-substantial-resource-cost) compared a Spec Kit-style
 workflow with a single call on 296 matched Python exercise pairs. The workflow
 improved the weighted test score but used 28 times the tokens and 14.9 times
 the elapsed time. On the hard subset, GPT-5.4 mini gained partial credit while

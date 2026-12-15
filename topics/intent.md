@@ -11,7 +11,7 @@ Start with [task briefs](../library/charcoal/01-task-briefs.md) for outcomes and
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Charcoal's guide to coding context](../library/charcoal/README.md)
 - [CAFE(S) context quality](../library/houck-2026-cafes-context-quality.md)
-- Drafting before coding: [ReqClarifyBench](../library/chen-2026-reqclarifybench.md), [NL2Repo-Bench](../library/ding-2026-nl2repo-bench.md) and [Specify First, Code Later](../library/sacout-2026-spec-driven-coding.md) use different tasks and graders.
+- Drafting before coding: [ReqClarifyBench](../library/chen-2026-reqclarifybench.md), [NL2Repo-Bench](../library/ding-2026-nl2repo-bench.md) and [Specify First, Code Later](../library/sacouto-2026-spec-driven-coding.md) use different tasks and graders.
 - Acceptance in one Java service: [Are Harnesses Worth the Cost?](../library/jain-2026-harness-cost.md) pairs a detailed brief and a guidance-and-feedback bundle with external tests.
 
 ## Who resolves uncertainty?

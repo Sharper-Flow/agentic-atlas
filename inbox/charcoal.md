@@ -66,7 +66,7 @@ deferred; their presence in the register does not verify a claim.
   synthetic policy-retention comparisons; no real-world violation rate follows.
 - [Are Harnesses Worth the Cost?](../library/jain-2026-harness-cost.md) —
   checked the original acceptance criterion and API-equivalent cost estimates.
-- [Specify First, Code Later](../library/sacout-2026-spec-driven-coding.md) —
+- [Specify First, Code Later](../library/sacouto-2026-spec-driven-coding.md) —
   checked the publisher PDF, including the single-call baseline and the
   difference between weighted scores and full passes.
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) — checked

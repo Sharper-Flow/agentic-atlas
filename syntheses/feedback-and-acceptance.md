@@ -45,7 +45,7 @@ feedback changed together. Acceptance required startup and all 178 external
 tests. Jain’s [estimated API cost per attempt](../library/jain-2026-harness-cost.md#per-attempt-estimates-rose-with-the-harness)
 excludes the work to build, review and maintain the harness.
 
-In [Sacout et al.’s exercise benchmark](../library/sacout-2026-spec-driven-coding.md#staged-specifications-improved-average-exercise-scores-at-substantial-resource-cost),
+In [Sacouto et al.’s exercise benchmark](../library/sacouto-2026-spec-driven-coding.md#staged-specifications-improved-average-exercise-scores-at-substantial-resource-cost),
 weighted test scores improved at 28 times the tokens and 14.9 times the elapsed
 time of a single-call baseline. GPT-5.4 mini passed fewer complete suites on
 the hard tasks despite gaining partial credit. Neither comparison measures

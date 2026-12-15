@@ -24,7 +24,18 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 ### Investigate facts and ask about consequential unknowns
 
-Charcoal proposes a repeating loop: inspect the task, code and tests; ask about intent and external constraints; research remaining technical unknowns; draft requirements and a compact plan; then implement and verify one bounded slice. It labels the sequence judgment, not a measured workflow. In [Ambig-SWE](../vijayvargiya-2026-ambig-swe.md#interaction-recovered-some-task-performance-without-saving-steps), interaction with a GPT-4o user proxy recovered 89% of Sonnet 4's full-information test-resolution performance, 59% for Deepseek-v2 and 54% for Llama 3.1 70B. These are fractions of full-information performance, not point gains over non-interactive settings. The result does not test Charcoal's sequence or justify asking users for facts the repository supplies.
+Charcoal proposes a repeating loop: inspect the task, code and tests; ask
+about intent and external constraints; research remaining technical unknowns;
+draft requirements and a compact plan; then implement and verify one bounded
+slice. Charcoal labels this sequence a judgment, not a measured workflow.
+
+Charcoal repeats the Ambig-SWE abstract’s “up to 74%” improvement over
+non-interactive settings. The text Atlas checked does not show how that figure
+was computed, and Atlas did not extract Figure 3’s cell values. In the
+[checked comparison](../vijayvargiya-2026-ambig-swe.md#interaction-recovered-some-task-performance-without-saving-steps),
+the prompt made interaction with a GPT-4o user proxy compulsory. The
+reported ratios to full-information scores are not gains over the
+non-interactive setting. The study does not test Charcoal’s proposed sequence.
 
 [Charcoal, lines 7–17](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md#L7-L17); [Ambig-SWE](https://arxiv.org/abs/2502.13069).
 
