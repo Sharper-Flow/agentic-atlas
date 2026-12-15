@@ -33,7 +33,7 @@ Use the [source register](sources.md) to distinguish what Charcoal read from wha
 
 ### Choose what the agent must know before a decision
 
-Charcoal recommends giving agents an observable outcome, binding constraints and fast executable feedback. Keep a short map in always-loaded context and fetch detail on demand. Include what the repository cannot supply: intent, failed attempts that still matter, consumers and risk boundaries. Settle a constraint before the first choice it could invalidate. These are recommendations, not a controlled comparison of prompt lengths.
+Charcoal recommends giving agents an observable outcome, binding constraints and fast executable feedback. Keep a short map in always-loaded context and fetch detail on demand. Include what the repository cannot supply: intent, invariants, consumers, failed attempts and risk boundaries. Settle a constraint before the first choice it could invalidate. These are recommendations, not a controlled comparison of prompt lengths.
 
 [Charcoal, lines 47–57](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/README.md#L47-L57).
 
@@ -43,10 +43,10 @@ extends: [Put mandatory constraints in mechanisms and a map at the root](05-repo
 
 The November 2026 review groups 18 chapters around working with agents, planning, repository architecture and tools. It distinguishes measurements in a tested population from observational associations, vendor guidance, practitioner experience and the reviewers’ judgment. A benchmark can inform a choice without testing the proposed workflow.
 
-[Charcoal, lines 5–45](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/README.md#L5-L45).
+[Charcoal, lines 3–45](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/README.md#L3-L45).
 
 ### No universal budget follows from this review
 
 The authors gathered evidence through reviewers rather than a systematic search. Much concerns frontier models or existing repositories. The collection cannot establish an optimal prompt length or the same benefit on another model. Check the source coverage before transferring a result.
 
-[Charcoal, lines 59–61](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/README.md#L59-L61).
+[Charcoal, line 3](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/README.md#L3); [lines 59–61](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/README.md#L59-L61).

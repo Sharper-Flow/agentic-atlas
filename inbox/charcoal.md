@@ -11,8 +11,11 @@ literature search. Charcoal does not supply a systematic search protocol.
 
 ## Knowledge changes
 
-The reports qualify the idea that less context is always better: state must
-preserve constraints, and the source of a test can matter as much as its cost.
+Atlas held no earlier source records, so the batch introduces evidence rather
+than revising it. The reports qualify a common assumption that less context is
+always better: [compaction summaries dropped process constraints](../library/charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements),
+and [the source of a test mattered](../library/charcoal/03-greenfield-context.md#revealing-reliable-tests-helped-one-library-benchmark)
+as well as its cost.
 [Feedback and acceptance](../syntheses/feedback-and-acceptance.md) separates
 repair from proof and adds evidence to the [open verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated).
 The existing glossary distinguishes the harness, independent verification and

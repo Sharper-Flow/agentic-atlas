@@ -10,13 +10,17 @@ Those are three different claims.
 ## What changed with feedback
 
 - **Delivery:** A [turn-end type check](../library/charcoal/10-agent-tooling.md#a-required-check-differed-from-unsolicited-diagnostics)
-  raised accepted outcomes from 1 to 11 of 12 seeded defects in one practitioner
-  experiment. Sending diagnostics automatically did not help there. Other
-  [diagnostic studies](../library/charcoal/13-static-checks.md#diagnostics-depend-on-repository-quality-and-actual-use)
-  report gains on seeded errors but distraction in poorly typed repositories.
-  A [9B model regressed on one Rust task](../library/charcoal/13-static-checks.md#more-compiler-feedback-did-not-always-help).
+  raised accepted outcomes from 1 to 11 of 12 seeded defects in one
+  reviewer-reported practitioner experiment. Sending diagnostics automatically
+  did not help there. [Other reports](../library/charcoal/13-static-checks.md#diagnostics-depend-on-repository-quality-and-actual-use)
+  differ in kind: a study reports better repair of seeded errors with richer
+  diagnostics, while a vendor account reports distraction in poorly typed
+  repositories. In one compiler-guided study,
+  a [9B model regressed on one Rust task](../library/charcoal/13-static-checks.md#more-compiler-feedback-did-not-always-help).
 - **Correctness:** [Revealing upstream tests](../library/charcoal/03-greenfield-context.md#revealing-reliable-tests-helped-one-library-benchmark)
-  helped one model building Python libraries. In contrast, on SWE-bench,
+  helped one model building Python libraries; in a reviewer-reported repair
+  experiment, reliable tests helped a smaller model while its own generated
+  tests hurt it. On SWE-bench,
   [patches passing issue-generated tests](../library/charcoal/15-test-strategy.md#passing-visible-tests-can-hide-acceptance-failures)
   still failed hidden tests. The fraction rose after refinement against the
   generated tests for both models. Different test authors, tasks and measures
@@ -31,14 +35,17 @@ Those are three different claims.
 ## Count accepted outcomes, not just passing checks
 
 [Jain’s Java experiment](../library/charcoal/01-task-briefs.md#a-bundled-harness-helped-one-model-but-not-both)
-reports 3/10 to 10/10 accepted runs for one model and no change for another.
-Contracts, examples and feedback changed together. In a
+reports 3/10 to 10/10 accepted runs for a cost-optimized model; a frontier
+model scored 10/10 with or without the harness. Contracts, examples and
+feedback changed together, and Charcoal reports the experiment secondhand. In a
 [separate exercise benchmark](../library/charcoal/03-greenfield-context.md#partial-credit-can-hide-fewer-completions),
 weighted pass scores improved at 28 times the tokens and 15 times the elapsed
-time. Neither comparison establishes savings per accepted engineering result.
-Count all attempts, review and repair effort against independently accepted work.
+time, while one model completed fewer tasks. Neither comparison establishes
+savings per accepted engineering result. Count all attempts, review and repair effort against independently accepted work.
 
 ## Scope and open question
+
+Topics: [Verification](../TOPICS.md#verification), [Cost and models](../TOPICS.md#cost-and-models).
 
 Checked 2026-12-14 against the [Charcoal collection](../library/charcoal/README.md).
 Several chapters interpret the same studies. In particular, the discussion
