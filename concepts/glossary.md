@@ -53,4 +53,19 @@ self-attestation.
 The outcome accepted for the work, against which cost and quality are judged,
 rather than an attempted result.
 
+## Fan-out
+
+A model's estimate of how many systems one person can supervise under its
+assumptions, not a universal capacity or a safe agent count.
+
+- Grounding: [Crandall and Cummings](../library/human-supervision/crandall-cummings-fan-out.md#fan-out-formulas-did-not-consistently-predict-observed-effectiveness), equations 4–5 and comparison.
+
+## Neglect time
+
+In supervisory-control models, the time a robot can be left without
+interaction before its performance falls below a threshold. Measured time
+between interactions need not represent this capability.
+
+- Grounding: [Perkins et al.](../library/human-supervision/perkins-fan-out-revisited.md#separating-robot-capability-from-human-return-time-changes-the-model), §§II–III.
+
 See the [subject map](../TOPICS.md) and [evidence guide](../docs/evidence.md).

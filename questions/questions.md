@@ -32,12 +32,25 @@ Copy this form into the register; replace prompts with supported details.
 
 - Topic: [Human supervision](../TOPICS.md#human-supervision)
 - Status: open.
-- Evidence: the [comparison](../syntheses/human-supervision.md) covers a
-  bundled-tool experiment and a self-report survey, neither measuring this cost.
+- Evidence: the [comparison](../syntheses/human-supervision.md) covers coding
+  experiments, observation and review records, and simulated robot models;
+  none measures this cost at equal quality.
 - Evidence needed: vary concurrency in the same harness; measure switching,
   intervention, review, rework and failures through independent acceptance and
   quality follow-up, including all human time.
 - Reopen if: task, harness, model or quality standards materially change.
+
+## Which parts of agent work most need human judgment, and how should they be presented to avoid over-reliance?
+
+- Topic: [Human supervision](../TOPICS.md#human-supervision)
+- Status: investigating.
+- Evidence: the [judgment synthesis](../syntheses/human-judgment-with-agents.md)
+  compares mixed collaboration results, incorrect persuasive output and
+  interventions that did not eliminate over-reliance.
+- Evidence needed: matched studies of expert and novice judgment, presentation,
+  verification, independent outcomes and all human effort in agent work.
+- Reopen if: models, tasks, expertise or presentation change, or new evidence
+  challenges a scoped answer.
 
 ## How are results independently checked and escalated?
 
