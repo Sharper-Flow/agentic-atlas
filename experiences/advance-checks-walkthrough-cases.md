@@ -1,6 +1,6 @@
 # Advance walkthrough cases: first and second passes
 
-Topics: [verification](../TOPICS.md#verification), [security and trust](../TOPICS.md#security-and-trust), [recovery](../TOPICS.md#state-concurrency-and-recovery), [cost and models](../TOPICS.md#cost-and-models).
+Topics: [verification](../TOPICS.md#verification), [security and trust](../TOPICS.md#security-and-trust), [state, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery), [cost and models](../TOPICS.md#cost-and-models).
 
 ## Context and limits
 

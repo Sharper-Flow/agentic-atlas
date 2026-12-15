@@ -41,8 +41,9 @@ conflict handling, orchestration and instrumentation. The rationale separated
 mandatory delivery from semantic discovery and put enforcement outside the
 model, at the repository host, CI and operating system. The later
 [hooks-only D-14 choice](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L138-L138)
-rejected a disposable container or virtual machine per run, so shell commands
-can bypass path controls on the owner's machine. The skeleton's
+ran agents directly on the owner's machine behind hooks instead of the
+recommended disposable container or virtual machine per run, so shell commands
+can bypass path controls. The skeleton's
 semantic-organization piece cited a study in which cleaner repositories
 reduced tokens and revisits but left pass rate unchanged. Each piece named
 unvalidated dependencies, including scope accuracy,

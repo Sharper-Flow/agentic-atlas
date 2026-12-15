@@ -1,6 +1,6 @@
 # Advance verification and trust design walks
 
-Topics: [verification](../TOPICS.md#verification), [security and trust](../TOPICS.md#security-and-trust), [recovery](../TOPICS.md#state-concurrency-and-recovery), [cost and models](../TOPICS.md#cost-and-models).
+Topics: [verification](../TOPICS.md#verification), [security and trust](../TOPICS.md#security-and-trust), [state, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery), [cost and models](../TOPICS.md#cost-and-models).
 
 The [individual walkthrough cases](advance-checks-walkthrough-cases.md) trace each simulated scenario and compare the two passes.
 

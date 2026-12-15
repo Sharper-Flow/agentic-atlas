@@ -52,13 +52,16 @@ findings rather than code; copying required provenance and the production
 gate. Rules would have separate strength and enforcement, versioned records,
 stale-result detection and staged promotion. Folders could scope rules and
 request tools but could not grant authority; roles and external controls would
-set capability limits. The source labels no separate P9 entry.
+set capability limits. The agreements record no separate P9; the
+[proposal's short P9](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/proposals-for-jon-2026-12-11.md#L60-L61)
+only points to the P10 hybrid.
 
-The [further approvals](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L101-L108)
-treated a sixteen-piece design as a revisable skeleton and proposed serialized,
-test-gated merging of verified increments. Parked or unverified work would stay
-outside the merge. Concord elements were accepted as design inputs, qualified
-later as elements rather than practices to copy; fixed workflow sequences and
+In the [further approvals](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L101-L108),
+the owner accepted a sixteen-piece design as a revisable working skeleton and
+the parallel-work proposal as written: verified increments merge through a
+serialized, test-gated queue, while parked or unverified work stays outside
+the merge. Mechanisms remained provisional. Concord elements were accepted as
+design inputs, qualified later as elements rather than practices to copy; fixed workflow sequences and
 other listed mechanisms were not adopted. A later answer removed the maturity
 ladder from the kept list. The earlier experiment clearance was superseded by
 the no-pilot answer.
@@ -84,24 +87,15 @@ service decomposition.
 The [decision-card answers](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L134-L155)
 identified semantic organization as the second principle (D-01); builders would
 see clauses and confirmed examples, not hidden executable tests (D-86,
-replacing D-32). D-14 initially chose direct host execution with hooks rather
-than a disposable container; D-72 restricted work triggers; D-75 relied on
-host branch protection. D-97 placed the scripted hidden-test gate before local
+replacing D-32). D-14 ran agents directly on the owner's development machine
+behind hooks, not in the recommended disposable container; D-72 restricted
+work triggers; D-75 relied on host branch protection. D-97 placed the scripted hidden-test gate before local
 merge, and D-99 favored a simple, fast protection mechanism without naming
 one. This creates a material protection question: hooks alone need not prevent
 shell bypass, and the source does not demonstrate that hidden tests are
 protected. The record narrows P8's repository protection to intent and
 clause-level statements, not the hidden executable suite. D-18 stopped pilots
 and experiments despite the earlier clearance.
-
-The [later answers and three approval rounds](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L156-L170)
-kept the design theoretical and called for challenging assumptions. D-114
-treated constrained experimentation as already established; D-118 avoided
-dependence on one model provider; D-115 assumed Linux rather than requiring
-cross-platform support; D-133 required tolerance of concurrent manual edits;
-D-119 avoided making the design depend on a single user. The same answers
-left D-110, how far dynamic orchestration should go, as a research question
-until round 1 below.
 
 The [typed answers and side notes](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L143-L154)
 added a general preference for simple, fast designs that keep every agreed
@@ -115,22 +109,35 @@ always-delivered mandatory set (D-132). The
 [decision list](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/open-questions/decisions-for-jon.md#L170-L172)
 assigns those three identifiers.
 
-The owner approved provisional working proposals: a short harness-owned prompt
-(D-129), semantic lookup when needed (D-106), investigators for large or
-untrusted reads (D-08), bounded dynamic orchestration (D-110), and CAFE(S)
-context properties. A second round reframed D-14 through fence and route
-(D-111), defaulted to one loop (D-113), dropped the maturity ladder (D-112),
-limited the code map to code and records (D-105), put critical answers before
+The [later answers and three approval rounds](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L156-L170)
+kept the design theoretical and called for challenging assumptions. D-114
+treated constrained experimentation as already established; D-118 avoided
+dependence on one model provider; D-115 assumed Linux rather than requiring
+cross-platform support; D-133 required tolerance of concurrent manual edits;
+D-119 avoided making the design depend on a single user. The same answers
+left D-110, how far dynamic orchestration should go, as a research question
+until round 1.
+
+In three rounds the owner approved provisional working proposals. Round 1
+adopted a short harness-owned prompt (D-129), semantic lookup when needed
+(D-106), investigators for large or untrusted reads (D-08), bounded dynamic
+orchestration (D-110) and CAFE(S) context properties. Round 2 framed
+orchestration as a fixed fence and a dynamic route, revising skeleton piece
+D14's "typed edits only" rule (D-111); decision D-14 was unchanged. It also
+defaulted to one loop (D-113), dropped the maturity ladder (D-112), limited the
+code map to code and records (D-105), put critical answers before
 recommendations (D-56), and kept intent and rules beside code while isolating
-the hidden set (D-102). A third round restricted models to drafting or
-flagging in authority paths and put checks before calls (D-45, D-19), selected
-task-specific exact resolution (D-107), pinned outside tools behind owned
-verbs (D-108), and tied self-evolution to building evidence (D-95). It adopted
-D-96 deferrals, set building as the pilot trigger and deferred Concord
-comparison (D-120, D-121), accepted the plan's completion definition (D-123),
-preferred card-style questions with terminal fallback (D-122), and used the
-needs inventory as the harness checklist (D-128). These are working proposals
-open to evidence, not proof of implementation.
+the hidden set (D-102). Round 3 restricted models to drafting or flagging in
+authority paths and put checks before model calls (D-45, D-19). It selected
+task-specific exact resolution (D-107) and pinned outside tools behind owned
+verbs (D-108). It governed the harness's own layer as an owner project,
+turning a step into code only when building shows it runs often (D-95), and
+adopted the D-96 deferrals. It set the start of building as the pilot trigger,
+deferred a Concord comparison and counted the owner's own requests as recorded
+one-offs (D-120, D-121). It also accepted the plan's completion definition
+(D-123), preferred card-style questions with a terminal fallback (D-122) and
+used the needs inventory as the harness checklist (D-128). These are working
+proposals open to evidence, not proof of implementation.
 
 ## Outcome and cost
 
