@@ -14,10 +14,15 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - [Elicitation methods: checkable obligations](../library/charcoal/11-elicitation-methods.md)
 - [Test strategy: implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
 - [Static checks: diagnostic feedback](../library/charcoal/13-static-checks.md)
+- Requirement inputs and benchmark outcomes: [ReqClarifyBench](../library/chen-2026-reqclarifybench.md), [SWE-Clar](../library/li-2026-swe-clar.md) and [Specify First, Code Later](../library/sacout-2026-spec-driven-coding.md).
+- Test provenance and exposure: [Investigating Test Overfitting](../library/ahmed-2026-test-overfitting.md), [NL2Repo-Bench](../library/ding-2026-nl2repo-bench.md) and [ExecCritic](../library/tao-2026-execcritic.md).
+- Feedback timing and repair: [Barber’s submission gate](../library/barber-2026-language-server-feedback.md), [Pyrefly’s vendor report](../library/nilsen-2026-pyrefly-feedback.md), [Type-Error Ablation](../library/krishnamurthi-2026-type-error-ablation.md) and [Generative Compilation](../library/mundler-sasahara-2026-generative-compilation.md).
+- [Jain’s Java experiment](../library/jain-2026-harness-cost.md) defines test acceptance separately from the bundled implementation feedback.
 
 ## Interpret checks and their limits
 
 - [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
+- [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) measures repository-rule effects in one agent setup, not enforcement.
 - [Agent tooling: selection and feedback](../library/charcoal/10-agent-tooling.md)
 - [Multi-agent failures: handoffs, stopping and verification](../library/charcoal/18-multi-agent-failures.md)
 - [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)
