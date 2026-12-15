@@ -49,17 +49,22 @@ Checking a result separately from the agent that produced it; distinct from
 self-attestation. Separate execution does not by itself ensure independent
 requirements, evidence or judgment.
 
-- Grounding: [fresh-context seeded-fault study and limits](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider),
-  with its [correction](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence):
-  the other-provider model replaced the verifier, confounded by capability;
-  [shared-assumption risk](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers).
+- Grounding: a [seeded-fault study](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider)
+  reports that a fresh-context verifier found more faults than the builder's
+  tests. Advance's [later reading](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence)
+  notes that the other provider's model only replaced the verifier and was
+  also weaker, so the study cannot separate context from model independence.
+  Advance's [independent-acceptance hypothesis](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers)
+  warns that shared assumptions can still yield false acceptance.
 
 ## Accepted result
 
 The outcome accepted for the work, against which cost and quality are judged,
 rather than an attempted result.
 
-- Grounding: [proposed acceptance and all-attempt cost](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts).
+- Grounding: Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts)
+  defines acceptance by an independent check and counts failed attempts in
+  total cost.
 
 ## Peak request context
 
@@ -67,6 +72,9 @@ The largest amount of information visible to a model in any one request in a
 specified run. It is distinct from total input across requests and attempts,
 and a lower peak alone does not establish a lower cost per accepted result.
 
-- Grounding: [Advance's proposed context measures](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness).
+- Grounding: Advance's [proposed context measures](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness)
+  separate the largest request from total input across attempts; the
+  [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md#worked-example-a-scoped-change-with-an-ambiguous-rule)
+  notes that a lower peak can coexist with higher total cost.
 
 See the [subject map](../TOPICS.md) and [evidence guide](../docs/evidence.md).

@@ -43,9 +43,10 @@ Copy this form into the register; replace prompts with supported details.
 
 - Topic: [Verification](../TOPICS.md#verification), [Decision governance](../TOPICS.md#decision-governance).
 - Status: open.
-- Evidence: [Advance synthesis](../syntheses/advance-delegation-and-verification.md#best-supported-answer)
-  compares a narrow seeded-fault study, judge errors and an untested escalation
-  design. Fresh context is not proof that requirements or evidence are correct.
+- Evidence: the [Advance synthesis](../syntheses/advance-delegation-and-verification.md)
+  compares a narrow seeded-fault study, model-judge errors and an untested
+  escalation proposal. A separate checker can share the builder's mistaken
+  requirements or stale evidence.
   [Feedback and acceptance](../syntheses/feedback-and-acceptance.md)
   compares checks that helped repair with checks that missed defects.
   [Protected acceptance tests](../library/charcoal/15-test-strategy.md#separate-ownership-of-acceptance-from-implementation)

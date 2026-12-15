@@ -10,7 +10,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 
 ## Index
 
-- [Delegation, context cost and independent checking](advance-delegation-and-verification.md) — conditions for a cheaper accepted change, checker limits and a proposed escalation example.
+- [When do delegation and independent checking improve an accepted change?](advance-delegation-and-verification.md) —
+  [verification](../TOPICS.md#verification) and [cost per accepted result](../TOPICS.md#cost-and-models);
+  checker limits and a hypothetical escalation example.
 - [When does feedback help, and when does a pass mislead?](feedback-and-acceptance.md) —
   [verification](../TOPICS.md#verification) and [cost per accepted result](../TOPICS.md#cost-and-models).
 - [Human supervision and concurrent coding agents](human-supervision.md) —
