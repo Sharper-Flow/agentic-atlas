@@ -14,7 +14,12 @@ under relevant topic headings and link it to the corresponding
 relative Markdown links. Include only public, cleared material and public
 evidence locators; no private links or material. Use ordinary Markdown, not the
 source-record metadata reserved for `library/`. Use
-[patterns](../patterns/patterns.md) for positive proposals.
+[patterns](../patterns/patterns.md) for positive proposals. An anti-pattern is
+not an owner-approved decision.
+
+## Index
+
+Add each note under a heading named for its subject map heading.
 
 ## Template
 
@@ -40,7 +45,8 @@ material claims with the [claim rubric](../docs/evidence.md#claim-rubric).
 ## Warning signs and costs
 
 What signals the mechanism? Describe observed harms and costs, including
-costs of failed attempts and accepted results when known.
+failed attempts and cost per accepted result when known. Where acceptance was
+not applied or is unknown, say so rather than counting zero accepted results.
 
 ## Alternatives and exceptions
 

@@ -11,7 +11,15 @@ index under relevant topic headings and link it to the corresponding
 [subject map](../TOPICS.md) headings. Link to specific headings in real notes
 when citing examples. Keep only public, cleared material and public evidence
 locators; do not include private links or material. Use ordinary Markdown, not
-the source-record metadata reserved for `library/`.
+the source-record metadata reserved for `library/`. Generalize in a
+[lesson](../lessons/lessons.md) or, for a harmful mechanism seen across
+distinct cases, an [anti-pattern](../anti-patterns/anti-patterns.md); link each
+from the case's **Derived lessons** section. An experience is neither a
+research finding nor an owner-approved decision.
+
+## Index
+
+Add each note under a heading named for its subject map heading.
 
 ## Template
 
@@ -47,8 +55,11 @@ Link public evidence and specific locators. Separate observation from inference.
 
 What succeeded or failed against acceptance? Record attempts, accepted results,
 human effort and total cost, including failures, when known. If at least one
-result was accepted, give cost per accepted result when known; otherwise say
-none was accepted and report total cost. Mark missing facts unknown.
+result was accepted, give cost per accepted result when known. If acceptance
+was applied and nothing passed, say none was accepted and report total cost. If
+nobody applied acceptance or the result is unknown, say so: do not count it as
+zero accepted results or compute cost per accepted result. Mark missing facts
+unknown.
 
 ## Uncertainty and follow-up
 
@@ -57,5 +68,7 @@ the evidence be revisited?
 
 ## Derived lessons
 
-Link to specific lessons and explain how this case supports or qualifies them.
+Link to specific lessons and anti-patterns and explain how this case supports,
+qualifies or contradicts them. If none exists yet, say why the case does not
+yet warrant one.
 ```

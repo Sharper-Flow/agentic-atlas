@@ -14,7 +14,11 @@ public evidence locators; no private links or material. Use ordinary Markdown,
 not the source-record metadata reserved for `library/`. Use
 [patterns](../patterns/patterns.md) for positive proposals and
 [anti-patterns](../anti-patterns/anti-patterns.md) for evidenced recurring
-harmful mechanisms.
+harmful mechanisms. A lesson is not an owner-approved decision.
+
+## Index
+
+Add each note under a heading named for its subject map heading.
 
 ## Template
 
