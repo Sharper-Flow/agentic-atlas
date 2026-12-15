@@ -26,10 +26,12 @@ controls were introduced.
 ### Situation
 
 The private incident record reports two native dispatches on the affected host
-shard that day; both were cancelled around the 60-second timeout and followed
-by repeated subtask refusals. In one, an authorized research dispatch started a
-worker. About 59 seconds later the parent was cancelled and the attempt was
-recorded as failed. A fallback message then included the same subtask part.
+shard in the preceding week, both on the same day; both were cancelled around
+the 60-second timeout and followed by repeated subtask refusals. Both were
+authorized research dispatches for Concord's
+[effect-aware retry investigation](concord-effect-aware-retry.md#example-host-cancellations-exhausted-the-investigations-own-limit).
+The record details the second: the dispatch started a worker, and about 59
+seconds later the parent was cancelled and the attempt was recorded as failed. A fallback message then included the same subtask part.
 Later prompts repeatedly hit the dispatch guard and failed rather than reaching
 the conversation. This is a small, selected observation, not a failure rate for
 other hosts.
@@ -70,8 +72,9 @@ checks and main CI passing, but no independent review of that repair.
 
 The two repairs address distinct parts of the chain. The reported tests and
 probe establish bounded repair evidence, not an observed successful rerun of
-the original research task. The incident was closed; acceptance of that
-original research result is unknown. Attempts beyond those reported above,
+the original research task. The incident was closed. The investigation those
+dispatches served closed on reports the operator accepted, but its managed
+workflow was cancelled after its attempt limit was exhausted. Attempts beyond those reported above,
 human effort, total cost and cost per accepted result are unknown.
 
 ## Uncertainty and follow-up
@@ -82,7 +85,12 @@ available, but do not establish the prevalence of the incident or recovery of
 actual persisted histories. The routing repair deliberately suppresses TTFT
 recovery for native-only targets even for a genuine continuation stall; a
 missing agent identity can also leave a conversation round without TTFT
-coverage. Revisit on host or plugin changes and with real recovery outcomes.
+coverage. A later entry in the incident record attributes further worker
+cancellations, about 61 seconds after each worker started, to a separate
+timeout path in the same plugin that deliberately aborts a subagent session.
+The routing repair did not address that path, so it does not establish that
+60-second worker cancellations stopped. Revisit on host or plugin changes and
+with real recovery outcomes.
 Undo can revert file changes as well as session messages, so it is not a
 routine, risk-free recovery.
 

@@ -44,9 +44,10 @@ rules maintained by hand in four or more places. It does not establish that
 issue 1408 was among them.
 
 In Concord's [retry investigation](../experiences/concord-effect-aware-retry.md#example-host-cancellations-exhausted-the-investigations-own-limit),
-three host-cancelled research dispatches exhausted the same attempt limit meant
-to stop non-progress. The proposed recovery through a host change was not
-tested.
+three host-cancelled research dispatches exhausted the attempt limit meant to
+stop non-progress. The installed instruction to retry with an unchanged
+contract no longer worked at that limit. The proposed recovery through a host
+change was not tested.
 
 ## Applying the lesson
 

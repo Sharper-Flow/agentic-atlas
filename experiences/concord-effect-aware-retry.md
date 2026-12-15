@@ -85,8 +85,15 @@ derived host-change basis, not an exemption from the count.
 The required typed review could not run. The operator accepted the two reports
 as the investigation result, and the managed work was cancelled rather than
 completed through its workflow. The separate challenge did not replace the
-missing workflow evidence. The cancellation cause was not established; a
-suspected host timeout was not confirmed as its cause.
+missing workflow evidence.
+
+The private records disagree on the cancellations' cause. The incident record
+behind the
+[dispatch timeout case](concord-dispatch-timeout-replay.md#example-a-timeout-replayed-an-already-consumed-native-subtask)
+attributes two of this investigation's research dispatches to a routing
+plugin's 60-second timeout. The investigation's closing record still listed
+the cause of all three cancellations as unknown. No record establishes the
+third cancellation's cause.
 
 ## Outcome and cost
 
@@ -109,7 +116,7 @@ The findings and operator acceptance are reported in a private planning record;
 the public pinned source and later pull request do not independently verify
 those events. The challenger reproduced baseline tests, not the proposed
 policy. The safety of native controls, late results after client revocation,
-the cause of the cancellations and retry frequency across the live store were
+the third cancellation's cause and retry frequency across the live store were
 open. Revisit with evidence from an applicable current execution boundary, a
 controlled effect-state probe and measured operator outcomes.
 
