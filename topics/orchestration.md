@@ -4,8 +4,6 @@
 
 Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md), a synthesis of selected first-hand cases, and [multi-agent failures](../library/charcoal/18-multi-agent-failures.md) for handoff loss, stopping and verification.
 
-Also start with the [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md), which separates findings from open questions.
-
 ## When does work need an agent?
 
 - Anthropic's vendor guidance distinguishes [fixed workflows from model-directed agents](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents) and cautions that [framework abstraction can hide prompts and invite complexity](../library/anthropic-building-effective-agents.md#anthropic-cautions-that-framework-abstraction-can-hide-prompts-and-invite-complexity).
@@ -20,6 +18,9 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
+- Question flow: [research on presentation and readiness](../library/advance/intent/advance-intent-question-research.md) and the [Advance proposal](../experiences/advance-intent-question-flow.md). The latter is design history, not an Atlas decision or proof of implementation.
+- Advance research summaries distinguish [choosing a plan from executing it](../library/advance/execution/dynamic-orchestration.md) and [process compliance from choosing a good structure](../library/advance/execution/model-slots.md).
+- Advance's [dynamic route proposal](../experiences/advance-execution-design.md#dynamic-route-and-protected-fence), [coordination hypotheses](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers), [working proposals](../experiences/advance-agreements.md#later-answers-and-working-proposals), and [design options](../experiences/advance-questions.md#options-and-changing-design) are design history, not Atlas decisions or evidence of implementation.
 
 ## Where should review sit, and who should review?
 
@@ -27,12 +28,15 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 
 - Human review roles and reviewer selection: [Microsoft review](../library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google review](../library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](../library/code-review/rigby-bird-2013-convergent-review-practices.md), and [review expertise](../library/code-review/mcintosh-2016-review-practices-software-quality.md).
 - Model review: [MapCoder](../library/code-review/islam-2024-mapcoder.md), [cross-model review](../library/code-review/xiang-2026-cross-model-code-review.md), and [Claude Code reviewer subagent](../library/code-review/claude-code-best-practices-review.md).
+- The [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md) separates findings from open questions. Advance's [verification research](../library/advance/execution/verification.md) discusses fresh contexts and their limits.
 
 ## Do parallel teams and periodic restarts beat a single run?
 
 - [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) compares a single agent, parallel agents and a communicating team with resets at a matched dollar budget; the team led on all four tasks, but no full-budget matched team without resets was run.
 - [Fork-and-Flush](../library/cai-2026-fork-and-flush.md) forks fresh-context branches and continues the best; forking alone helped slightly more than clearing context alone.
 - Vendor guidance: [Anthropic on sub-agents with clean contexts](../library/rajasekaran-2025-effective-context-engineering.md).
+- Advance research summaries discuss [equal-budget comparisons](../library/advance/briefs/budgets-and-stopping.md), the [missing matched writer-strategy comparison](../library/advance/briefs/source-verification.md), and [bounded parallelism evidence](../library/advance/governance/transfer-screen.md).
+- For integrating work, compare the [parallel integration research](../library/advance/execution/parallel-merging.md) and [partial-result synthesis research](../library/advance/briefs/result-synthesis.md) with Advance's [architecture proposal](../experiences/advance-architecture-design.md#enforcement-and-parallel-integration), a design case rather than a measured result.
 
 ## What happens when guards and control flow interact?
 
@@ -41,20 +45,14 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 - Proposal: [a rejected request still caused a tool call](../patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call).
 - Anti-pattern: [compressing away control flow](../anti-patterns/compressing-away-control-flow.md).
 - First-hand cases: [repetition guard and strict loop instructions](../experiences/goost-loop-guard.md), [task loop](../experiences/advance-task-loop.md), [research templates](../experiences/advance-research-templates.md), and [worker report identity](../experiences/concord-report-identity.md).
+- Advance's documentation-based inventory describes [hook and stop coverage](../library/advance/harness/hooks.md); its research on [retry safety and fencing](../library/advance/execution/recovery.md) describes receiver-side limits.
+- The Advance research summary on [trace replay and process criteria](../library/advance/briefs/observability-and-evaluation.md) qualifies what local replay can establish.
 
 ## What does delegation cost?
 
 The first-hand [coordination scope case](../experiences/concord-coordination-scope.md) includes a [delegation cutoff](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope). The case does not measure universal time savings or cost per accepted result. The [human-supervision comparison](../syntheses/human-supervision.md) likewise leaves the accepted-change cost threshold unknown; its [open question](../questions/questions.md#when-does-another-concurrent-coding-agent-stop-saving-human-time-per-independently-accepted-change-at-equal-quality) describes the missing measurement.
 
-## Advance v2 (December 2026)
-
-[Advance v2 batch entry point](../inbox/advance-v2.md).
-
-Advance v2 decisions and proposals are first-hand design history, not Atlas decisions or evidence of an implemented system.
-
-- Research: [hooks and stop coverage](../library/advance/harness/hooks.md); [model slots and compliance](../library/advance/execution/model-slots.md); [fresh verification context](../library/advance/execution/verification.md); [parallel integration](../library/advance/execution/parallel-merging.md); [plan execution versus plan choice](../library/advance/execution/dynamic-orchestration.md); [retry safety and fencing](../library/advance/execution/recovery.md).
-- Research: [controller cost](../library/advance/briefs/controller-cost.md); [partial-result synthesis](../library/advance/briefs/result-synthesis.md); [equal-budget agent comparisons](../library/advance/briefs/budgets-and-stopping.md); [trace replay and process criteria](../library/advance/briefs/observability-and-evaluation.md); [missing writer-strategy comparison](../library/advance/briefs/source-verification.md); [bounded parallelism evidence](../library/advance/governance/transfer-screen.md); [question presentation](../library/advance/intent/advance-intent-question-research.md).
-- First-hand: [dynamic route and protected fence](../experiences/advance-execution-design.md#dynamic-route-and-protected-fence); [question flow](../experiences/advance-intent-question-flow.md); [coordination hypotheses (H01, H03, H15)](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers); [orchestration working proposals](../experiences/advance-agreements.md#later-answers-and-working-proposals); [dynamic orchestration options](../experiences/advance-questions.md#options-and-changing-design); [architecture enforcement and parallel integration](../experiences/advance-architecture-design.md#enforcement-and-parallel-integration).
+Advance's [controller-cost research overview](../library/advance/briefs/controller-cost.md) summarizes one test with higher cost and no pass-rate gain; it does not measure accepted engineering outcomes.
 
 ## Adjacent guides
 
