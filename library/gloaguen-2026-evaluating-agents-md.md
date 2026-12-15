@@ -115,8 +115,8 @@ Shared by every claim below (section 4.1).
   instances were 17% for Sonnet-4.5, 40% for GPT-5.2 and 12% for GPT-5.1 mini
   and Qwen3-30b-coder. They report "no significant or consistent difference
   between pre- and post-cutoff instance success rates" across the no-file,
-  generated-file and developer-file settings, and conclude that contamination
-  does not affect their conclusions (appendix B, "Contamination does not
+  generated-file and developer-file settings, "suggesting that contamination
+  does not affect our conclusions" (appendix B, "Contamination does not
   influence our results", figure 14).
 - Evidence and conditions: [evaluation setup](#evaluation-setup), CTXbench
   only.

@@ -59,8 +59,9 @@ Whether these approaches improve accepted results per dollar remains unresolved.
   developer files beat generated files (p = 0.038), but neither beat no file
   significantly. With other documentation removed, generated files improved
   success by 2.7% on average for three agents on CTXbench, with no
-  significance test reported; the unit is not stated, and the figure suggests
-  a relative change of about 1.7 points on average, not a point difference
+  significance test reported. The unit is not stated; figure 12 suggests a
+  mean relative change, about 1.7 percentage points, so it is not comparable
+  with the point differences above
   ([appendix B](../library/gloaguen-2026-evaluating-agents-md.md#generated-files-improved-success-when-other-documentation-was-removed)).
   Meta's success on its six tasks is unknown.
 - Explanations differ. Meta's authors propose that the benchmark result
