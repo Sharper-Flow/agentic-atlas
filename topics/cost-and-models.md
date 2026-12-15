@@ -54,6 +54,10 @@ Advance v2 decisions and proposals are first-hand design history, not Atlas deci
 - First-hand: [restricted omp tool set](../experiences/advance-harness-baseline.md); [model tiers per slot](../experiences/advance-execution-design.md#dynamic-route-and-protected-fence); [walkthrough budget exhaustion](../experiences/advance-checks-walkthrough-cases.md#8-search-investigation-exhausts-its-budget); [estimated peak context in design walks](../experiences/advance-checks-design-walks.md#outcome-and-cost); [architecture context budget](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness). The walkthroughs are paper simulations, not observed production failures.
 - Lesson: [scope changes](../lessons/advance-scope-changes.md) draws a design-review caution from paper walkthroughs, not a measured failure rate.
 
+## What does plan-first isolation cost?
+
+- Utility and token cost of plan-first isolation: [CaMeL](../library/security-and-trust/debenedetti-2025-camel.md) and [computer-use agents](../library/security-and-trust/foerster-2026-camel-computer-use.md).
+
 ## Adjacent guides
 
 [Human supervision](human-supervision.md) · [Context](context.md) · [Orchestration](orchestration.md) · [Verification](verification.md)
