@@ -21,6 +21,16 @@ Start with [repository structure](../library/charcoal/05-repository-structure.md
 - [Charcoal's source register and verification limits](../library/charcoal/sources.md)
 - First-hand case: [manual cleanup](../experiences/advance-manual-cleanup.md).
 
+## Does organizing code and records change agent cost or correctness?
+
+Start with the [synthesis](../syntheses/does-organizing-code-and-records-change-agent-cost-or-correctness.md) and its [open question](../questions/questions.md#when-does-reorganizing-code-or-records-lower-cost-per-accepted-result-without-losing-correctness).
+
+- [When Names Disappear](../library/le-2025-when-names-disappear.md): single-call summaries of intent-rich code depend on names.
+- [Face/Off](../library/shen-2026-face-off-lexical-superstition.md): names from unrelated code hurt more than placeholders on snippet tasks.
+- [Code cleanliness and coding agents](../library/trivedi-2026-code-cleanliness-coding-agents.md): no pass-rate change, fewer pooled tokens, mixed per task.
+- [Progressive disclosure for a wiki](../library/cochran-2026-progressive-disclosure-wiki.md): summaries and a retrieval tool cut answer cost; quality held overall but not under preloading.
+- [RepoRepair](../library/pan-2026-reporepair.md): per-unit documentation improved a repair pipeline's localization at higher token cost.
+
 ## Advance v2 (December 2026)
 
 [Advance v2 batch entry point](../inbox/advance-v2.md).
