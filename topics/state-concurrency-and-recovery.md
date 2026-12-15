@@ -14,6 +14,16 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - First-hand cases: [workflow store](../experiences/advance-workflow-store.md), [archive state disagreement](../experiences/advance-archive-state.md), [parallel migration](../experiences/concord-parallel-migration.md), [Advance to Concord](../experiences/advance-to-concord.md).
 - First-hand case: [OpenCode host tuning across a major upgrade](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lesson: [one writer per fact](../lessons/one-writer-per-fact.md).
+- Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
+- Anti-pattern: [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md).
+- Vendor rationale: [why OpenCode made the shared service the default](../library/opencode-2-0-announcement.md#make-the-shared-service-the-default) and [why the host replays plugin changes](../library/opencode-reloaded.md#rebuild-registries-by-replaying-registered-changes).
+
+## Restart with a fresh context
+
+- [Context resets synthesis](../syntheses/do-context-resets-help-long-running-agents.md): what a reset keeps (workspace, notes, best result) and what the evidence does not yet show.
+- [Reset timing and carry-over question](../questions/questions.md#when-should-an-agent-clear-its-context-and-what-must-carry-over).
+- [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) and [Fork-and-Flush](../library/cai-2026-fork-and-flush.md) restart from the best candidate or the workspace on graded tasks.
+- Vendor guidance: [Anthropic on compaction and external notes](../library/rajasekaran-2025-effective-context-engineering.md).
 
 ## Recover after interruption or refusal
 
