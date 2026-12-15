@@ -34,7 +34,7 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 
 - A [source-based review of Concord](../library/advance/harness/concord-review.md) distinguishes review records from independent review; the assessment was not a runtime test and may not describe current Concord.
 - [Constraint-delivery research](../library/advance/governance/constraint-delivery.md) separates delivery, correct scope and obedience. Its checks are proposals, not implemented guarantees; most adjacent evidence came from summaries.
-
+- First-hand case: Concord made [plan review insertable before implementation](../experiences/concord-planning-store-choice.md#example-retain-the-authority-and-repair-the-planning-path), without making it mandatory for every item.
 
 ## Adjacent guides
 

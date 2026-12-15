@@ -62,6 +62,8 @@ and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
 - Advance's [recovery research](../library/advance/execution/recovery.md) summarizes receiver deduplication and fencing; applying these mechanisms to an agent harness was an untested inference.
 - The [recovery design history](../experiences/advance-execution-design.md#recovery-and-effect-uncertainty) distinguishes uncertain external effects from confirmed failures. Its recovery drills were proposed, not run.
 - A [crash-and-resume walkthrough](../experiences/advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment) explores liveness during a store outage; its token cost is an estimate in a paper scenario.
+- First-hand case: [preventing a timeout replay did not repair persisted session history](../experiences/concord-dispatch-timeout-replay.md#observed-consequence).
+- First-hand case: Concord's [effect-aware retry investigation](../experiences/concord-effect-aware-retry.md) narrowed safe retry to enforced containment; host cancellations exhausted its own attempt limit.
 
 ## How should work pass from one session to the next?
 

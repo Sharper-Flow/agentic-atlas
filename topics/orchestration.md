@@ -79,6 +79,7 @@ The [orchestration structure synthesis](../syntheses/orchestration-structure.md)
 - Hook coverage: [omp stop hooks exclude subagent sessions](../library/advance/harness/hooks.md#tool-call-and-stop-hooks-have-different-coverage), according to documentation, not a runtime test.
 - Recovery: [retry safety depends on the receiver and key lifetime](../library/advance/execution/recovery.md#retry-safety-depends-on-the-receiver-and-key-lifetime). [Lease expiry alone cannot stop an old writer](../library/advance/execution/recovery.md#lease-expiry-alone-cannot-fence-an-old-writer).
 - Evaluation: [local trace replay cannot establish global causation](../library/advance/briefs/observability-and-evaluation.md#replaying-a-local-trace-window-does-not-establish-global-causation), and [a successful task can fail a process criterion](../library/advance/briefs/observability-and-evaluation.md#a-successful-task-can-fail-a-process-criterion).
+- First-hand case: [a routing timeout replayed an authorized native dispatch](../experiences/concord-dispatch-timeout-replay.md#example-a-timeout-replayed-an-already-consumed-native-subtask).
 
 ## What does delegation cost?
 
