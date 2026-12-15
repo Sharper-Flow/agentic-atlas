@@ -36,4 +36,4 @@ An August 3 comment on issue 348 reports a convergence fix accepted on July 29 b
 
 ## Derived lessons
 
-The conflicting archive views support [distinguishing authority from durable, observable effect](../lessons/one-writer-per-fact.md#observations-and-explanation); the original items' eventual convergence remains unknown.
+The conflicting archive views support [distinguishing authority from durable, observable effect](../lessons/one-writer-per-fact.md#observations-and-explanation); the original items' eventual convergence remains unknown. The archive result that did not settle whether cleanup could proceed is one case of [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md#archive-success-did-not-settle-whether-cleanup-could-proceed); which view was correct remains unknown.
