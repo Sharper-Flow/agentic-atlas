@@ -58,11 +58,14 @@ of later worker reports, human effort and total cost are unknown.
 ## Uncertainty and follow-up
 
 The incident, tests and closing comment are project reports, not independent
-reproduction. Because supplied identity is now refused, the change requires
-the adapter and the regenerated lane prompts to be deployed together; a lane
-prompt that still asks workers to copy identity would produce rejected reports.
-Revisit if dispatch identity or adapter admission
-changes.
+reproduction. The repair required the adapter and regenerated prompts to ship
+together. A stale prompt could still elicit the fields the adapter refused.
+
+On October 30, [Concord retired its worker launcher](https://github.com/Sharper-Flow/concord/pull/2168)
+because failed readback could strand finished work. The host took over
+delegation. Concord kept separate review and verification requirements but
+gave up mechanical attestation of which subagent produced a result. The
+September repair describes a historical interface, not a current guarantee.
 
 ## Derived lessons
 

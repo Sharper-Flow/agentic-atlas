@@ -18,7 +18,9 @@ In [issue 348](https://github.com/Sharper-Flow/Advance/issues/348), archive retu
 
 ### Action
 
-Workflow termination refused because the change was archived and pointed to a destructive purge; worktree deletion refused because the change was not terminal. Later comments on the issue report partial recovery routes. On August 1, a second identical release-gate call succeeded through poisoned-history recovery after the first refused. On August 4, the default purge, which keeps the archive bundle, terminated 49 of 49 archived changes whose workflows still ran. Neither tool recovered archived, open changes with no workflow. On August 6, a [change](https://github.com/Sharper-Flow/Advance/commit/05907bbc33d57e9e1eb22efdfdfaa7547ea021a3) required an archived projection and matching archive bundle for terminal proof.
+Workflow termination refused because the change was archived and pointed to purge; worktree deletion refused because the change was not terminal. On August 1, a second identical release-gate call succeeded through poisoned-history recovery after the first refused.
+
+The [August 4 cleanup report](https://github.com/Sharper-Flow/Advance/issues/348#issuecomment-5180650883) corrected the initial claim that no non-destructive option existed. The default purge terminated all 49 still-running workflows for archived changes, kept their archive bundles and refused all 17 genuinely active changes. Neither tool recovered archived, open changes with no workflow. On August 6, a [change](https://github.com/Sharper-Flow/Advance/commit/05907bbc33d57e9e1eb22efdfdfaa7547ea021a3) required an archived projection and matching archive bundle for terminal proof.
 
 ### Observed consequence
 

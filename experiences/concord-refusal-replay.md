@@ -4,8 +4,9 @@ Topics: [Orchestration](../TOPICS.md#orchestration), [State, concurrency and rec
 
 ## Context
 
-Concord's OpenCode adapter refuses a Task call, which would start a worker
-session, unless a dispatch window is open. In the
+Before [Concord retired its worker launcher](https://github.com/Sharper-Flow/concord/pull/2168),
+its OpenCode adapter refused a Task call, which would start a worker
+session, unless a dispatch window was open. In the
 [October 2026 workflow change](https://github.com/Sharper-Flow/concord/pull/1967),
 the project describes the window as recording the attempt, packet digest and
 claimed worktree before any worker exists; without it, a native Task could

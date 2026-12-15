@@ -26,7 +26,7 @@ The July 28 summary claims that the change removed reads' dependence on workflow
 
 ## Outcome and cost
 
-The reported read path changed, but acceptance of the affected operations and total human effort and cost are unknown. The dry run and later incidents concern different conditions, so the later reports do not negate the earlier reported checks.
+The [closing report for issue 205](https://github.com/Sharper-Flow/Advance/issues/205#issuecomment-5224947021) says removing Temporal eliminated the worker-liveness check. It explicitly leaves a different question open: did changes reach the right project and read back correctly? Acceptance of the affected operations and total human effort and cost are unknown. The dry run and later incidents concern different conditions, so the later reports do not negate the earlier checks.
 
 ## Uncertainty and follow-up
 
