@@ -20,17 +20,33 @@ Status: proposal
 
 ## Problem and context
 
+Describe the problem and conditions in which the proposal could help.
+
 ## Mechanism
+
+Explain how the proposal addresses the problem; distinguish mechanism from
+observed results.
 
 ## Evidence and counterevidence
 
-Link relevant source claims and syntheses, including contrary evidence and gaps.
+Link specific source claims and syntheses with locators, conditions, comparable
+measures and limits, including contrary evidence and gaps.
 
 ## Alternatives
 
+Compare plausible alternatives under the same conditions.
+
 ## Trade-offs and cost per accepted result
+
+Include attempts, failures, acceptance criteria and total cost when known; give
+cost per accepted result only when at least one result was accepted. If acceptance
+is unknown or was not applied, say so rather than counting zero accepted.
 
 ## Failure modes and boundaries
 
+Name warning signs, exceptions and conditions where the proposal may not apply.
+
 ## Revisit triggers
+
+What evidence or changed conditions would alter the proposal?
 ```

@@ -41,7 +41,7 @@ Who applied acceptance criteria? What was unknown at the time?
 What was chosen, what alternatives were considered, and why did the choices
 make sense given the information then available?
 
-## Example: [descriptive episode]
+## Example: [specific action and observed consequence in this case]
 
 ### Situation
 
@@ -49,7 +49,9 @@ make sense given the information then available?
 
 ### Observed consequence
 
-Link public evidence and specific locators. Separate observation from inference.
+Link public evidence and specific locators; identify the actor, conditions and
+observed result. Use comparable measures and baselines when known. Separate
+observation from inference.
 
 ## Outcome and cost
 

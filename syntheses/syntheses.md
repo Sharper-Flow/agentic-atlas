@@ -19,6 +19,11 @@ Copy into a new synthesis note when a comparison is warranted:
 ```markdown
 # Question and scope
 
+## Best-supported answer
+
+Answer the question within its scope; state uncertainty and link the specific
+claims and locators that support the answer. Say when evidence cannot answer it.
+
 ## Scope and currency
 - Last checked: date or unknown.
 - Version and scope: models, harnesses, tasks and environments covered, or unknown.
@@ -28,7 +33,9 @@ Copy into a new synthesis note when a comparison is warranted:
 Links to claims and locators; note shared data or other dependence.
 
 ## Agreement and conflict
-What agrees or conflicts, under which conditions, and why.
+Compare specific linked claims under their conditions. Give comparable metrics,
+baselines and units when available; explain mismatches and retain negative and
+mixed results. Attribute source claims and preserve authors' terms.
 
 ## Interpretation and limits
 Distinguish inference from source claims; note applicability and unknowns. For

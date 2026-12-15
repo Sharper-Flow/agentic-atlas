@@ -39,8 +39,9 @@ is thought to produce harm. Distinguish observation from proposed cause.
 
 Link specific example headings in distinct cases and public evidence locators.
 Explain the mechanism and harm in each case; do not count reports of the same
-case as independent cases. Include counterexamples and evidence gaps. Assess
-material claims with the [claim rubric](../docs/evidence.md#claim-rubric).
+case as independent cases. State each case's conditions, comparable measures
+and limits where known. Include counterexamples and evidence gaps. Assess material
+claims with the [claim rubric](../docs/evidence.md#claim-rubric).
 
 ## Warning signs and costs
 
