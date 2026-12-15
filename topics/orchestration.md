@@ -13,6 +13,7 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 
 ## How should work and checks be ordered?
 
+- [Operator attention scheduling](../library/human-supervision/chien-operator-attention-scheduling.md) compares queue designs in simulated robot rescue; missed victims and false positives differed in opposite directions.
 - [Foundation order](../library/charcoal/04-foundation-order.md)
 - [Research and elicitation loops](../library/charcoal/08-research-and-elicitation-loops.md)
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
