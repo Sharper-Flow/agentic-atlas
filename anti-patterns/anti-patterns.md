@@ -23,6 +23,14 @@ not an owner-approved decision.
 
 - [Compressing away control flow](compressing-away-control-flow.md)
 
+### Verification
+
+- [Overclaiming an acknowledgement](overclaiming-an-acknowledgement.md)
+
+### State, concurrency and recovery
+
+- [Overclaiming an acknowledgement](overclaiming-an-acknowledgement.md)
+
 ## Template
 
 Copy into a new note; replace prompts with evidence or mark unknown.

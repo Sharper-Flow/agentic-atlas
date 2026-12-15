@@ -70,5 +70,7 @@ links above refer to the fixed source revision, not current project authority.
 
 ## Derived lessons
 
-None yet: the documented conflict and proposed remedy do not establish
-whether the remedy worked.
+The [lesson on stale instructions](../lessons/recovery-does-not-correct-instructions.md#observations-and-explanation)
+distinguishes reporting a mismatch from correcting it. The mirror marked the
+permission as superseded; the proposal does not show that the settings owner
+changed the live instructions.

@@ -10,6 +10,8 @@ Start with [Charcoal’s guide to agentic coding context](../library/charcoal/RE
 - [Charcoal’s tool surface: server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)
 - Source reading: [OpenCode v2.5.1 placement, compaction and file edits](../library/opencode-v2-5-1-source.md).
+- [What OpenCode learned while redesigning its harness](../syntheses/opencode-team-lessons.md) connects the team's stated reasons to the resulting design.
+- Vendor sources: [OpenCode 2.0 announcement](../library/opencode-2-0-announcement.md), [OpenCode Reloaded](../library/opencode-reloaded.md), and [V1 migration guide](../library/opencode-v1-migration-guide.md).
 - First-hand case: [OpenCode host tuning across a major upgrade](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lesson: [recheck harness tuning after a major upgrade](../lessons/recheck-harness-tuning-after-a-major-upgrade.md).
 - [Why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md) compares selected first-hand cases and their limits.
