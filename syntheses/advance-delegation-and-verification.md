@@ -47,9 +47,9 @@ documents the pilot boundary and outcome uncertainty.
 ## Sources, dependencies and competing evidence
 
 The [feedback and acceptance synthesis](feedback-and-acceptance.md) separates
-repair feedback from proof of acceptance using Charcoal's accounts. Its
-OpenCode hook result and Advance's
-[source reading of the same hook](../library/advance/harness/comparison.md#tool-hooks-do-not-establish-process-isolation)
+repair feedback from proof of acceptance, mostly from studies Atlas checked
+in their originals. Its OpenCode hook result comes from a Charcoal run; that
+run and Advance's [source reading of the same hook](../library/advance/harness/comparison.md#tool-hooks-do-not-establish-process-isolation)
 are separate works with different methods and versions; neither reproduces the
 other. Some Advance records cited here, such as the ImpossibleBench accounts
 below, report the same studies as Charcoal chapters; those reports are not
@@ -251,7 +251,9 @@ and [verification question](../questions/questions.md#how-are-results-independen
   with the request-size probe, Xiang's same- and cross-model results, and
   Advance's corrected provider-verifier account; retained their differing
   measures and study limits. Noted that the threat-model record's
-  ImpossibleBench account reuses Advance's round-eight read.
+  ImpossibleBench account reuses Advance's round-eight read. Updated the
+  description of the feedback and acceptance synthesis after it moved to
+  original-source records.
 - 2026-12-14: Aligned claims with the revised records. Added the seeded-fault
   study's figures and Advance's two differing accounts of where its effect
   fell and of the harness bug; the per-model CAID, STORM and worktree
