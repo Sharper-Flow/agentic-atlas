@@ -212,6 +212,51 @@ consider an interface. These are conditional design judgments, not measured
 results. Anthropic's [simplest-solution guidance](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents)
 is vendor advice, not proof that this checklist is sufficient.
 
+### Worked decision: deterministic code or model judgment
+
+**Synthetic scenario, not evidence:** A service must validate incoming dates
+against a published format and classify free-text incident descriptions for
+human triage. A fixed parser can reject invalid dates against an explicit
+contract; a model could interpret them but might silently accept an invalid
+date. Choose code for the date boundary and test valid dates, invalid dates and
+ambiguous inputs. Do not let a model override a rejection.
+
+For incident classification, compare a fixed keyword baseline with model
+judgment against the same labeled, independently reviewed cases. Choose the
+simpler baseline if it meets the required coverage and error costs; otherwise
+consider a model with abstention and human review. A misleading confident label
+or a missed urgent case is a failure, not evidence that judgment is working.
+Reverse the choice if a stable, tested rule set meets the same standard, or if
+model errors exceed the agreed risk. Conversely, new ambiguous descriptions
+that break the rules can justify revisiting model judgment. Check held-out
+cases, error categories and actual routing effects, not just output format.
+The [feedback comparison](../syntheses/feedback-and-acceptance.md#best-supported-answer)
+explains why a passing check need not establish the requirement.
+
+### Worked decision: does a tool or skill earn its complexity?
+
+**Synthetic scenario, not evidence:** A team repeats incident triage. A
+checklist already tells a person how to classify each report; a local function
+already records the decision. Compare that baseline with a skill that packages
+the judgment method, and a tool that exposes the existing recording function
+to a client that cannot call it directly. These solve different problems.
+
+Add the skill only if representative relevant requests fail to find or apply
+the checklist and the loaded method improves accepted triage enough to cover
+maintenance. Add the tool only if a real client needs the operation and the
+existing route cannot serve it. A near-miss request loading the skill, an
+unused tool, or a new route bypassing the recording function's permissions
+counts against the addition. Reverse either choice if the need disappears or a
+simpler route meets the same criteria; reconsider if a new client or recurring
+judgment need appears.
+
+Check relevant and near-miss skill activation, accepted results and human
+effort; for the tool, exercise valid and invalid calls and verify permissions at
+the effect boundary. Compare maintenance and all attempt costs against the
+baseline using the [cost guide](cost-per-accepted-result.md#worked-decision-compare-two-repair-workflows).
+Charcoal's [transport analysis](../library/charcoal/charcoal-tool-surface.md#changing-transport-moves-costs-and-checks)
+is a design analysis, not a measurement of this hypothetical case.
+
 ## Evidence and counterevidence
 
 Anthropic's [agent choice](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents)
