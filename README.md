@@ -56,12 +56,9 @@ They describe the collection's size, not the strength of its evidence.
 | Pattern proposals | 3 | [Pattern index](patterns/patterns.md) |
 | Intake notes | 9 | [Inbox](inbox/) |
 
-Source records are not independent studies. For example, Atlas catalogued 23
-documents from [Charcoal](library/charcoal/README.md) and
-[separately recorded original sources](inbox/charcoal.md#original-source-follow-up)
-behind some of their claims. When a Charcoal report summarizes a study that Atlas
-also records from the original, the two records describe the same study, not
-independent confirmations.
+Source records are not independent studies. For example, when one source
+summarizes a study that Atlas also records from the original, the two records
+describe the same study, not independent confirmations.
 
 ## North stars
 
