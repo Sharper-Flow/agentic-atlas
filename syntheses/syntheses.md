@@ -2,13 +2,11 @@
 
 A synthesis compares source claims; it is not another source or an approved
 decision. Link each claim to its evidence and locator. Preserve disagreements,
-scope differences and dependencies between sources; repeated accounts of one
-study are not independent reproductions. Consult the
-[evidence guide](../docs/evidence.md) and link relevant
-[topics](../TOPICS.md) and [open questions](../questions/questions.md).
-Identify shared studies or runs across reports without double counting, while
-preserving differences between reports. Distinguish missing evidence from
-negative evidence and retain failures, mixed results and their scope.
+scope differences and dependencies between sources. Count a study or run
+reported in several sources once, and note differences between its reports.
+Distinguish missing evidence from negative evidence and retain failures, mixed
+results and their scope. Consult the [evidence guide](../docs/evidence.md) and
+link relevant [topics](../TOPICS.md) and [open questions](../questions/questions.md).
 
 ## Index
 

@@ -14,12 +14,15 @@ into a score.
   and suited to the claim; limited when key methods or data are missing, or
   the source has a material conflict of interest. An author assertion without
   supporting method is a claim, not independent verification.
-- **Independent reproduction:** Distinguish artifacts being available from
-  artifacts being functional. Neither establishes an independently reproduced
-  result. Identify independent attempts using original artifacts separately
-  from replications without them; state the result and conditions. Report
-  failed or mixed attempts as such; use unknown when evidence is insufficient.
-  Repetition by the original authors alone is not independent. See
+- **Independent reproduction:** Record artifact status separately from
+  reproduction. Artifacts are **available** when the code, data or environment
+  can be retrieved; they are **functional** when someone has run them and they
+  behave as documented, so name who ran them and where that is reported.
+  Neither status is evidence of an independently reproduced result. Identify
+  independent attempts using original artifacts separately from replications
+  without them; state the result and conditions. Report failed or mixed
+  attempts as such; use unknown when evidence is insufficient. Repetition by
+  the original authors alone is not independent. See
   [ACM artifact review and badging v1.1](https://www.acm.org/publications/policies/artifact-review-and-badging-current)
   for distinctions between artifact and result evaluation.
 - **Applicability:** State the population, task and conditions supported by the
@@ -43,14 +46,20 @@ counterevidence and state what would change the conclusion.
 
 ## Evaluations
 
-When an evaluation is material, distinguish the model, harness and combined
-system, human-assisted productivity, and actual engineering outcomes. Record
-the baseline, task, version and budget, retries, and whether the result measures
-an outcome or reports a perception. Include human effort and total cost per
-accepted result, including failed attempts, when known; otherwise mark unknown.
+When an evaluation is material, name which of five targets it measures: the
+model, the harness, the combined system, human-assisted productivity, or actual
+engineering outcomes. Record the baseline, task, version and budget, retries,
+and whether the result measures an outcome or reports a perception.
+
+State the acceptance criteria the source used, such as passing named tests,
+human review or merge, and who applied them; mark them unknown if not stated.
 Distinguish passing tests, human acceptance and merge; none alone establishes
-the others. Do not attribute an effect to one component without a controlled
-comparison.
+the others. Record the number of attempts, the number of accepted results, and
+the human effort and total cost of all attempts, including failures, when
+known; otherwise mark unknown. Give cost per accepted result only when at least
+one result was accepted; with none, report the total cost and state that no
+attempt was accepted. Do not attribute an effect to one component without a
+controlled comparison.
 
 Question whether the test or benchmark measures the intended outcome: consider
 specification clarity, weak or unfair tests, leakage, environment and
