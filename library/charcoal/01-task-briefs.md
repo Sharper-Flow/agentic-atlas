@@ -24,38 +24,44 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 ### Binding interfaces helped on SWE-bench Pro
 
-In SWE-bench Pro v2, resolution rose from 8.4% to 25.9% for GPT-5 (high) and from 8.2% to 22.7% for Opus 4.1 when briefs added requirements and interfaces. Charcoal checked table 3. The additions were bundled and tests sometimes expected specific signatures. Name observable behavior, edge cases and caller obligations rather than specifying every internal signature.
+Charcoal reports that in SWE-bench Pro v2 table 3, resolution rose from 8.4% to 25.9% for GPT-5 (high) and from 8.2% to 22.7% for Opus 4.1 when task statements added requirements and interface details. Charcoal’s register records the primary text as read. Both are frontier models, the additions were bundled, and some gain reflects tests expecting particular signatures. Charcoal concludes that a brief should state observable behavior, a consequential edge case and the shapes callers rely on; the result does not show that every internal signature belongs in a brief.
 
-[Charcoal, lines 9–9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L9-L9); [SWE-bench Pro v2, table 3](https://arxiv.org/html/2509.16941v2).
+[Charcoal, line 9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L9); [SWE-bench Pro v2, table 3](https://arxiv.org/html/2509.16941v2).
 
 ### Give a runnable check
 
-Charcoal recommends naming the working directory, fixture, command and expected result. For a defect, confirm failure before repair and success afterward. Lint alone cannot establish runtime behavior. Vendor accounts describe tests expecting unstated criteria and more checking at a token cost with explicit verification prompts. They do not isolate the value of each field.
+Charcoal recommends that a brief name the working directory, fixture, command and expected result; for a defect, the agent should show the failure before the fix and the pass after it. Charcoal notes that a lint-only check does not exercise behavior. In reviewer-reported vendor material, SWE-bench Verified describes benchmark tests that demand behavior absent from the issue text, and Anthropic’s Haiku 5.5 guide reports that explicit verification instructions increased checking and performance at a token cost. Neither source isolates the value of each brief field.
 
-[Charcoal, lines 10–10](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L10-L10); [SWE-bench Verified](https://openai.com/index/introducing-swe-bench-verified/); [Anthropic's Haiku 5.5 guide](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-haiku-5-5).
+[Charcoal, line 10](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L10); [SWE-bench Verified](https://openai.com/index/introducing-swe-bench-verified/); [Anthropic's Haiku 5.5 guide](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-haiku-5-5).
 
 ### A starting file is not a write limit
 
-SWE-bench Pro reports a wider gap between smaller and frontier models beyond three changed files. Charcoal recommends one checkable outcome and explicit exclusions, not a file cap. Label examples as illustrative or mandatory, explain unusual setup and resolve conflicting instructions before dispatch. Vendor guidance supports using a few examples, not an exhaustive catalogue.
+Charcoal recommends one bounded outcome with real non-goals and write limits, split into independently checkable slices; a suggested starting file is not a write limit. It cites SWE-bench Pro for a widening gap between smaller and frontier models beyond three changed files. Charcoal judges that weaker models benefit from less cross-file coordination, but the result does not establish a hard file cap.
 
-[Charcoal, lines 11–15](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L11-L15).
+[Charcoal, line 11](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L11); [SWE-bench Pro](https://arxiv.org/html/2509.16941v2); [GitHub's Copilot guidance](https://docs.github.com/en/copilot/tutorials/cloud-agent/get-the-best-results).
+
+### Label examples and resolve conflicts before dispatch
+
+Charcoal recommends labeling a linked implementation or test as a required pattern or an example, stating why a required pattern matters, and naming non-obvious setup and stop conditions. Claude Code’s documentation warns that Claude may choose arbitrarily between conflicting instructions, so Charcoal would resolve conflicts before dispatch. Anthropic’s context-engineering guidance recommends a few representative examples rather than an exhaustive list. This is vendor guidance and Charcoal’s ranking judgment, not a measured comparison.
+
+[Charcoal, lines 12–15](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L12-L15); [Claude Code memory documentation](https://code.claude.com/docs/en/memory); [Anthropic's context-engineering guidance](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents).
 
 ### Repository inventories can add little
 
-Gloaguen et al. found that overviews did not speed relevant-file discovery in their tested tasks. Charcoal would omit exhaustive inventories, obsolete history, prestige personas and duplicated rules while keeping decisions that still constrain the assignment. This ranking is judgment; an unusual entry point or live constraint can still matter.
+Charcoal reports that Gloaguen et al. found repository overviews did not speed discovery of relevant files in their tested tasks. On that basis and vendor guidance, Charcoal would omit exhaustive file inventories, obsolete history, prestige personas and restated enforced rules, while keeping any fact that still constrains the assignment. The ranking is Charcoal’s judgment; an unusual entry point or live constraint can still matter in a particular task.
 
 [Charcoal, lines 19–24](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L19-L24); [Anthropic's prompting guidance](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices); [Cognition's account of multi-agent context](https://cognition.ai/blog/dont-build-multi-agents); [Codex's AGENTS.md guide](https://developers.openai.com/codex/guides/agents-md); [Gloaguen et al.](https://arxiv.org/html/2602.11988v3).
 
-supports: [Map recommendations and the overview null result conflict in application](06-architecture-documentation.md#map-recommendations-and-the-overview-null-result-conflict-in-application) — Both chapters rely on Gloaguen et al.; faster discovery is not an established benefit of loading an overview.
+supports: [Map recommendations and the overview null result conflict in application](06-architecture-documentation.md#map-recommendations-and-the-overview-null-result-conflict-in-application) — Charcoal, lines 19–24; both records rest on the same Gloaguen et al. result, so this is consistent but not independent evidence that loading an overview does not speed file discovery.
 
-### Define what a blocked handoff returns
+### Charcoal’s brief template is unevaluated
 
-Charcoal’s proposed brief names what should change and what must stay true, a normal and failure example, scope, mandatory patterns, verification and escalation. Distinguish an empty result from an error when callers rely on it. If a required service is missing, report the evidence gap. The template itself was not evaluated.
+Charcoal proposes a brief with outcome and preserved behavior, acceptance for a normal and a failure case, scope and required patterns, a runnable verification command, and stop and report conditions. It asks the author to distinguish an empty result from an error when callers depend on the difference, and to report which evidence is missing when a required service is unavailable rather than claim success. Charcoal did not evaluate the template.
 
-[Charcoal, lines 28–38](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L28-L38).
+[Charcoal, lines 27–38](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L27-L38).
 
 ### A bundled harness helped one model but not both
 
-Jain reports accepted runs on one greenfield Java service rising from 3/10 to 10/10 for a cost-optimized model. A frontier model scored 10/10 with or without the harness. This reviewer-reported practitioner experiment combined contracts, examples and executable feedback. Ten runs per condition do not isolate any one component or establish savings per accepted result.
+Charcoal reports Jain’s practitioner experiment on one greenfield Java service: accepted runs rose from 3/10 to 10/10 for a cost-optimized model, while a frontier model scored 10/10 with or without the harness. The harness added contracts, examples and executable feedback together. Charcoal’s register marks the source as reviewer-reported. The chapter does not state acceptance criteria or cost; ten runs per condition do not isolate a component or establish savings per accepted result.
 
-[Charcoal, lines 42–46](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L42-L46); [Jain's October 2026 harness experiment](https://martinfowler.com/articles/are-harnesses-worth-the-cost.html).
+[Charcoal, lines 40–46](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md#L40-L46); [Jain's October 2026 harness experiment](https://martinfowler.com/articles/are-harnesses-worth-the-cost.html).

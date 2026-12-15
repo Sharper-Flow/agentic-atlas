@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad
 kind = "research synthesis"
 date = ""
 topics = ["intent", "orchestration", "verification"]
-related = ["charcoal-communicating-with-agents"]
+related = ["charcoal-communicating-with-agents", "charcoal-greenfield-context"]
 +++
 
 # Research and elicitation: carry answers into the specification
@@ -24,38 +24,40 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 ### Investigate facts and ask about consequential unknowns
 
-Charcoal proposes inspecting code and tests, asking about intent, researching specific uncertainties, drafting requirements and a compact plan, then implementing a bounded slice. Ambig-SWE reports up to 74% improvement with interaction over non-interactive settings depending on task and model. This does not test the proposed sequence or justify interrupting for facts the repository supplies.
+Charcoal proposes a repeating loop: inspect the task, code and tests; ask about intent and external constraints; research remaining technical unknowns; draft requirements and a compact plan; then implement and verify one bounded slice. It labels the sequence judgment, not a measured workflow. Charcoal reports that Ambig-SWE found interaction improved performance on underspecified tasks by up to 74% over non-interactive settings, depending on task and model, with a simulated user. That result does not test the proposed sequence or justify asking users for facts the repository supplies.
 
-[Charcoal, lines 9–17](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md#L9-L17).
+[Charcoal, lines 7–17](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md#L7-L17); [Ambig-SWE](https://arxiv.org/abs/2502.13069).
 
 ### Drafting helped before the first answer
 
-Chen et al. tested 341 greenfield tasks. From intent alone to an unanswered draft to a clarified document, GameCraft scores went 0.012 → 0.273 → 0.418, MiniApp 0.451 → 0.543 → 0.943 and WebGen 0.271 → 0.384 → 0.659. Compare only within a benchmark. Charcoal read the paper. Only Codex with GPT-5.6-Sol generated code, not all six clarification models.
+Charcoal reports that Chen et al. (ReqClarifyBench) evaluated 341 greenfield tasks with a GPT-5.6-Sol user simulator. In table 5, code-generation scores moved from intent alone to a draft without answers to a clarified document: GameCraft 0.012 → 0.273 → 0.418, MiniApp 0.451 → 0.543 → 0.943 and WebGen 0.271 → 0.384 → 0.659. Each benchmark uses its own metric, so compare within a benchmark only; clarified values average three simulated personas. Only Codex with GPT-5.6-Sol generated code. Charcoal’s register records the primary text as read.
 
 [Charcoal, lines 21–35](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md#L21-L35); [Chen et al., “Don't Guess, Just Ask”](https://arxiv.org/html/2610.13022v1); [table 5](https://arxiv.org/html/2610.13022v1#S5.SS5).
 
+supports: [A requirements draft helped before clarification](03-greenfield-context.md#a-requirements-draft-helped-before-clarification) — Charcoal, lines 29–33; this gives the per-benchmark figures for the same ReqClarifyBench result, so it is not independent confirmation.
+
 ### Question quality and final alignment can diverge
 
-Chen et al. report mean alignment with atomic requirements (ReqAlign, −1 to 1) rising from 0.212 to 0.494. GPT-5.6-Sol had the lowest effective question rate (0.196) but the highest alignment (0.727). Gemini-3.1-Pro scored 0.334 and 0.357 respectively. Alignment also varied with simulated persona: about 0.609 for Expert Nitpicker versus 0.433 for Vague Requester.
+Charcoal reports that in Chen et al., average ReqAlign, an atomic-requirement alignment measure on a −1 to 1 scale, rose from 0.212 to 0.494 across six clarification models; the chapter does not name the baseline condition. GPT-5.6-Sol had the lowest effective question rate, 0.196, but the highest ReqAlign, 0.727; Gemini-3.1-Pro had the highest effective question rate, 0.334, but ReqAlign of 0.357. Average ReqAlign was about 0.609 with the Expert Nitpicker persona, 0.433 with Vague Requester and 0.439 with Mind Changer. A DeepSeek-V4.1-Flash judge scored alignment, and all users were simulated.
 
-[Charcoal, lines 39–43](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md#L39-L43); [section 5.3](https://arxiv.org/html/2610.13022v1#S5.SS3); [table 4](https://arxiv.org/html/2610.13022v1#S5.SS1); [Section 5.2](https://arxiv.org/html/2610.13022v1#S5.SS2).
+[Charcoal, lines 21–23](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md#L21-L23); [Charcoal, lines 39–43](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md#L39-L43); [section 5.3](https://arxiv.org/html/2610.13022v1#S5.SS3); [table 4](https://arxiv.org/html/2610.13022v1#S5.SS1); [section 5.2](https://arxiv.org/html/2610.13022v1#S5.SS2).
 
-### Better questions did not guarantee better documents
+### Agent harnesses asked better questions but wrote worse documents
 
-In the same study, Claude Code and Codex asked more effective questions than their base models but generally produced worse final documents. With Expert Nitpicker, alignment fell 15.2% for Claude and 24.0% for GPT. Charcoal recommends inspecting the written requirements for incorporated answers rather than using question counts as proof.
+Charcoal reports that in Chen et al. section 5.4, Claude Code and Codex harnesses asked more effective questions than their base models but generally produced worse final requirements documents. With the Expert Nitpicker persona, ReqAlign fell 15.2% for Claude and 24.0% for GPT relative to the base models. Charcoal concludes that more visible questioning is not proof that the agent incorporated the answers. The comparison uses simulated users and a model judge.
 
-[Charcoal, lines 45–45](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md#L45-L45); [section 5.4](https://arxiv.org/html/2610.13022v1#S5.SS4).
+[Charcoal, line 45](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md#L45); [section 5.4](https://arxiv.org/html/2610.13022v1#S5.SS4).
 
 ### Reconcile changed answers before continuing
 
-In SWE-Clar, GPT-5.6 Luna and GLM-5.3 Flash lost 23 and 26 implementation points respectively when questions continued during coding instead of ending first. Requirement-answer scores fell 12.8 and 22.3 points. Confusion about superseded assumptions is a hypothesis. Charcoal recommends updating affected requirements and design, not banning mid-course questions.
+Charcoal reports that in SWE-Clar appendix D, GPT-5.6 Luna and GLM-5.3 Flash scored 23 and 26 points lower on implementation, and 12.8 and 22.3 points lower on requirement answers, when questions continued during coding than when clarification ended first. The authors suggest interleaved replies led agents to confuse superseded assumptions with current requirements; that cause is a hypothesis. This two-model greenfield comparison with a simulated client does not prohibit asking after implementation begins. Charcoal recommends updating the requirements and affected design when an answer changes them.
 
-[Charcoal, lines 54–54](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md#L54-L54); [SWE-Clar appendix D](https://arxiv.org/html/2610.31854v1).
+[Charcoal, line 54](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md#L54); [SWE-Clar appendix D](https://arxiv.org/html/2610.31854v1).
 
-qualifies: [Complete requirements beat simulated clarification in SWE-Clar](02-communicating-with-agents.md#complete-requirements-beat-simulated-clarification-in-swe-clar) — Timing also mattered in this two-model comparison from the same study.
+qualifies: [Complete requirements beat simulated clarification in SWE-Clar](02-communicating-with-agents.md#complete-requirements-beat-simulated-clarification-in-swe-clar) — Charcoal, line 54; in the same study and models, the benefit of clarification also depended on when questions ended.
 
 ### Persona recognition is not realism
 
-Charcoal notes that ReqClarifyBench used reconstructed references and simulated users. Human persona classification reached 95.8% accuracy, while a model judge reached 91.5% accuracy on 200 annotated cases. Neither establishes real-client behavior. Ambig-SWE and SWE-Clar also used simulated users. These studies do not determine an optimal question count.
+Charcoal notes that ReqClarifyBench used reconstructed reference requirements and simulated users. Human annotators classified the simulated personas with 95.8% accuracy (κ=0.892), which checks that personas are distinguishable, not that they are realistic; the model judge reached 91.5% accuracy on 200 annotated cases. Ambig-SWE and SWE-Clar also used simulated users. Charcoal states that these studies do not establish an optimal question count or which requirement categories gain most.
 
-[Charcoal, lines 61–61](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md#L61-L61).
+[Charcoal, line 61](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md#L61).

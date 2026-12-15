@@ -1,6 +1,6 @@
 +++
 id = "charcoal-communicating-with-agents"
-title = "Communication: what agents may not ask"
+title = "Communicating with agents: outcomes, proof and what agents may not ask"
 source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md"
 kind = "research synthesis"
 date = ""
@@ -8,7 +8,7 @@ topics = ["intent", "context"]
 related = ["charcoal-planning-decisions"]
 +++
 
-# Communication: what agents may not ask
+# Communicating with agents: outcomes, proof and what agents may not ask
 
 ## Scope and currency
 
@@ -24,32 +24,32 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 ### Request evidence of the full behavior
 
-Charcoal recommends specifying the outcome and an observable check, with the constraints and decisions the code cannot reveal. Anthropic reports agents marking features complete without sufficient end-to-end testing. Practitioner testimony reinforces the distinction between plausible code and exercised behavior. Ask which checks ran and which did not; these reports are not completion-rate estimates.
+Charcoal recommends telling an agent the user outcome, a way to check the result, and the decisions and failed attempts the repository cannot reveal, and asking it to report what was and was not verified. In reviewer-reported vendor material, Anthropic’s long-running-agent experiments found that even Opus 4.5 marked features done without adequate end-to-end testing. Willison’s practitioner writing distinguishes code produced from code exercised. These accounts are not completion-rate estimates.
 
-[Charcoal, lines 9–16](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L9-L16).
+[Charcoal, lines 9–16](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L9-L16); [Anthropic's long-running-agent experiments](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents); [Willison's red/green advice](https://simonwillison.net/guides/agentic-engineering-patterns/red-green-tdd/); [Willison's working-code account](https://simonwillison.net/2025/dec/18/code-proven-to-work/).
 
 ### Specificity has task-dependent effects
 
-A small reasoning study found specificity helped smaller models most. A coding study found added detail did not reliably improve correctness, and ambiguity experiments showed mixed model-size effects. These reviewer reports concern different tasks. Charcoal recommends adding detail that resolves consequential ambiguity rather than targeting a length.
+Charcoal cites a small reasoning study in which specificity helped smaller models more, a code-generation study in which added specificity did not reliably improve correctness, and ambiguity experiments with mixed model-size effects. Its register marks all three as reviewer-reported. The studies measure different tasks, so Charcoal declines to average them into a rule and recommends adding detail that removes a consequential ambiguity rather than targeting a length.
 
-[Charcoal, lines 20–20](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L20-L20); [small reasoning study](https://arxiv.org/abs/2512.02246); [code-generation study](https://arxiv.org/abs/2602.15228); [Ambiguity experiments](https://arxiv.org/html/2507.20439).
+[Charcoal, line 20](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L20); [small reasoning study](https://arxiv.org/abs/2512.02246); [code-generation study](https://arxiv.org/abs/2602.15228); [Ambiguity experiments](https://arxiv.org/html/2507.20439).
 
 ### Tone and reasoning rituals do not reliably transfer
 
-Reviewer reports describe falling compliance as instructions accumulate. Yin et al. found rudeness often hurt but extra politeness did not reliably help; a GPT-4o quiz study differed. Structured reasoning helped a small base Qwen model but hurt an instruction-tuned variant. Charcoal favors explicit triggers, precedence and behavioral checks over stale exceptions, prestige roles and generic exhortations.
+Charcoal cites reviewer-reported results: IFScale reports declining compliance as requirements accumulate; Zheng et al. found no general factual-accuracy gain from personas; Yin et al. found rudeness often hurt and extra politeness did not reliably help, while Dobariya and Kumar found the reverse on one GPT-4o quiz set; a 2026 coding study found a reasoning prompt helped a small base Qwen model but hurt its instruction-tuned counterpart. Charcoal favors stated triggers and precedence, roles that define authority, and concrete checks over stale exceptions, prestige personas and generic advice. The ordering is Charcoal’s judgment.
 
-[Charcoal, lines 26–31](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L26-L31).
+[Charcoal, lines 24–31](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L24-L31); [IFScale](https://arxiv.org/abs/2507.11538); [Zheng et al.](https://aclanthology.org/2024.findings-emnlp.888/); [Yin et al.](https://aclanthology.org/2024.sicon-1.2/); [Dobariya and Kumar](https://arxiv.org/abs/2510.04950); [2026 coding study](https://aclanthology.org/2026.acl-srw.13/).
 
 ### Coding performance does not predict asking for clarification
 
-On Ambig-SWE, Sonnet 4, Sonnet 3.5 and Haiku 3.5 missed clarification within three turns on 44%, 81% and 97% of underspecified issues under neutral prompting. Strong prompting reduced Sonnet 4’s miss rate to 18% and Haiku’s to 66%. Qwen 3 Coder missed 100% across prompts despite comparable coding performance to Sonnet 4. Charcoal checked these bounded, simulated interactions.
+Charcoal reports that in Ambig-SWE table 2, under a neutral prompt, Sonnet 4, Sonnet 3.5 and Haiku 3.5 missed the need to clarify within the first three turns on 44%, 81% and 97% of underspecified issues. With strong encouragement to ask, Sonnet 4’s miss rate fell to 18% and Haiku 3.5’s to 66%. Qwen 3 Coder missed 100% under every prompt despite SWE-bench performance comparable to Sonnet 4. Charcoal’s register records the primary text as read; GPT-4o simulated the user, and miss rates change with prompt wording.
 
-[Charcoal, lines 36–36](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L36-L36); [Ambig-SWE table 2](https://arxiv.org/html/2502.13069v3#S4.T2); [limitations](https://arxiv.org/html/2502.13069v3#S7); [SWE-Clar](https://arxiv.org/html/2610.31854v1#S3.SS3).
+[Charcoal, line 36](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L36); [Charcoal register, line 14](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/sources.md#L14); [Ambig-SWE table 2](https://arxiv.org/html/2502.13069v3#S4.T2); [Ambig-SWE limitations](https://arxiv.org/html/2502.13069v3#S7).
 
-extends: [Investigate facts but ask about preferences](07-planning-decisions.md#investigate-facts-but-ask-about-preferences) — The three-turn window measures missed questions under different prompts, not the prevalence of missing requirements.
+extends: [Investigate facts but ask about preferences](07-planning-decisions.md#investigate-facts-but-ask-about-preferences) — Charcoal, line 36; Ambig-SWE adds model- and prompt-dependent miss rates to HumanEvalComm’s report that responses often produced code rather than questions. The three-turn window measures missed questions, not how often requirements are missing.
 
 ### Complete requirements beat simulated clarification in SWE-Clar
 
-On 100 greenfield commissions, GPT-5.6 Luna and GLM-5.3 Flash scored about 5–6% without client interaction, 39–49% with simulated clarification and 71–75% with complete requirements. Charcoal checked this comparison. A simulated client is not a human acceptance decision; the result does not establish that every ambiguity warrants interruption.
+Charcoal reports that on SWE-Clar’s 100 paid greenfield commissions, GPT-5.6 Luna and GLM-5.3 Flash scored about 5–6% without client interaction, 39–49% with simulated clarification and 71–75% with complete requirements. The chapter does not name the score’s measure. Charcoal’s register records the primary text as read. A simulated client is not a human acceptance decision, and the result does not establish that every ambiguity warrants a question.
 
-[Charcoal, lines 36–36](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L36-L36); [Ambig-SWE table 2](https://arxiv.org/html/2502.13069v3#S4.T2); [limitations](https://arxiv.org/html/2502.13069v3#S7); [SWE-Clar](https://arxiv.org/html/2610.31854v1#S3.SS3).
+[Charcoal, line 36](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L36); [Charcoal register, line 15](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/sources.md#L15); [SWE-Clar](https://arxiv.org/html/2610.31854v1#S3.SS3).
