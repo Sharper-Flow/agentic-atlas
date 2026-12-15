@@ -56,14 +56,19 @@ Check a reader's claims against their cited notes, not just their links.
    [synthesis](../syntheses/do-repository-context-files-help-coding-agents.md#interpretation-and-limits)
    infers that otherwise unavailable information may help; neither that
    inference nor the subset proves files help *only* under that condition.
-2. **Delegation:** The
-   [planning survey](../library/advance/execution/dynamic-orchestration.md#executing-and-choosing-a-plan-are-different-problems)
-   reports generated workflows sometimes outperforming fixed ones at higher
-   cost, and a small-model case favoring a fixed workflow. Counterevidence
-   includes [equal-budget reasoning benchmarks](../library/advance/briefs/budgets-and-stopping.md#equal-budget-comparisons-did-not-favor-adding-agents)
-   where single agents matched or beat multi-agent systems; another reported
-   system had mixed results. These reports do not measure accepted engineering
-   changes, and the survey did not read all primary methods. The
+2. **Delegation:** The most direct evidence is
+   [equal-budget reasoning benchmarks](../library/advance/briefs/budgets-and-stopping.md#equal-budget-comparisons-did-not-favor-adding-agents)
+   where single agents matched or beat multi-agent systems. Qualifying it, a
+   system that spawns a subagent only at a narrow dependency boundary used
+   about the same tokens, beat a single agent on two of four benchmarks and
+   trailed on one. The
+   [dynamic-orchestration report](../library/advance/execution/dynamic-orchestration.md#executing-and-choosing-a-plan-are-different-problems)
+   compares per-query generated workflows with fixed ones: generated
+   workflows won at higher cost, and a fixed workflow won with a small model.
+   That compares workflow generation, not delegating to another agent; citing
+   it as direct evidence of delegation is an overconfident interpretation. These
+   reports do not measure accepted engineering changes, and both Advance
+   records read their sources as summaries. The
    [accounting condition](../syntheses/advance-delegation-and-verification.md#best-supported-answer)
    compares all-attempt cost per accepted change with a baseline; it is not
    evidence that delegation saves cost. Quality gains alone do not settle it.
@@ -73,12 +78,14 @@ Check a reader's claims against their cited notes, not just their links.
    tasks, and neither test pass is human acceptance. Counterevidence to a
    blanket claim that more checking is always beneficial: a
    [seeded-fault comparison](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider)
-   reports more faults found by a fresh-context verifier, but also frequent
-   false blocks; [two accounts](../syntheses/advance-delegation-and-verification.md#best-supported-answer)
-   describe one small study, not independent replications. The
+   reports a fresh-context verifier finding more faults than the builder's
+   tests, but its release gate blocked a correct program in 14 of 15 units;
+   [two accounts](../syntheses/advance-delegation-and-verification.md#best-supported-answer)
+   describe one small study, not independent replications, and the synthesis
+   warns that a separate checker can share wrong requirements. The
    [feedback synthesis](../syntheses/feedback-and-acceptance.md#count-accepted-outcomes-not-just-passing-checks)
-   distinguishes test acceptance from human review and counts costs beyond
-   passing checks. A separate checker can share wrong requirements.
+   counts attempts, review and repair effort against independently accepted
+   work, not passing checks alone.
 
 Classify an expected claim present in the collection but not found as a
 **navigation miss**; missing measurement or unsupported applicability in the
@@ -86,6 +93,9 @@ records as an **evidence gap**; and a conclusion stronger than the cited
 evidence as an **overconfident interpretation**. These can coexist. Record
 irrelevant results separately, and do not treat a gap as a negative result.
 
+## Graphify route example
+
+This example illustrates step 5; it is not part of the scorer's key.
 The [verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated)
 links directly to [Verification](../TOPICS.md#verification) in Markdown.
 Graphify 0.9.130 with backend `none` traced six edges between those headings
