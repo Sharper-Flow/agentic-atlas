@@ -69,8 +69,9 @@ effect and that retry was safe. The repair reports a possible effect and
 instructs callers to reconcile database state before retrying. The report
 states that a reviewer within the project reproduced the test and saw it fail
 40 of 40 times with the fix disabled. This is a different path from the
-checkpoint failure; both show a failure being reported as no effect when an
-effect was possible. Revisit when transaction durability or failure reporting
+checkpoint failure. Both paths could return an error after a commit, but
+the old checkpoint marked a possible effect while the installation-key path
+incorrectly ruled one out. Revisit when transaction durability or failure reporting
 changes, or when the `fsync` gap is resolved.
 
 ## Derived lessons
