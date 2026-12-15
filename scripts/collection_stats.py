@@ -110,7 +110,7 @@ def collect(readme):
     ranked = sorted(((names[p.stem], topic_counts[p.stem]) for p in topics),
                     key=lambda item: (-item[1], item[0]))
     return dict(counts, topics=len(topics), sources=sources, claims=claims,
-                 questions=question_count, statuses=statuses, glossary=glossary,
+                questions=question_count, statuses=statuses, glossary=glossary,
                 hypotheses=hypotheses, examples=examples, ranked=ranked)
 
 
@@ -156,11 +156,9 @@ def status_text(c):
 
 def collection_map(c):
     dots, heads, out = [], [], []
-    def node(x, y, n, label, cols, extra=None):
+    def node(x, y, n, label, cols):
         out.append(text(x, y-48, n, 52, "n") + text(x, y-16, label))
         out.append(squares(grid(x, y, n, cols)))
-        if extra:
-            out.append(text(x, y + 12 * math.ceil(n / cols) + 28, extra))
     def arrow(x1, y1, x2, y2, label=None, lx=None, ly=None):
         length = math.hypot(x2-x1, y2-y1)
         for i in range(int(length // 5)):
