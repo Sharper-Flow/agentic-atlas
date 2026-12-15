@@ -12,11 +12,13 @@
 
 - [Tan et al., Scaling Discovery Requires Forgetting, arXiv 2610.20563](https://arxiv.org/abs/2610.20563):
   curated as [tan-2026-scaling-discovery-requires-forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md).
-  Introduces matched-budget evidence for resets and measures edits shrinking.
+  Introduces matched-budget evidence for a team combining communication with
+  resets, a same-state reset test on AHC014 matched on proposals rather than
+  spend, and measurements of edits shrinking.
 - [Cai et al., Fork-and-Flush, arXiv 2610.07447](https://arxiv.org/abs/2610.07447):
   curated as [cai-2026-fork-and-flush](../library/cai-2026-fork-and-flush.md).
   Independent matched-budget evidence across 13 tasks; corrects an
-  attribution in Breunig's transcript.
+  attribution in Breunig's slide alt text.
 - [Camassa and Shiller, Do as I Say, Not as I Do, arXiv 2605.20382](https://arxiv.org/abs/2605.20382):
   curated as [camassa-2026-instruction-induction-conflict](../library/camassa-2026-instruction-induction-conflict.md).
   Introduces controlled chat evidence that history can override instructions.
