@@ -33,9 +33,9 @@ Shared by every claim below.
   keeping only the best candidate and its score; a new agent starts with an
   empty context and the first-round instructions. Forgetting runs on a fixed
   schedule: three resets, four rounds (section 4).
-- Conditions: a single agent, parallel agents, a communicating team, and the
-  team with forgetting. Team agents communicate only through candidate commits
-  (section 3.2).
+- Conditions: table 1 compares a single agent, four parallel agents and a
+  communicating team with forgetting. A communicating team without forgetting
+  is examined separately; communication uses candidate commits (section 3.2).
 - Harness and model: the Pi agent harness with DeepSeek V4.1 Flash (section 4).
 - Tasks (table 4, appendix A): AHC014 (heuristic programming, C++; each score
   is the mean over 30 official test cases), a VLIW kernel optimization task,
@@ -43,36 +43,41 @@ Shared by every claim below.
 - Runs: three replicates per configuration per task. Figure 1 shows the best
   replicate; table 1 reports best and mean ± s.d.; headline percentages use
   the means.
-- Budget: the same total budget per configuration, set in dollars per
-  replicate (table 4; table 1 says "same total token cost"). Token counts and
-  wall-clock time per configuration are not reported.
-- Acceptance: each task's automatic score. No human review.
+- Budget: $20 per replicate per configuration, except $40 for VLIW (table 4);
+  table 1 describes the comparison as the same total token cost. Token counts
+  and wall-clock time per configuration are not reported.
+- Target and acceptance: the combined model and harness optimize automatic
+  task scores; scores are not human acceptance. Accepted-result count,
+  acceptance criteria, retries, human effort and total cost including all
+  attempts are unknown.
 - Source quality: methods and prompts are public (appendix B) and the design
   compares conditions at a matched budget. Limits: one model, one harness,
-  four tasks, three replicates, fixed schedule, no code release stated, and
-  not yet peer-reviewed.
-- Artifacts and reproduction: no code release stated; independent
-  reproduction unknown.
+  four tasks, three replicates, fixed schedule and a preprint.
+- Artifacts and reproduction: prompts are available; code and data availability,
+  artifact functionality and independent reproduction are unknown.
 
 ## Evidence
 
-### Forgetting teams beat parallel agents on three of four tasks at a matched budget
+### Communicating teams with forgetting lead all three table 1 arms
 
 - Author's claim, source and locator: forgetting improves on parallel agents
   by up to 15% and on a single agent by up to 39% (abstract). Per task, using
   table 1 means, the forgetting team against parallel and single agents:
   AHC014 +14% and +39%; VLIW −10% and −23% cycles (lower is better);
   Frontier-CS Q171 +15% and +26%; nanochat −2% bits per byte against both, a
-  small gain. The average gain over parallel agents is 10% (section 4.2).
+  small gain. The communicating team with forgetting has the best mean and
+  best run on all four tasks; parallel agents beat the single agent on three
+  (sections 4.1–4.2, table 1). The average gain over parallel agents is 10%.
 - Evidence and conditions: [evaluation setup](#evaluation-setup).
 - Source quality and rationale: see [evaluation setup](#evaluation-setup);
   three replicates leave wide uncertainty on individual tasks.
 - Independent reproduction: unknown.
 - Applicability: optimization tasks with an automatic score. Software
   engineering tasks judged by tests, review or merge are not covered.
-- Limitations and unknowns: gains shrink with each reset (table 2); parallel
-  agents kept improving on Frontier-CS (section 4.1). Cost per accepted result
-  does not apply, since no result is accepted or rejected.
+- Limitations and unknowns: gains generally, but not always, shrink across
+  resets (table 2); parallel agents kept improving on Frontier-CS (section 4.1).
+  Table 1 confounds communication with forgetting, so it cannot isolate either.
+  Cost per accepted result is unknown without acceptance counts and total cost.
 - Relations: supports
   [fork-and-flush beat single and best-of-4 runs at a matched budget](cai-2026-fork-and-flush.md#fork-and-flush-beat-single-runs-and-best-of-4-at-a-matched-budget)
   — an independent run with a different harness, model and reset design
@@ -81,18 +86,20 @@ Shared by every claim below.
 
 ### Edits and reasoning shrink as an agent's history grows, and recover after a reset
 
-- Author's claim, source and locator: pooled over replicates and binned by
-  spend, edit size fell from about 100 lines to a few lines by the fourth
-  dollar, and reasoning tokens per proposal fell to about a third. After
-  forgetting, median edits over the first ten proposals were 40 lines against
-  6 under continuation, and reasoning tokens 9.4k against 2.9k (section 5,
-  figure 5). The authors interpret this as anchoring on past attempts.
+- Author's claim, source and locator: on AHC014, pooled over replicates and
+  binned by spend, edit size fell from about 100 lines to a few lines by the
+  fourth dollar for the single agent; reasoning tokens per proposal also fell.
+  In the same-state runs behind figure 4, median edits over the first ten
+  proposals per agent were 40 lines after forgetting versus 6 under continuation,
+  and reasoning tokens 9.4k versus 2.9k (section 5, figure 5). The authors
+  interpret this as anchoring on past attempts.
 - Evidence and conditions: trajectory measurements from the runs in the
   [evaluation setup](#evaluation-setup).
 - Source quality and rationale: the measurements are direct; the anchoring
   explanation is the authors' interpretation, not a tested mechanism.
 - Independent reproduction: unknown.
-- Applicability: as for the main result.
+- Applicability: AHC014 optimization trajectories under the stated model and
+  harness; generalization to human-reviewed engineering work is unknown.
 - Limitations and unknowns: smaller edits could also reflect convergence on a
   good solution; the paper does not separate the two.
 - Relations: supports
@@ -105,8 +112,9 @@ Shared by every claim below.
 - Author's claim, source and locator: on AHC014 only, from the same plateaued
   state, 30 more proposals per agent gained 1.4–1.9% when continuing and
   4.5–9.2% after forgetting, with high variance (team 9.2 ± 6.9%, n = 3), at
-  about half the spend for the single agent and about 60% for the team
-  (section 4.3, table 3).
+  $3.44 versus $6.66 for the single agent and $15.32 versus $24.67 for
+  the team. These spends are per replicate for forgetting versus continuation;
+  proposal count, not spend, is fixed (section 4.3, table 3).
 - Evidence and conditions: a controlled same-state comparison within the
   [evaluation setup](#evaluation-setup).
 - Source quality and rationale: the strongest design in the paper, because the
@@ -119,9 +127,10 @@ Shared by every claim below.
 
 ## Findings
 
-On four optimization tasks with one model, periodic resets that keep only the
-best candidate beat continuing and parallel agents at a matched budget on
-three tasks, and edits narrow as history grows.
+On four optimization tasks with one model, a communicating team with periodic
+resets that keep only the best candidate had the best mean and best run against
+single and parallel agents on all four tasks. The comparison confounds
+communication with forgetting; AHC014 trajectories show narrowing edits.
 
 ## Hypotheses
 
