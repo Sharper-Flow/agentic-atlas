@@ -28,11 +28,15 @@ related = []
 
 ## Evidence
 
-Give each material claim its own heading so other notes can link to it.
+Give each material claim an atomic, scoped heading that makes sense as a link.
+Preserve the author's terms; attribute the claim and put its evidence and
+conditions beside it. Separate quotation, observation and interpretation.
 
-### Claim: short statement
+### [Specific claim under stated conditions]
 
-- Source and locator:
+- Author's claim, source and locator:
+- Evidence and conditions: population, task, method and result; include units,
+  baseline and comparison conditions where applicable.
 - Source quality and rationale:
 - Independent reproduction: artifacts available or functional (who ran them);
   independent attempts with original artifacts or replications without them,

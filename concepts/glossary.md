@@ -8,6 +8,20 @@ local definition. Add aliases only when their meaning is supported.
 Record a supported alias under its term as a shape like this, not a claim:
 `Alias: source term — [source record](../library/record.md#claim-heading); meaning difference`.
 
+## Term template
+
+Copy into this glossary; replace prompts with supported details and omit an
+unsupported alias.
+
+```markdown
+## [Term]
+
+[Working meaning and scope; distinguish nearby concepts.]
+
+- Evidence: link a specific source claim and locator for the meaning.
+- Alias, if supported: author's term, source claim and any difference in meaning.
+```
+
 ## Agent
 
 An AI system doing work toward a goal; distinguish the agent from the model and
