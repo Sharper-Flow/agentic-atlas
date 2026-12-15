@@ -6,8 +6,9 @@
 
 Research on how AI agents can do professional software engineering well, and on the harnesses and workflows that direct, inform, coordinate and check them. It spans the theory of agentic development, how agentic work is organized in practice, and how the systems that run agents should be designed. It treats engineering as continuous discovery of both the problem and the solution, and tries to avoid converting uncertainty into false certainty.
 
-Building or troubleshooting agents, skills, CLI or MCP tools?
-Start with [pitfalls and proposed checks](patterns/agent-pitfalls.md).
+Choosing a design for agents, skills, CLI or MCP tools? Start with
+[capability design](patterns/capability-design.md). For troubleshooting, see
+[pitfalls and proposed checks](patterns/agent-pitfalls.md).
 
 ## Purposes
 
@@ -80,28 +81,20 @@ A finished framework, a product recommendation or settled answers. The research 
 traces what went wrong in Goost, Advance and Concord, what we tried to fix
 in place and what we redesigned.
 
-The index is linked Markdown. Each topic above links to a reading guide; the
-[subject map](TOPICS.md) retains the canonical subject headings and slugs.
+- **What did the source say?** The [library](library/) holds one curated
+  note per public source, whether it’s a paper, a specification or someone
+  else’s review. Start new sources in the [inbox](inbox/intake.md), then use
+  the [source record template](library/record-template.md).
+- **What does the evidence add up to?** Atlas [syntheses](syntheses/syntheses.md)
+  compare sources. [Open questions](questions/questions.md) identify missing
+  evidence. The [glossary](concepts/glossary.md) defines shared terms.
+- **What happened in our own work?** Use the [retrospective method](docs/retrospectives.md)
+  to record [experiences](experiences/experiences.md). Browse the resulting
+  [lessons](lessons/lessons.md) and [anti-patterns](anti-patterns/anti-patterns.md).
+  [Patterns](patterns/patterns.md) propose approaches to try.
 
-The `library/` holds curated notes per upstream source. Atlas
-[syntheses](syntheses/syntheses.md) compare evidence across sources;
-[experiences](experiences/experiences.md) describe first-hand cases,
-[lessons](lessons/lessons.md) derive insights, and
-[patterns](patterns/patterns.md) offer proposals. The
-[inbox](inbox/intake.md) holds incoming material, not curated records.
-
-Start with [intake](inbox/intake.md) for public links, then use the
-[source record template](library/record-template.md) for curated research.
-[Organizing records](docs/organization.md) connects the
-[evidence rubric](docs/evidence.md), [synthesis index](syntheses/syntheses.md),
-[open questions](questions/questions.md) and [glossary](concepts/glossary.md).
-Use the [patterns index](patterns/patterns.md) for transferable proposals and
-the [retrieval guide](docs/retrieval.md) to check how well a batch can be found.
-For first-hand experience from our own prior work, use the
-[retrospective ingestion method](docs/retrospectives.md) and browse
-[experiences](experiences/experiences.md), [lessons](lessons/lessons.md) and
-[anti-patterns](anti-patterns/anti-patterns.md).
-These starter files are guides, not research findings. Cite and assess evidence,
+See [Organizing records](docs/organization.md), the [evidence rubric](docs/evidence.md)
+and the [retrieval guide](docs/retrieval.md). Cite and assess evidence,
 and name the owner who approves any decision. Do not put secrets or private
 material in this public repository, or publish third-party full texts without
 the necessary rights.
