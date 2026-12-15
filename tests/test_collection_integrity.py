@@ -10,7 +10,7 @@ SCRIPT = ROOT / "scripts/collection_integrity.py"
 
 class CollectionIntegrityTests(unittest.TestCase):
     def setUp(self):
-        self.temp = tempfile.TemporaryDirectory(dir=ROOT)
+        self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
         (self.root / "library").mkdir()
@@ -63,6 +63,14 @@ class CollectionIntegrityTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("topics must be an array of strings", result.stderr)
         self.assertIn("invalid TOML metadata", result.stderr)
+
+    def test_metadata_fences_allow_trailing_whitespace(self):
+        (self.root / "library/a.md").write_text(
+            '+++ \nid = "one"\nsource = "citation one"\n'
+            'topics = ["context"]\nrelated = []\n+++\t\n# Record\n'
+        )
+        result = self.run_check()
+        self.assertEqual(result.returncode, 0, result.stderr)
 
     def test_guide_coverage_is_advisory_and_ignores_code(self):
         (self.root / "topics/context.md").write_text(

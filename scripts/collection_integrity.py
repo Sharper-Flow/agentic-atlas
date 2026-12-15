@@ -65,13 +65,13 @@ def check(root):
         rel = path.relative_to(root)
         text = path.read_text(encoding="utf-8")
         lines = text.splitlines()
-        if not lines or lines[0].strip() != "+++":
+        fences = [i for i, line in enumerate(lines) if line.rstrip() == "+++"]
+        if len(fences) < 2 or fences[0] != 0:
             errors.append(f"{rel}: missing TOML metadata")
             continue
         try:
-            end = lines.index("+++", 1)
-            metadata = tomllib.loads("\n".join(lines[1:end]))
-        except (ValueError, tomllib.TOMLDecodeError) as exc:
+            metadata = tomllib.loads("\n".join(lines[1:fences[1]]))
+        except tomllib.TOMLDecodeError as exc:
             errors.append(f"{rel}: invalid TOML metadata: {exc}")
             continue
         for field in ("id", "source"):
