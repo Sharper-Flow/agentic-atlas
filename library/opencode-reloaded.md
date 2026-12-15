@@ -35,7 +35,8 @@ that another plugin applied. Reapplying the restriction on a refresh event
 requires readers to wait until the restriction is back. That workaround
 also fails for edits that compound: halving limits again to cover new models
 quarters the old limits. The team traces all three failures to modifying
-shared state in place: results depend on when and how often plugins run.
+shared state in place: the result depends on how many times each plugin has
+run and in what order.
 The post does not establish that released V1 users encountered these failures.
 
 ### Rebuild registries by replaying registered changes
