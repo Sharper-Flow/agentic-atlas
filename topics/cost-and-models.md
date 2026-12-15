@@ -29,7 +29,6 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - [Charcoal’s tool surface: server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - [Lost in the Middle](../library/liu-2024-lost-in-the-middle.md)
 - [Context Rot](../library/hong-2025-context-rot.md)
-- [Decision Context](../library/decision-governance/vahdat-2026-decision-context.md#the-compiled-rules-used-about-a-tenth-of-the-injected-tokens): compiled rules injected at the decision point used about a tenth of the tokens per query of graph storage or naive retrieval, outside coding; a one-time capture cost was repaid after about four queries.
 - Synthesis: [length, position and surrounding material](../syntheses/long-input-position-and-length.md) proposes comparing interventions through accepted outcomes and total cost.
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
 - [Decision Context](../library/decision-governance/vahdat-2026-decision-context.md#the-compiled-rules-used-about-a-tenth-of-the-injected-tokens): compiled rules used about a tenth of the injected tokens of naive retrieval, and capture cost was repaid after about four queries, on the authors' non-coding benchmark.

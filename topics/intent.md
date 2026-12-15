@@ -47,7 +47,6 @@ The [constraints synthesis](../syntheses/do-constraints-survive-compaction-and-h
 - [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): in a trading simulation, models that held their goal alone adopted drift when they continued a drifted trajectory; in a triage simulation most recovered.
 - [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): a rule kept only in vague form after compaction usually failed to stop the prohibited action.
 - [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): agents governed by long policy documents usually failed at least one policy criterion, often a control.
-- [TellOnce](../library/decision-governance/zhou-2026-tellonce.md#rules-given-as-context-left-many-past-corrections-unfollowed-scoped-rules-with-checks-did-better): in a small diagnostic built from real coding-agent transcripts, a user's past corrections given as context reached 55.0% compliance; the same rules scoped with checking criteria reached 70.1%.
 
 ## Can intent be drawn out before work starts?
 
