@@ -29,12 +29,14 @@ below. Measurements here are rounded; the underlying records are private.
 | Give each project its own data directory through a launcher wrapper | Concurrent sessions sharing one SQLite database hung for minutes. Related upstream reports describe concurrent-session crashes on a busy database ([opencode#21215](https://github.com/anomalyco/opencode/issues/21215)) and memory growth from mapping the database file ([#22429](https://github.com/anomalyco/opencode/issues/22429)). |
 | Run each MCP server once under a shared supervisor | Avoid one server process per session per server; one place injects credentials. |
 | Turn off OpenCode language servers and formatters | Each session started its own language servers. The 1.x formatter ran inside edits, swallowed errors, and reported a diff that did not match the file on disk. |
-| Admit test runs through a host-wide queue | Unthrottled pre-push suites drove the load average to about 45, with about 34 test workers. |
+| Admit test runs through a host-wide queue | Unthrottled pre-push suites drove the load average to about 45, with more than 30 test workers. |
 
-Each choice made sense for the version and the measurements at the time.
-Upstream never shipped per-project databases: pull requests
-[#21579](https://github.com/anomalyco/opencode/pull/21579) and
-[#8963](https://github.com/anomalyco/opencode/pull/8963) closed unmerged.
+Each choice made sense for the version and the measurements at the time. This
+note does not record which alternatives were considered. Upstream pull
+requests for per-session database sharding
+([#21579](https://github.com/anomalyco/opencode/pull/21579)) and for
+overriding the data directory
+([#8963](https://github.com/anomalyco/opencode/pull/8963)) closed unmerged.
 
 ## Example: pruning tool output multiplied cache writes
 
@@ -118,7 +120,7 @@ were 1.x behavior.
 
 The same check found two smaller discrepancies. The decision records gave a
 higher CPU count than the host had. A summary had called the plugin count
-"about a dozen"; the configuration loaded 18.
+"about a dozen"; the configuration loaded nearly 20.
 
 ## Outcome and cost
 

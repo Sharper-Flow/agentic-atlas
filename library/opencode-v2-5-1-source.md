@@ -60,7 +60,8 @@ related = ["charcoal-tool-surface"]
   `defaultCodeMode` is `tool.options?.codemode !== false`
   ([runtime.ts line 384](https://github.com/anomalyco/opencode/blob/d98c6c183c72d0f9aa66108721b2a27c04936df2/packages/core/src/tool/runtime.ts#L384)).
 - Evidence and conditions: native session and worktree tools register with
-  `codemode: { pinned: true }`
+  `codemode: true` or an options object such as `{ pinned: true }`, for
+  example `worktree_create`
   ([opencode.ts line 193](https://github.com/anomalyco/opencode/blob/d98c6c183c72d0f9aa66108721b2a27c04936df2/packages/core/src/tool/plugin/opencode.ts#L193)).
   The subagent tool registers with `codemode: false`
   ([subagent.ts line 76](https://github.com/anomalyco/opencode/blob/d98c6c183c72d0f9aa66108721b2a27c04936df2/packages/core/src/tool/plugin/subagent.ts#L76)).

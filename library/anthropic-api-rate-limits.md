@@ -41,10 +41,12 @@ related = ["anthropic-usage-limit-best-practices"]
   the vendor operates the limiter.
 - Independent reproduction: unknown. Atlas did not test the limiter.
 - Applicability: per-minute API rate limits only. The word "default" leaves
-  room for custom limits; the page publishes no variant. The page says nothing
-  about price or about subscription-plan usage limits.
+  room for custom limits; the page publishes no variant. On price, the page
+  says only that cached tokens "are billed at the cache read rate, a fraction
+  of the base input price". It says nothing about subscription-plan usage
+  limits.
 - Limitations and unknowns: the page states a rule, not measurements.
-- Relations: qualifies
-  [cached content counts less against plan limits](anthropic-usage-limit-best-practices.md#claude-plan-usage-limits-count-cached-project-content-less-not-zero)
-  — both pages describe caching, but this rule governs API rate limits and
-  that article governs plan usage limits; neither settles the other's meter.
+- Relations: none. The
+  [plan usage-limit claim](anthropic-usage-limit-best-practices.md#claude-plan-usage-limits-count-cached-project-content-less-not-zero)
+  qualifies how far this rule applies; this rule governs a different meter and
+  neither narrows nor confirms that claim.
