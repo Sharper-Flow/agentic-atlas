@@ -1,0 +1,29 @@
+# Cost and models
+
+[Subject map](../TOPICS.md#cost-and-models) — How do budgets, model choice and system design interact?
+
+Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-acceptance.md#count-accepted-outcomes-not-just-passing-checks) and the [human-supervision synthesis](../syntheses/human-supervision.md). The latter does not establish a delegation threshold: the [question of human time per independently accepted change](../questions/questions.md#when-does-another-concurrent-coding-agent-stop-saving-human-time-per-independently-accepted-change-at-equal-quality) remains open.
+
+## Delegation and operator effort
+
+- First-hand case: [delegation cutoff and coordination cost](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope). This case is distinct from the evidence gap in the supervision comparison.
+- Lesson: [count operator work](../lessons/count-operator-work.md).
+- First-hand case: [registry cost](../experiences/concord-registry-cost.md).
+- Research: [cross-model review cost and regressions](../library/code-review/xiang-2026-cross-model-code-review.md).
+
+## Context, tools and task setup
+
+- [Task briefs: outcome and proof](../library/charcoal/01-task-briefs.md)
+- [Greenfield context: the first slice](../library/charcoal/03-greenfield-context.md)
+- [Agent tooling: selection, feedback and exposure cost](../library/charcoal/10-agent-tooling.md)
+- [Charcoal’s tool surface: server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
+- [Lost in the Middle](../library/liu-2024-lost-in-the-middle.md)
+- [Context Rot](../library/hong-2025-context-rot.md)
+- [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
+- Vendor guidance: [Anthropic on feedback, agent cost and stopping](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents).
+- Proposal: [capability design costs per accepted result](../patterns/capability-design.md#trade-offs-and-cost-per-accepted-result).
+- For context-file cost, see the [scoped research question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost) and its [synthesis](../syntheses/do-repository-context-files-help-coding-agents.md).
+
+## Adjacent guides
+
+[Human supervision](human-supervision.md) · [Context](context.md) · [Orchestration](orchestration.md) · [Verification](verification.md)

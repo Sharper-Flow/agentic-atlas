@@ -1,0 +1,22 @@
+# State, concurrency and recovery
+
+[Subject map](../TOPICS.md#state-concurrency-and-recovery) — How does work persist, run in parallel and resume?
+
+For an uncertain write, compare the [MCP error contract](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors) with the [recovery proposal](../patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry). The proposal is not an observed retry guarantee.
+
+## Preserve and coordinate state
+
+- [Session compaction: preserve decisions that cannot be recovered](../library/charcoal/16-session-compaction.md)
+- [Multi-agent failures: handoffs, stopping and verification](../library/charcoal/18-multi-agent-failures.md)
+- [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
+- First-hand cases: [workflow store](../experiences/advance-workflow-store.md), [archive state disagreement](../experiences/advance-archive-state.md), [parallel migration](../experiences/concord-parallel-migration.md), [Advance to Concord](../experiences/advance-to-concord.md).
+- Lesson: [one writer per fact](../lessons/one-writer-per-fact.md).
+
+## Recover after interruption or refusal
+
+- First-hand cases: [overlapping recovery tools](../experiences/advance-recovery-tools.md), [refusals that blocked recovery](../experiences/concord-refusal-replay.md), [post-commit checkpoint](../experiences/concord-durable-acknowledgement.md).
+- Lesson: [recover after refusal](../lessons/recover-after-refusal.md).
+
+## Adjacent guides
+
+[Orchestration](orchestration.md) · [Context](context.md) · [Verification](verification.md) · [Security and trust](security-and-trust.md)
