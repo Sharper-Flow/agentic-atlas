@@ -45,8 +45,8 @@ Shared by the claims below (sections 2 and 3).
   Code-Dev (reproduce a paper; scored by gpt-5-mini as judge).
 - Budgets: iteration caps, not matched spend. Single agent 100 iterations;
   CAID manager 50 and each engineer 80, over two rounds, with 2 engineers on
-  PaperBench and 4 on Commit0. Runtime and dollar cost are reported per
-  configuration.
+  PaperBench and 4 on Commit0. Runtime and API cost, in an unstated unit,
+  are reported per configuration.
 - Not reported in the text read: the number of runs per task, retries,
   human effort, and how failed integrations were counted.
 - Source quality: limited. Same-SDK baselines and paired t-tests across tasks
