@@ -25,6 +25,13 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 - Human review roles and reviewer selection: [Microsoft review](../library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google review](../library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](../library/code-review/rigby-bird-2013-convergent-review-practices.md), and [review expertise](../library/code-review/mcintosh-2016-review-practices-software-quality.md).
 - Model review: [MapCoder](../library/code-review/islam-2024-mapcoder.md), [cross-model review](../library/code-review/xiang-2026-cross-model-code-review.md), and [Claude Code reviewer subagent](../library/code-review/claude-code-best-practices-review.md).
 
+## What should a handoff carry?
+
+- [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md): typed audience fields prevented leaks that prose summaries caused.
+- [When "Must" Becomes "Maybe"](../library/intent/sun-2026-must-becomes-maybe.md): ownership deferral and multihop compression weakened blockers; direct state kept them.
+- [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): passing a drifted history can pass on the drift.
+- Synthesis: [do constraints survive compaction and handoff?](../syntheses/do-constraints-survive-compaction-and-handoff.md)
+
 ## What happens when guards and control flow interact?
 
 - [Python SDK parallel input checks](../library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)

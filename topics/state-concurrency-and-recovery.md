@@ -13,6 +13,10 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - First-hand case: [OpenCode host tuning across a major upgrade](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lesson: [one writer per fact](../lessons/one-writer-per-fact.md).
 
+## What a summary keeps
+
+- [Benchmarks Are Surprisingly Compaction-Friendly](../library/intent/salle-2026-benchmarks-compaction-friendly.md): work kept on disk survives compaction; rules stated only in conversation erode with each compaction.
+
 ## Recover after interruption or refusal
 
 - [Interruption timing](../library/human-supervision/bailey-iqbal-interruption-timing.md) reports shorter resumption lag at previously identified low-workload boundaries in prescribed tasks.

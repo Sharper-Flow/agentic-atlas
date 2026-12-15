@@ -11,6 +11,13 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 - [Context quality: judge what an agent receives](../library/charcoal/17-context-quality-cafes.md)
 - [CAFE(S)](../library/houck-2026-cafes-context-quality.md)
 
+## Do prohibitions hold after compaction or handoff?
+
+- [Governance Decay](../library/intent/chen-2026-governance-decay.md): an in-context "operator" notice defeated pinned rules in some runs, and an optimized injection aimed at the summarizer raised violation to 65% in one model.
+- [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md) and [When "Must" Becomes "Maybe"](../library/intent/sun-2026-must-becomes-maybe.md): handoffs leak or act once boundaries and blockers lose their force.
+- [Omission Constraints Decay](../library/intent/gamage-2026-omission-constraints-decay.md): prohibitions decayed while requirements held, so monitoring required outputs alone could miss the failure.
+- [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): agents obeyed in-environment requests that the governing policy forbade.
+
 ## Adjacent guides
 
 [Context](context.md) · [Decision governance](decision-governance.md) · [Verification](verification.md) · [State, concurrency and recovery](state-concurrency-and-recovery.md)
