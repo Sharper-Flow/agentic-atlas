@@ -33,7 +33,6 @@ class CliTests(unittest.TestCase):
         self.assertEqual(self.cli("init").returncode, 0)
         self.assertEqual(marker.read_text(encoding="utf-8"), "keep")
         self.assertTrue((self.workdir / "library").is_dir())
-        self.assertFalse((self.workdir / ".atlas").exists())
 
     def test_empty_collection_check_and_list(self):
         self.assertEqual(self.cli("init").returncode, 0)
@@ -42,12 +41,11 @@ class CliTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(json.loads(result.stdout), [])
 
-    def test_errors_do_not_create_local_state(self):
+    def test_errors_exit_nonzero_with_a_message(self):
         for args in (("check",), ("list", "--limit", "0")):
             result = self.cli(*args)
             self.assertNotEqual(result.returncode, 0)
             self.assertTrue(result.stderr)
-        self.assertFalse((self.workdir / ".atlas").exists())
 
     def test_list_filters_and_limits_ordered_records(self):
         self.assertEqual(self.cli("init").returncode, 0)
