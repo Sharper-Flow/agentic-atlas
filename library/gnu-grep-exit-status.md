@@ -5,7 +5,7 @@ source = "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html"
 kind = "documentation"
 date = ""
 topics = ["verification"]
-related = []
+related = ["cli-interface-guidelines"]
 +++
 
 # GNU grep exit status
@@ -27,5 +27,6 @@ grep implementations may use error statuses above 2.
 This vendor manual is authoritative for the documented GNU grep contract, not
 an observed run. Applicability to other commands or grep implementations is
 partial or unknown. Executable artifact availability, functional status and
-independent reproduction are unknown. No comparative result or claim relation
-is established.
+independent reproduction are unknown. No comparative result is established.
+This claim qualifies [the CLI guidelines' exit-code recommendation](cli-interface-guidelines.md#cli-guidelines-recommend-success-and-failure-exit-codes)
+— section 2.3; a no-match status is nonzero but not a failure.

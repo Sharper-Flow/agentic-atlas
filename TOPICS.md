@@ -65,6 +65,9 @@ and the [glossary](concepts/glossary.md) alongside this map.
 
 `orchestration` — How is work split, coordinated and adapted?
 
+- [Anthropic on workflows and agents](library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents)
+- [Anthropic on framework abstraction](library/anthropic-building-effective-agents.md#anthropic-cautions-that-framework-abstraction-can-hide-prompts-and-invite-complexity)
+- [Choosing an agent](patterns/capability-design.md#agent)
 - [Foundation order: settle constraints before they invalidate work](library/charcoal/04-foundation-order.md)
 - [Research and elicitation: carry answers into the specification](library/charcoal/08-research-and-elicitation-loops.md)
 - [Constraints by role: design choices and local obligations](library/charcoal/12-constraints-by-role.md)
@@ -97,6 +100,11 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 See the [feedback and acceptance synthesis](syntheses/feedback-and-acceptance.md)
 and the [open question](questions/questions.md#how-are-results-independently-checked-and-escalated).
 
+- [CLI output guidance](library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams)
+- [CLI exit-code guidance](library/cli-interface-guidelines.md#cli-guidelines-recommend-success-and-failure-exit-codes)
+- [CLI interactivity guidance](library/cli-interface-guidelines.md#cli-guidelines-recommend-noninteractive-input-behavior)
+- [Choosing a CLI tool](patterns/capability-design.md#cli-tool)
+- [Choosing an MCP tool](patterns/capability-design.md#mcp-tool)
 - [Task briefs: name the outcome and its proof](library/charcoal/01-task-briefs.md)
 - [Architecture documentation: explain where to change and what must remain true](library/charcoal/06-architecture-documentation.md)
 - [Research and elicitation: carry answers into the specification](library/charcoal/08-research-and-elicitation-loops.md)
@@ -128,6 +136,7 @@ and the [open question](questions/questions.md#how-are-results-independently-che
 
 `information-organization` — How do naming and hierarchy support navigation?
 
+- [Choosing a skill](patterns/capability-design.md#skill)
 - [Repository structure: make the root a map, not a manual](library/charcoal/05-repository-structure.md)
 - [Architecture documentation: explain where to change and what must remain true](library/charcoal/06-architecture-documentation.md)
 - [Plans versus durable docs: keep knowledge with a continuing use](library/charcoal/14-plans-versus-durable-docs.md)
@@ -171,6 +180,8 @@ See [accepted outcomes versus passing checks](syntheses/feedback-and-acceptance.
 - [Lost in the Middle](library/liu-2024-lost-in-the-middle.md)
 - [Context Rot](library/hong-2025-context-rot.md)
 - [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
+- [Anthropic on agent cost and stopping](library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents)
+- [Capability design costs](patterns/capability-design.md#trade-offs-and-cost-per-accepted-result)
 - Cases: [registry cost](experiences/concord-registry-cost.md),
   [delegation cutoff and coordination cost](experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope).
 - Lesson: [count operator work](lessons/count-operator-work.md).
