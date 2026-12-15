@@ -6,6 +6,14 @@ private material in either directory. Link to originals and preserve their
 provenance; do not publish third-party full texts without the necessary rights.
 Nothing in `inbox/` is a curated record.
 
+Separate research from [product records](../README.md#what-you-will-not-find)
+before writing even an inbox note. For example, if a team compares two retrieval
+methods and picks one for a release, record the comparison, conditions and limits
+here. Leave the release plan, architecture spec and progress reports in the
+product's repository; if it has none yet, return them to the product owner
+rather than storing them here. A design document alone shows what a team
+proposed, not what it implemented.
+
 For first-hand experience from our own prior work, use the
 [retrospective ingestion method](retrospectives.md); public research, including
 a third-party repository, follows [source intake](../inbox/intake.md).
@@ -48,6 +56,12 @@ record in the matching reading guides in `topics/`, not in the root map. Use
 In the body use directed [claim relations](evidence.md#claim-relations) with
 links and reasons; IDs alone do not provide navigable context.
 
+Group links by the question each record helps answer. Reuse the matching
+subject heading in guides and indexes. If none fits, add a subject heading,
+not a project name or batch date. Name projects when attributing evidence.
+Keep a batch's links and dispositions in its `inbox/` note rather than copying
+them under a new heading.
+
 Separate quotations and observations in **Evidence**, with page, section,
 timestamp or other source locators, from interpretation. For each claim assess
 the strength of its sources and explain the rationale, limitations and whether
@@ -55,8 +69,9 @@ it has been independently reproduced. Mark unknowns and evidence gaps rather
 than assuming reproduction. Use the [claim rubric](evidence.md#claim-rubric)
 and record temporal scope and stale triggers as described there.
 
-Keep findings, hypotheses, proposals and decisions distinct. A decision requires
-evidence and approval by the owner of the relevant domain; identify both.
+Keep findings, hypotheses, proposals and attributed decisions distinct. When
+recording a decision from prior work, identify its evidence and approval by the
+owner of the relevant domain.
 Where relevant, walk whole scenarios through a proposal and record cost and
 quality against the accepted result, not merely an attempt. Omit inapplicable
 body sections; these are not additional metadata fields. Do not invent sources,
@@ -80,5 +95,7 @@ and verify that citations, claims and relationships are supported by the
 sources. Report unresolved ambiguity. If you use Graphify, rerun its update
 after changing notes; see the
 [README](../README.md) for navigation and optional tools.
+For each changed reading guide, check that a reader can reach the curated
+evidence through a subject question without knowing a project or batch name.
 Read changed sections in isolation using the
 [writing checklist](writing.md#section-isolation-check).
