@@ -21,6 +21,72 @@ research finding nor an owner-approved decision.
 
 Add each note under a heading named for its subject map heading.
 
+### Context
+
+- [A stale permission in the instruction mirror](advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror).
+- [A code-map pilot designed, not run](advance-retrieval-organization-and-code-map.md#example-a-pilot-design-not-a-pilot-result).
+- [Intent contract elicitation](advance-intent-contract-elicitation.md).
+
+### Intent
+
+- [Gap finding and its uncertainty](advance-intent-gap-finding.md).
+- [Intent contract elicitation](advance-intent-contract-elicitation.md).
+- [Brownfield start](advance-intent-brownfield-start.md).
+- [Ownership and silence](advance-intent-ownership-and-silence.md).
+- [Question flow and later qualification](advance-intent-question-flow.md#reports-and-later-qualification).
+- [Foundational questions and changing design](advance-questions.md).
+
+### Decision governance
+
+- [Governance design: authority and an inconsistent schema](advance-governance-design.md).
+- [Agreements on bounded authority and promotion](advance-agreements.md#example-bounded-authority-and-promotion).
+- [Ownership and silence](advance-intent-ownership-and-silence.md).
+
+### Orchestration
+
+- [Execution design: routes, integration and recovery](advance-execution-design.md).
+- [Question flow](advance-intent-question-flow.md).
+- [Hypotheses and disconfirmers](advance-hypotheses.md#hypotheses-and-disconfirmers).
+
+### Verification
+
+- [Design walks expose composition conflicts](advance-checks-design-walks.md#example-combining-proposals-exposes-conflicts).
+- [Fourteen walkthrough cases](advance-checks-walkthrough-cases.md).
+- [Gap finding](advance-intent-gap-finding.md).
+- [Execution design](advance-execution-design.md).
+
+### Information organization
+
+- [Code-map selection and unrun pilot](advance-retrieval-organization-and-code-map.md).
+- [Foundation and stale instruction mirror](advance-foundation.md).
+
+### State, concurrency and recovery
+
+- [Execution design: uncertain effects](advance-execution-design.md#recovery-and-effect-uncertainty).
+- [Crash and resume walkthrough](advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment).
+- [Design composition conflicts](advance-checks-design-walks.md).
+
+### Cost and models
+
+- [Restricting the omp tool set](advance-harness-baseline.md#example-restricting-the-omp-tool-set).
+- [Budget exhaustion walkthrough](advance-checks-walkthrough-cases.md#8-search-investigation-exhausts-its-budget).
+- [Architecture context budget and cost of correctness](advance-architecture-design.md#context-budget-and-the-cost-of-correctness).
+
+### Security and trust
+
+- [A local gate changes the trust boundary](advance-checks-design-walks.md#example-a-local-gate-changes-the-trust-boundary).
+- [Check integrity walkthrough](advance-checks-walkthrough-cases.md#6-rejected-rate-limiter-and-check-integrity).
+- [Brownfield start](advance-intent-brownfield-start.md).
+
+### Adoption
+
+- [Brownfield start](advance-intent-brownfield-start.md).
+- [Architecture as a map, not a decision](advance-architecture-design.md#reading-the-architecture-as-a-map-not-a-decision).
+
+### The landscape
+
+- [omp first-request baseline](advance-harness-baseline.md).
+
 ## Template
 
 Copy into a new note; replace prompts with evidence or mark unknown. Add
