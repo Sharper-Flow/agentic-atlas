@@ -30,7 +30,9 @@ Whether these approaches improve [accepted results](../concepts/glossary.md#acce
 - Revisit triggers: an evaluation on proprietary or non-Python code that
   reports success and cost; a test of opt-in versus always-loaded files; a
   measurement method for
-  [CAFE(S)](../library/houck-2026-cafes-context-quality.md#cafes-defines-context-quality-and-is-not-a-measurement-system).
+  [CAFE(S)](../library/houck-2026-cafes-context-quality.md#cafes-defines-context-quality-and-is-not-a-measurement-system)
+  that can distinguish the effects of context files. [AX](../library/fu-2026-agent-experience-context-health.md#ax-rates-observed-session-friction-in-four-dimensions-but-does-not-assess-security)
+  rates friction across a session, not the contribution of a particular file.
 
 ## Sources and dependencies
 

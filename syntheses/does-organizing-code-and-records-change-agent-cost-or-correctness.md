@@ -52,6 +52,7 @@ No study here measures cost per accepted change.
 - The [Gloaguen et al. evaluation](../library/gloaguen-2026-evaluating-agents-md.md#evaluation-setup)
   and its [synthesis](do-repository-context-files-help-coding-agents.md)
   cover always-loaded context files, a related organization aid.
+- [Fu et al.'s scenario](../library/fu-2026-agent-experience-context-health.md#every-intended-defect-run-processed-more-tokens-than-the-single-clean-run) changes the content supplied rather than only its organization. Its 12 single executions are adjacent evidence, not a sixth fixed-content comparison.
 
 ## Agreement and conflict
 
@@ -84,6 +85,7 @@ No study here measures cost per accepted change.
   and file), the mechanism (agent reading against a ranking step) and the
   measure (steps against recall of the patched files) all differ. Both
   results can hold.
+- **Changed content.** Fu et al.'s eleven intended context-defect runs all processed more tokens than the single clean run, but their interventions and recovery dialogue differed, and processed tokens are not billed cost. All passed the numerical-estimate check; differences in an unadjudicated checklist do not establish correctness differences. Unlike the organization studies, this scenario changes the supplied information, so it does not isolate a layout effect.
 - **Names.** Both name studies found that removing descriptive names lowered
   summary scores; in Le et al. this held for intent-rich classes, not for
   competitive code whose names were already short.
@@ -115,6 +117,7 @@ Related: [repository context files](../questions/questions.md#when-do-repository
 ## Revisions
 
 - 2026-12-15: created from the first Information organization batch.
+- 2026-12-15: added Fu et al. as adjacent changed-content evidence, not a fixed-content comparison.
 - 2026-12-15: self-review corrected RepoRepair's documentation cost, which
   the paper does report per issue, and narrowed the misleading-names
   summary to match Le et al.'s qualification.

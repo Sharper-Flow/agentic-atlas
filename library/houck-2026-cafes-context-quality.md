@@ -5,7 +5,7 @@ source = "Houck, B., Kanat-Alexander, M., Kalliamvakou, E., Storey, M.-A., Forsg
 kind = "position article"
 date = "2026-09-24"
 topics = ["context", "security-and-trust", "intent"]
-related = ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "ganeriwal-2026-meta-precomputed-context-files"]
+related = ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "ganeriwal-2026-meta-precomputed-context-files", "fu-2026-agent-experience-context-health"]
 +++
 
 # CAFE(S): Your Agent Is Only As Good As Its Context
@@ -20,8 +20,7 @@ related = ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "ganeriwal-20
   Locators below name tables or describe the passage; page numbers are unknown.
 - Version, model, harness, task and environment: none; the article is
   model- and harness-neutral by design.
-- Stale triggers: a published CAFE(S) measurement method, which the authors
-  name as future work.
+- Stale triggers: a validated CAFE(S) measurement method. [Fu et al.'s AX instrument](fu-2026-agent-experience-context-health.md#ax-rates-observed-session-friction-in-four-dimensions-but-does-not-assess-security), which shares Houck as an author, proposes an exploratory score for four of the five properties; its validity is not established, so this record's claims stand.
 - Topics: [Context](../TOPICS.md#context),
   [Security and trust](../TOPICS.md#security-and-trust),
   [Intent](../TOPICS.md#intent).
@@ -51,7 +50,7 @@ related = ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "ganeriwal-20
 - Applicability: any harness or team that assembles context for an agent.
 - Limitations and unknowns: it does not say how to score the properties, so it
   cannot by itself show that one context is better than another.
-- Relations: none.
+- Relations: extended by [AX's scoring proposal](fu-2026-agent-experience-context-health.md#ax-rates-observed-session-friction-in-four-dimensions-but-does-not-assess-security) — Fu et al. sections 1 and 3.1; it adds a rubric-guided score for clarity, actionability, fidelity and efficiency, excluding security. Shared authorship and framework make it the authors' own extension, not independent validation.
 
 ### Five properties judge assembled context: clarity, actionability, fidelity, efficiency and security
 

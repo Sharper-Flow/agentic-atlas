@@ -26,6 +26,7 @@ Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per a
 
 ## Context, tools and task setup
 
+- [Freehand](../library/the-landscape/zeng-2026-freehand-paper.md#the-45-percent-cost-claim-is-a-ratio-of-setting-means) reports lower list-price benchmark cost against first-party harnesses. Incomplete baseline telemetry, which the authors say understates baseline cost, and the choice of aggregation leave the exact reduction uncertain.
 - [One SWE-bench submission](../library/swe-bench-2026-mini-gemini-run.md#call-averages-depend-on-the-denominator-and-missing-attempts): 39.03 recorded calls per suite item or 44.25 per listed attempt. Neither is a price.
 - [TokenEconomizer](../library/li-2026-tokeneconomizer.md#early-tasks-could-cost-more-than-the-default): savings over a sequence can hide higher initial costs. [Isolated savings did not add up](../library/li-2026-tokeneconomizer.md#the-combined-saving-was-smaller-than-the-sum-of-isolated-savings) to the measured combined saving.
 - [Task briefs: outcome and proof](../library/charcoal/01-task-briefs.md)
@@ -40,6 +41,7 @@ Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per a
 - [Context Rot](../library/hong-2025-context-rot.md)
 - Synthesis: [length, position and surrounding material](../syntheses/long-input-position-and-length.md) proposes comparing interventions through accepted outcomes and total cost.
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
+- [AX scenario](../library/fu-2026-agent-experience-context-health.md#every-intended-defect-run-processed-more-tokens-than-the-single-clean-run): on one data-analysis task with one run per condition, eleven intended defect runs processed more tokens than the clean run, but processed tokens include cache reads and are not bills or time.
 - [Decision Context](../library/decision-governance/vahdat-2026-decision-context.md#the-compiled-rules-used-about-a-tenth-of-the-injected-tokens): compiled rules used about a tenth of the injected tokens of naive retrieval, and capture cost was repaid after about four queries, on the authors' non-coding benchmark.
 - Vendor guidance: [Anthropic on feedback, agent cost and stopping](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents).
 - Proposal: [capability design costs per accepted result](../patterns/capability-design.md#trade-offs-and-cost-per-accepted-result).
