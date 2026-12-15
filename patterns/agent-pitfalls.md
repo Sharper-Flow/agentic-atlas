@@ -95,10 +95,13 @@ contract.
 
 ## MCP: an error response is mistaken for a safe retry
 
-**Why.** The Model Context Protocol (MCP) 2025-11-25 tools specification
-distinguishes [two error channels](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors):
+**Why.** The Model Context Protocol (MCP) tools specifications for
+[2025-11-25](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
+and [2026-07-28](../library/mcp-2026-07-28.md#error-channels-and-additional-input-results-have-different-meanings)
+distinguish two error channels:
 JSON-RPC protocol errors and tool results with `isError: true`. Neither
-channel alone proves whether a write took effect.
+channel alone proves whether a write took effect. The newer version's
+`input_required` result asks for more input; it is not either error.
 
 **Do now.** Inspect the error channel and tool-specific contract. Correct an
 invalid request only when authorized. After a timeout or uncertain write,
