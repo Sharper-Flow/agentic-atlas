@@ -53,7 +53,7 @@ For peak context versus cost per accepted change, see the [delegation and verifi
 ## What survives a handoff or compaction?
 
 - [Session compaction](../library/charcoal/16-session-compaction.md)
-- Practitioner position: Cognition's [Don't Build Multi-Agents](../library/orchestration/cognition-2025-dont-build-multi-agents.md) argues for sharing full agent traces rather than messages, without measurements.
+- Practitioner position: Cognition's [Don't Build Multi-Agents](../library/orchestration/cognition-2025-dont-build-multi-agents.md) argues for sharing full agent traces, not just individual messages, without measurements.
 - Original studies: [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) separates score stability from missed constraints; [Governance Decay](../library/chen-2026-governance-decay.md) measures rule survival and behavior in synthetic cases.
 - First-hand cases: [instruction budget](../experiences/goost-instruction-budget.md), [truncated report](../experiences/advance-report-truncation.md), [resume context](../experiences/concord-resume-context.md), and [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [preserve executable instructions](../lessons/preserve-executable-instructions.md) and [restore working state](../lessons/restore-working-state.md).
