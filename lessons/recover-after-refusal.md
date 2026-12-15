@@ -4,7 +4,7 @@ Topics: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-rec
 
 ## Insight and context
 
-A refusal or guard must preserve its safety boundary without trapping the next
+A [refusal](../concepts/glossary.md#refusal) or guard must preserve its safety boundary without trapping the next
 ordinary operation. Recovery needs a route that does not require the failed
 component, and must not depend on a bypass of the refusal. These cases describe
 historical 2026 boundaries, not current implementations.
@@ -17,7 +17,7 @@ querying the poisoned workflow it needed to recover; the
 read disk first on that path. Separately, the
 [recovery-tool summary](../experiences/advance-recovery-tools.md#example-operators-chose-among-overlapping-repair-tools)
 reports ten overlapping tools and a narrower replacement, with operations
-readiness pending. It does not show reduced operator effort.
+readiness pending. It does not show reduced [operator](../concepts/glossary.md#operator) effort.
 
 In [Goost](../experiences/goost-loop-guard.md#example-a-repetition-guard-gave-way-to-narrower-failure-tracking),
 the [removal commit](https://github.com/JRedeker/goost/commit/c82987ec98555b8914fc51034659e01ab2536d3a)
@@ -26,12 +26,12 @@ guard idea itself was unsuitable remain unknown.
 [Concord's refusal repair](../experiences/concord-refusal-replay.md#example-refusal-left-a-replayable-pending-task)
 instead retained the refusal while clearing replayable pending parts; its
 [probe](https://github.com/Sharper-Flow/concord/pull/1865) reported that
-follow-up prompts completed without creating a worker.
+follow-up prompts completed without creating a [worker](../concepts/glossary.md#worker).
 The [dispatch timeout case](../experiences/concord-dispatch-timeout-replay.md#example-a-timeout-replayed-an-already-consumed-native-subtask)
 adds an upstream trigger: preventing the replay did not itself repair persisted
 session history.
 
-In Concord's [stale-registry case](../experiences/concord-refusal-replay.md#example-a-stale-registry-blocked-its-own-recovery),
+In [Concord](../concepts/glossary.md#goost-advance-and-concord)'s [stale-registry case](../experiences/concord-refusal-replay.md#example-a-stale-registry-blocked-its-own-recovery),
 [issue 1408](https://github.com/Sharper-Flow/concord/issues/1408) reported a
 check that refused every workflow action on a work item, including the contract
 replacement its own refusal named as recovery. The

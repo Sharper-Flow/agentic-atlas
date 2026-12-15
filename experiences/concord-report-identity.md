@@ -4,7 +4,7 @@ Topics: [Orchestration](../TOPICS.md#orchestration), [Verification](../TOPICS.md
 
 ## Context
 
-Concord dispatches workers with a packet that carries four opaque identity
+[Concord](../concepts/glossary.md#goost-advance-and-concord) dispatches [workers](../concepts/glossary.md#worker) with a packet that carries four opaque identity
 fields: attempt ID, lane ID, lane version and lane digest. Until September
 2026, a worker's report had to copy those fields exactly, and the core required
 byte equality to admit the report. Evidence was checked on 2026-12-15 UTC.

@@ -4,7 +4,7 @@ Topics: [Context](../TOPICS.md#context), [Information organization](../TOPICS.md
 
 ## Context
 
-In January 2026, Goost shortened `goost_instructions.md`, the instruction file
+In January 2026, [Goost](../concepts/glossary.md#goost-advance-and-concord) shortened `goost_instructions.md`, the instruction file
 its agents loaded, and its successor proposal, Advance, adopted terse
 instructions as a design rule. Commit dates are UTC. The agent environment,
 acceptance criteria and who applied them are unknown. Evidence was checked on
@@ -46,7 +46,7 @@ The parent snapshot contains 868 newline characters and the changed snapshot
 244. GitHub reports 125 added and 749 removed lines for the file, and
 868 − 749 + 125 = 244, so the diff agrees with 868, not the 886 stated in the
 commit and the Advance README. The cause of the discrepancy is unknown. The
-reduction is about 72% under either baseline. Line counts do not measure
+reduction is about 72% under either [baseline](../concepts/glossary.md#baseline). Line counts do not measure
 tokens, and no cited test or run checks the assertion that behaviors were
 preserved.
 

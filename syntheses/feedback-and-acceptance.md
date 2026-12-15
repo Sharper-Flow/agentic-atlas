@@ -2,7 +2,7 @@
 
 ## Best-supported answer
 
-Feedback can help an agent repair a defect without establishing that the
+[Feedback](../concepts/glossary.md#implementation-feedback) can help an agent repair a defect without establishing that the
 result meets the requirement. A useful check must reach the agent, distinguish
 the right behavior from the wrong one and cover the risk that matters.
 Those are three different claims. The studies below use different tasks,
@@ -40,7 +40,7 @@ not how often it occurs in other projects.
 
 [Jain’s Java experiment](../library/jain-2026-harness-cost.md#a-bundled-harness-improved-observed-luna-acceptance-but-not-sol-acceptance)
 reports 3/10 to 10/10 accepted runs for a cost-optimized model; a frontier
-model scored 10/10 with or without the harness. Contracts, examples and
+model scored 10/10 with or without the [harness](../concepts/glossary.md#harness). Contracts, examples and
 feedback changed together. Acceptance required startup and all 178 external
 tests. Jain’s [estimated API cost per attempt](../library/jain-2026-harness-cost.md#per-attempt-estimates-rose-with-the-harness)
 excludes the work to build, review and maintain the harness.
@@ -57,7 +57,7 @@ repair effort against independently accepted work.
 Topics: [Verification](../TOPICS.md#verification), [Cost and models](../TOPICS.md#cost-and-models).
 
 The [original-source follow-up](../inbox/charcoal.md#original-source-follow-up)
-records what Atlas checked directly. Charcoal’s chapters interpret some of the
+records what Atlas checked directly. [Charcoal](../concepts/glossary.md#charcoal)’s chapters interpret some of the
 same studies: two accounts of the Java harness comparison still describe one
 experiment. The [Charcoal register](../library/charcoal/sources.md) records
 Charcoal’s own check depth. Reading either account is not reproduction.

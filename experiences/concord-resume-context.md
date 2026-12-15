@@ -4,7 +4,7 @@ Topics: [Context](../TOPICS.md#context), [State, concurrency and recovery](../TO
 
 ## Context
 
-From August to November 2026 and in subsequent amendments, Concord changed what agents could recover when
+From August to November 2026 and in subsequent amendments, [Concord](../concepts/glossary.md#goost-advance-and-concord) changed what agents could recover when
 resuming work, balancing bounded context against access to evidence, plans
 and next actions. Acceptance criteria and who applied them are unknown. The
 pull-request examples describe Concord at the time of each change; the

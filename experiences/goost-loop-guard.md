@@ -4,7 +4,7 @@ Topics: [Orchestration](../TOPICS.md#orchestration), [State, concurrency and rec
 
 ## Context
 
-In January 2026, Goost, an OpenCode plugin and instruction set, tried two
+In January 2026, [Goost](../concepts/glossary.md#goost-advance-and-concord), an [OpenCode](../concepts/glossary.md#opencode) plugin and instruction set, tried two
 responses to agents that repeated themselves: an automatic guard that aborted
 repetitive responses, and instructions for multi-phase commands. The apply
 command those instructions tightened had treated its invocation as contract

@@ -5,7 +5,7 @@ Topics: [Context](../TOPICS.md#context), [Orchestration](../TOPICS.md#orchestrat
 ## Insight and context
 
 Shorter instructions can reduce context load, but length is not a behavioral
-contract. Before compressing a workflow, identify the branches, handoffs and
+contract. Before compressing a workflow, identify the branches, [handoffs](../concepts/glossary.md#handoff) and
 failure responses an agent must execute; compare behavior at those boundaries.
 
 ## Observations and explanation
@@ -16,7 +16,7 @@ removed repeated content and asserted that critical behaviors were preserved. It
 show a much shorter file, but no cited behavioral comparison; even the
 reported baseline line count differs from the snapshot.
 
-Advance's [research templates](../experiences/advance-research-templates.md#example-research-delegation-failed-after-template-compression)
+[Advance](../concepts/glossary.md#goost-advance-and-concord)'s [research templates](../experiences/advance-research-templates.md#example-research-delegation-failed-after-template-compression)
 and [task loop](../experiences/advance-task-loop.md#example-softened-continuation-followed-by-explicit-loop-restoration)
 report delegation failure and early stops after instructions changed.
 The projects restored specific instructions, but did not establish controlled

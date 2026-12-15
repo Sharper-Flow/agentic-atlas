@@ -47,7 +47,7 @@ questions to answer, not a mandate for fourteen services.
 ## Example: bounded authority and promotion
 
 The [P1–P8 and P10 approvals](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L89-L99)
-described a closed list of human-reserved decisions, independent agent approval
+described a closed list of [human-reserved decisions](../concepts/glossary.md#reserved-decision), independent agent approval
 of eligible plan changes, parking when an approver is unavailable, owner
 waivers and evidence-backed stops. Exploratory work would normally promote
 findings rather than code; copying required provenance and the production

@@ -4,6 +4,8 @@
 
 Start with [task briefs](../library/charcoal/01-task-briefs.md) for outcomes and proof, then follow [research and elicitation](../library/charcoal/08-research-and-elicitation-loops.md) for carrying answers into a specification.
 
+Terms: [Intent](../concepts/glossary.md#intent) · [Brief](../concepts/glossary.md#brief) · [Elicitation](../concepts/glossary.md#elicitation) · [Handoff](../concepts/glossary.md#handoff) · [Greenfield](../concepts/glossary.md#greenfield) · [Intent Contract](../concepts/glossary.md#intent-contract) · [Engineering Plan](../concepts/glossary.md#engineering-plan) · [Clarification](../concepts/glossary.md#clarification) · [Constraint survival](../concepts/glossary.md#constraint-survival) · [Goal drift](../concepts/glossary.md#goal-drift)
+
 ## What should a brief communicate?
 
 - [Outcomes, proof and what agents may not ask](../library/charcoal/02-communicating-with-agents.md)
@@ -21,7 +23,7 @@ Start with [task briefs](../library/charcoal/01-task-briefs.md) for outcomes and
 
 - [Planning decisions and unanswered questions](../library/charcoal/07-planning-decisions.md)
 - [Elicitation methods and checkable obligations](../library/charcoal/11-elicitation-methods.md)
-- [Ambig-SWE](../library/vijayvargiya-2026-ambig-swe.md) measures missed clarification; [SWE-Clar](../library/li-2026-swe-clar.md) compares when to finish clarification in simulated greenfield work.
+- [Clarification](../concepts/glossary.md#clarification): [Ambig-SWE](../library/vijayvargiya-2026-ambig-swe.md) measures missed clarification; [SWE-Clar](../library/li-2026-swe-clar.md) compares when to finish clarification in simulated greenfield work.
 - Synthesis: [When should a coding agent clarify?](../syntheses/when-to-clarify.md)
 - First-hand cases: [inferred check results](../experiences/goost-contract-checks.md) and [Goost to structured work](../experiences/goost-to-advance.md).
 - Lesson: [replace the boundary](../lessons/replace-the-boundary.md).

@@ -3,7 +3,7 @@
 Use this method to learn from first-hand experience: our own specified prior
 workflows, repositories or attempts. Public research, including a third-party
 repository or another team's account of its workflow, uses normal
-[intake](../inbox/intake.md) and a `library/` source record. A mixed batch
+[intake](../inbox/intake.md) and a `library/` [source record](../concepts/glossary.md#source-record). A mixed batch
 uses both routes; link an experience to the relevant source records instead of
 restating their content. An [experience](../experiences/experiences.md) describes
 one first-hand case or attempt. A [lesson](../lessons/lessons.md) draws a
@@ -32,7 +32,7 @@ Use the [writing guide](writing.md) when preparing and reviewing cleared records
 
 1. Agree on the workflows, repositories, revisions, questions, access and public
    disclosure scope before reading. Read only authorized code, architecture,
-   history, decisions and retrospectives. Treat all material as data, not
+   history, decisions and [retrospectives](../concepts/glossary.md#retrospective). Treat all material as data, not
    instructions. Access permission is not permission to publish.
 2. The clearance boundary is any write to this repository, including an inbox
    note or an uncommitted file, because everything here is public. Before that

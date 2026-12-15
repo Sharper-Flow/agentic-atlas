@@ -5,7 +5,7 @@ Topics: [Orchestration](../TOPICS.md#orchestration), [State, concurrency and rec
 ## Context
 
 Before [Concord retired its worker launcher](https://github.com/Sharper-Flow/concord/pull/2168),
-its OpenCode adapter refused a Task call, which would start a worker
+its [OpenCode](../concepts/glossary.md#opencode) adapter refused a Task call, which would start a [worker](../concepts/glossary.md#worker)
 session, unless a dispatch window was open. In the
 [October 2026 workflow change](https://github.com/Sharper-Flow/concord/pull/1967),
 the project describes the window as recording the attempt, packet digest and
@@ -15,7 +15,7 @@ start a worker that no authorization covers. Evidence was checked on
 
 ## Choices and rationale
 
-The refusal kept unauthorized workers from starting. Its interaction with
+The [refusal](../concepts/glossary.md#refusal) kept unauthorized workers from starting. Its interaction with
 subtasks the user queued directly in OpenCode was not handled until the repair
 below; the original alternatives are unknown. A separate stale-registry
 refusal also obstructed recovery, prompting a narrowly scoped repair.
@@ -75,7 +75,7 @@ repair. Callers had to know to ask for it directly.
 
 A [later retrospective](https://github.com/Sharper-Flow/concord/blob/e18e7b6be0693652dbc08c572fcf4161bd92e61c/.concord/docs/lessons/2026-10-01-a-recurring-defect-shape-needs-root-cause-analys.md#L3-L22)
 describes about 17 reports from September 28 to October 1 in which unfinished
-work could neither proceed nor recover. An operator asked
+work could neither proceed nor recover. An [operator](../concepts/glossary.md#operator) asked
 about a common cause; the authors identified hand-maintained admission rules in
 four or more places and a skipped inconclusive check. They reported that about
 12 of 23 commits touching five files since September 24 added or widened a

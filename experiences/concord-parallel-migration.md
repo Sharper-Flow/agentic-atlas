@@ -4,7 +4,7 @@ Topics: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-rec
 
 ## Context
 
-In September 2026, [issue 667](https://github.com/Sharper-Flow/concord/issues/667) requested migration from Advance while Advance remained writable. That request conflicted with the freeze runbook. The target Project was registered but still outside the trusted client policy. The issue's acceptance boundary included a preflight inventory, idempotent replay, visible conflict refusal and a separate cutover decision; whether a deployment met it is unknown.
+In September 2026, [issue 667](https://github.com/Sharper-Flow/concord/issues/667) requested migration from [Advance](../concepts/glossary.md#goost-advance-and-concord) while Advance remained writable. That request conflicted with the freeze runbook. The target Project was registered but still outside the trusted client policy. The issue's acceptance boundary included a preflight inventory, idempotent replay, visible conflict [refusal](../concepts/glossary.md#refusal) and a separate cutover decision; whether a deployment met it is unknown.
 
 ## Choices and rationale
 

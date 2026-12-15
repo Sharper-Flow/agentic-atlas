@@ -8,7 +8,7 @@ relations, and [Organizing records](organization.md) for record requirements.
 
 ## Claims and attribution
 
-- Give each material claim a specific heading and a single, linkable point.
+- Give each material [claim](../concepts/glossary.md#claim) a specific heading and a single, linkable point.
   Split claims when their evidence, scope or qualifications differ. Use stable,
   descriptive headings; when moving or renaming a heading, repair incoming
   links as well as links from the moved material.
@@ -49,7 +49,7 @@ Before: “The tool doubled productivity and proves agents save time.”
 After: “The authors report that participants completed 8 of 10 tasks with the
 tool and 4 of 10 without it. Completion is not elapsed time; the passage reports
 no time measurement and no study design that would support a causal claim.”
-In a real record, link the claim to the source and its locator.
+In a real record, link the claim to the source and its [locator](../concepts/glossary.md#locator).
 
 ### Synthesis (fictional)
 

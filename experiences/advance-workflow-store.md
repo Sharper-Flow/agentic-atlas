@@ -4,7 +4,7 @@ Topics: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-rec
 
 ## Context
 
-Advance migrated to Temporal workflows in [April 2026](https://github.com/Sharper-Flow/Advance/commit/bb2d90120e39dab07b66370d783ef93fd656fe6f). An April 20 [readiness decision](https://github.com/Sharper-Flow/Advance/blob/8ffb957881c6528a58fedece24a68bbbab1368ab/docs/temporal-readiness-decision.md#L3-L25) recorded an automated `AUTO_GO` verdict across ten checks. They included a parity harness of 6 scenarios, replay safety over 3 histories, latency ratios and a dry-run migration of 18 projects with none unmappable. The report provides a basis for the migration, not evidence that later operations would all succeed. Who reviewed the verdict, and any other acceptance criteria, are unknown.
+[Advance](../concepts/glossary.md#goost-advance-and-concord) migrated to Temporal workflows in [April 2026](https://github.com/Sharper-Flow/Advance/commit/bb2d90120e39dab07b66370d783ef93fd656fe6f). An April 20 [readiness decision](https://github.com/Sharper-Flow/Advance/blob/8ffb957881c6528a58fedece24a68bbbab1368ab/docs/temporal-readiness-decision.md#L3-L25) recorded an automated `AUTO_GO` verdict across ten checks. They included a parity harness of 6 scenarios, replay safety over 3 histories, latency ratios and a dry-run migration of 18 projects with none unmappable. The report provides a basis for the migration, not evidence that later operations would all succeed. Who reviewed the verdict, and any other acceptance criteria, are unknown.
 
 ## Choices and rationale
 

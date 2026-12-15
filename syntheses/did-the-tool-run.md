@@ -13,7 +13,7 @@ an effect, and a check can fail with an error before it decides anything.
 ## A veto stopped tested calls, not the turn
 
 In [Charcoal's OpenCode 2.4.1 report](../library/charcoal/opencode-v2-tool-hook.md#a-veto-stopped-the-action-but-not-the-turn),
-nine runs against a local mock model provider covered baseline, veto and input
+nine runs against a local mock model provider covered baseline, [veto](../concepts/glossary.md#refusal) and input
 rewrite for each of write, edit and shell. A veto here is a plugin hook that
 threw an error before the tool executed. The authors report that vetoes left
 the new file absent, the edit fixture unchanged and a marker (sentinel) shell

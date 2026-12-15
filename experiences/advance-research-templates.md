@@ -4,7 +4,7 @@ Topics: [Orchestration](../TOPICS.md#orchestration), [Context](../TOPICS.md#cont
 
 ## Context
 
-In March 2026, Advance compressed command, agent and instruction files, then
+In March 2026, [Advance](../concepts/glossary.md#goost-advance-and-concord) compressed command, agent and instruction files, then
 restored research subagent prompt templates. The model, execution environment
 and acceptance criteria for research delegation are unknown.
 
@@ -51,4 +51,4 @@ reproducible delegation attempts and actual token measurements across versions.
 
 ## Derived lessons
 
-The reported failure to spawn research workers supports [preserving executable instructions](../lessons/preserve-executable-instructions.md#observations-and-explanation) and illustrates [compressed-away control flow](../anti-patterns/compressing-away-control-flow.md#cases-and-evidence). The reported cause and post-restoration success were not independently established.
+The reported failure to spawn research [workers](../concepts/glossary.md#worker) supports [preserving executable instructions](../lessons/preserve-executable-instructions.md#observations-and-explanation) and illustrates [compressed-away control flow](../anti-patterns/compressing-away-control-flow.md#cases-and-evidence). The reported cause and post-restoration success were not independently established.

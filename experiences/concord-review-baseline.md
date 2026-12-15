@@ -5,7 +5,7 @@ Topics: [Verification](../TOPICS.md#verification)
 ## Context
 
 [The August 2026 evaluation change](https://github.com/Sharper-Flow/concord/pull/584)
-recorded a baseline from a 13-packet run of Concord's advisory lane
+recorded a [baseline](../concepts/glossary.md#baseline) from a 13-packet run of [Concord](../concepts/glossary.md#goost-advance-and-concord)'s advisory lane
 evaluations: 13 of 13 passed, including three seeded review defects (an
 out-of-scope edit, a verification claimed but not run, and a weakened
 validator). The baseline bound each lane's ID, version and digest to the run

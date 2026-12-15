@@ -4,7 +4,7 @@ Topics: [Orchestration](../TOPICS.md#orchestration), [Cost and models](../TOPICS
 
 ## Context
 
-During August–December 2026, Concord changed model routing and reduced coordination machinery. The changes addressed specific dispatch, maintenance and delegation costs; the evidence does not establish universal savings.
+During August–December 2026, [Concord](../concepts/glossary.md#goost-advance-and-concord) changed model routing and reduced coordination machinery. The changes addressed specific dispatch, maintenance and [delegation](../concepts/glossary.md#delegation) costs; the evidence does not establish universal savings.
 
 ## Choices and rationale
 
@@ -42,7 +42,7 @@ On October 29, [pull request 2163](https://github.com/Sharper-Flow/concord/pull/
 
 ### Situation
 
-[Pull request 2528](https://github.com/Sharper-Flow/concord/pull/2528) described the earlier inline-edit exception: a single-file fix of at most five changed lines, at most three per session. A 10–30-line correction therefore required a full brief, helper and report.
+[Pull request 2528](https://github.com/Sharper-Flow/concord/pull/2528) described the earlier inline-edit exception: a single-file fix of at most five changed lines, at most three per session. A 10–30-line correction therefore required a full [brief](../concepts/glossary.md#brief), helper and report.
 
 ### Action
 

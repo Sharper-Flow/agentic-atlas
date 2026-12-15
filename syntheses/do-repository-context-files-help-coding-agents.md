@@ -5,7 +5,7 @@ repository-level context, judged by task success and cost.
 
 ## Best-supported answer
 
-Repository context files may help when they supply information that would
+Repository [context files](../concepts/glossary.md#context-file) may help when they supply information that would
 otherwise be missing. In the main Python benchmark comparisons, neither
 generated nor developer-written files significantly improved success over no
 file, and inference cost per instance rose
@@ -18,7 +18,7 @@ CTXbench, with Claude Code excluded and no significance test reported
 Meta reports fewer tool calls and tokens on six tasks with targeted context,
 but not how many of those tasks succeeded
 ([Ganeriwal et al.](../library/ganeriwal-2026-meta-precomputed-context-files.md#meta-reports-about-40-fewer-tool-calls-and-tokens-on-six-tasks)).
-Whether these approaches improve accepted results per dollar remains unresolved.
+Whether these approaches improve [accepted results](../concepts/glossary.md#accepted-result) per dollar remains unresolved.
 
 ## Scope and currency
 
@@ -54,7 +54,7 @@ Whether these approaches improve accepted results per dollar remains unresolved.
   reports about 40% fewer tool calls and tokens per task on six tasks, not
   lower spending. The files also differ: Meta's are about 1,000 tokens, opt-in
   and maintained; the benchmark files are always present. Neither establishes
-  total cost per accepted result, and the two are not a contradiction.
+  total [cost per accepted result](../concepts/glossary.md#cost-per-accepted-result), and the two are not a contradiction.
 - On success, only Gloaguen et al. report a measure. In the main experiment
   developer files beat generated files (p = 0.038), but neither beat no file
   significantly. With other documentation removed, generated files improved

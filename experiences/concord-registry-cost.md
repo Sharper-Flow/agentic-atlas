@@ -4,7 +4,7 @@ Topics: [Cost and models](../TOPICS.md#cost-and-models), [State, concurrency and
 
 ## Context
 
-In October 2026 Concord changed when it constructed its built-in workflow and
+In October 2026 [Concord](../concepts/glossary.md#goost-advance-and-concord) changed when it constructed its built-in workflow and
 lane registries, then removed the workflow history those registries carried.
 The first change was labelled a performance change. Acceptance criteria and who applied them are
 unknown. The measurements and behavior below describe Concord at the time of
@@ -81,4 +81,4 @@ command that opens a store, before PR 1618 and after PR 1967.
 
 ## Derived lessons
 
-The initialization improvement supports [tracing work beyond the measured boundary](../lessons/count-operator-work.md#observations-and-explanation): store-opening commands still built the workflow registry. The timings do not measure operator effort or end-to-end delivery.
+The initialization improvement supports [tracing work beyond the measured boundary](../lessons/count-operator-work.md#observations-and-explanation): store-opening commands still built the workflow registry. The timings do not measure [operator](../concepts/glossary.md#operator) effort or end-to-end delivery.

@@ -39,7 +39,7 @@ Its AI-alone subset may not represent the full corpus.
 
 ## Agreement and conflict
 
-Both reviews report positive average augmentation against humans alone and
+Both reviews report positive average [augmentation](../concepts/glossary.md#augmentation-and-synergy) against humans alone and
 negative synergy against the better standalone performer, with heterogeneous
 outcomes. In the 2024 review, [creation and decision tasks differed](../library/human-supervision/vaccaro-human-ai-combinations.md#task-and-standalone-performance-were-associated-with-different-synergy),
 and pooled synergy was g=0.46 where humans performed better alone but −0.54
@@ -95,14 +95,14 @@ not proof that boundaries can be detected automatically in agent work.
 
 Human judgment is particularly needed where correctness depends on context,
 consequences or criteria not captured by an output's fluency. This is an
-inference, not a demonstrated uniquely human faculty. Expertise, capacity to
+[inference](../concepts/glossary.md#atlas-inference), not a demonstrated uniquely human faculty. Expertise, capacity to
 verify and attention may constrain that judgment. Robot-to-agent scheduling
 transfer is also inference. Applying Kahneman and Klein's conditions to agent
 supervision is inference: a supervisor's confidence alone is not evidence that
 an agent's output is valid, and the task's cues and feedback must be examined
 before trusting learned intuition. Neither Jeffries nor Kahneman and Klein
 studies experts judging agent output. See the [supervision proposal](../patterns/supervising-concurrent-agents.md)
-for candidate interventions and counterevidence.
+for candidate interventions and [counterevidence](../concepts/glossary.md#counterevidence).
 
 ## Open questions
 

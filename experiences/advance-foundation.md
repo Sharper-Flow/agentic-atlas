@@ -20,8 +20,8 @@ This design came after [Concord's July–August design and bootstrap](advance-to
 The [foundational consolidation](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/foundation/foundational-conversation-2026-12-10.md#L3-L24)
 reconstructed three interacting concerns: intent and governance, adaptive
 engineering, and verification and learning. It cautioned that the names were
-not verified as the original framework. It separated a user-governed Intent
-Contract from an agent-governed Engineering Plan, and separated authority,
+not verified as the original framework. It separated a user-governed [Intent
+Contract](../concepts/glossary.md#intent-contract) from an agent-governed [Engineering Plan](../concepts/glossary.md#engineering-plan), and separated authority,
 durability, enforcement, scope and change control. Git could record evolution
 but could not itself enforce approval. Agents could investigate and suggest
 changes without silently overriding protected intent.

@@ -1,7 +1,7 @@
 # Transferable patterns
 
-This index holds proposals, not established findings or owner-approved decisions.
-Link a pattern here when evidence warrants a transferable proposal.
+This index holds [proposals](../concepts/glossary.md#proposal), not established findings or owner-approved decisions.
+Link a [pattern](../concepts/glossary.md#pattern) here when evidence warrants a transferable proposal.
 For first-hand experience from our own prior work, use
 [retrospective ingestion](../docs/retrospectives.md).
 Link relevant [lessons](../lessons/lessons.md) and

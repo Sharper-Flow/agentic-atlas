@@ -4,7 +4,7 @@ Topics: [Context](../TOPICS.md#context), [Verification](../TOPICS.md#verificatio
 
 ## Context
 
-In November 2026, Concord ran a capped instruction pilot on `openai/gpt-6.1-sol`. The [pilot report](https://github.com/Sharper-Flow/concord/blob/47bdfc832a2cb50231efc27e628fb0294e991a87/.concord/docs/research/instruction-pilot-result.md#L14-L92) compared a pre-merge baseline with a candidate that combined a Concord instruction consolidation and a host instruction change. A blind semantic reviewer graded 94 session packets before the arms were unmasked; blindness was attested, not proven. Of 96 planned sessions, 94 finished; attempt 95 failed and row 96 was never claimed.
+In November 2026, [Concord](../concepts/glossary.md#goost-advance-and-concord) ran a capped instruction pilot on `openai/gpt-6.1-sol`. The [pilot report](https://github.com/Sharper-Flow/concord/blob/47bdfc832a2cb50231efc27e628fb0294e991a87/.concord/docs/research/instruction-pilot-result.md#L14-L92) compared a pre-merge [baseline](../concepts/glossary.md#baseline) with a candidate that combined a Concord instruction consolidation and a host instruction change. A blind semantic reviewer graded 94 session packets before the arms were unmasked; blindness was attested, not proven. Of 96 planned sessions, 94 finished; attempt 95 failed and row 96 was never claimed.
 
 ## Choices and rationale
 

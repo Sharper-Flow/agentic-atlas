@@ -9,7 +9,7 @@ a human, the authoring model, another instance of it, or a different model.
 Where review should sit is unresolved. No curated source compares review
 inside the loop with pull-request review using the same reviewer, changes and
 outcome measure. What the evidence does support is narrower. Each bold lead
-line below is Atlas inference from the linked claims beneath it.
+line below is [Atlas inference](../concepts/glossary.md#atlas-inference) from the linked claims beneath it.
 
 - **A reviewer helps when it adds information the author lacks.**
   - Prompted models that corrected their own reasoning without external
@@ -74,7 +74,7 @@ line below is Atlas inference from the linked claims beneath it.
   - In regression models of post-release defects, review discussion metrics
     added explanatory power in all studied systems
     ([McIntosh et al.](../library/code-review/mcintosh-2016-review-practices-software-quality.md#discussion-metrics-contributed-explanatory-power-in-all-studied-systems)),
-    whereas review coverage did so in only two of four releases
+    whereas [review coverage](../concepts/glossary.md#review-coverage) did so in only two of four releases
     ([coverage](../library/code-review/mcintosh-2016-review-practices-software-quality.md#review-coverage-alone-did-not-consistently-explain-post-release-defects)).
 - **AI review at the pull request has no measured defect advantage in these
   sources.**
@@ -97,15 +97,15 @@ line below is Atlas inference from the linked claims beneath it.
   - The pull-request studies cover one Google tool and one commercial
     service.
   - Agent workflows in real repositories are not directly measured.
-- Revisit triggers: a controlled comparison of review placements; a study that
+- Revisit triggers: a controlled comparison of [review placements](../concepts/glossary.md#review-placement); a study that
   varies reviewer model, context or tool access on real repository changes and
   measures missed defects; new model generations, which may change
-  self-correction results.
+  [self-correction](../concepts/glossary.md#self-correction) results.
 
 ## Sources and dependencies
 
 [The intake batch](../inbox/review-placement.md) lists curated, deferred and
-rejected sources and the exact queries. Two Cisco records report one study;
+rejected sources and the exact queries. Two Cisco records report [one study](../concepts/glossary.md#shared-study-or-run);
 count it once. The Aptekar-Cassels post reanalyses that study's published
 figure and is not an independent study. The McIntosh record extends an
 MSR 2014 paper by the same authors. Kamoi et al. is a survey, so its

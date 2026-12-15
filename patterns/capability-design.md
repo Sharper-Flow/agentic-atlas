@@ -21,7 +21,7 @@ recommends the simplest sufficient solution; its page warns that much of the
 tooling landscape has changed since publication.
 
 Compression can move decisions to the model without anyone choosing to. A
-shortened instruction that drops a loop, branch or handoff leaves the model to
+shortened instruction that drops a loop, branch or [handoff](../concepts/glossary.md#handoff) leaves the model to
 infer it; Atlas records that mechanism as an interpretation of two cases, not an
 established cause
 ([compressing away control flow](../anti-patterns/compressing-away-control-flow.md#temptation-and-mechanism)).
@@ -51,11 +51,11 @@ Behavior can live in more than one place; the entries name its primary home.
   [distinction](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents).
 - **Reach for it:** Propose an agent when step count or next action varies with
   findings, a fixed path cannot meet the acceptance criteria, and the model's
-  decisions can be trusted within enforced boundaries.
+  decisions can be trusted within [enforced](../concepts/glossary.md#enforcement) boundaries.
 - **Choose another shape:** Use a fixed program, workflow or single model call
   when that simpler baseline meets the same criteria.
 - **Shape:** Give the agent a goal, observable feedback, stopping limits and
-  escalation conditions; put permission enforcement at the actual effect
+  [escalation](../concepts/glossary.md#escalation) conditions; put permission enforcement at the actual effect
   boundary. Anthropic discusses [feedback and stopping](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents);
   the OpenAI Python SDK documents [limits of parallel input checks](../library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
   and [per-tool checks](../library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation).
@@ -76,13 +76,13 @@ Behavior can live in more than one place; the entries name its primary home.
   judgment but should not occupy every task's instructions.
 - **Choose another shape:** Use ordinary documentation for human reference, code
   for deterministic enforcement, or an agent when the missing capability is
-  model-directed execution rather than reusable guidance. Charcoal's
+  model-directed execution rather than reusable guidance. [Charcoal](../concepts/glossary.md#charcoal)'s
   [tool-surface analysis](../library/charcoal/charcoal-tool-surface.md#changing-transport-moves-costs-and-checks)
   argues that the engine must enforce its rules in every route, because skills
   alone cannot.
 - **Shape:** Name the job and activation conditions in the description, then
   put the method and limits in the body. Keep the loops, branches, handoffs
-  and failure responses the method needs explicit: Advance's project-authored
+  and failure responses the method needs explicit: [Advance](../concepts/glossary.md#goost-advance-and-concord)'s project-authored
   accounts report early stops in task continuation and failed research
   delegation after instructions were consolidated or compressed
   ([preserve executable instructions](../lessons/preserve-executable-instructions.md#observations-and-explanation)).
@@ -101,7 +101,7 @@ Behavior can live in more than one place; the entries name its primary home.
 
 ### CLI tool
 
-- **For:** A CLI tool gives a caller an executable interface to an operation
+- **For:** A [CLI tool](../concepts/glossary.md#cli-tool) gives a caller an executable interface to an operation
   through arguments, output and status.
 - **Reach for it:** Propose a command when people, scripts or agents need the
   same bounded operation in a shell-accessible environment.
@@ -151,7 +151,7 @@ Behavior can live in more than one place; the entries name its primary home.
   For MCP 2025-11-25, distinguish [protocol and execution errors](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
   and apply its [output-schema contract](../library/mcp-tools-2025-11-25.md#mcp-clients-should-validate-structured-results-against-an-output-schema).
   Document reconciliation and idempotency for writes instead of assuming an
-  error means no effect.
+  error means no [effect](../concepts/glossary.md#effect).
 - **Working:** Call through the target client with valid and invalid inputs;
   check structured output, both error channels and uncertain write recovery.
 - **Way it goes wrong:** A caller retries an uncertain write blindly; use the
@@ -301,7 +301,7 @@ acceptance or cost per accepted result.
 The [agent](#agent), [skill](#skill), [CLI](#cli-tool) and [MCP](#mcp-tool)
 sections propose probes for specific failures, not a safety guarantee. A passing
 probe does not establish behavior in another client, version or environment.
-Permissions and side effects need independent verification at their actual
+Permissions and side effects need [independent verification](../concepts/glossary.md#independent-verification) at their actual
 boundary.
 
 ## Revisit triggers

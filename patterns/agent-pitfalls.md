@@ -5,7 +5,7 @@ Status: proposal
 ## Problem and context
 
 An agent can mistake a check, discovery hint or error for a guarantee. Use the
-following symptom-first probes when building, using or refining agents, skills,
+following symptom-first probes when building, using or refining agents, [skills](../concepts/glossary.md#skill),
 command-line tools and Model Context Protocol (MCP) tools. These are proposed
 checks, not reports of experiments or claims about frequency. The linked
 contracts describe specific systems; verify the actual version and authority
@@ -28,8 +28,8 @@ that may finish after tools run. Its [per-tool checks](../library/openai-agents-
 have different boundaries and exclude hosted and built-in execution tools.
 
 **Do now.** Stop further effects, inspect the tool's result and authoritative
-state, and report any uncertain effect. Do not assume a rejection undid work.
-Use only an authorized recovery; escalate if the effect cannot be established.
+state, and report any uncertain [effect](../concepts/glossary.md#effect). Do not assume a rejection undid work.
+Use only an authorized recovery; [escalate](../concepts/glossary.md#escalation) if the effect cannot be established.
 
 **When building.** For this SDK, set `run_in_parallel=False` on the initial
 input check when the agent must not start before the check passes, and use

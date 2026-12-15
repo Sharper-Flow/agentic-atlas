@@ -1,6 +1,6 @@
 # Syntheses
 
-A synthesis compares source claims; it is not another source or an approved
+A [synthesis](../concepts/glossary.md#synthesis) compares source claims; it is not another source or an approved
 decision. Link each claim to its evidence and locator. Preserve disagreements,
 scope differences and dependencies between sources. Count a study or run
 reported in several sources once, and note differences between its reports.

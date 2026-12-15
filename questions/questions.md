@@ -8,7 +8,7 @@ Use **open** when unresolved, **investigating** when work is underway, and
 **resolved** only with a linked, scoped answer and its evidence. Record what
 evidence would resolve the question, and what new evidence or change in scope
 would reopen it. Keep the earlier answer and evidence when reopening; a
-resolved research question is not an approved decision.
+resolved [research question](../concepts/glossary.md#research-question) is not an approved decision.
 
 ## Question template
 
@@ -61,7 +61,7 @@ Copy this form into the register; replace prompts with supported details.
 - Evidence: the [comparison](../syntheses/human-supervision.md) covers coding
   experiments, observation and review records, and simulated robot models;
   none measures this cost at equal quality.
-- Evidence needed: vary concurrency in the same harness; measure switching,
+- Evidence needed: vary [concurrency](../concepts/glossary.md#concurrency) in the same harness; measure switching,
   intervention, review, rework and failures through independent acceptance and
   quality follow-up, including all human time.
 - Reopen if: task, harness, model or quality standards materially change.
@@ -72,7 +72,7 @@ Copy this form into the register; replace prompts with supported details.
 - Status: investigating.
 - Evidence: the [judgment synthesis](../syntheses/human-judgment-with-agents.md)
   compares mixed collaboration results, incorrect persuasive output and
-  interventions that did not eliminate over-reliance. Expert debugging of
+  interventions that did not eliminate [over-reliance](../concepts/glossary.md#over-reliance). Expert debugging of
   human-written Pascal and a conceptual account of intuition do not directly
   measure experts judging agent output.
 - Evidence needed: matched studies of expert and novice judgment, presentation,
@@ -88,7 +88,7 @@ Copy this form into the register; replace prompts with supported details.
   compares a narrow seeded-fault study, model-judge errors and an untested
   escalation proposal. A separate checker can share the builder's mistaken
   requirements or stale evidence.
-  In Goost, [static code inspection](../experiences/goost-contract-checks.md#example-missing-exit-status-can-yield-a-green-inferred-result)
+  In [Goost](../concepts/glossary.md#goost-advance-and-concord), [static code inspection](../experiences/goost-contract-checks.md#example-missing-exit-status-can-yield-a-green-inferred-result)
   found that missing exit status and empty output could yield green; runtime
   frequency is unknown. In Concord, a [review baseline](../experiences/concord-review-baseline.md#example-a-digest-correction-was-not-a-new-evaluation)
   paired historical runs with a different digest; the correction was not a new
@@ -112,7 +112,7 @@ Copy this form into the register; replace prompts with supported details.
   traces tool statuses that promised more than the next reader could check.
 - Evidence needed: matched checker evaluations with known faults, ambiguous
   requirements, false acceptances and rejections, version changes and unavailable
-  owners; include source claims, actual escalation outcomes and independent
+  owners; include source claims, actual [escalation](../concepts/glossary.md#escalation) outcomes and independent
   adjudication, with their scope and limitations. In particular, on
   repository-scale tasks where builders make real errors, compare the
   builder's tests, a fresh-context verifier writing from the specification,
@@ -243,7 +243,7 @@ Copy this form into the register; replace prompts with supported details.
 - Evidence: the [review placement synthesis](../syntheses/review-placement.md)
   links 19 source records from a
   [2026-12-14 search batch](../inbox/review-placement.md). No curated source
-  compares placements directly. That is missing evidence, not a negative
+  compares placements directly. That is [missing evidence](../concepts/glossary.md#missing-evidence), not a negative
   result. Model evidence favours reviewers with external feedback, such as
   executed tests, over a model judging its own output, though one code-review
   preprint found that same-model review raised one model's pass rate. Two

@@ -1,7 +1,7 @@
 # Why we replaced our harnesses
 
-What work did the harness leave to the person running it? Goost tried to keep
-agents on task, but its apply command skipped the operator's last check of the
+What work did the [harness](../concepts/glossary.md#harness) leave to the person running it? [Goost](../concepts/glossary.md#goost-advance-and-concord) tried to keep
+agents on task, but its apply command skipped the [operator](../concepts/glossary.md#operator)'s last check of the
 success criteria. Advance gave work more structure, yet operators still
 had to decide which status to believe and how to clean up finished work.
 Concord set out to settle who owned each fact. It too could leave people
@@ -15,7 +15,7 @@ the same history for [what the evolution selected for](what-the-harness-evolutio
 
 ## From instructions to structured work
 
-The owner recalls dissatisfaction with stock OpenCode, the Claude Code CLI and
+The owner recalls dissatisfaction with stock [OpenCode](../concepts/glossary.md#opencode), the Claude Code CLI and
 specification tooling such as GitHub Spec Kit, and reluctance to trust a large
 externally built harness. This is [the owner's motivation](../experiences/goost-to-advance.md#context),
 not an assessment of third-party tools. A later proposal drew inspiration from
@@ -37,13 +37,13 @@ the same task list, and dependencies were implicit. Advance proposed JSON
 for facts and relationships, a SQLite cache and Markdown for human rationale.
 Recording a field didn't make anything act on it: an Advance issue later
 [reported that priority and tags did not distinguish gate behavior](../experiences/goost-to-advance.md#example-priority-and-tags-did-not-distinguish-gate-behavior),
-so a requirement marked optional was enforced like one marked mandatory.
+so a requirement marked optional was [enforced](../concepts/glossary.md#enforcement) like one marked mandatory.
 
 ## From Advance's repair burden to Concord
 
 Advance adopted Temporal workflows after [readiness checks](../experiences/advance-workflow-store.md#context)
 covering replay and migration. Yet [keeping a target session open](../experiences/advance-workflow-store.md#situation)
-didn't keep its worker available. A
+didn't keep its [worker](../concepts/glossary.md#worker) available. A
 [July 28 summary](../experiences/advance-workflow-store.md#action) reports that
 routine reads had moved to disk projections, while recovery could still query
 workflows. On August 1, a recovery path hung while querying the workflow it
@@ -91,11 +91,11 @@ identity from the [dispatch packet instead](../lessons/transport-evidence-identi
 Tests passed, but the original three
 results remained unaccepted and later acceptance rates are unknown.
 
-A necessary authorization refusal [left a pending task replaying](../experiences/concord-refusal-replay.md#example-refusal-left-a-replayable-pending-task),
+A necessary authorization [refusal](../concepts/glossary.md#refusal) [left a pending task replaying](../experiences/concord-refusal-replay.md#example-refusal-left-a-replayable-pending-task),
 making a session unusable. A repair retained the refusal while clearing the
 replay; a synthetic-provider probe passed on one OpenCode version, not every
 environment. On October 30, Concord [removed its worker launcher](../experiences/concord-report-identity.md#uncertainty-and-follow-up)
-after failed readback could strand finished work. The host took over delegation;
+after failed readback could strand finished work. The [host](../concepts/glossary.md#host) took over [delegation](../concepts/glossary.md#delegation);
 native Task output is not verification, and Concord retained separate review and
 verification requirements while giving up mechanical producer attestation.
 The dispatch-identity and refusal repairs therefore describe retired
@@ -115,7 +115,7 @@ can a person discover and use the recovery path without bypassing the rule?
 None of these reports shows that replacing Advance cost less than repairing
 it. Even a test can reward the wrong behavior: a [Concord pilot](../experiences/concord-instruction-pilot.md#example-a-missing-screenshot-requirement-changes-interpretation)
 favored a baseline that ignored a screenshot requirement missing from the
-rubric. To compare harnesses fairly, measure accepted results,
+rubric. To compare harnesses fairly, measure [accepted results](../concepts/glossary.md#accepted-result),
 human repair and cleanup time, failed attempts,
 total cost and ability to recover under the same tasks and constraints. The
 [open verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated)
@@ -130,7 +130,7 @@ returned no results for Goost, so its history here relies on Git commits,
 code and proposals. The Advance and Concord cases also draw on selected
 issues, comments and pull requests. Project-authored reports
 and owner recollection are direct but interested evidence; independent
-reproduction, total effort and cost per accepted result are generally unknown.
+reproduction, total effort and [cost per accepted result](../concepts/glossary.md#cost-per-accepted-result) are generally unknown.
 Revisit with original outcomes, comparable independent evaluations or changed
 revisions. Related topics: [orchestration](../TOPICS.md#orchestration),
 [verification](../TOPICS.md#verification), and [state, concurrency and

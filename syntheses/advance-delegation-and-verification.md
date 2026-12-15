@@ -77,7 +77,7 @@ Xiang et al.'s [static-review experiment](../library/code-review/xiang-2026-cros
 **supports** the [review-placement synthesis's model-specific account](review-placement.md#best-supported-answer):
 on 116 contest tasks, same-model
 review improved Codex drafts but left Claude drafts unchanged, while cross-model
-Claude review improved Codex drafts and cross-model Codex review reduced Claude
+Claude review improved Codex drafts and [cross-model Codex review](../concepts/glossary.md#cross-model-review) reduced Claude
 drafts' pass rate against their respective solo baselines. The direct comparison
 between cross-model orderings was not significant after adjustment. Xiang's
 reviewers could not execute tests, and hidden-test pass rates on final programs
@@ -210,7 +210,7 @@ does not show that hooks alone protect them. If the owner cannot resolve the
 ambiguity or checking cannot establish the candidate's basis, do not count an
 accepted change.
 
-For each arm, record the largest actual provider request separately from total
+For each arm, record the [largest actual provider request](../concepts/glossary.md#peak-request-context) separately from total
 input and output, model and serving cost, investigator and checker calls,
 coordination, integration, retries, rejected attempts, elapsed time and human
 effort. Apply the same independent acceptance criteria, including constraint

@@ -23,7 +23,7 @@ fine-tuning, prompts or evaluation tasks may change results. Topic:
 
 ### Summarization evaluators favored their own generations
 
-The authors define self-preference as favoring one's own outputs and report
+The authors define [self-preference](../../concepts/glossary.md#self-preference) as favoring one's own outputs and report
 that “all models show the greatest self-preference against the human summary”
 in their pairwise analysis ([§2.4](https://arxiv.org/html/2404.13076v1#S2.SS4)).
 They compared GPT-3.5, GPT-4 and Llama-2-7b-chat summaries with each other and

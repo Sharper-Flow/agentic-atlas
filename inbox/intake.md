@@ -9,12 +9,12 @@ Public research uses this intake, even when it describes a third-party
 repository or workflow. First-hand experience from our own prior workflows,
 repositories or attempts follows
 [retrospective ingestion](../docs/retrospectives.md) instead; obtain its
-disclosure clearance before writing even an inbox note, because access alone is
+[disclosure clearance](../concepts/glossary.md#disclosure-clearance) before writing even an [inbox](../concepts/glossary.md#inbox) note, because access alone is
 not clearance. A mixed batch uses both routes: give each public source one
 disposition here, record each first-hand case as an experience, and link the
 experience to the source record rather than duplicating the source's content.
 
-For a batch, record each public link and its disposition: curated with a link
+For a batch, record each public link and its [disposition](../concepts/glossary.md#disposition): curated with a link
 to its [source record](../docs/organization.md#create-a-record), deferred with
 a reason, duplicate with a link to the existing record, or rejected with a
 reason. Check existing IDs and citations first. If a possible duplicate cannot

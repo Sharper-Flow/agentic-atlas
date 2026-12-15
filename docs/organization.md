@@ -67,9 +67,10 @@ timestamp or other source locators, from interpretation. For each claim assess
 the strength of its sources and explain the rationale, limitations and whether
 it has been independently reproduced. Mark unknowns and evidence gaps rather
 than assuming reproduction. Use the [claim rubric](evidence.md#claim-rubric)
-and record temporal scope and stale triggers as described there.
+and record temporal scope and stale triggers as described in
+[time and scope](evidence.md#time-and-scope).
 
-Keep findings, hypotheses, proposals and attributed decisions distinct. When
+Keep [findings](../concepts/glossary.md#finding), hypotheses, proposals and attributed decisions distinct. When
 recording a decision from prior work, identify its evidence and approval by the
 owner of the relevant domain.
 Where relevant, walk whole scenarios through a proposal and record cost and
@@ -80,8 +81,10 @@ claims, approvals or relationships.
 When warranted, update a [synthesis](../syntheses/syntheses.md), an
 [open question](../questions/questions.md), or the
 [glossary](../concepts/glossary.md), and list a new synthesis in the matching
-reading guides. If the new source changes none, say so in the intake
-disposition rather than making a token edit.
+reading guides. After adding, renaming or removing a glossary term, update
+the `Terms:` line of each reading guide that should list it. If the new
+source changes none, say so in the intake disposition rather than making a
+token edit.
 
 See also: [transferable proposals](../patterns/patterns.md) and
 [manual retrieval checks](retrieval.md).
@@ -100,7 +103,7 @@ roughly 1.5 times the next largest topic's count. Add the new topics to the
 [subject map](../TOPICS.md), give each a reading guide in `topics/`, and retag
 the original topic's records.
 
-Review source records manually: check required metadata, dates and topic slugs;
+Review source records manually: check required metadata, dates and [topic](../concepts/glossary.md#topic) slugs;
 compare IDs and citations across records for duplicates; and confirm every
 `related` ID names an existing source record. Check links and topic headings,
 and verify that citations, claims and relationships are supported by the

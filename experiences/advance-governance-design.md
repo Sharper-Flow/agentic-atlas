@@ -27,8 +27,8 @@ For exploration, the proposed second implementation pass traded effort for
 less prototype carryover; its agent-specific evidence was weak. A short P9
 points to the P10 hybrid rather than specifying a separate mechanism.
 
-The authors preferred a folder as a scope predicate, a role as a capability
-ceiling, and a task as a declared working set. They identified cross-folder
+The authors preferred a folder as a [scope predicate](../concepts/glossary.md#scope-predicate), a role as a [capability
+ceiling](../concepts/glossary.md#capability-ceiling), and a task as a declared [working set](../concepts/glossary.md#working-set). They identified cross-folder
 work, shell-mediated edits, compaction and writable manifests as challenges.
 Independent verification was meant to avoid self-attestation, not to establish
 independence merely by adding a second model. The
@@ -73,7 +73,7 @@ join proposals rather than creating another copy. The risks included turning
 grouping into fixed services, fixed workflow or insufficient context.
 
 The unapproved [round-eight proposals](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/research-gap-proposals-2026-12-11.md#L5-L37)
-proposed clause-level invalidation and re-verification of affected work,
+proposed clause-level [invalidation](../concepts/glossary.md#invalidation) and re-verification of affected work,
 keyed conflict detection, origin taint against laundering, explicit budget
 outcomes, claim-root deduplication and bounded verifier returns. They also
 proposed host isolation, separate retention and load classes, and measuring

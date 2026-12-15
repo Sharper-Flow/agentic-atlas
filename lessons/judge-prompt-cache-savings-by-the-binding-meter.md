@@ -7,7 +7,7 @@ Topics: [Cost and models](../TOPICS.md#cost-and-models),
 
 A change that shrinks context can raise cost when the meter that limits you
 charges for rewriting the prompt cache rather than for reading it. First
-establish which token classes the binding meter counts: uncached input, cache
+establish which token classes the [binding meter](../concepts/glossary.md#binding-meter) counts: uncached input, cache
 writes, cache reads and output. Then judge a context optimization by the
 classes it changes, not by the total tokens it removes.
 

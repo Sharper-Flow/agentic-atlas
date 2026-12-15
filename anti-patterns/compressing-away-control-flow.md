@@ -6,13 +6,13 @@ Topics: [Orchestration](../TOPICS.md#orchestration), [Context](../TOPICS.md#cont
 
 Long agent instructions invite editors to treat imperative detail as redundant
 prose. If a shortened instruction names an objective but removes the loop,
-branch or handoff that makes the objective executable, the agent must infer the
+branch or [handoff](../concepts/glossary.md#handoff) that makes the objective executable, the agent must infer the
 missing control flow. That mechanism is an interpretation of the cases below,
 not an independently established cause.
 
 ## Cases and evidence
 
-Advance's [task continuation](../experiences/advance-task-loop.md#example-softened-continuation-followed-by-explicit-loop-restoration)
+[Advance](../concepts/glossary.md#goost-advance-and-concord)'s [task continuation](../experiences/advance-task-loop.md#example-softened-continuation-followed-by-explicit-loop-restoration)
 was softened to “continue with next ready task”; the
 [change report](https://github.com/Sharper-Flow/Advance/commit/3a5f473a3200e0c49dc8c93c1eeb33707c58d9bc)
 describes agents stopping after one or two tasks and restores explicit repeat,
@@ -44,7 +44,7 @@ attempt counts and total costs are unknown in both cases.
 
 ## Alternatives and exceptions
 
-Preserve the operative branch or move it to an exercised harness mechanism;
+Preserve the operative branch or move it to an exercised [harness](../concepts/glossary.md#harness) mechanism;
 remove actual repetition where behavior remains accessible. Explicit control
 flow consumes context and can become stale. See
 [preserve executable instructions](../lessons/preserve-executable-instructions.md#applying-the-lesson)
