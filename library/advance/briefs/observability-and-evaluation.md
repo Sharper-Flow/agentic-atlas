@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd3
 kind = "research overview"
 date = "2026-12-09"
 topics = ["verification", "orchestration"]
-related = []
+related = ["charcoal-multi-agent-failures"]
 +++
 
 # Advance research on observability and evaluation
@@ -21,6 +21,8 @@ The report surveys agent traces and evaluations; this record checked the pinned 
 ### Replaying a local trace window does not establish global causation
 
 The report attributes to TraceElephant, on 220 failed traces, a relative step-attribution improvement of 76% from fuller traces versus output-only traces, and a best step accuracy of 33.3% using replay and counterfactual checks. A three-step replay window confirms local responsibility, not that a step caused the entire failure. The evaluation targets attribution of system failures, not engineering productivity. The source is limited: figures came from incomplete summarized extracts, and the report says the authors could not reproduce several earlier methods. Artifacts' functionality and independent reproduction of these results are unknown; capture and replay costs and applicability to recursive delegating systems remain open. [Report, results](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/briefs/topics/13-observability-and-evaluation.md#L51-L61); [local-causality limit](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/briefs/topics/13-observability-and-evaluation.md#L83-L91); [source limitations](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/briefs/topics/13-observability-and-evaluation.md#L159-L166).
+
+This **qualifies** [Charcoal's account of inputs and replay in diagnosis](../../charcoal/18-multi-agent-failures.md#inputs-and-replay-can-change-the-diagnosis) with the local replay limit and reported 33.3% best step accuracy. The [Advance report](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/briefs/topics/13-observability-and-evaluation.md#L51-L61) gives a 76% relative improvement; [Charcoal, line 71](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L71) reports up to 76%. Both describe the same TraceElephant study, not independent evidence; Charcoal also discusses other studies.
 
 ### A successful task can fail a process criterion
 

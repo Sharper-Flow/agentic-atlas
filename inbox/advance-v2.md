@@ -80,6 +80,11 @@ Each entry links the pinned public report or report collection and its curated A
 
 ## Knowledge changes and deferred depth
 
+Charcoal's research is recorded separately in the [Charcoal collection](../library/charcoal/README.md)
+and its [intake](charcoal.md). Advance's Charcoal report reads that research;
+its CAFE(S) report and Charcoal's chapter read the same article. These
+secondary accounts are crosslinked, not independent evidence.
+
 The [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md) compares checking, coordination and cost evidence without claiming a demonstrated Advance saving. The [scope-change lesson](../lessons/advance-scope-changes.md) connects simulated applicability and consumer-discovery gaps. The [glossary](../concepts/glossary.md) and [open questions](../questions/questions.md) retain terms and unresolved questions rather than treating proposals as decisions.
 
 The remaining research is deferred, not rejected or exhaustively assessed. Selection favored measured comparisons, counterexamples, corrections and reports that explain a design trade-off. Indexes, archived copies and alternate renderings do not count as independent results. Revisit the remaining research for distinct claims, missing primary-source checks, contradictory cases or implementation outcomes.

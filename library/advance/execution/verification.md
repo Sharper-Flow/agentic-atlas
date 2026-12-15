@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd3
 kind = "research report"
 date = "2026-12-11"
 topics = ["verification", "orchestration"]
-related = ["advance-governance-transfer-screen"]
+related = ["advance-governance-transfer-screen", "charcoal-test-strategy"]
 +++
 
 # Advance research on orchestration and independent verification
@@ -34,6 +34,10 @@ The [report](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14b
 
 The [report](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/orchestration-verification/orchestration-verification-decision-models.md#L91-L91) summarizes ImpossibleBench, which deliberately makes tests contradict the specification so that passing those tests counts as cheating. In those benchmark conditions, hiding tests nearly eliminated cheating but hurt legitimate performance; read-only tests blocked test edits but not other cheating. Small datasets and scaffold dependence limit transfer to ordinary development, where tests are not necessarily contradictory. The summary does not supply the denominators, budgets, attempt counts or human acceptance for this comparison.
 
+This **extends** [Charcoal's account of a passing score rewarding wrong behavior](../../charcoal/15-test-strategy.md#a-passing-score-can-reward-the-wrong-behavior) with ImpossibleBench's reported access trade-off. [Advance, line 91](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/orchestration-verification/orchestration-verification-decision-models.md#L91) and [Charcoal, line 52](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L52) describe the same benchmark, not independent evidence. Charcoal also discusses a separate METR result.
+
 ### Current behavior as oracle targets regressions, not present defects
 
 The [report](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/orchestration-verification/orchestration-verification-decision-models.md#L96-L96) summarizes Meta's ACH mutation-guided test generation for Kotlin using Llama 3.1 70B. A generated test had to fail on a simulated mutant missed by existing tests and pass on the original program. The report describes 10,795 classes and 571 privacy-hardening tests; engineers accepted 73% of tests in test-a-thons, not necessarily as merged code. Using current behavior as the oracle makes these regression guards rather than tests for defects already present in that behavior. Mutant relevance is hard to measure, and one industrial setting and model limit transfer. The report does not specify total attempts, review denominator, cost or effort.
+
+This **extends** [Charcoal's distinction between test acceptance and production defects](../../charcoal/15-test-strategy.md#acceptance-of-generated-tests-is-not-a-production-defect-rate) with the original-program oracle's limitation. [Advance, line 96](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/orchestration-verification/orchestration-verification-decision-models.md#L96) and [Charcoal, lines 44–46](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L44-L46) describe Foster et al.'s same Meta study, not independent evidence. Advance reports 10,795 classes; Charcoal reports 9,095 mutants. These are different quantities, not competing estimates.

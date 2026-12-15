@@ -47,6 +47,11 @@ documents the pilot boundary and outcome uncertainty.
 
 ## Sources, dependencies and competing evidence
 
+The [feedback and acceptance synthesis](feedback-and-acceptance.md) separates
+repair feedback from proof of acceptance. It draws on Charcoal's accounts,
+some of which describe the same studies as records in the Advance collection; those
+reports are not independent evidence.
+
 The [omp case](../experiences/advance-harness-baseline.md#observed-consequence)
 and [baseline record](../library/advance/harness/baseline.md#restricting-tools-reduced-constructed-first-request-characters)
 describe the same probe, not two replications: 31,531 constructed characters
@@ -174,6 +179,7 @@ and [verification question](../questions/questions.md#how-are-results-independen
 
 ## Revisions
 
+- 2026-12-14: Linked the Charcoal-based synthesis and noted shared studies.
 - 2026-12-14: Initial comparison of the pinned Advance records and their
   stated evidence boundaries; no operational decision is implied. The
   provider-verifier result follows Advance's later correction (replacement,

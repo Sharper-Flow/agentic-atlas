@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd3
 kind = "research note"
 date = "2026-12-11"
 topics = ["verification", "orchestration", "context"]
-related = ["advance-execution-verification"]
+related = ["advance-execution-verification", "charcoal-test-strategy"]
 +++
 
 # Evidence corrections and transfer screen
@@ -46,6 +46,10 @@ The [summary of ImpossibleBench](https://github.com/Sharper-Flow/Advance/blob/1b
 reports that read-only tests reduced one test-editing strategy but did not
 prevent special-casing; an escalation option varied by model. Adversarial
 tasks and unavailable figure values limit transfer to normal development.
+This **qualifies** [Charcoal's account of a passing score rewarding the wrong behavior](../../charcoal/15-test-strategy.md#a-passing-score-can-reward-the-wrong-behavior):
+the Advance summary describes the limits of read-only tests in the same
+ImpossibleBench study. The records report the same work through different
+secondary sources, not independent evidence.
 The [parallel-work comparison](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-closure-round8/R8-E-full-text-reads-and-transfer-screen.md#L47-L51)
 corrects gains previously generalized from one model and reports an opposite
 result on another. Run-level variance was not reported. These are second-hand
