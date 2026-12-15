@@ -28,6 +28,17 @@ Copy this form into the register; replace prompts with supported details.
 - Earlier answers: retain prior answers and evidence when reopening.
 ```
 
+## When does another concurrent coding agent stop saving human time per independently accepted change at equal quality?
+
+- Topic: [Human supervision](../TOPICS.md#human-supervision)
+- Status: open.
+- Evidence: the [comparison](../syntheses/human-supervision.md) covers a
+  bundled-tool experiment and a self-report survey, neither measuring this cost.
+- Evidence needed: vary concurrency in the same harness; measure switching,
+  intervention, review, rework and failures through independent acceptance and
+  quality follow-up, including all human time.
+- Reopen if: task, harness, model or quality standards materially change.
+
 ## How are results independently checked and escalated?
 
 - Topic: [Verification](../TOPICS.md#verification)

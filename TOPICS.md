@@ -21,6 +21,14 @@ and the [glossary](concepts/glossary.md) alongside this map.
 
 `orchestration` — How is work split, coordinated and adapted?
 
+## Human supervision
+
+`human-supervision` — When can one person follow several agents, spot trouble
+and intervene in time?
+See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
+[action approval](library/human-supervision/wu-action-approval.md), and the
+[comparison](syntheses/human-supervision.md).
+
 ## Verification
 
 `verification` — How are results independently checked and escalated?
