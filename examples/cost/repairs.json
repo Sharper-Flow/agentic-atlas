@@ -1,0 +1,23 @@
+{
+  "human_cost_per_minute": 1,
+  "workflows": [
+    {
+      "name": "Direct",
+      "outcomes": [
+        {"id": "repair-1", "accepted": true, "attempts": [{"human_minutes": 15, "machine_cost": 0}]},
+        {"id": "repair-2", "accepted": true, "attempts": [{"human_minutes": 15, "machine_cost": 0}]},
+        {"id": "repair-3", "accepted": true, "attempts": [{"human_minutes": 15, "machine_cost": 0}]},
+        {"id": "repair-4", "accepted": false, "attempts": [{"human_minutes": 15, "machine_cost": 0}]}
+      ]
+    },
+    {
+      "name": "Assisted",
+      "outcomes": [
+        {"id": "repair-1", "accepted": true, "attempts": [{"human_minutes": 9, "machine_cost": 3}]},
+        {"id": "repair-2", "accepted": true, "attempts": [{"human_minutes": 9, "machine_cost": 3}]},
+        {"id": "repair-3", "accepted": false, "attempts": [{"human_minutes": 10, "machine_cost": 3}]},
+        {"id": "repair-4", "accepted": false, "attempts": [{"human_minutes": 10, "machine_cost": 3}]}
+      ]
+    }
+  ]
+}

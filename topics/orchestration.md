@@ -33,6 +33,7 @@ Terms: [Orchestration](../concepts/glossary.md#orchestration) · [Delegation](..
 - Concord report: [Impact propagation](../library/concord/impact-propagation.md) proposes declared dependencies, breaking verdicts and boundary checks.
 - Concord report: [Typed workers and model evidence](../library/concord/typed-workers-and-model-routing.md) separates delegated labor from workflow authority.
 - Concord report: [Urgency and provenance for parallel work](../library/concord/expedited-parallel-work.md) distinguishes immediate treatment from impact and blocking.
+- Concord's [mechanism hardening report](../library/concord/mechanism-hardening.md#one-authority-and-isolated-worktrees-solve-different-problems-from-federation) compares a single state authority and isolated worktrees with federation; it does not measure a comparative coordination benefit.
 
 ## Where should review sit, and who should review?
 

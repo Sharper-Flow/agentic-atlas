@@ -46,6 +46,40 @@ if a comparable repeated measurement shows the assisted route has lower cost per
 accepted repair without reducing quality; retain uncertainty when sample size,
 acceptance or costs are unknown.
 
+### Reuse the calculation
+
+The [synthetic ledger](../examples/cost/repairs.json) reproduces the table.
+From the repository root, run:
+
+```sh
+python3 -B scripts/accepted_cost.py examples/cost/repairs.json
+```
+
+Copy the ledger and replace its values. `human_cost_per_minute` is one
+non-negative rate in the same currency as every `machine_cost`. Each workflow
+has a unique `name` and a non-empty `outcomes` array. Give each distinct
+intended outcome a unique `id` within its workflow. Set `accepted` to `true`,
+`false`, or `null` when acceptance is unknown. Each outcome has a non-empty
+`attempts` array; each attempt records non-negative `human_minutes` and
+`machine_cost`. Include failed attempts and retries under the same outcome:
+their costs add up, but the outcome can be accepted only once.
+
+The JSON output reports attempts, outcomes, known accepted outcomes, minutes,
+labor cost, machine cost and total cost for each workflow. Minutes and money
+are exact plain decimal strings; the calculator rejects a ledger whose totals
+need more than 28 significant digits and rounds only `cost_per_accepted` to
+that precision. `acceptance` is `unknown` if any outcome is unassessed;
+`cost_per_accepted` is null in that case or when none was accepted. Unknown
+costs cannot be entered as zero: obtain them first or report them separately
+without claiming a complete total. The calculator rejects missing, extra,
+duplicate or invalid fields. Allocate shared costs once before entering them;
+the calculator cannot detect duplicated expenses across attempts.
+
+This arithmetic does not check acceptance, equal quality, later defects, cost
+completeness or comparability. Record the criteria, evaluator, time window,
+unpriced effects and allocation alongside the ledger; inspect those conditions
+before comparing ratios.
+
 ## Evidence and counterevidence
 
 The [feedback and acceptance comparison](../syntheses/feedback-and-acceptance.md#count-accepted-outcomes-not-just-passing-checks)
