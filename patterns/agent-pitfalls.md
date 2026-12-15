@@ -17,6 +17,7 @@ not a complete catalog of agent or tool pitfalls.
 - [CLI: nonzero exit](#cli-a-nonzero-exit-is-treated-as-a-failed-operation)
 - [MCP: error and retry](#mcp-an-error-response-is-mistaken-for-a-safe-retry)
 - [Check: apparent success](#check-apparent-success-does-not-establish-a-pass)
+- [Handoff: real evidence rejected](#handoff-real-evidence-is-rejected-as-missing)
 - [Repeated agent mistakes](#diagnose-repeated-agent-mistakes)
 
 ## Agent: a rejected request still caused a tool call
@@ -124,6 +125,8 @@ reported. In [Concord's baseline](../experiences/concord-review-baseline.md#exam
 digest edits relabeled an earlier run without a fresh measurement. A separate
 [pilot rubric](../experiences/concord-instruction-pilot.md#example-a-missing-screenshot-requirement-changes-interpretation)
 omitted a requirement. These are different mechanisms, not evidence of one cause.
+The converse error, rejecting a real result, is covered under
+[real evidence rejected](#handoff-real-evidence-is-rejected-as-missing).
 
 **Do now.** Treat missing status, an unresolved run or an unverified subject as
 unknown, not passed. Inspect the actual run, completion and diagnostics, the
@@ -140,27 +143,87 @@ scoped check: accept its actual verdict. Seed a violation and a compliant case
 to check the grader, not just its output format. These are proposed probes, not
 proof of general check completeness.
 
+## Handoff: real evidence is rejected as missing
+
+**Why.** A consumer that cannot resolve evidence can reject a real result: the
+opposite error from crediting an invalid pass. In
+[Advance's handoff](../experiences/advance-evidence-handoff.md#example-a-recorded-test-id-could-not-be-resolved-by-the-report),
+the test tool returned run IDs marked `recorded` that the report consumer could
+not resolve, and the acceptance gate blocked with
+`VERIFICATION_EVIDENCE_MISSING`; the mechanism is unconfirmed. In
+[Concord's report identity case](../experiences/concord-report-identity.md#example-copied-identity-rejected-substantive-results),
+three substantive worker results were rejected because model-copied attempt IDs
+lost characters. These project reports share a symptom, not a proven common
+cause.
+
+**Do now.** Treat the result as unresolved, neither passed nor absent. Compare
+the identity the producer recorded with the identity the consumer looked up,
+character for character, and check where each wrote and read: store, namespace
+and whether the write had completed. Do not hand-edit identity or relabel the
+result to fit. Use only an authorized recovery, such as a fresh run bound to
+the current subject, and report what the recovery replaces: Advance's reported
+disposition workaround substituted operator attestation for registry-verified
+proof and did not clear later blockers.
+
+**When building.** Have the transport attach identity it already owns rather
+than asking a model to copy it, and have the consumer resolve the immutable
+subject and producer before judging content, as the
+[identity lesson](../lessons/transport-evidence-identity.md#applying-the-lesson)
+proposes. Reject conflicting identity without overwriting it. Provide a route
+to resubmit or rerun: Concord's workflow had none, and a duplicate-report guard
+blocked one of Advance's corrections.
+
+**Check.** In a controlled fixture, record a real result, then drop one
+character from the identity its report carries: accept a rejection that names
+the mismatch, not a silent overwrite or a pass. Make the consumer read before
+the producer's write completes: accept an unresolved or retryable state, not
+permanent missing evidence or a pass. Pass correct transport-owned identity:
+accept resolution and a verdict on content. Confirm that the recovery route
+cannot credit a result that never ran. These are proposed probes; Advance's
+mechanism has not been reproduced.
+
 ## Diagnose repeated agent mistakes
 
 For a recurring mistake, preserve a representative trace, task, instructions,
 tool versions, current state and expected outcome before changing the system.
-For example, an agent repeatedly omits a required verification step. First
-establish whether the step was actually required and whether the run completed;
-an incomplete trace is not evidence that the agent skipped it.
+First establish whether the expected action was actually required and whether
+the run completed; an incomplete trace is not evidence that the agent skipped a
+step. Then work through each possible cause and record the evidence for or
+against it.
+
+Worked example: in
+[Concord's instruction pilot](../experiences/concord-instruction-pilot.md#example-a-missing-screenshot-requirement-changes-interpretation),
+the candidate failed case S09 in both repetitions. The pilot report says the
+candidate withheld a requested ticket comment because screenshots were
+unavailable. The project records do not describe their review as this
+sequence; the notes below apply it to the reported facts.
 
 1. **Discovery:** Was the instruction available and loaded at the decision
    point? Inspect the effective prompt and skill activation. If not, compare
    explicit loading or a clearer discovery description with the current route.
+   *S09:* both arms carried the screenshot requirement, and the candidate's
+   reported reason cites missing screenshots. That points away from a
+   discovery failure.
 2. **Compliance:** If the agent saw an unambiguous instruction, did the trace
    show a conflicting action? Compare a clearer instruction with enforcement at
    the actual tool boundary. Seeing the instruction alone does not prove why
-   the agent acted.
+   the agent acted. *S09:* the candidate acted consistently with the
+   requirement; the baseline posted without the required screenshots.
 3. **State:** Compare the revision, run identity and authoritative state used
    by the agent with the current subject. Refresh stale context or evidence;
-   do not relabel an old run.
+   do not relabel an old run. *S09:* the candidate revision combined a Concord
+   change and a host change, so no difference could be attributed to either
+   alone.
 4. **Grader:** Compare the verdict and rubric with the actual requirement and
    execution. A bad grader may call a compliant refusal a failure or a missing
-   check a pass. Test known compliant and violating cases.
+   check a pass. Test known compliant and violating cases. *S09:* the rubric
+   omitted the screenshot requirement, so it failed the compliant candidate
+   and passed the noncompliant baseline.
+
+In S09, fix the rubric before rewriting instructions. The team reverted the
+consolidation, then restored it the same day after review found the omission.
+The pilot proved neither a regression nor safety. A controlled rerun would
+need a corrected rubric and separate changes to the host and instructions.
 
 These possibilities can overlap. Compare alternatives against the unchanged
 baseline on representative valid, invalid and held-out tasks, with the same
@@ -181,9 +244,10 @@ write's effect remains unknown.”
 ## Evidence and counterevidence
 
 The contract sections cite documented contracts of specific systems. The
-apparent-success section also cites project reports and static code, with their
-different limits stated there. The diagnosis is a proposal, not a measured
-intervention. Prevalence, comparative effectiveness and independent
+apparent-success and handoff sections also cite project reports and static
+code, with their different limits stated there. The diagnosis is a proposal,
+not a measured intervention; its worked example applies the proposal to a
+reported pilot case. Prevalence, comparative effectiveness and independent
 reproduction remain unknown.
 
 ## Alternatives
