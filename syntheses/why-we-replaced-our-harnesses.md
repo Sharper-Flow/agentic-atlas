@@ -2,7 +2,7 @@
 
 What work did the harness leave to the person running it? Goost tried to keep
 agents on task, but one rule took away the operator's last chance to correct
-the task. Advance made work easier to describe in code, yet operators still
+the task. Advance gave work more structure, yet operators still
 had to decide which status to believe and how to clean up finished work.
 Concord set out to settle who owned each fact. It too could leave people
 with finished work they could neither accept nor restart.
@@ -85,7 +85,8 @@ transition trigger.
 Concord met a related identity problem: [three substantive
 worker reports were rejected](../experiences/concord-report-identity.md#example-copied-identity-rejected-substantive-results)
 because models copied opaque identifiers incorrectly. The adapter change took
-identity from the [dispatch packet instead](../lessons/transport-evidence-identity.md). Tests passed, but the original three
+identity from the [dispatch packet instead](../lessons/transport-evidence-identity.md).
+Tests passed, but the original three
 results remained unaccepted and later acceptance rates are unknown.
 
 A necessary authorization refusal [left a pending task replaying](../experiences/concord-refusal-replay.md#example-refusal-left-a-replayable-pending-task),
@@ -112,8 +113,8 @@ can a person discover and use the recovery path without bypassing the rule?
 None of these reports shows that replacing Advance cost less than repairing
 it. Even a test can reward the wrong behavior: a [Concord pilot](../experiences/concord-instruction-pilot.md#example-a-missing-screenshot-requirement-changes-interpretation)
 favored a baseline that ignored a screenshot requirement missing from the
-rubric. A fair comparison
-would compare accepted results, human repair and cleanup time, failed attempts,
+rubric. To compare harnesses fairly, measure accepted results,
+human repair and cleanup time, failed attempts,
 total cost and ability to recover under the same tasks and constraints. The
 [open verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated)
 and [working hypotheses](../README.md#working-hypotheses) remain predictions to
@@ -122,7 +123,10 @@ test, not conclusions.
 Scope: selected cases through [Goost](https://github.com/JRedeker/goost/commit/ee02a5dde9420b233e2298a8cbcfb8eb0668ee05),
 [Advance](https://github.com/Sharper-Flow/Advance/commit/c10573e6d3ad771159ea1872f5b477f3c06934a2)
 and [Concord](https://github.com/Sharper-Flow/concord/commit/e18e7b6be0693652dbc08c572fcf4161bd92e61c),
-with source summaries checked December 15, 2026 UTC. Project-authored reports
+checked December 15, 2026 UTC. The public issue and pull request searches
+returned no results for Goost, so its history here relies on Git commits,
+code and proposals. The Advance and Concord cases also draw on selected
+issues, comments and pull requests. Project-authored reports
 and owner recollection are direct but interested evidence; independent
 reproduction, total effort and cost per accepted result are generally unknown.
 Revisit with original outcomes, comparable independent evaluations or changed

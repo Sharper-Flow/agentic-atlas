@@ -48,6 +48,8 @@ workflows is a hypothesis.
 
 ## Related research and revision
 
-The [evaluation rubric](../docs/evidence.md#evaluations) extends this lesson
-to accepted outcomes. Revisit with before-cleanup snapshots, longitudinal
+The [human supervision comparison](../syntheses/human-supervision.md#open-question)
+asks how many human minutes each independently accepted change costs. Include
+cleanup after the run in that count. See the [evaluation rubric](../docs/evidence.md#evaluations).
+Revisit with before-cleanup snapshots, longitudinal
 effort and comparable end-to-end measurements.

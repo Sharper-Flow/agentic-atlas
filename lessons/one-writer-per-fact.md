@@ -62,6 +62,8 @@ original outcomes remain unknown.
 
 ## Related research and revision
 
+Compare the [proposed MCP retry check](../patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry):
+an error alone cannot establish whether a write took effect.
 This extends the [verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated)
 and bears on, without testing, the
 [system-owned control hypothesis](../README.md#working-hypotheses).
