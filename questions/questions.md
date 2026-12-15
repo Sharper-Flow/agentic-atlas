@@ -28,6 +28,32 @@ Copy this form into the register; replace prompts with supported details.
 - Earlier answers: retain prior answers and evidence when reopening.
 ```
 
+## When should a coding agent clarify incomplete requirements?
+
+- Topic: [Intent](../TOPICS.md#intent), [Verification](../TOPICS.md#verification).
+- Status: open.
+- Evidence: [clarification synthesis](../syntheses/when-to-clarify.md#sources-agreement-and-differences)
+  compares drafts before answers, clarification before versus during coding,
+  and missed versus unnecessary interaction in simulated benchmarks.
+- Evidence needed: matched real-client tasks varying draft, timing and
+  reconciliation of later answers; count missed and unnecessary questions,
+  accepted outcomes, all attempts, client effort and total cost.
+- Reopen if: models, task mix, client access or reconciliation protocols change.
+
+## Which repository agent rules improve accepted work?
+
+- Topic: [Context](../TOPICS.md#context), [Verification](../TOPICS.md#verification).
+- Status: open.
+- Evidence: [rule synthesis](../syntheses/which-agent-rules-help.md#rule-ablations-and-whole-files)
+  compares screened rule ablations and whole-file results; its
+  [compliance discussion](../syntheses/which-agent-rules-help.md#availability-is-not-compliance)
+  covers synthetic prompting and chat, not accepted repository work.
+- Evidence needed: matched rule-level, whole-file and task-routed comparisons
+  on varied repositories and agents, with actual loading, discovery of routed
+  documents and compliance observed;
+  independently assess accepted work, failures and all-attempt cost.
+- Reopen if: models, client loading policy, rule content or task mix change.
+
 ## When does another concurrent coding agent stop saving human time per independently accepted change at equal quality?
 
 - Topic: [Human supervision](../TOPICS.md#human-supervision)
@@ -215,6 +241,28 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: a new model or harness changes whether resets help, an adaptive
   trigger fires reliably and beats a fixed schedule, or a reset that carries
   constraints forward fails to preserve compliance.
+
+## Should agent adoption on an existing project start with an inventory or per change?
+
+- Topic: [Adoption](../TOPICS.md#adoption),
+  [Decision governance](../TOPICS.md#decision-governance)
+- Status: open.
+- Evidence: the [adoption synthesis](../syntheses/what-can-be-recovered-when-agents-join-an-existing-project.md).
+  Recovery from code is incomplete
+  ([UCRBench](../library/adoption/xiao-2025-ucrbench-use-case-recovery.md#models-left-44-to-65-of-user-goal-use-cases-unmatched));
+  owner files are rare and weakly followed
+  ([CODEOWNERS](../library/adoption/lulla-2025-codeowners-review-assignments.md#designated-owners-took-part-in-a-minority-of-pull-requests));
+  Google's static analysis
+  [adopts per change](../library/adoption/sadowski-2018-static-analysis-lessons.md#google-shows-findings-only-on-code-being-changed-and-enforces-a-check-only-after-cleanup).
+  No curated source compares the two orders for agents; that is missing
+  evidence, not a negative result.
+- Evidence needed: matched adoptions on existing repositories, one starting
+  with an inventory of rules, owners and conventions and one adopting per
+  area on first change, measuring owner hours, rejected or reworked agent
+  changes and accepted changes per unit cost; recovery studies that report
+  precision and recall on undocumented code.
+- Reopen if: a scoped answer is recorded and recovery recall, repository
+  size or the cost of owner review changes materially.
 
 ## When does reorganizing code or records lower cost per accepted result without losing correctness?
 
