@@ -8,6 +8,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 
 - First-hand case: [delegation cutoff and coordination cost](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope). One workflow replaced a line-count rule with a scope test. The report does not say how much time, if any, that saved.
 - Lesson: [count operator work](../lessons/count-operator-work.md).
+- Worked proposals: [delegate or work directly](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs) and [compare cost per accepted result](../patterns/cost-per-accepted-result.md#worked-decision-compare-two-repair-workflows).
 - First-hand case: [registry cost](../experiences/concord-registry-cost.md).
 - Research: [cross-model review cost and regressions](../library/code-review/xiang-2026-cross-model-code-review.md).
 - Synthesis: [delegation and verification](../syntheses/advance-delegation-and-verification.md) separates findings from open questions.
@@ -30,6 +31,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
 - Vendor guidance: [Anthropic on feedback, agent cost and stopping](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents).
 - Proposal: [capability design costs per accepted result](../patterns/capability-design.md#trade-offs-and-cost-per-accepted-result).
+- Worked proposal: [does a tool or skill earn its complexity?](../patterns/capability-design.md#worked-decision-does-a-tool-or-skill-earn-its-complexity)
 - For context-file cost, see the [scoped research question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost) and its [synthesis](../syntheses/do-repository-context-files-help-coding-agents.md).
 - Research: Advance's context-file recheck summarizes a paired study in which [a root `AGENTS.md` cut runtime but not total tokens](../library/advance/briefs/context-files.md#lower-runtime-did-not-mean-lower-total-tokens-or-proven-correctness); correctness was not measured.
 - Measurements: the Advance authors report that [restricting omp's tools cut constructed first-request characters](../library/advance/harness/baseline.md#restricting-tools-reduced-constructed-first-request-characters) ([case](../experiences/advance-harness-baseline.md)), and compared four harnesses with [single stub captures](../library/advance/harness/first-requests.md#four-single-stub-captures-measured-main-request-characters). These are character counts, not token cost, model use or task quality.

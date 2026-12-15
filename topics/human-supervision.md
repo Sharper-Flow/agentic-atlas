@@ -38,6 +38,8 @@ Start with the [human-supervision comparison](../syntheses/human-supervision.md)
 
 The first-hand [delegation cutoff case](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope) describes coordination overhead, but does not measure universal time savings or cost per accepted result. The supervision studies also do not measure that cost; see the [comparison's limits](../syntheses/human-supervision.md#interpretation-and-limits).
 
+For a worked proposal, [compare delegation with direct work](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs).
+
 ## Adjacent guides
 
 [Orchestration](orchestration.md) · [Cost and models](cost-and-models.md) · [Verification](verification.md) · [Intent](intent.md)
