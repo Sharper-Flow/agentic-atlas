@@ -23,7 +23,7 @@ class Record:
 
 def _read_record(file: Path, root: Path) -> Record:
     try:
-        text = file.read_text(encoding="utf-8")
+        text = file.read_text(encoding="utf-8-sig")
     except (OSError, UnicodeError) as exc:
         raise ValueError(f"{file}: cannot read record: {exc}") from exc
     lines = text.splitlines(keepends=True)
@@ -82,7 +82,7 @@ def load_records(root: Path) -> list[Record]:
         base = Path(directory)
         dirs[:] = sorted(name for name in dirs if not (base / name).is_symlink())
         files.extend(base / name for name in sorted(names)
-                     if name.endswith(".md") and not (base / name).is_symlink()
+                     if name.lower().endswith(".md") and not (base / name).is_symlink()
                      and (base / name).is_file())
     records = [_read_record(file, root) for file in files]
     ids: dict[str, Record] = {}
