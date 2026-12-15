@@ -43,22 +43,34 @@ acceptance to an earlier disposition for an older run, not proof of the new run.
 
 Concord's [abandonment adapter](../experiences/concord-durable-acknowledgement.md#context)
 [reported no effect](https://github.com/Sharper-Flow/concord/pull/1553) for
-exit code 1, which covered both refusal and failure after commit. A coordinator
-could mistake a closed attempt for an open one.
+exit code 1, which covered both a refused abandonment and a durability failure
+after the abandonment committed. The repair report names the risk that a
+coordinator could treat a closed attempt as open; it reports no observed
+coordinator harm.
 
-The [store report](../experiences/concord-durable-acknowledgement.md#example-a-reader-blocked-a-post-commit-checkpoint)
-describes a [regression test](https://github.com/Sharper-Flow/concord/pull/1558)
-in which a reader blocked a checkpoint after commit. The test failed before
-the repair and passed afterward. The report still identifies a gap in reporting
-possible effects when `fsync` fails during commit.
+On a separate [installation-key path](../experiences/concord-durable-acknowledgement.md#uncertainty-and-follow-up),
+a [fault fixture](https://github.com/Sharper-Flow/concord/pull/2264) made the
+driver commit a revision while rollback reported an error, yet callers were told
+that nothing changed and retry was safe. A project reviewer saw the fixture
+test fail 40 of 40 times with the fix disabled; that is repetition within the
+project, not independent reproduction. The abandonment and installation-key
+repairs both report a possible effect. These paths illustrate risk in one
+project, not two observed operational incidents.
+
+A countercase comes from the same store. Its [old post-commit checkpoint](../experiences/concord-durable-acknowledgement.md#example-a-reader-blocked-a-post-commit-checkpoint)
+failed after commit but reported a possible effect instead of ruling one out.
+The [replacement](https://github.com/Sharper-Flow/concord/pull/1558) removed
+the checkpoint; the report says an `fsync` failure during a durable commit is
+no longer reported as a possible effect.
 
 ## Warning signs and costs
 
 Look for conflicting reads, manual attestations after apparent success and one
-error code covering both refusal and commit. The project reports document
-blocked cleanup and extra work to reach acceptance. They do not establish a
+error code covering both refusal and commit. The Advance reports document
+blocked cleanup and extra work to reach acceptance; the Concord reports
+document a named risk and a fixture failure. None establishes a
 common cause, independent reproduction or prevalence. Operational acceptance
-of the Concord repair, total attempts, human effort and cost per accepted
+of the Concord repairs, total attempts, human effort and cost per accepted
 result are unknown.
 
 ## Alternatives and exceptions
@@ -69,4 +81,6 @@ Check [which evidence the next reader can resolve](../lessons/transport-evidence
 and [reconcile uncertain writes before retrying](../patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry).
 Extra reads cost time and can themselves be stale. Reconsider readback if the
 operation demonstrably guarantees the property the next step needs, including
-under interruption.
+under interruption. When a reader cannot resolve the claimed evidence,
+[when to escalate](../questions/questions.md#how-are-results-independently-checked-and-escalated)
+remains open.

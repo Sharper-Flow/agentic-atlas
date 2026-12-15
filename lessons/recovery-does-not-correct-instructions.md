@@ -70,6 +70,10 @@ practice prevents recurrence.
 
 ## Related research and revision
 
+The [cost of repository context files](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost)
+remains open. A comparison that ends at task completion can miss the work
+of correcting guidance for the next task.
+
 This extends [recovery after refusal](recover-after-refusal.md#applying-the-lesson),
 which checks that the next ordinary operation still works after a refusal.
 That check does not show that the instruction behind the failure was

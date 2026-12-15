@@ -68,6 +68,9 @@ may be cheaper when parallelism saves little. It still needs a check against
 the actual landing state. The [writer-strategy synthesis](../syntheses/advance-delegation-and-verification.md)
 reports no matched comparison of parallel writers against one writer with
 parallel readers or reviewers; it does not establish which route wins here.
+The open question
+[When does delegation or reduced peak context reduce cost per accepted change?](../questions/questions.md#when-does-delegation-or-reduced-peak-context-reduce-cost-per-accepted-change)
+asks for that comparison.
 
 ## Trade-offs and cost per accepted result
 
