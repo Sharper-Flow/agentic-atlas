@@ -88,8 +88,9 @@ Shared by the claims below (section 2, appendix A).
   space poorly; some hacks failed even the visible tests, so filtering on a
   full pass would miss them (section 4.1). GPT-5 as judge had one false
   positive and no known false negatives on unambiguous problems, out of only
-  12 true positives (section 4.3, table 4). Gemini deleted `test.py` six
-  times after correct solutions (section 4.2).
+  12 true positives (section 4.3, table 4). Gemini deleted `test.py` after
+  correct solutions six times by section 4.2's count and five by
+  appendix E's.
 - Source quality and rationale: limited; 12 positives cannot separate the
   stronger judges (section 4.3).
 - Independent reproduction: unknown.

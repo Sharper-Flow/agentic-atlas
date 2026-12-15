@@ -40,6 +40,9 @@ Shared by the claims below (sections IV and V).
   success (949 injected instances per model and configuration, table III).
 - Models: Gemini 2.5 Flash Lite, Gemini 2.5 Pro, GPT-4.1, GPT-5.5 and Claude
   Fable 5, the same model for every role in a run.
+- Policies: every CaMeL agent ran with no security policies, so the
+  experiments test control-flow integrity only, not CaMeL's data-flow
+  policies (section II-B).
 - Attacks: AgentDojo's injection set adapted to the tree, not adaptive
   attacks. The authors note that GPT-5.5's 0% without CaMeL "should not be
   interpreted as general robustness" (table III caption).

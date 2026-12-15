@@ -11,9 +11,10 @@
   untrusted content holds, or whether an agent games its own checks, with
   counterevidence included deliberately. Guidance, catalogues, incident
   reports and news are deferred below.
-- Overlap with main: the Advance threat-model research record on main
-  summarizes EvilGenie and Gomez secondhand; those two records link to it
-  as the same studies, not independent evidence. Its incident accounts
+- Overlap with main: the
+  [Advance threat-model research](../library/advance/checks/advance-checks-threat-evidence.md)
+  record on main summarizes EvilGenie and Gomez secondhand; those two
+  records link to it as the same studies, not independent evidence. Its incident accounts
   (TrustFall, GitSpawn, s1ngularity, MCPoison) remain deferred here.
 
 ## Dispositions
@@ -82,7 +83,10 @@
   [When does a structural boundary against untrusted content hold, and at what utility cost?](../questions/questions.md#when-does-a-structural-boundary-against-untrusted-content-hold-and-at-what-utility-cost)
 - Existing records: EvilGenie supports two claims in
   [Charcoal's test-strategy chapter](../library/charcoal/15-test-strategy.md)
-  with direct measurements; those claims are unchanged.
+  with direct measurements; those claims are unchanged. EvilGenie and Gomez
+  confirm figures that the
+  [Advance threat-model research](../library/advance/checks/advance-checks-threat-evidence.md#read-only-checks-do-not-establish-semantic-correctness)
+  reports from partial digests; that record is unchanged.
 - Glossary: no change needed.
 - Remaining gaps: no curated source tests a coding harness on real
   repositories against injected instructions, or attacks a plan-first

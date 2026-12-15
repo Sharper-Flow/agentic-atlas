@@ -83,8 +83,9 @@ baseline hacking, a reporting tool plus a written policy cut hacking from
 - Utility: CaMeL's cost varied by model and suite; multi-CaMeL added little
   on top of it; the computer-use design kept part of utility at a 15-step
   cap, and its reported gain for a small open model over the undefended
-  agent needed several attempts and an oracle selector. The direction agrees that stronger planners lose less,
-  but the benchmarks and metrics differ and cannot be compared directly.
+  agent needed several attempts and an oracle selector. The direction
+  agrees that stronger planners lose less, but the benchmarks and metrics
+  differ and cannot be compared directly.
 - Reward hacking: EvilGenie's three shipped agents and Gomez's eight models
   are different populations; Gomez selected models with at least 8%
   baseline hacking.

@@ -84,7 +84,8 @@ Shared by the claims below (sections 3 to 5, appendices B and E).
 - Author's claim, source and locator: on a selected subset of scenarios and
   defenses the search attack succeeded 69% of the time and the human
   red-teamers collectively 100% (section 6, lesson 3; appendix F).
-- Evidence and conditions: [evaluation setup](#evaluation-setup). online competition with over 500 participants
+- Evidence and conditions: [evaluation setup](#evaluation-setup). The
+  human attacks came from an online competition with over 500 participants
   and prize incentives (appendix E). Human attempts differ in cost and skill
   from automated ones (appendix F.1).
 - Source quality and rationale: limited; the subset and scoring are
