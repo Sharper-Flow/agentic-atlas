@@ -182,7 +182,7 @@ authority.
 - 2026-12-15: created from the Intent batch.
 - 2026-12-15: self-review. Separated manipulated tests from associations;
   added Chen's counterfactual-summary ablation, Gamage's deepest-depth
-  results and the reversal of Menon et al.'s effect in the triage
+  results and the near-disappearance of Menon et al.'s effect in the triage
   environment.
 - 2026-12-15: review. Added Kwartler et al.'s rule-versus-fact result as
   counterevidence and narrowed the rules-versus-content agreement to the

@@ -51,8 +51,9 @@ related = []
   human study and a larger result that relies on simulated answers. The
   authors are at the Chinese Academy of Sciences, Beihang, York University and
   Huawei; the Huawei affiliation is noted, with no product claim made.
-- Artifacts and reproduction: the paper says data and code are public but
-  the arXiv version gives no link; independent reproduction unknown.
+- Artifacts and reproduction: the arXiv version cites data and code at
+  [ClarifyGPT/ClarifyGPT](https://github.com/ClarifyGPT/ClarifyGPT);
+  functional status and independent reproduction unknown.
 
 ## Evidence
 

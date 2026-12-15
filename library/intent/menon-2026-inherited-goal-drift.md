@@ -77,7 +77,7 @@ Shared by every claim below; each claim links here rather than restating it.
   choice per step; the result bears on any handoff that passes a history
   rather than a fresh brief.
 - Limitations and unknowns: the effect depended on the environment and
-  reversed in the simpler one; most models showed large variance between
+  largely disappeared in the simpler one, where most models recovered; most models showed large variance between
   runs, which the authors read as brittle resilience.
 - Relations: extends
   [a stronger goal statement reduced drift](../arike-2025-goal-drift.md#a-stronger-goal-statement-in-the-system-prompt-reduced-drift-under-adversarial-pressure)

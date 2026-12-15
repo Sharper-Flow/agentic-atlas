@@ -31,20 +31,23 @@ related = []
   relevant if its GloVe cosine similarity to a withheld term is at least 0.85
   (sections 4.2, 5.4 and 5.5). At 15 predictions, about 38% of withheld terms
   were hinted at ("coverage") and about 12% of predictions were relevant
-  ("accuracy"), beating three simple baselines, including WordNet synonyms
-  (figure 7, table 4). A learned filter traded coverage for accuracy. When
-  half of each document was withheld, the moderate setting raised accuracy by
+  ("accuracy") (section 5.6, figure 6), beating three simple baselines,
+  including WordNet synonyms (figure 7, table 4). A learned filter traded
+  coverage for accuracy. When half of each document was withheld, the
+  moderate setting raised accuracy by
   about 21 points and lowered coverage by about 12. When only 10% was
   withheld, closer to a nearly complete document, unfiltered accuracy was
   about 2%, and the filters raised it by only about 2 to 6 points (section
-  5.5, table 6).
+  5.6, tables 6 and 7).
 - Evidence and conditions: simulated omissions by withholding content, with no
   domain experts (section 7.1).
 - Source quality and rationale: limited. Methods are public; the authors are
   at the University of Ottawa with no product interest stated. The authors
   name the simulated omissions and the size and diversity of the dataset as
   limitations.
-- Independent reproduction: unknown; no artifact link was found in the text.
+- Independent reproduction: unknown. The authors cite a replication package
+  at [bit.ly/REJ-BERT-2023](https://bit.ly/REJ-BERT-2023); its contents were
+  not checked.
 - Applicability: suggesting missing terminology to an analyst, not deciding
   completeness; an encoder model, not a current generative one.
 - Limitations and unknowns: no user study; at low levels of missing content,
