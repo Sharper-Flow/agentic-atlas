@@ -12,7 +12,8 @@ file, and inference cost per instance rose
 ([Gloaguen et al., success](../library/gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison);
 [cost](../library/gloaguen-2026-evaluating-agents-md.md#context-files-raised-inference-cost-per-instance)).
 When the researchers removed other documentation after generating the files,
-the generated files improved average task success in the tested subset
+the generated files improved average task success for three agents on
+CTXbench, with Claude Code excluded and no significance test reported
 ([appendix B](../library/gloaguen-2026-evaluating-agents-md.md#generated-files-improved-success-when-other-documentation-was-removed)).
 Meta reports fewer tool calls and tokens on six tasks with targeted context,
 but not how many of those tasks succeeded
@@ -33,8 +34,11 @@ Whether these approaches improve accepted results per dollar remains unresolved.
 
 ## Sources and dependencies
 
-- Two independent runs: Gloaguen et al.'s benchmark evaluation, and Meta's six
-  preliminary tasks.
+- Two independent runs: Gloaguen et al.'s benchmark evaluation
+  ([evaluation setup](../library/gloaguen-2026-evaluating-agents-md.md#evaluation-setup);
+  [success claim](../library/gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison)),
+  and Meta's six preliminary tasks
+  ([cost claim](../library/ganeriwal-2026-meta-precomputed-context-files.md#meta-reports-about-40-fewer-tool-calls-and-tokens-on-six-tasks)).
 - Citation dependencies, not further measurements: Meta's post
   [interprets Gloaguen et al.](../library/ganeriwal-2026-meta-precomputed-context-files.md#metas-authors-argue-a-contrary-evaluation-reflects-models-already-knowing-public-code),
   and the CAFE(S) bibliography cites Meta. CAFE(S) offers a
@@ -54,11 +58,19 @@ Whether these approaches improve accepted results per dollar remains unresolved.
 - On success, only Gloaguen et al. report a measure. In the main experiment
   developer files beat generated files (p = 0.038), but neither beat no file
   significantly. With other documentation removed, generated files improved
-  success by 2.7% on average. Meta's success on its six tasks is unknown.
+  success by 2.7% on average for three agents on CTXbench, with no
+  significance test reported; the unit is not stated, and the figure suggests
+  a relative change of about 1.7 points on average, not a point difference
+  ([appendix B](../library/gloaguen-2026-evaluating-agents-md.md#generated-files-improved-success-when-other-documentation-was-removed)).
+  Meta's success on its six tasks is unknown.
 - Explanations differ. Meta's authors propose that the benchmark result
   reflects models already knowing public repositories; that hypothesis is
-  theirs and untested, and neither source establishes the models' familiarity
-  with the repositories. The documentation-removal experiment supports a
+  theirs and untested. Gloaguen et al. report a
+  [cutoff-split check](../library/gloaguen-2026-evaluating-agents-md.md#success-did-not-differ-consistently-before-and-after-model-knowledge-cutoffs)
+  with no significant or consistent difference between pull requests before
+  and after each model's knowledge cutoff (appendix B, figure 14); issue
+  timing is a proxy and does not measure repository familiarity. The
+  documentation-removal experiment, which was tested, supports a
   different explanation: whether a file adds otherwise unavailable
   information. Gloaguen et al. also raise prior knowledge of Python as a
   hypothesis (section 5).
@@ -81,3 +93,6 @@ cost, would test this.
 - 2026-12-15: created from the first Context curation batch.
 - 2026-12-15: revised after review to add the documentation-removal result,
   keep cost units, and separate citation dependencies from independent runs.
+- 2026-12-15: revised after the second review to record the cutoff-split
+  contamination check, the conditions and apparent unit of the 2.7% result,
+  and links to the two runs.
