@@ -22,6 +22,7 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - [Lost in the Middle](../library/liu-2024-lost-in-the-middle.md) reports lower performance when relevant information sits in the middle of a long input.
 - [Context Rot](../library/hong-2025-context-rot.md) reports uneven degradation as input length grows, but no notable needle-position effect on one task.
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md) proposes context failure modes and hypothesizes context inertia in long-running agents.
+- [LLMs Get Lost In Multi-Turn Conversation](../library/intent/laban-2025-lost-in-multi-turn-conversation.md): requirements spread over turns degraded results more than the same text in one turn.
 
 ## How should context be judged and loaded?
 
@@ -36,7 +37,7 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 
 - [Session compaction](../library/charcoal/16-session-compaction.md)
 - Original studies: [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) separates score stability from missed constraints; [Governance Decay](../library/chen-2026-governance-decay.md) measures rule survival and behavior in synthetic cases.
-- [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): models that held their goal alone adopted another model's drift when they continued its trajectory.
+- [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): in a trading simulation, models that held their goal alone adopted another model's drift when they continued its trajectory; in a triage simulation most recovered.
 - First-hand cases: [instruction budget](../experiences/goost-instruction-budget.md), [truncated report](../experiences/advance-report-truncation.md), [resume context](../experiences/concord-resume-context.md), and [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [preserve executable instructions](../lessons/preserve-executable-instructions.md) and [restore working state](../lessons/restore-working-state.md).
 
@@ -47,7 +48,6 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md): handoff summaries kept facts but dropped boundary markers.
 - [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): a rule kept only as a vague residue often failed to stop the prohibited action.
 - [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): without compaction, agents under long policy documents usually failed at least one policy criterion.
-- [LLMs Get Lost In Multi-Turn Conversation](../library/intent/laban-2025-lost-in-multi-turn-conversation.md): requirements spread over turns degraded results more than the same text in one turn.
 
 ## Does clearing context help a long-running agent?
 

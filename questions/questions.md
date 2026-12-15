@@ -152,7 +152,9 @@ Copy this form into the register; replace prompts with supported details.
   Summaries lose behavioural rules more than facts or deliverables in real
   sessions, handoffs and synthetic benchmarks
   ([Salle et al.](../library/salle-2026-compaction.md#swe-chat-summaries-omit-process-and-scope-constraints-more-often);
-  [Wang et al.](../library/intent/wang-2026-facts-without-rules.md#handoff-summaries-kept-facts-but-dropped-boundary-markers-and-the-two-were-uncorrelated)).
+  [Wang et al.](../library/intent/wang-2026-facts-without-rules.md#handoff-summaries-kept-facts-but-dropped-boundary-markers-and-the-two-were-uncorrelated)),
+  although against prominence-matched facts rules survived more often
+  ([Kwartler et al.](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md#rules-survived-summarization-more-often-than-prominence-matched-facts-but-most-were-still-dropped)).
   Pinning rules outside compaction prevented violations on a synthetic
   benchmark but not an operator impersonation
   ([Chen](../library/chen-2026-governance-decay.md#an-operator-impersonation-and-an-optimized-injection-defeated-the-defenses)).

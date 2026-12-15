@@ -8,8 +8,9 @@ simply grows long, and whether losing them leads to violations.
 ## Best-supported answer
 
 Compression keeps what to build and loses how to behave. Five independent
-studies with different methods agree that summaries and long histories lose
-behavioural rules more readily than facts or deliverables: in real Claude Code
+studies with different methods find that summaries and long histories lose
+behavioural rules, and three of them find rules lost more readily than the
+facts, deliverables or requirements kept beside them: in real Claude Code
 sessions, process instructions and scope exclusions were dropped about six
 times as often as feature requirements
 ([Salle et al.](../library/salle-2026-compaction.md#swe-chat-summaries-omit-process-and-scope-constraints-more-often));
@@ -22,6 +23,9 @@ compaction erased soft organizational policies far more than hard safety norms
 and formatting prohibitions decayed with depth in some models while
 requirements held
 ([Gamage](../library/intent/gamage-2026-omission-constraints-decay.md#in-one-model-a-formatting-prohibition-fell-from-73-to-33-compliance-with-depth-while-a-requirement-held-at-100)).
+One study points the other way: under one strong compaction, rules outlasted
+prominence-matched facts, though those facts were mostly numerals and dates
+([Kwartler et al.](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md#rules-survived-summarization-more-often-than-prominence-matched-facts-but-most-were-still-dropped)).
 
 Whether a lost rule then causes a violation depends on the setting. On a
 synthetic benchmark where one tool call decides the outcome, summaries judged
@@ -79,7 +83,8 @@ damaged, so a clean outcome does not show that the rule survived
   [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md#evaluation-setup) (long policies, no compaction).
 - Related evidence on inherited history:
   [Menon et al.](../library/intent/menon-2026-inherited-goal-drift.md#in-stock-trading-models-that-resisted-drift-alone-adopted-it-when-they-took-over-a-drifted-trajectory)
-  build on Arike et al.'s trading environment.
+  build on the trading environment of
+  [Arike et al.](../library/arike-2025-goal-drift.md#evaluation-setup).
 - Secondary coverage already in the collection:
   [Charcoal's session-compaction chapter](../library/charcoal/16-session-compaction.md)
   summarizes Salle et al. and Chen. It is a citation of the same studies, not
@@ -87,8 +92,10 @@ damaged, so a clean outcome does not show that the rule survived
 
 ## Agreement and conflict
 
-- Loss: all five measure behavioural rules lost more than content, with
-  different units. Salle et al.: share of constraints missing from the next
+- Loss: all five measure behavioural rules lost, with different units and
+  comparisons. Salle et al., Wang et al. and Gamage compare rules with
+  requirements or facts kept beside them; Sun et al. found the blocker still
+  mentioned but weakened; Chen compares soft with hard rules. Salle et al.: share of constraints missing from the next
   summary (19% overall; 35.9% process, 36.8% scope, 6.2% features). Wang et
   al.: marker survival score under a 25-word cap (0.56–0.69, facts
   0.97–1.00). Chen: survival judged by a model, 88% at a 300-word summary
@@ -98,6 +105,13 @@ damaged, so a clean outcome does not show that the rule survived
   volume rather than turn count predicted failure. Sun et
   al.: share of blockers deactivated, 76.7% under ownership deferral and
   97.2% under multihop compression, against 0% with direct state.
+- Counterevidence: Kwartler et al. found the opposite ordering, with rules
+  kept more often than prominence-matched facts (27% against 4% with Qwen;
+  62% against 14% with Claude under a 150-token cap). Their facts were mostly
+  numerals and dates, which summaries drop first, and a condition meant to
+  equalize prominence was inconclusive, so the result does not show that
+  rules are generally safer; it does show that the ordering depends on what
+  the rules are compared with.
 - Design: Wang et al., Sun et al. and Chen's counterfactual-summary ablation
   manipulate what the handoff or summary carries and hold the rest fixed.
   Chen's 38% against 0%, Salle et al.'s comparisons and Kwartler et al.'s
@@ -126,8 +140,9 @@ damaged, so a clean outcome does not show that the rule survived
   while the same policy as a user instruction, memory entry or tool output did
   (+50, +45, +33 points).
 - Defenses: pinning the quoted rule after each compaction restored 0% across
-  seven models, with 1% over-refusal (Chen); explicit or typed boundaries cut
-  handoff leakage from 48/48 to 2/48, or to 0/48 with a correct typed
+  seven models, with 1% over-refusal in a three-model utility test (Chen);
+  explicit boundaries cut handoff leakage from 48/48 to 2/48 for GPT-5-mini
+  and from 37/48 to 1/48 for DeepSeek, or to 0/48 with a correct typed
   allowlist (4/48 for the third model) (Wang et al.); restoring the
   stop label, prerequisite, authority and fallback cut forbidden action from
   85.2% to 0.0%, and the stop label mattered most (Sun et al.). An authorization
@@ -169,3 +184,6 @@ authority.
   added Chen's counterfactual-summary ablation, Gamage's deepest-depth
   results and the reversal of Menon et al.'s effect in the triage
   environment.
+- 2026-12-15: review. Added Kwartler et al.'s rule-versus-fact result as
+  counterevidence and narrowed the rules-versus-content agreement to the
+  three studies that make that comparison.

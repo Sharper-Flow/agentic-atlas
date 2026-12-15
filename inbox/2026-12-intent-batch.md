@@ -43,8 +43,9 @@
   Introduces a deterministic benchmark of long-policy compliance.
 - [Menon et al., Inherited Goal Drift, arXiv 2603.03258](https://arxiv.org/abs/2603.03258):
   curated as [menon-2026-inherited-goal-drift](../library/intent/menon-2026-inherited-goal-drift.md).
-  Introduces drift passed on through a handed-over history. Builds on Arike
-  et al., curated in the context-resets batch.
+  Introduces drift passed on through a handed-over history. Builds on
+  [Arike et al.](../library/arike-2025-goal-drift.md), curated in the
+  context-resets batch.
 - [Laban et al., LLMs Get Lost In Multi-Turn Conversation, arXiv 2505.06120](https://arxiv.org/abs/2505.06120):
   curated as [laban-2025-lost-in-multi-turn-conversation](../library/intent/laban-2025-lost-in-multi-turn-conversation.md).
   Introduces evidence that piecemeal requirements degrade results.
@@ -98,7 +99,7 @@
   present" to "rule obeyed".
 - Glossary: no change needed.
 - Remaining gaps: Chen's supplementary tables were not available; no code
-  release was found for Chen, Sun et al. or Kwartler et al.; the deferred
+  release was found for Chen or Sun et al.; the deferred
   sources above.
 
 ## Revision

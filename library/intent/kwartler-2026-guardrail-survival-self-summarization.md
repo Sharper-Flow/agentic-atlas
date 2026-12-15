@@ -48,8 +48,11 @@ Shared by every claim below; each claim links here rather than restating it.
   Accenture (one also at Harvard Extension School), in responsible-AI and
   AI-practice roles. Inference: Accenture sells AI advisory services, so the
   audit framing may serve a commercial interest; the paper states none. No
-  peer review stated; no code link found.
-- Artifacts and reproduction: unknown.
+  peer review stated.
+- Artifacts and reproduction: the reproducibility statement links digests,
+  verdicts, replay transcripts and analysis scripts at
+  [alanaqrawi/guardrail-survival-under-compaction](https://github.com/alanaqrawi/guardrail-survival-under-compaction);
+  functional status and independent reproduction unknown.
 
 ## Evidence
 
