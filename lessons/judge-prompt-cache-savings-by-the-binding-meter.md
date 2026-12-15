@@ -68,6 +68,14 @@ an 88% cut in what the meter counts.
 
 Extends
 [the server payload versus loaded context distinction](../library/charcoal/charcoal-tool-surface.md#host-configuration-changes-what-loads):
-the context that loads is not the same as the context a meter counts. Revise
+the context that loads is not the same as the context a meter counts.
+[Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#prompt-cache-writes-and-reads-were-about-80-of-the-billed-cost)
+add independent billed evidence under per-token API pricing: cache writes
+and reads were about 80% of the bill, and the most aggressive tool-output
+compression
+[raised billed cost by 6.8%](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-most-aggressive-compression-cut-tool-output-38-and-raised-billed-cost-68),
+which the authors attribute to added turns rather than to cache
+invalidation. That qualifies the exception above: under per-token pricing,
+pruning can pay off but did not in that study. Revise
 this lesson if Anthropic publishes plan token accounting, or if a harness
 re-anchors cache breakpoints after trimming.

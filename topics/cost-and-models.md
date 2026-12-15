@@ -44,6 +44,16 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - Lessons: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md) and [recheck harness tuning after a major upgrade](../lessons/recheck-harness-tuning-after-a-major-upgrade.md).
 - Vendor rationale: [OpenCode Reloaded](../library/opencode-reloaded.md#the-author-names-hot-reload-without-cache-busting-as-the-goal) names avoiding cache invalidation as a goal of hot reload. The post reports no measurement.
 
+## What drives the cost of an agent run, and which levers lower it?
+
+Start with the [synthesis](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md) and the [batch intake](../inbox/2026-12-cost-and-models-batch-1.md).
+
+- [Token Reduction Is Not Cost Reduction](../library/weinberger-2026-token-reduction-not-cost-reduction.md): in billed Claude Code runs, cache traffic was about 80% of cost and 38% less tool output cost 6.8% more.
+- [SWE-Effi](../library/fan-2025-swe-effi.md): a scaffold's efficiency changed severalfold with the model; failures usually, not always, cost more.
+- [Timeout cascades](../library/zhou-2026-timeout-cascades.md): small model first cut GPU-hours 16.4% in simulation, at about double the time.
+- [SWE-Router](../library/son-2026-swe-router.md): escalating after a few cheap turns beat issue-only routing, but not on unseen repositories for one pair.
+- [Budget Tracker and BATS](../library/liu-2025-budget-aware-tool-use.md): showing remaining budget fixed early stopping in search agents; one coding check.
+
 ## Advance v2 (December 2026)
 
 [Advance v2 batch entry point](../inbox/advance-v2.md).

@@ -123,6 +123,11 @@ Copy this form into the register; replace prompts with supported details.
   [combined-change proposal](../patterns/check-the-combined-change.md#trade-offs-and-cost-per-accepted-result)
   adds integration checks to parallel writing; its cost per accepted result is
   unknown.
+
+  examines the human-time component separately.
+  In billed Claude Code runs, compressing tool output by 38% raised cost by
+  6.8%, because cache traffic dominated the bill and trajectories changed
+  ([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-most-aggressive-compression-cut-tool-output-38-and-raised-billed-cost-68)).
 - Evidence needed: matched single-loop, parallel-reader and parallel-writer
   comparisons with equal acceptance criteria, actual request sizes and serving
   costs, all attempts, integration, verification, rework and human effort.
@@ -267,3 +272,30 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: a scoped answer is recorded and an adaptive attack, a
   non-tree topology or a new model family changes the attack-success or
   utility trade-off.
+
+## When does trying a cheaper model first, or showing the agent its budget, lower cost per accepted change?
+
+- Topic: [Cost and models](../TOPICS.md#cost-and-models),
+  [Orchestration](../TOPICS.md#orchestration)
+- Status: open.
+- Evidence: [synthesis](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md).
+  A simulated small-model-first cascade cut GPU-hours by 16.4% at the large
+  model's resolve rate, escalating on what appear to be the grading tests
+  ([Zhou et al.](../library/zhou-2026-timeout-cascades.md#a-small-model-first-cascade-cut-gpu-hours-by-164-at-the-large-models-resolve-rate));
+  a router reading a cheap model's first turns beat issue-only routers on
+  held-out SWE-bench Verified but not on unseen repositories for one pair
+  ([Son et al.](../library/son-2026-swe-router.md#on-repository-disjoint-swe-smith-tests-the-gain-did-not-hold-for-one-pair));
+  a budget signal in context raised resolved tasks at similar cost in one
+  unrepeated coding check
+  ([Liu et al.](../library/liu-2025-budget-aware-tool-use.md#in-one-coding-check-the-budget-signal-raised-resolved-tasks-at-similar-cost)).
+  Billed cost tracked trajectories more than token counts
+  ([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#prompt-cache-writes-and-reads-were-about-80-of-the-billed-cost)).
+- Evidence needed: live (not simulated) cascades or routers with an
+  escalation signal available before acceptance, repeated runs, billed cost
+  in the unit that binds, all attempts counted, and accepted changes
+  defined by review or merge rather than benchmark tests.
+- Reopen if: not applicable while open. Revisit when a live cascade or
+  router reports billed cost per accepted change with repeated runs, or
+  when a budget signal is tested on coding tasks with repeated runs and
+  review.
+

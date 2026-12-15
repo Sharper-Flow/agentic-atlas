@@ -1,0 +1,108 @@
+# What drives the cost of an agent run, and which levers lower it?
+
+Scope: the cost of single coding or search agent runs as measured in
+billed or priced dollars, tokens, GPU-hours and time, and three levers
+tested against it: shrinking context, trying a cheaper model first, and
+showing the agent its budget.
+
+## Best-supported answer
+
+Token counts did not predict billed cost well. In paired, billed Claude
+Code runs, prompt-cache writes and reads were about 80% of the bill, and the
+most aggressive tool-output compression removed 38% of tool output while
+raising cost by 6.8%
+([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-most-aggressive-compression-cut-tool-output-38-and-raised-billed-cost-68)).
+Failed runs often cost more than successful ones, so costs per run hide
+costs per success
+([Fan et al.](../library/fan-2025-swe-effi.md#unresolved-attempts-usually-cost-more-than-resolved-ones-with-exceptions)).
+Trying a cheaper model first and escalating on failure cut GPU-hours by
+16.4% at the large model's resolve rate in a simulation, at about double
+the time per task
+([Zhou et al.](../library/zhou-2026-timeout-cascades.md#a-small-model-first-cascade-cut-gpu-hours-by-164-at-the-large-models-resolve-rate));
+deciding after a few cheap turns beat deciding from the issue text, but
+not on unseen repositories for one pair
+([Son et al.](../library/son-2026-swe-router.md#on-repository-disjoint-swe-smith-tests-the-gain-did-not-hold-for-one-pair)).
+Showing the agent its remaining tool budget changed how it spent calls and
+fixed early stopping in search tasks
+([Liu et al.](../library/liu-2025-budget-aware-tool-use.md#showing-the-remaining-budget-matched-a-tenfold-larger-budget-at-31-lower-cost)).
+No study measures cost per accepted change in the collection's sense.
+
+## Scope and currency
+
+- Last checked: 2026-12-15.
+- Version and scope: Claude Code 2.1.201 with Claude Haiku 4.5, Sonnet 5
+  and Opus 4.8 on 103 authored tasks; five 2025 scaffolds with
+  GPT-4o-mini, Llama-3.3-70B and Qwen3-32B on 50 SWE-bench Verified issues;
+  GLM-4.7-Flash and GLM-4.7 on MI300X GPUs; gpt-5-mini, deepseek-v3.2 and
+  gemini-3-pro-preview in mini-SWE-agent; Gemini-2.5 and Claude Sonnet 4
+  search agents, with one Gemini-3-Flash coding check.
+- Revisit triggers: billed cost per accepted change for any lever;
+  repeated runs of a cascade or router; a measurement of interactive
+  sessions; provider price or cache-rule changes.
+
+## Sources and dependencies
+
+- Five independent groups; none shares data with another. Two of them
+  (Zhou et al. and Son et al.) both run cheap-then-strong policies over
+  recorded single runs.
+- Interests: PointFive authors built and configured the compression arms;
+  AMD authors measure GPU-hours on AMD hardware; Google authors use Gemini
+  as the main backbone; Huawei authors are among the SWE-Effi team. None
+  states a product interest in the result.
+- Related existing evidence: the
+  [lesson on judging prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md)
+  and [Anthropic's rate-limit meters](../library/anthropic-api-rate-limits.md#default-api-input-limits-count-cache-writes-but-not-cache-reads),
+  which concern limits rather than dollars.
+
+## Agreement and conflict
+
+- **What the meter counts.** Weinberger and Hozez bill real runs and find
+  cache traffic dominant; Fan et al. price tokens without cache rates;
+  Zhou et al. count GPU-hours; Liu et al. add a flat $0.001 per tool call.
+  Units differ: billed dollars per run, priced dollars per issue,
+  GPU-hours per task, cents per question. The same lever can look cheap
+  in one unit and expensive in another: the Headroom proxy raised billed
+  cost 48% on Claude Code and lowered reconstructed cost about 12% on Codex
+  ([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-same-proxy-raised-cost-on-claude-code-and-lowered-it-on-codex)).
+- **Trajectories, not single calls, set cost.** Compression added turns
+  (Weinberger and Hozez); SWE-Effi's costliest configuration made 181 calls
+  and resent its history each time (Fan et al.); plain search agents quit
+  early with budget left (Liu et al.). All three point at the number and
+  length of steps rather than the size of any one step.
+- **Cheap-then-strong.** Zhou et al. and Son et al. both find that a weak
+  model can absorb part of the work and that the combination sometimes
+  solves tasks the strong model missed; both rest on single runs, and Zhou
+  et al. say the excess may be variance
+  ([support](../library/zhou-2026-timeout-cascades.md#the-combined-resolve-rate-slightly-exceeded-the-large-models-possibly-by-chance)).
+  They differ in signal: a timeout or failure after a full attempt (Zhou)
+  against a learned judgement after two or three turns (Son). Zhou's
+  escalation appears to use the grading tests, which a deployment would not
+  have; Son's router lost its edge on unseen repositories for one pair.
+- **Budget signals.** Liu et al.'s tracker raised accuracy at equal budgets
+  on search and, in one unrepeated coding check, raised resolved tasks from
+  36.8% to 55.4% at a 50-call cap with similar cost. It is advice in
+  context, not a cap; the
+  [Advance budgets brief](../library/advance/briefs/budgets-and-stopping.md#a-budget-threshold-is-not-necessarily-a-strict-spend-bound)
+  reports that some caps themselves can be overshot.
+
+## Interpretation and limits
+
+Inference, not a source claim: a harness should report cost in the unit
+that is actually paid or limited, per accepted result with failed attempts
+included, before choosing a lever, because token reductions, model swaps and
+budget prompts each moved cost through changed trajectories that a
+token count would not show. The evidence is thin: high baseline success
+rates, single runs for the cascade and router, cost that was priced,
+modelled or counted in GPU-hours rather than billed in four of five
+studies, and no human review. A
+billed study in which a token reduction lowered cost per accepted change in
+proportion to the tokens removed would count against this reading.
+
+## Open questions
+
+[When does trying a cheaper model first, or showing the agent its budget, lower cost per accepted change?](../questions/questions.md#when-does-trying-a-cheaper-model-first-or-showing-the-agent-its-budget-lower-cost-per-accepted-change)
+Related: [When does delegation or reduced peak context reduce cost per accepted change?](../questions/questions.md#when-does-delegation-or-reduced-peak-context-reduce-cost-per-accepted-change)
+
+## Revisions
+
+- 2026-12-15: created from the first Cost and models batch.
