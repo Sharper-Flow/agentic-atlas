@@ -193,9 +193,10 @@ sources, the closest comparison of shapes is Charcoal's
 [design analysis](../library/charcoal/charcoal-tool-surface.md#changing-transport-moves-costs-and-checks)
 of typed MCP, a command line and a hybrid over one engine. It is not a
 measured comparison of acceptance rates and mentions skills only as unable to
-enforce rules alone. The reach-for-it criteria for all three, and the CLI
-choose-another-shape criteria, are this proposal's reasoning; the skill and MCP
-choose-another-shape criteria add Charcoal's analysis to that reasoning.
+enforce rules alone. The reach-for-it criteria for skills, CLI tools and MCP
+servers, and the CLI choose-another-shape criteria, are this proposal's
+reasoning; the skill and MCP choose-another-shape criteria add Charcoal's
+analysis to that reasoning.
 Comparative counterevidence and independent reproduction for this proposal
 are unknown.
 
