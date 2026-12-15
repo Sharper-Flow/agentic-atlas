@@ -10,7 +10,8 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 
 ## Index
 
-No syntheses yet. Add links here when supported work exists.
+- [Human supervision and concurrent coding agents](human-supervision.md) —
+  throughput, self-reported burden and the missing accepted-change cost.
 
 ## Compact template
 

@@ -25,6 +25,14 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - [Agent pitfall and recovery proposal](patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call)
 
+## Human supervision
+
+`human-supervision` — When can one person follow several agents, spot trouble
+and intervene in time?
+See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
+[action approval](library/human-supervision/wu-action-approval.md), and the
+[comparison](syntheses/human-supervision.md).
+
 ## Verification
 
 `verification` — How are results independently checked and escalated?
