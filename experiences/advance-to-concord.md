@@ -4,35 +4,35 @@ Topics: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-rec
 
 ## Context
 
-Concord's [provenance](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/provenance.md#L32-L36) dates its initial design to July 25, 2026 and its public bootstrap to August 7. Later Advance reports informed the design; their dates do not support treating them as the sole trigger for the initial design. The full alternatives and acceptance criteria for replacing Advance are unknown.
+Concord's [provenance](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/provenance.md#L32-L36) dates its initial design to July 25, 2026 and its public bootstrap to August 7. The bootstrap [postmortem](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/advance-postmortem.md#L27-L34) cites Advance reports dated from July 5 to August 1 as design input. The archive and acknowledgement reports postdate the initial design, so they cannot have triggered it alone. The full alternatives and acceptance criteria for replacing Advance are unknown.
 
 ## Choices and rationale
 
-Concord's [agent tool-surface decision](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/decisions/CD-0005-concord-agent-tool-surface.md#L10-L27) sought to avoid command sprawl, target paths, repair internals, false success and unbounded context. Its [bootstrap decision](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/decisions/CD-0007-concord-repository-bootstrap.md#L23-L34) describes a standalone product. The initial [README](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/README.md#L3-L14) describes a minimal CLI without a runtime and prohibits early self-hosting.
+Concord's [agent tool-surface decision](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/decisions/CD-0005-concord-agent-tool-surface.md#L11-L14) sought to avoid command sprawl, target paths, repair internals, false success and unbounded context. Its [bootstrap decision](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/decisions/CD-0007-concord-repository-bootstrap.md#L24-L36) describes a standalone product. The initial [README](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/README.md#L3-L14) describes a minimal CLI without a runtime and prohibits early self-hosting.
 
 ## Example: conflicting archive views informed a new authority
 
 ### Situation
 
-An Advance archive operation reported success while other views disagreed, blocking cleanup. The specific reports and limits are recorded in [Advance archive state and terminal proof](advance-archive-state.md).
+An Advance archive operation reported success while other views disagreed, blocking cleanup. The specific reports and limits are recorded in [Advance archive state and terminal proof](advance-archive-state.md#example-archive-success-conflicted-with-show-and-list).
 
 ### Action
 
-The Concord [postmortem](https://github.com/Sharper-Flow/concord/blob/bbc1520d6fdb32b125d5a1bfe36c6c5722df2c8c/.concord/docs/advance-postmortem.md#L14-L50) interpreted the July 31 archive-status report and the later acknowledgement report as design input for a single authority and durable acknowledgement.
+The Concord bootstrap [postmortem](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/advance-postmortem.md#L14-L50) interpreted the July 31 archive-status report and the July 31 and August 1 acknowledgement reports as design input for a single authority and durable acknowledgement.
 
 ### Observed consequence
 
-The postmortem records a design interpretation of reports, not independent reproduction or proof that Concord fixed the reported sessions. The later reports informed the design after its July 25 start; they cannot alone explain that start.
+The postmortem records a design interpretation of reports, not independent reproduction or proof that Concord fixed the reported sessions. These reports date from July 31 and August 1, after the July 25 design start; they cannot alone explain that start.
 
 ## Example: an unresolvable test ID informed proof attribution
 
 ### Situation
 
-In Advance, a report consumer could not resolve an identifier returned by a test producer, blocking acceptance and release in the reported case. [Advance test evidence handoff](advance-evidence-handoff.md) records the report and recurring workaround failure.
+In Advance, a report consumer could not resolve an identifier returned by a test producer, blocking acceptance and release in the reported case. [Advance test evidence handoff](advance-evidence-handoff.md#example-a-recorded-test-id-could-not-be-resolved-by-the-report) records the July 25 report and recurring workaround failure.
 
 ### Action
 
-The Concord [postmortem](https://github.com/Sharper-Flow/concord/blob/bbc1520d6fdb32b125d5a1bfe36c6c5722df2c8c/.concord/docs/advance-postmortem.md#L14-L50) interpreted the attribution problem as input for proof tied to a subject and producer. It also considered cross-project burdens, discussed with recovery in [Advance workflow state and recovery](advance-workflow-store.md).
+The Concord bootstrap [postmortem](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/advance-postmortem.md#L14-L50) interpreted the attribution problem as input for proof tied to a subject and producer. It also considered cross-project burdens, discussed with recovery in [Advance workflow state and recovery](advance-workflow-store.md#example-recovery-queried-the-workflow-it-needed-to-recover).
 
 ### Observed consequence
 
@@ -44,7 +44,7 @@ A later [Concord pull request](https://github.com/Sharper-Flow/concord/pull/621)
 
 ## Uncertainty and follow-up
 
-The reports and postmortem are project-authored and share underlying incidents; they are not independent reproductions. Human costs, the full set of alternatives and a definitive transition trigger remain unknown. Source summaries were supplied as checked on December 15, 2026 UTC; the original links were not independently fetched for this note. Revisit if original session outcomes, independent reproductions or acceptance evidence become available.
+The reports and postmortem are project-authored and share underlying incidents; they are not independent reproductions. Human costs, the full set of alternatives and a definitive transition trigger remain unknown. The linked sources were checked on December 15, 2026 UTC. Revisit if original session outcomes, independent reproductions or acceptance evidence become available.
 
 ## Derived lessons
 
