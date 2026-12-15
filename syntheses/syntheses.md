@@ -35,6 +35,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [Once a correction becomes a standing rule, how is it kept followed, current and retired?](rule-lifecycle.md) —
   [decision governance](../TOPICS.md#decision-governance) and [context](../TOPICS.md#context);
   rules delivered or checked where they apply were followed more, and retirement is untested.
+- [Should the structure of agent work be held in code, written by the model for each task, or evolved over time?](orchestration-structure.md) —
+  [orchestration](../TOPICS.md#orchestration) and [cost and models](../TOPICS.md#cost-and-models);
+  held structure helps, model-chosen and evolved structure are not yet shown to transfer.
 - [What OpenCode learned while redesigning its harness](opencode-team-lessons.md) —
   the team's reasons for V2, with limits on what transfers.
 - [Where should review sit in an agentic workflow, and what makes it independent?](review-placement.md) —
@@ -58,6 +61,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [Where do boundaries against untrusted content hold?](where-do-boundaries-against-untrusted-content-hold.md) —
   [security and trust](../TOPICS.md#security-and-trust) and [verification](../TOPICS.md#verification);
   plan-first designs are untested against adaptive attacks.
+- [What keeps parallel agent work correct when it is merged?](what-keeps-parallel-agent-work-correct-when-merged.md) —
+  [state, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery);
+  how often interference happens before review is unknown.
 - [What drives the cost of an agent run, and which levers lower it?](what-drives-agent-run-cost-and-which-levers-lower-it.md) —
   [cost and models](../TOPICS.md#cost-and-models); token counts did not
   track billed cost, and no study reports cost per accepted change.

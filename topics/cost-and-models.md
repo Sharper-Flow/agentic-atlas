@@ -17,6 +17,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - Research: an Advance source check found [no matched comparison of single-writer and multi-writer strategies](../library/advance/briefs/source-verification.md#a-matched-writer-strategy-comparison-remains-missing).
 - Proposal: Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts) counts failed attempts, rework and escalation in cost per accepted result.
 - Model choice for checks: [Correlated errors](../library/verification/kim-2025-correlated-errors.md) found that different models often chose the same wrong answer on multiple-choice questions; [TestSuiteBench](../library/verification/egashira-2026-testsuitebench.md#higher-reasoning-effort-raised-mutation-score-at-higher-cost) reports one model's mutation score rising with reasoning effort, from $0.45 to $2.40 per instance.
+- Research: [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md) reports higher scores, higher model spend and longer runtime for a manager with parallel engineers than for one agent, under iteration caps rather than matched spend.
 - Concord report: [Typed workers and model evidence](../library/concord/typed-workers-and-model-routing.md) distinguishes an accepted worker decision from its model-pinning proposal.
 
 ## Context, tools and task setup
@@ -51,6 +52,14 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - Research: an Advance brief reports that [learned stopping saved tokens with KV-cache forking but cost more under repeated prefilling](../library/advance/briefs/budgets-and-stopping.md#stopping-savings-depend-on-the-serving-regime), on math and science benchmarks.
 - Research: Advance reports summarize a preprint in which [per-query generated workflows beat fixed ones at higher cost](../library/advance/execution/dynamic-orchestration.md#executing-and-choosing-a-plan-are-different-problems), and one network-operations team's preprint in which [promoting repeated model steps to rules cut per-incident agent cost](../library/advance/execution/model-slots.md#crystallization-has-an-uncontrolled-operational-precedent) without a controlled comparison.
 - First-hand proposal: Advance recommended [strong models by default and cheaper tiers tested per slot](../experiences/advance-execution-design.md#dynamic-route-and-protected-fence); its paper [budget-exhaustion walkthrough](../experiences/advance-checks-walkthrough-cases.md#8-search-investigation-exhausts-its-budget) proposes stopping and recording exhaustion instead of silently downgrading.
+
+## Orchestration structure and cost
+
+See the [orchestration structure synthesis](../syntheses/orchestration-structure.md#agreement-and-conflict). Every measured gain below came with more spend, and none is cost per accepted change.
+
+- [GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#the-scaffold-roughly-tripled-cost-but-some-scaffolded-cheaper-models-matched-a-frontier-single-call-at-lower-cost) roughly tripled cost with its scaffold; [OOPMAS](../library/orchestration/cheng-2026-oopmas.md) cost two to eleven times its baseline; [AFlow](../library/orchestration/zhang-2024-aflow.md) reports inference cost without the search; [SICA](../library/orchestration/robeyns-2025-self-improving-coding-agent.md) scored on a utility that includes cost and spent about $7,000 on one run.
+- [Attention Tax, Handoff Tax](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md) matched per-step budgets, not totals.
+- Vendor guidance: Anthropic's [dynamic workflows](../library/orchestration/anthropic-2026-dynamic-workflows.md) warns that workflows often use more tokens and recommends explicit budgets.
 
 ## Cache accounting and harness upgrades
 
