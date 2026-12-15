@@ -37,7 +37,7 @@ research finding nor an owner-approved decision.
 
 ### Orchestration
 
-- [Repetition guard interfered with Bash](goost-loop-guard.md)
+- [Repetition guard and strict loop instructions](goost-loop-guard.md)
 - [Softened continuation left ready tasks](advance-task-loop.md)
 - [Compressed templates blocked research delegation](advance-research-templates.md)
 - [Copied identity rejected worker results](concord-report-identity.md)
@@ -55,13 +55,13 @@ research finding nor an owner-approved decision.
 - [Operators faced overlapping repair tools](advance-recovery-tools.md)
 - [Advance to Concord transition](advance-to-concord.md)
 - [Parallel migration and state](concord-parallel-migration.md)
-- [Authorization refusal replayed a pending task](concord-refusal-replay.md)
+- [Refusals blocked recovery](concord-refusal-replay.md)
 - [Checkpoint failed after commit](concord-durable-acknowledgement.md)
 
 ### Cost and models
 
 - [Registry cost and state](concord-registry-cost.md)
-- [Delegation cutoff and coordination cost](concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope-and-risk)
+- [Delegation cutoff and coordination cost](concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope)
 
 ## Template
 

@@ -29,7 +29,7 @@ separate [simplification period](../experiences/concord-coordination-scope.md#ex
 Go dependency scan that had existed only in a disabled nightly; the record does
 not show that a simplification caused that gap. Concord also replaced a
 line-count cutoff with a
-[scope-and-risk test](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope-and-risk),
+[scope test](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope),
 retaining independent review.
 
 ## Applying the lesson

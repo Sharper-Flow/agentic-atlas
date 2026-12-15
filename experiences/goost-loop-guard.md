@@ -60,8 +60,8 @@ mechanism or cite a reproduction.
 The January 14 [proposal](https://github.com/JRedeker/goost/blob/ee02a5dde9420b233e2298a8cbcfb8eb0668ee05/openspec/changes/archive/2026-01-14-soften-apply-enforcement/proposal.md#L5-L24)
 described apply instructions that lost final criteria confirmation, forbade
 explanation in the name of avoiding loops, and required red/green evidence even
-for typos. The authors identified a mechanical tone alongside the risk of
-reintroducing loops.
+for typos. The authors said that blanket evidence rule could cause unnecessary
+work and loops, and that the commands read as mechanical.
 
 ### Action
 

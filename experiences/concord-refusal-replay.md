@@ -57,8 +57,8 @@ causes a replay once nothing remains to collect.
 ### Situation
 
 In September 2026, a [Concord issue](https://github.com/Sharper-Flow/concord/issues/1408)
-reported that a registry rebuild left a work item pointing to an outdated
-version. The check blocked both the work and the only way to update that
+reported that a registry rebuild left a work item pinned to an outdated
+registry version. The check blocked both the work and the only way to update that
 reference.
 
 ### Action

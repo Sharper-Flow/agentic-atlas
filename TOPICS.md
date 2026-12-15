@@ -74,7 +74,7 @@ and the [glossary](concepts/glossary.md) alongside this map.
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - [Agent pitfall and recovery proposal](patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call)
 - [The State of Context Engineering](library/breunig-2026-state-of-context-engineering.md)
-- Cases: [repetition guard](experiences/goost-loop-guard.md),
+- Cases: [repetition guard and strict loop instructions](experiences/goost-loop-guard.md),
   [task loop](experiences/advance-task-loop.md),
   [research templates](experiences/advance-research-templates.md),
   [worker report identity](experiences/concord-report-identity.md),
@@ -148,7 +148,7 @@ and the [open question](questions/questions.md#how-are-results-independently-che
   [overlapping recovery tools](experiences/advance-recovery-tools.md),
   [Advance to Concord](experiences/advance-to-concord.md),
   [parallel migration](experiences/concord-parallel-migration.md),
-  [refusal replay](experiences/concord-refusal-replay.md),
+  [refusals that blocked recovery](experiences/concord-refusal-replay.md),
   [post-commit checkpoint](experiences/concord-durable-acknowledgement.md).
 - Lessons: [one writer per fact](lessons/one-writer-per-fact.md),
   [recover after refusal](lessons/recover-after-refusal.md).
@@ -166,7 +166,7 @@ See [accepted outcomes versus passing checks](syntheses/feedback-and-acceptance.
 - [Context Rot](library/hong-2025-context-rot.md)
 - [Evaluating AGENTS.md](library/gloaguen-2026-evaluating-agents-md.md)
 - Cases: [registry cost](experiences/concord-registry-cost.md),
-  [delegation cutoff and coordination cost](experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope-and-risk).
+  [delegation cutoff and coordination cost](experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope).
 - Lesson: [count operator work](lessons/count-operator-work.md).
 
 ## Security and trust

@@ -38,7 +38,7 @@ The pull request's comparison against v13.4.0 reported published request schema 
 
 On October 29, [pull request 2163](https://github.com/Sharper-Flow/concord/pull/2163) removed features including resource claims and external conditions, reporting no live rows for removed features. Successor links and publication observations remained in use. [Pull request 2159](https://github.com/Sharper-Flow/concord/pull/2159) retired six paperwork checks and the readiness ledgers. As a boundary on removal, [pull request 2191](https://github.com/Sharper-Flow/concord/pull/2191) restored a required Go dependency scan that had existed only in a disabled nightly. The record does not establish that pull request 2159 caused the scan gap.
 
-## Example: delegation cutoff replaced by scope and risk
+## Example: delegation cutoff replaced by scope
 
 ### Situation
 
