@@ -6,9 +6,9 @@ material. Check citations and publication rights before sharing any record.
 Do not commit raw data.
 
 Each UTF-8 Markdown record, with or without a byte order mark, has TOML
-frontmatter and a Markdown body. Use this
-placeholder template outside the collection; replace every placeholder before
-saving it as a `.md` file inside the collection (extension case does not matter):
+frontmatter and a Markdown body. Use this placeholder template outside the
+collection; replace every placeholder before saving it inside the collection
+with a `.md` extension in any letter case:
 
 ```toml
 +++
@@ -36,8 +36,8 @@ needed rather than forcing new material into an ill-fitting category.
 
 ## Batch convention
 
-Keep unprocessed material in `inbox/` and validated records in `library/`;
-the inbox is not part of the library. Create one stable record per source.
+Only `library/` is checked and indexed; nothing in `inbox/` becomes a record.
+Create one stable record per source.
 Optionally use a date or ID in the filename, or group files in kind folders;
 neither filenames nor folders replace the record ID. Use one canonical citation
 or provenance in `source`, sufficient to locate the original. Check existing IDs
@@ -47,6 +47,7 @@ ambiguous, do not overwrite either record: resolve or report the ambiguity.
 
 Use `topics` for reusable subject labels, and `related` for existing record IDs
 with supported relationships, not for citations or speculative connections.
-For a short body, use an **Evidence** section for quotations and observations
+Separate source evidence and direct quotations from your own synthesis and
+conclusions. For a short body, use an **Evidence** section for quotations and observations
 with page, section, timestamp or other source locators, and a **Synthesis**
 section for your interpretation and conclusions. Preserve originals separately.
