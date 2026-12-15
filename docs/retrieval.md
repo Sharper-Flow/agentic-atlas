@@ -26,6 +26,66 @@ manual method, not software or an automation requirement.
    misses, false positives, and time or effort with Markdown. Report a lack of
    relevant evidence separately from a retrieval miss.
 
+## Fresh-reader exercise
+
+Give the reader only the prompts below, not the scorer's key. Start at
+[AGENTS.md](../AGENTS.md) and follow linked Markdown. For each prompt, record
+the route, claim-level evidence and counterevidence, conditions and unknowns,
+and the time or effort spent. State what conclusion the evidence permits.
+Compare the response with the key only after the reader finishes.
+
+1. Do repository context files such as AGENTS.md always help coding agents?
+   Do they help only when other information is unavailable?
+2. Does delegation improve quality enough to justify its cost?
+3. Does a passing check establish that a change is independently accepted?
+   What can independent verification miss or cost?
+
+### Scorer's key
+
+The links identify expected evidence, not the only valid routes or sources.
+Check a reader's claims against their cited notes, not just their links.
+
+1. **Context files:** In the
+   [main comparison](../library/gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison),
+   neither generated nor developer files significantly improved success
+   against no file; [inference cost per instance rose](../library/gloaguen-2026-evaluating-agents-md.md#context-files-raised-inference-cost-per-instance).
+   Counterevidence: [generated files improved average success when other
+   documentation was removed](../library/gloaguen-2026-evaluating-agents-md.md#generated-files-improved-success-when-other-documentation-was-removed),
+   in a subset without a reported significance test. These are Python
+   benchmarks, not human-accepted results. The
+   [synthesis](../syntheses/do-repository-context-files-help-coding-agents.md#interpretation-and-limits)
+   infers that otherwise unavailable information may help; neither that
+   inference nor the subset proves files help *only* under that condition.
+2. **Delegation:** The
+   [planning survey](../library/advance/execution/dynamic-orchestration.md#executing-and-choosing-a-plan-are-different-problems)
+   reports generated workflows sometimes outperforming fixed ones at higher
+   cost, and a small-model case favoring a fixed workflow. Counterevidence
+   includes [equal-budget reasoning benchmarks](../library/advance/briefs/budgets-and-stopping.md#equal-budget-comparisons-did-not-favor-adding-agents)
+   where single agents matched or beat multi-agent systems; another reported
+   system had mixed results. These reports do not measure accepted engineering
+   changes, and the survey did not read all primary methods. The
+   [accounting condition](../syntheses/advance-delegation-and-verification.md#best-supported-answer)
+   compares all-attempt cost per accepted change with a baseline; it is not
+   evidence that delegation saves cost. Quality gains alone do not settle it.
+3. **Verification:** [Ahmed et al.](../library/ahmed-2026-test-overfitting.md#generated-test-passes-included-hidden-test-failures)
+   report hidden-test failures among patches passing generated tests. The
+   denominators are passing subsets of Python benchmark patches, not all
+   tasks, and neither test pass is human acceptance. Counterevidence to a
+   blanket claim that more checking is always beneficial: a
+   [seeded-fault comparison](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider)
+   reports more faults found by a fresh-context verifier, but also frequent
+   false blocks; [two accounts](../syntheses/advance-delegation-and-verification.md#best-supported-answer)
+   describe one small study, not independent replications. The
+   [feedback synthesis](../syntheses/feedback-and-acceptance.md#count-accepted-outcomes-not-just-passing-checks)
+   distinguishes test acceptance from human review and counts costs beyond
+   passing checks. A separate checker can share wrong requirements.
+
+Classify an expected claim present in the collection but not found as a
+**navigation miss**; missing measurement or unsupported applicability in the
+records as an **evidence gap**; and a conclusion stronger than the cited
+evidence as an **overconfident interpretation**. These can coexist. Record
+irrelevant results separately, and do not treat a gap as a negative result.
+
 The [verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated)
 links directly to [Verification](../TOPICS.md#verification) in Markdown.
 Graphify 0.9.130 with backend `none` traced six edges between those headings
