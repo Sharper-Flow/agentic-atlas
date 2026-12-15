@@ -10,7 +10,10 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 - [Session compaction: preserve decisions that cannot be recovered](../library/charcoal/16-session-compaction.md)
 - [Context quality: judge what an agent receives](../library/charcoal/17-context-quality-cafes.md)
 - [CAFE(S)](../library/houck-2026-cafes-context-quality.md)
-- [Evaluating Goal Drift](../library/arike-2025-goal-drift.md) studies goal adherence under pressure in a simulated trading environment.
+
+## Goals under adversarial pressure
+
+- [Evaluating Goal Drift](../library/arike-2025-goal-drift.md): every model drifted under adversarial messages to some degree; a reinforced system prompt reduced it.
 
 ## Adjacent guides
 

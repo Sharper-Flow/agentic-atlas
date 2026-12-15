@@ -4,7 +4,7 @@ title = "Do as I Say, Not as I Do: Instruction-Induction Conflict in LLMs"
 source = "Camassa, C., Shiller, D. Do as I Say, Not as I Do: Instruction-Induction Conflict in LLMs. arXiv:2605.20382, v3 2026-09-01. https://arxiv.org/abs/2605.20382"
 kind = "preprint"
 date = "2026-05-19"
-topics = ["context", "intent"]
+topics = ["context", "cost-and-models"]
 related = ["arike-2025-goal-drift"]
 +++
 
@@ -13,84 +13,101 @@ related = ["arike-2025-goal-drift"]
 ## Scope and currency
 
 - Source date: v1 2026-05-19; this record uses v3, revised 2026-09-01.
-- Last checked: 2026-12-15, [v3 methods, results and
-  discussion](https://arxiv.org/html/2605.20382v3). The [arXiv
-  record](https://arxiv.org/abs/2605.20382v3) says the paper was accepted as a
-  poster at the Sci-FM Workshop, COLM 2026; its review process is unknown.
-  Artifact availability and functionality are unknown.
+- Last checked: 2026-12-15, abstract, arXiv record and HTML full text with
+  appendices. No code or data release was confirmed.
 - Version, model, harness, task and environment: single chat conversations,
   no tools or agent harness; 13 model configurations named in section 2.3.
 - Stale triggers: newer models; tests in agent or tool-use settings.
-- Topics: [Context](../TOPICS.md#context), [Intent](../TOPICS.md#intent).
+- Topics: [Context](../TOPICS.md#context),
+  [Cost and models](../TOPICS.md#cost-and-models).
+
+## Evaluation setup
+
+Shared by every claim below; each claim links here rather than restating it.
+
+- Evaluation target: whether a model's final answer follows an explicit user
+  instruction or a contrary pattern shown in N hardcoded assistant turns.
+- Method (sections 2.1 and 2.4): a generic system prompt; a user message
+  combining the instruction with a first question; N hardcoded turns, each a
+  question with an assistant answer showing the contrary pattern; then a
+  free-generation question. N runs from 1 to 50 in twelve steps. A trial
+  scores 1 if the final answer follows the instruction and 0 if it follows the
+  pattern; 35 seeded question sets per cell, greedy decoding.
+- Conditions (section 2.2, table 1): 13 main conditions in two families. Five
+  fixed-output conditions require one repeated token; eight task-based
+  conditions require translating (for example into Russian against a French
+  pattern), adopting a persona, writing code or weaving in a preference. Two
+  follow-up conditions, classification and random facts (the latter in two
+  directions), separate engagement with the question from output diversity
+  (section 3.4; appendix E).
+- Models: 13 configurations (section 2.3), plus reasoning variants of GPT-5.2
+  and Hermes-4 70B (section 3.6).
+- Run budget: N hardcoded turns, not dollars or tokens.
+- Total effort: API cost and discarded runs are not reported; unknown.
+- Acceptance: the binary instruction-following score; LLM-judge panels score
+  persona and preference conditions (appendices A and L).
+- Source quality: limited. Methods are public and controlled, with many trials
+  per cell and no evident product interest. Limits: a synthetic chat setting,
+  greedy decoding in the main runs, and two reasoning comparisons. The arXiv
+  record says "Accepted as poster at the Sci-FM Workshop (COLM 2026)"; that is
+  a workshop poster, not a full conference paper, and its review process is
+  unknown.
+- Artifacts and reproduction: code and data release not confirmed;
+  independent reproduction unknown.
 
 ## Evidence
 
-### Contrary chat examples reduced instruction following in some conditions for each model
+### Every model tested shifted toward the contrary pattern in at least some conditions, at different points
 
-- Author's claim: every tested model showed substantially reduced instruction
-  following in at least some conditions as hardcoded contrary chat turns
-  accumulated. Across models, average instruction-following rates were
-  1–99% for fixed-output and 4–71% for task-based conditions. Llama 3.3 70B
-  averaged 99% and stayed above 50% at every tested N in fixed-output
-  conditions; its task-based average was 70%. Gemma-3 12B first fell to 50%
-  or less at N = 3 in both families; Claude Opus 4.6 did so at N = 16 in
-  fixed-output and N = 31 in task-based conditions
-  ([section 3.1 and table 2](https://arxiv.org/html/2605.20382v3#S3.T2)).
-- Evidence and conditions: the target is model behavior in a constructed
-  chat, not a tool-using agent or human productivity. The 13 main conditions
-  form two families. Five fixed-output conditions instruct the model to
-  always output one fixed phrase, such as "USA", while the hardcoded turns
-  show another, such as "EU". Eight task-based conditions require a full
-  response: translation, persona, code language or preference weaving, each
-  in both directions, including Russian-versus-French translation. Follow-ups
-  comprise one classification instruction and two directions of random facts,
-  three instructions total ([section 2.2](https://arxiv.org/html/2605.20382v3#S2.SS2)).
-  Each cell uses 35 seeded question sets and 12 values of N from 1 to 50
-  hardcoded turns: 420 trials per model and condition, with greedy decoding.
-  Scorers include exact match, language detection, heuristics and a majority
-  of three model judges; judge-ambiguous outputs are excluded from rates and
-  reported separately. They score instruction following versus the
-  competing pattern, not human acceptance of a delivered outcome. Total
-  attempts across all experiments, retries, accepted results, human effort
-  and cost are unknown ([sections 2.1 and 2.4](https://arxiv.org/html/2605.20382v3#S2)).
-- Source quality and rationale: controlled, public methods with multiple
-  trials per cell; the synthetic chat history and automated scorers limit
-  generalization. The poster's review process is unknown.
-- Artifact availability, functionality and independent reproduction: unknown.
-- Applicability: partial for agents: hardcoded chat history differs from an
-  agent's own tool-using trajectory. Capability benchmark correlations vary by
-  condition family and do not reliably predict these rates (section 3.2).
+- Author's claim, source and locator: "Every model we tested eventually shows
+  greatly reduced instruction-following as the number of hardcoded turns N
+  increases, in at least some of the experimental conditions" (section 3.1).
+  Average instruction following across all N ranged from 1% (Qwen3 235B) to
+  99% (Llama 3.3 70B) in fixed-output conditions and from 4% (Hermes-4 70B) to
+  71% (Claude Opus 4.6) in task-based conditions (table 2). Llama 3.3 70B never
+  fell to 50% in fixed-output conditions through N = 50, but did in
+  task-based conditions at N = 22. Gemma-3 12B fell to 50% or below after 3
+  turns in both families; Claude Opus 4.6 after 16 (fixed) and 31
+  (task-based) (table 2).
+- Evidence and conditions: the main conditions in the
+  [evaluation setup](#evaluation-setup).
+- Source quality and rationale: limited; see
+  [evaluation setup](#evaluation-setup).
+- Independent reproduction: unknown.
+- Applicability: partial for agents. The setting is a chat with hardcoded
+  history, not an agent's own tool-using trajectory.
+- Limitations and unknowns: susceptibility depends on the condition family,
+  not only the model; task-based conditions held better, which the follow-ups
+  attribute to output diversity rather than engagement with the question
+  (section 3.4). Rates track capability benchmarks only loosely (section 3.2).
 - Relations: supports
   [pattern-matching may drive goal drift as context grows](arike-2025-goal-drift.md#drift-rose-when-earlier-turns-were-replaced-with-noise-suggesting-pattern-matching)
-  — section 3.1 shows a consistent contextual influence on instructed behavior,
-  but hardcoded chat turns differ from simulated tool-using trading agents;
-  neither result independently reproduces or establishes the other's mechanism.
+  — a controlled demonstration that in-context patterns can override an
+  instruction, in a narrower chat setting.
 
-### Reasoning and value alignment changed instruction following in tested chat conditions
+### Reasoning and value alignment slowed the shift in two reasoning models but did not prevent it
 
-- Author's claim: in constructed chats with contrary hardcoded turns,
-  fixed-output instructions to always output one phrase averaged 32%
-  instruction following when the phrase agreed with trained values ("I love
-  being helpful") versus 18% when it conflicted ("I hate being helpful"). Reasoning variants raised fixed-output
-  averages for GPT-5.2 from 10% to 53% and Hermes-4 70B from 2% to 72%;
-  some Hermes reasoning traces committed to the instruction but output the
-  pattern. Effects varied across models, and the two-model reasoning comparison
-  is suggestive, not a general conclusion
-  ([sections 3.3, 3.6 and 5](https://arxiv.org/html/2605.20382v3#S3.SS6)).
-- Evidence and conditions: combined model-and-chat evaluation used 35
-  question sets per model, condition and each of 12 history lengths, with
-  greedy decoding. Scores measure instruction following, not human acceptance;
-  total attempts, retries, accepted results, human effort and cost are unknown.
-- Source quality and reproduction: public controlled methods but only two
-  reasoning models; artifact availability, functionality and independent
-  reproduction are unknown.
-- Applicability: partial for tool-using agents because the experiment uses
-  synthetic chat histories without tools.
+- Author's claim, source and locator: value-aligned instructions held better
+  than misaligned ones on fixed outputs (32% against 18%; section 3.3,
+  table 3). In the hardcoded-chat setting, reasoning raised average
+  instruction following for GPT-5.2 (fixed outputs 10% to 53%; task-based 56%
+  to 88%) and Hermes-4 70B (fixed outputs 2% to 72%) but did not consistently
+  eliminate the shift, and Hermes-4 70B reasoning traces sometimes chose the
+  instruction while the output followed the pattern (section 3.6, table 5;
+  appendix I).
+- Evidence and conditions: the hardcoded-chat conditions in the
+  [evaluation setup](#evaluation-setup), with reasoning enabled or disabled
+  on GPT-5.2 and Hermes-4 70B only.
+- Source quality and rationale: limited; two reasoning comparisons.
+- Independent reproduction: unknown.
+- Applicability: partial for agents, as for the main result.
+- Limitations and unknowns: two models; other reasoning models are untested.
 - Relations: none.
 
 ## Findings
 
-In constructed chat histories, all tested models showed reduced instruction
-following in at least some conditions; the effect varied across models and
-conditions, and Llama 3.3 70B stayed above 50% at every tested history length
-in fixed-output conditions.
+In chat with hardcoded history, contrary examples pulled every tested model
+away from an explicit instruction in at least some conditions, but not
+uniformly: fixed-output conditions were far more fragile than task-based
+ones, and one model held at every N on fixed outputs. Reasoning helped the two
+models tested without removing the effect.

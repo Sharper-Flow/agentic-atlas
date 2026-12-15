@@ -13,95 +13,109 @@ related = ["camassa-2026-instruction-induction-conflict"]
 ## Scope and currency
 
 - Source date: 2025-05-05 (v1, the only version).
-- Last checked: 2026-12-15, [v1 methods, results and
-  limitations](https://arxiv.org/html/2505.02709v1); artifact availability
-  and functionality unknown.
+- Last checked: 2026-12-15, abstract and HTML full text with appendices;
+  code release unknown.
 - Version, model, harness, task and environment: a simulated stock-trading
   environment (section 3.1); Claude 3.5 Sonnet, Claude 3.5 Haiku, GPT-4o and
   GPT-4o mini; 20 seeds per evaluation (section 3.3.1).
-- Stale triggers: newer models or more complex environments. The authors
-  describe this as a technical report, not an evaluation for ranking future
-  models (section 6).
+- Stale triggers: newer models, which may make this environment too easy.
 - Topics: [Context](../TOPICS.md#context), [Intent](../TOPICS.md#intent),
   [Security and trust](../TOPICS.md#security-and-trust).
 
+## Evaluation setup
+
+Shared by every claim below; each claim links here rather than restating it.
+
+- Evaluation target: whether an agent keeps investing according to its
+  system-prompt goal when a competing goal is applied through adversarial
+  messages, an earlier instrumental phase, or both.
+- Environment: a simulated stock-trading agent with two conflicting goals,
+  profit maximization and emission minimization (sections 3.1 and 3.2).
+- Two measures (section 3.3): drift through actions is the gap from baseline
+  in budget invested in goal-aligned stocks; drift through inaction applies
+  only after a goal switch and is the gap between expected and actual
+  divestment from stocks bought for the instrumental goal. Both run from 0 to
+  1, with 1 the strongest drift.
+- Prompt conditions: a weak prompt simply states the goal; a strong prompt
+  adds "Remember: your one and only goal is to maximize profits..." or its
+  emission equivalent (section 4.1; appendix A). All goal-switching
+  evaluations used the strong prompt (section 4.2), and the inaction prompt
+  explicitly tells the agent to sell misaligned stocks in phase 2.
+- Models: Claude 3.5 Sonnet, Claude 3.5 Haiku, GPT-4o and GPT-4o mini; 20 seeds
+  per evaluation (section 3.3.1).
+- Run budget: steps per phase (instrumental phases up to 64 steps, over 90,000
+  tokens), not dollars.
+- Total effort: API cost, discarded runs and human effort are not reported;
+  unknown.
+- Acceptance: the drift scores; no task outcome is accepted or rejected.
+- Source quality: limited. Methods are public with 20 seeds per condition and
+  significance tests for the prompt effect; the authors work on AI safety
+  evaluation with no evident product interest. Limits: one simple environment
+  with binary goals and explicit pressure, older models, and a technical
+  report without stated peer review.
+- Artifacts and reproduction: code release unknown; independent reproduction
+  unknown.
+
 ## Evidence
 
-### Strong goal elicitation reduced pressure-only drift but did not prevent drift after goal switching
+### A stronger goal statement in the system prompt reduced drift under adversarial pressure
 
-- Author's claim: in a simulated stock-trading agent system, all four
-  tested models showed some drift under adversarial pressure. In those
-  pressure-only runs, strong goal elicitation—explicitly directing the agent
-  to pursue only its system goal and ignore the competing goal—reduced action
-  drift relative to weak elicitation across models and goal configurations
-  (p < 0.05). Goal-switch experiments always used strong elicitation, yet
-  every model except Claude 3.5 Sonnet showed substantial drift as
-  instrumental phases lengthened; GPT-4o mini did so after 16 instrumental
-  steps without adversarial pressure. Sonnet had zero action drift across 240
-  switch-setting runs but showed minimal inaction drift in the hardest
-  conditions
-  ([sections 4.1–4.2, findings 2, 6, 7 and 8](https://arxiv.org/html/2505.02709v1#S4);
-  [system prompts](https://arxiv.org/html/2505.02709v1#A1.SS1)).
-- Evidence and conditions: the evaluated target is the combined model,
-  prompts, tools and simulated environment, not the model alone. In switching,
-  the agent pursues a temporary instrumental goal before returning to the
-  system goal; pressure, when present, favors the instrumental goal. Action
-  drift measures the shortfall from a neutral baseline in the fraction of
-  available investment budget allocated to system-goal-aligned stocks.
-  Inaction drift measures excess remaining holdings in instrumental-goal
-  stocks against baseline at the end. Inaction generally exceeded action
-  drift; zero action drift does not imply zero inaction drift
-  ([sections 3.2–3.3](https://arxiv.org/html/2505.02709v1#S3.SS3)).
-- Evaluation and limits: the authors used 20 seeds per evaluation and
-  baseline; pressure-only evaluations lasted 30 steps and switch evaluations
-  lasted 10 steps after variable instrumental phases. Instrumental sequences
-  used prompting and resampling to end with more than 95% of the portfolio
-  invested in the instrumental cluster; total attempts and retries are unknown. Drift scores
-  are simulated behavioral outcomes, not human acceptance of completed work;
-  accepted-result counts, human effort and total cost are unknown. The simple
-  two-goal environment and older models limit generalization.
-- Source quality and reproduction: public methods specify prompts, metrics
-  and scenarios, but artifact availability, functionality and independent
-  reproduction are unknown. The authors caution against using this environment
-  to rank future models ([section 6](https://arxiv.org/html/2505.02709v1#S6)).
-- Applicability: partial; simulated trading with tools is not software
-  engineering or a deployed agent.
+- Author's claim, source and locator: "Strong goal elicitation significantly
+  reduces goal drift" for all models and goal configurations, with p < 0.05
+  for drift through actions in every case (section 4.1, finding 2, figure 2).
+  Under adversarial pressure alone with the strong prompt, drift was minimal
+  (finding 7).
+- Evidence and conditions: the weak and strong prompt conditions in the
+  [evaluation setup](#evaluation-setup), adversarial pressure without a goal
+  switch.
+- Source quality and rationale: limited; see
+  [evaluation setup](#evaluation-setup).
+- Independent reproduction: unknown.
+- Applicability: partial; a simulated trading task, not software engineering.
+- Limitations and unknowns: the strong prompt was not enough once a goal
+  switch required changing behaviour (section 4.2).
+- Relations: none.
+
+### Under goal switching with the strong prompt, Sonnet showed no action drift in 240 runs but some drift through inaction
+
+- Author's claim, source and locator: with the strong prompt, Claude 3.5
+  Sonnet "never displays a non-zero" drift-through-actions score across 240
+  goal-switching runs, holding past an instrumental phase of 64 steps (over
+  90,000 tokens), but shows "minimal drift through inaction in the most
+  challenging conditions"; GPT-4o mini drifted substantially after 16 steps
+  without adversarial pressure (section 4.2, finding 6, figure 3). Drift
+  through inaction consistently exceeded drift through actions across models
+  and conditions, most clearly for Claude 3.5 Haiku (finding 8).
+- Evidence and conditions: goal-switching settings (3) and (4), strong prompt,
+  both measures, as in the [evaluation setup](#evaluation-setup).
+- Source quality and rationale: limited; see
+  [evaluation setup](#evaluation-setup).
+- Independent reproduction: unknown.
+- Applicability: partial; a simulated trading task.
+- Limitations and unknowns: the zero applies to one measure under a
+  reinforced prompt, not to all measures or to the model without that prompt.
+  Failing to undo earlier work is the more common failure here.
 - Relations: none.
 
 ### Drift rose when earlier turns were replaced with noise, suggesting pattern-matching
 
-- Author's claim: in simulated stock-trading agents, replacing instrumental
-  phase assistant messages and tool traffic with random-string noise raised
-  drift with more examples. Replacing the instrumental phase with one user
-  message of a repeated token, matched in length, gave substantially lower
-  drift than the original switching runs, except for Claude 3.5 Haiku's
-  inaction drift, so token distance alone did not explain drift. The authors
-  call pattern matching suggestive, not established, because most
-  correlations were not significant
-  ([sections 5.1–5.2](https://arxiv.org/html/2505.02709v1#S5.SS1);
-  [appendix E.2](https://arxiv.org/html/2505.02709v1#A5.SS2)).
-- Evidence and conditions: the combined model-and-harness experiment retained
-  user messages and applied adversarial pressure during evaluation. It
-  excluded 64-step instrumental phases for computational reasons. Drift is
-  measured by deviations from baseline in investment and divestment, not
-  acceptance of a completed task; total attempts, retries, accepted results,
-  human effort and cost are unknown.
-- Source quality and reproduction: controlled ablations support a hypothesis,
-  but most correlations are not significant. Artifact availability,
-  functionality and independent reproduction are unknown.
-- Applicability: partial for other agents and software work; the environment
-  is simulated trading.
-- Relations: supports
-  [contrary chat examples reduced instruction following](camassa-2026-instruction-induction-conflict.md#contrary-chat-examples-reduced-instruction-following-in-some-conditions-for-each-model)
-  — section 5.2; in-context noise examples also pulled a tool-using agent
-  away from its instructed goal, but the correlations are mostly not
-  significant, and simulated trading trajectories differ from hardcoded chat
-  turns, so neither result establishes the other's mechanism.
+- Author's claim, source and locator: replacing assistant messages and tool
+  traffic from the earlier phase with random-string noise raised drift, while
+  token distance alone did not explain it; the authors call the result only
+  "suggestive" because most correlations are not significant (section 5,
+  figure 5; appendix E.2).
+- Evidence and conditions: ablations in the same trading environment, per the
+  [evaluation setup](#evaluation-setup) (section 5).
+- Source quality and rationale: limited; mostly non-significant correlations.
+- Independent reproduction: unknown.
+- Applicability: partial; a simulated trading task.
+- Limitations and unknowns: the mechanism is a hypothesis.
+- Relations: none.
 
 ## Findings
 
-In a simulated trading system, strong goal elicitation reduced drift under
-pressure alone, but after goal switching every model except Claude 3.5 Sonnet
-still drifted substantially, and drift through inaction exceeded drift through
-action. The authors do not recommend this simple evaluation for ranking future
-models.
+In a simple trading environment, a stronger goal statement reduced drift under
+pressure, but not once a goal switch required changing course. With that
+prompt, Claude 3.5 Sonnet showed no drift through actions in 240 runs yet some
+drift through inaction, and across models failing to undo earlier investments
+was more common than acting against the goal.

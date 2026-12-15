@@ -13,7 +13,7 @@ related = ["tan-2026-scaling-discovery-requires-forgetting", "cai-2026-fork-and-
 ## Scope and currency
 
 - Source date: 2026-10-24.
-- Last checked: 2026-12-15, transcript page and slide alt text. Slides were not viewed as images.
+- Last checked: 2026-12-15, transcript page. Slides were not viewed as images.
   The talk's Hacker News discussion (item 50235780) was read on 2026-12-13
   and is opinion; it is not recorded here.
 - Version, model, harness, task and environment: practitioner synthesis
@@ -64,20 +64,20 @@ related = ["tan-2026-scaling-discovery-requires-forgetting", "cai-2026-fork-and-
 
 - Author's claim, source and locator: models "hyper-focus on a hypothesis,
   subtask, or goal in their context, and keep pursuing it after they should
-  stop." The fixes he cites include Anthropic's
-  Memento harness (notes and a workspace),
+  stop." The fixes he cites clear context and keep the workspace: Anthropic's
+  Memento harness (a note about every 90 minutes, then a cleared context),
   Fork-and-Flush (Cai et al., [arXiv 2610.07447](https://arxiv.org/abs/2610.07447))
   and Scaling Discovery Requires Forgetting (Tan et al.,
   [arXiv 2610.20563](https://arxiv.org/abs/2610.20563)) (context inertia
   section).
 - Evidence and conditions: the talk cites the papers rather than presenting
   data. Both are now curated:
-  [Tan et al.](tan-2026-scaling-discovery-requires-forgetting.md#edits-and-reasoning-shrink-as-an-agents-history-grows-and-recover-after-a-reset)
-  measure shrinking edits and a gain from forgetting, and
-  [Cai et al.](cai-2026-fork-and-flush.md#runs-settle-into-idea-basins-that-a-flush-can-escape)
-  measure runs settling into idea basins. The slide's AHC014 team score
-  (1,144,695) matches Tan et al.'s best replicate (figure 1; rounded to
-  1,145 × 10³ in table 1),
+  [Tan et al.](tan-2026-scaling-discovery-requires-forgetting.md#edits-and-reasoning-shrank-as-a-single-agents-history-grew-and-were-larger-after-forgetting)
+  measure shrinking edits in a single agent and larger edits after forgetting,
+  and
+  [Cai et al.](cai-2026-fork-and-flush.md#after-a-flush-the-winning-branch-jumped-to-a-different-idea-basin-on-one-task)
+  measure one run leaving an idea basin after a flush. The slide's AHC014 team score
+  (1,144,695) matches Tan et al.'s best replicate (1,145 × 10³, table 1),
   not the mean (1,103 × 10³).
 - Source quality and rationale: limited; a practitioner's summary. The
   evidence lies in the cited papers.
@@ -85,11 +85,9 @@ related = ["tan-2026-scaling-discovery-requires-forgetting", "cai-2026-fork-and-
 - Applicability: long-running and exploratory agent work.
 - Limitations and unknowns: his advice to treat about 200,000 tokens as a
   warning point is personal practice, not a measured threshold. The slide alt
-  text credits Fork-and-Flush for the AHC014 result the transcript attributes
-  to Tan et al.; the transcript attributes tinier changes to Cai, whose paper
-  measures idea distance, not edit size. The [Memento primary source](https://www.anthropic.com/research/self-replicating-ai)
-  places the 1.5-hour iteration timeout in its serving experiment (appendix A),
-  not a reset comparison.
+  text credits Fork-and-Flush for a result the transcript attributes to Tan
+  et al.; Fork-and-Flush measures idea basins and does not claim that edits
+  shrink.
 - Relations: none.
 
 ## Hypotheses
@@ -97,6 +95,5 @@ related = ["tan-2026-scaling-discovery-requires-forgetting", "cai-2026-fork-and-
 Breunig's hypothesis: clearing context while keeping the workspace helps
 long-running agents. It would be weakened if repeated comparisons at equal
 budget, across several tasks, showed no improvement from resets. Two of the
-cited papers offer scoped evidence on graded optimization tasks; their combined
-systems do not isolate resets, and software engineering tasks with human
-acceptance remain untested.
+cited papers now support it on graded optimization tasks; software
+engineering tasks with human acceptance remain untested.

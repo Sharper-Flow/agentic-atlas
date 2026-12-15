@@ -11,8 +11,6 @@ Start with [task briefs](../library/charcoal/01-task-briefs.md) for outcomes and
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Charcoal's guide to coding context](../library/charcoal/README.md)
 - [CAFE(S) context quality](../library/houck-2026-cafes-context-quality.md)
-- [Evaluating Goal Drift](../library/arike-2025-goal-drift.md) studies goal adherence in simulated trading.
-- [Instruction-induction conflict](../library/camassa-2026-instruction-induction-conflict.md) examines how contrary examples affect instructions in chat, without agent tools.
 
 ## Who resolves uncertainty?
 
@@ -20,6 +18,10 @@ Start with [task briefs](../library/charcoal/01-task-briefs.md) for outcomes and
 - [Elicitation methods and checkable obligations](../library/charcoal/11-elicitation-methods.md)
 - First-hand cases: [inferred check results](../experiences/goost-contract-checks.md) and [Goost to structured work](../experiences/goost-to-advance.md).
 - Lesson: [replace the boundary](../lessons/replace-the-boundary.md).
+
+## How do goals hold over a long task?
+
+- [Evaluating Goal Drift](../library/arike-2025-goal-drift.md): a stronger goal statement reduced drift under pressure but not after a goal switch; failing to undo earlier work was the more common failure.
 
 ## Adjacent guides
 

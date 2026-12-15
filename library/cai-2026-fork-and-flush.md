@@ -4,7 +4,7 @@ title = "Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents"
 source = "Cai, Z., Ziakas, C., Kontonis, V., Pearce, T., Sen, S., Krishnamurthy, A., Garg, S., Papailiopoulos, D. Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents. arXiv:2610.07447, 2026. https://arxiv.org/abs/2610.07447"
 kind = "preprint"
 date = "2026-10-05"
-topics = ["context", "state-concurrency-and-recovery", "orchestration", "cost-and-models"]
+topics = ["context", "state-concurrency-and-recovery", "orchestration"]
 related = ["tan-2026-scaling-discovery-requires-forgetting", "breunig-2026-state-of-context-engineering"]
 +++
 
@@ -13,60 +13,56 @@ related = ["tan-2026-scaling-discovery-requires-forgetting", "breunig-2026-state
 ## Scope and currency
 
 - Source date: submitted 2026-10-05.
-- Last checked: 2026-12-15, arXiv v1 full text and appendices.
+- Last checked: 2026-12-15, abstract and HTML full text including appendices
+  A, B, D and E. No code or data release statement was found.
 - Version, model, harness, task and environment: see
   [evaluation setup](#evaluation-setup).
-- Stale triggers: other harnesses, models or schedules.
+- Stale triggers: other harnesses or models; a working adaptive trigger.
 - Topics: [Context](../TOPICS.md#context),
   [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery),
-  [Orchestration](../TOPICS.md#orchestration),
-  [Cost and models](../TOPICS.md#cost-and-models).
+  [Orchestration](../TOPICS.md#orchestration).
 
 ## Evaluation setup
 
-Shared by every claim below.
+Shared by every claim below; each claim links here rather than restating it.
 
-- Method (abstract; sections 4 and 5.1): the agent is periodically forked into
-  parallel branches that keep the accumulated workspace but start with a fresh
-  chat context; each branch runs for a fixed horizon and the highest-scoring
-  one continues. Main schedule: an opening round of four branches from empty
-  workspaces, then four flushed branches at 33% and 66% of the budget, each
-  branch receiving about 6% of the budget. Some kernel and tinyCIFAR runs
-  instead used one round at 50% (appendix G). Plateau triggers appear only in
-  development runs (see
-  [schedule experiments](#in-development-runs-plateau-triggers-often-never-fired-and-neither-fixed-schedule-dominated)).
-- Branch directive (appendix I): in each round two of the four branches get an
-  instruction to pick a different approach; the others get none. A directed
-  branch won 81 of 178 mid-run rounds (46%, p = 0.26 against 50%).
-- Baselines: single runs and best-of-4 runs splitting the budget four ways.
-  All agents, including single runs, periodically compact their chat histories
-  (section 7).
+- Evaluation target: whether periodically forking an agent into branches with
+  fresh chat contexts, then continuing from the best branch, reaches a higher
+  graded score than single runs or best-of-4 at the same credit budget.
+- Method (abstract; section 4): branches keep the accumulated workspace but
+  start with an empty chat context; each runs for a fixed horizon and the
+  highest-scoring one continues. The main schedule is fixed: an initial round
+  of four from empty workspaces, then fork-and-flush rounds at 33% and 66% of
+  the budget, each branch getting about 6% of the total (section 4;
+  appendix D).
+- Baselines: single runs, and best-of-4 runs splitting the budget four ways.
+  An ablation adds flush only (one branch, context cleared at each forced
+  round) and fork only (four branches that keep the trunk's context)
+  (section 5.3, appendix A).
 - Harness and models: GitHub Copilot CLI v1.0.73 with the same tools, prompt
-  and workspace in every condition; the models are named GPT-5.6-terra (high
-  reasoning) for 11 tasks and GPT-5.5 (extra-high) for two (sections 2
-  and 5.1).
+  and workspace in every arm; GPT-5.6-terra (high reasoning) for 11 tasks and
+  GPT-5.5 (extra-high) for kernel and tinyCIFAR (sections 2 and 5.1).
 - Tasks: 13 — nine from Frontier-CS, two from EdgeBench, a VLIW kernel task
   and a custom tinyCIFAR task (section 2; appendix B, table 4).
-- Runs: 8 single runs per task and 5 fork-and-flush runs (4 for tinyCIFAR)
-  (appendix B); table 3 counts seven single runs on AHC014, p171 and LWE-rec
-  and six on p150, and the table 1 caption says five runs. Table 1 reports
-  max, mean and s.d.
-- Budget: 6,000–100,000 credits per run, set per task where single runs
-  plateau (table 4). Credits are a fixed function of model input and output
-  tokens, 100 credits about US$1 (section 2). Solvers and training jobs the
-  agent runs consume no credits, so non-model compute is outside the matched
-  budget. Table 4 hours are the median active time of single-run baselines
-  only, excluding pauses between resumed legs; no time is reported for other
-  conditions.
-- Target and acceptance: the combined model and harness optimize deterministic
-  grader scores, taking the best across lineages (section 2). Scores do not
-  establish human acceptance; acceptance criteria, accepted-result count,
-  retries, human effort and total cost including all attempts are unknown.
-- Source quality: methods are public and credit budgets matched across 13
-  tasks. The work was done during internships at Microsoft Research; limits
-  include one harness, small samples, fixed schedules and a preprint.
-- Artifacts and reproduction: prompts are available in appendix I; code and
-  data availability, artifact functionality and independent reproduction are
+- Runs: 8 single-run baselines per task; 5 fork-and-flush runs per task (4 on
+  tinyCIFAR). Table 1 reports max, mean and s.d.
+- Run budget: matched in GitHub Copilot CLI credits per run, 6,000 to 100,000
+  per task, about 100 credits to US$1 (sections 2 and 5.1). A credit meters
+  model tokens, not time. Table 4 reports, for single-run baselines only, the
+  median working hours to reach the budget, excluding pauses (5 to 107 hours);
+  elapsed time is not compared across conditions.
+- Total effort: development runs exist (appendix D, table 5) but their total
+  cost is not reported; human effort and any repeated or discarded runs are
+  not reported; unknown.
+- Acceptance: each task's deterministic grader; the result is the best score
+  over all lineages (section 2). No human review.
+- Source quality: limited. Methods are described publicly and the comparison
+  holds the credit budget fixed across 13 tasks. The authors are at
+  Microsoft Research, with academic co-authors, and every arm uses the same
+  Microsoft-owned Copilot CLI; the paper states no product claim, but the
+  affiliation is noted. Limits: one harness, a fixed schedule, few runs per
+  task, and not peer-reviewed.
+- Artifacts and reproduction: no release found; independent reproduction
   unknown.
 
 ## Evidence
@@ -75,119 +71,100 @@ Shared by every claim below.
 
 - Author's claim, source and locator: on the min–max normalized mean,
   fork-and-flush scored 0.78 against 0.47 for single runs and 0.54 for
-  best-of-4, gains of 66% and 44%; it had the highest mean on 12 of 13 tasks
-  (section 5.2, table 1). The exception is LWE-rec: fork-and-flush mean 144.6
-  versus single-run 155.3. Normalization combines task-specific scales.
-- Evidence and conditions: [evaluation setup](#evaluation-setup).
-- Source quality and rationale: see [evaluation setup](#evaluation-setup).
+  best-of-4, relative gains of 66% and 44%; it had the highest mean on 12 of
+  13 tasks (section 5.2, table 1). The exception is LWE-rec, where single runs
+  averaged 155.3 against 144.6 for fork-and-flush (table 1); in the ablation it
+  also trailed flush only (148.4) and fork only (147.0) there (appendix A,
+  table 3).
+- Evidence and conditions: the main comparison in the
+  [evaluation setup](#evaluation-setup).
+- Source quality and rationale: limited; see
+  [evaluation setup](#evaluation-setup).
 - Independent reproduction: unknown.
 - Applicability: research and optimization tasks with an automatic grader;
   not software engineering judged by review or merge.
-- Limitations and unknowns: the headline combines forking, flushing and branch
-  selection, so it does not isolate clearing context; see the
-  [ablation](#flush-only-and-fork-only-each-raised-the-11-task-normalized-average-but-not-on-every-task).
-  The authors note few tasks, given long horizons, and branches that do not
-  coordinate (conclusion). Normalization hides each task's own scale.
-- Relations: supports
-  [a communicating team with forgetting had the best mean and best-run scores on all four tasks](tan-2026-scaling-discovery-requires-forgetting.md#a-communicating-team-with-forgetting-had-the-best-mean-and-best-run-scores-on-all-four-tasks)
-  — a concurrent study by different authors with a different harness, model
-  and task set; both headline methods combine a reset with another mechanism
-  (branch selection here, communication there), and this flush keeps the
-  workspace. Not a reproduction.
-
-### Flush only and fork only each raised the 11-task normalized average, but not on every task
-
-- Author's claim, source and locator: across 11 tasks, excluding kernel and
-  tinyCIFAR, the min–max normalized mean score was 0.45 for single runs, 0.55
-  for flush only, 0.57 for fork only and 0.71 for both (section 5.3, table 2).
-  Flush only is one branch with a flush at each forced round, keeping the
-  workspace; fork only uses four branches that keep the trunk's context
-  (appendix A, table 3).
-- Evidence and conditions: per-task means in table 3, from five draws per
-  variant and six to eight single runs. Flush only trailed the single-run mean
-  on 5 of 11 tasks (polyomino, AHC014, p171, sphere-pack, LWE-rec); its
-  average is lifted by p150 (160.8 versus 123.5). Fork only trailed only on
-  LWE-rec, where every variant trailed single runs (155.3): flush only 148.4,
-  fork only 147.0, fork-and-flush 144.6. Borden-inv was read at 6,000 credits
-  rather than its 10,000-credit main budget.
-- Source quality and rationale: a controlled ablation within the
-  [evaluation setup](#evaluation-setup); table 3 reports means without spread,
-  and this normalization spans the four methods per task, so it is not
-  comparable with table 1's normalized scores.
-- Independent reproduction: unknown.
-- Applicability: graded optimization tasks. Flush only is the paper's closest
-  test of clearing context alone, but it keeps the workspace, runs on the forced
-  schedule and is compared with single runs that already compact context.
-- Limitations and unknowns: an average gain does not show that clearing
-  context helps on a given task; small samples per cell.
-- Relations: supports
-  [from the same plateaued AHC014 state, forgetting gained more than continuing at lower spend](tan-2026-scaling-discovery-requires-forgetting.md#from-the-same-plateaued-ahc014-state-forgetting-gained-more-than-continuing-at-lower-spend)
-  — both test a reset without the headline's other mechanism; this flush keeps
-  the workspace and compares normalized scores at a credit budget on 11 tasks,
-  while Tan's reset discards the workspace except the best candidate and fixes
-  proposal count on one task.
-
-### In development runs, plateau triggers often never fired and neither fixed schedule dominated
-
-- Author's claim, source and locator: in development runs, 15 of 25
-  plateau-triggered runs across five tasks exhausted their budgets before the
-  stall criterion fired. The authors cite variable credit cost per step,
-  micro-improvements that restart the stall clock, and the long stall window
-  needed to ignore noise, which delays the first intervention
-  ([appendix D](https://arxiv.org/html/2610.07447v1#A4)). In table 5, with
-  four branches per round, both one forced round at 50% and rounds at 33% and
-  66% beat the single-run mean on all six tasks; the two-round schedule had
-  the higher mean on four tasks, the one-round on two. The plateau trigger
-  trailed single runs on AHC014 and p171, where it never fired.
-- Evidence and conditions: development runs within the
-  [evaluation setup](#evaluation-setup), 1–11 runs per cell; the single-run
-  column is the mean of eight baselines from the same period. Table 5's
-  plateau-trigger cells total 13 runs, not 25, and kernel has none.
-- Source quality and rationale: small, unsystematic samples; the authors say
-  they did not sweep schedule parameters.
-- Independent reproduction: unknown.
-- Applicability: these tasks and budgets. The main results use the fixed
-  33%/66% schedule, with the 50% exception noted in the setup.
-- Limitations and unknowns: the runs do not establish an optimal or general
-  reset schedule, or that a plateau trigger cannot work with other criteria.
+- Limitations and unknowns: the method combines forking, clearing context and
+  selecting the best branch, so this result does not isolate the reset; see
+  [the flush-only comparison](#clearing-context-alone-beat-single-runs-on-average-but-not-on-every-task).
+  Normalization hides each task's own scale. The authors note few tasks and
+  branches that do not coordinate (conclusion).
 - Relations: none.
 
-### Runs settle into idea basins that a flush can escape
+### Clearing context alone beat single runs on average, but not on every task
+
+- Author's claim, source and locator: on 11 tasks, excluding the two longest,
+  the min–max normalized mean was 0.45 for single runs, 0.55 for flush only,
+  0.57 for fork only and 0.71 for fork-and-flush; "forking provides a
+  slightly larger improvement than flushing" (section 5.3, table 2). Per task,
+  flush only scored below single runs on five of 11 (polyomino 85.91 against
+  88.56, AHC014 23.04 against 23.71, p171 79.73 against 84.26, sphere-pack
+  43.74 against 43.87, LWE-rec 148.4 against 155.3) and above on six, most
+  clearly p150 (160.80 against 123.47) and order-add (40.73 against 24.60)
+  (appendix A, table 3).
+- Evidence and conditions: the ablation arms in the
+  [evaluation setup](#evaluation-setup), at the matched credit budget, five
+  draws per method.
+- Source quality and rationale: limited; the most direct test of clearing
+  context in the paper, but with five draws per cell and task-specific
+  scales.
+- Independent reproduction: unknown.
+- Applicability: as for the main comparison.
+- Limitations and unknowns: the average gain hides task-level losses; the
+  normalized average depends on which methods are normalized together.
+- Relations: qualifies
+  [fork-and-flush beat single runs and best-of-4](#fork-and-flush-beat-single-runs-and-best-of-4-at-a-matched-budget)
+  — most of the combined method's gain is not attributable to clearing
+  context alone.
+
+### Fixed schedules beat single runs in development runs; a plateau trigger often never fired
+
+- Author's claim, source and locator: across five tasks, 15 of 25
+  plateau-triggered development runs exhausted their budget before the stall
+  criteria were met. In table 5, one forced round at 50% and two at 33% and
+  66% both beat the single-run mean on all six tested tasks, the two-round
+  schedule best on four and the one-round on two; the plateau trigger did
+  worse than single runs on AHC014 and p171 "primarily because it never
+  fired" (appendix D, table 5).
+- Evidence and conditions: development runs with four branches, one to 11
+  runs per cell, before the main study (table 5).
+- Source quality and rationale: limited; small, unsystematic samples, as the
+  authors say ("we did not systematically sweep all schedule parameters").
+- Independent reproduction: unknown.
+- Applicability: as for the main comparison.
+- Limitations and unknowns: evidence about these schedules on these tasks,
+  not a rule for when to reset; no schedule was tuned for software
+  engineering work.
+- Relations: none.
+
+### After a flush, the winning branch jumped to a different idea basin on one task
 
 - Author's claim, source and locator: using an LLM judge of artifact
   similarity embedded with t-STE (85% held-out agreement against 50% chance),
-  the authors find runs settle into "idea basins". On one task (polyomino),
-  no single run moves more than 4.4 step units after its first quarter of
-  budget, while at a flush fan-out at 71% of the budget the winning branch
-  jumps 43 units in its first submission; the three rejected branches move at
-  most one unit. A step unit is the median displacement between consecutive
-  submissions across single runs. The same jump is about 10.1 units using SOE
-  rather than t-STE (sections 3 and 6.1, figure 3; appendix E, figure 6).
-- Evidence and conditions: a similarity measure built for the paper, applied
-  in detail to one task.
-- Source quality and rationale: the measure is validated against held-out
-  judgments, but the step analysis covers one task.
+  the authors find runs settle into "idea basins" (sections 3 and 6.1;
+  appendix F). Distances are displacement between consecutive submissions,
+  in multiples of the median single-run step. On polyomino, after the first
+  quarter of the credit budget, no single run moved more than 4.4 units,
+  while the winning branch moved 43 units in its first submission after the
+  flush. Refit with SOE, the same jump is 10 units against a single-run
+  maximum of 4.1 (section 6.1; appendix E, figure 6).
+- Evidence and conditions: one polyomino trajectory compared with that task's
+  single-run baselines, using a similarity measure built for the paper.
+- Source quality and rationale: limited; the measure is validated against
+  held-out judgments, but the step analysis covers one trajectory.
 - Independent reproduction: unknown.
-- Applicability: the measured jump concerns one polyomino optimization run
-  under the paper's embedding and [evaluation setup](#evaluation-setup).
-- Limitations and unknowns: three of four flushed branches stayed in place, so
-  the escape depends on selecting one branch, not on the flush alone. Embedding
-  geometry and the directive given to two of four branches also limit
-  attribution of movement to clearing context. The 71% fan-out does not match
-  the main 33%/66% schedule; the text does not say which schedule produced it.
+- Applicability: polyomino only.
+- Limitations and unknowns: the size of the jump depends on the embedding
+  (43 against 10 times the median step); that it exceeds twice any single-run
+  step holds under both. The paper does not claim that edits shrink over time.
 - Relations: supports
   [Breunig's context-inertia hypothesis](breunig-2026-state-of-context-engineering.md#breunig-hypothesizes-context-inertia-in-long-running-agents)
-  — measures runs staying near one idea and moving after a fresh context, on
-  one task. Supports
-  [edits and reasoning shrink as an agent's history grows, and recover after a reset](tan-2026-scaling-discovery-requires-forgetting.md#edits-and-reasoning-shrink-as-an-agents-history-grows-and-recover-after-a-reset)
-  — a different measure (embedding displacement rather than edit size and
-  reasoning tokens) on a different task, both showing narrowing under a
-  continued context and broader change after a fresh one.
+  — measures one run leaving its basin after a fresh context.
 
 ## Findings
 
-Forking with a fresh chat context while keeping the workspace achieved higher
-normalized average scores than single and best-of-4 runs over 13 graded
-research tasks; the single-run mean was higher on LWE-rec. Flushing alone
-raised the 11-task normalized average but trailed single runs on 5 of 11
-tasks. Development runs do not establish when to reset.
+Forking with fresh chat contexts while keeping the workspace beat single and
+best-of-4 runs at a matched credit budget on 12 of 13 graded tasks; it lost on
+LWE-rec. Clearing context alone raised the 11-task average (0.55 against
+0.45) but lost on five of those tasks. Fixed schedules beat single runs in
+small development runs, and a plateau trigger often never fired; this is
+evidence about these schedules, not a general rule for when to reset.

@@ -19,8 +19,6 @@ Start with the [comparison of repository context files](../syntheses/do-reposito
 - [Lost in the Middle](../library/liu-2024-lost-in-the-middle.md) reports lower performance when relevant information sits in the middle of a long input.
 - [Context Rot](../library/hong-2025-context-rot.md) reports uneven degradation as input length grows, but no notable needle-position effect on one task.
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md) proposes context failure modes and hypothesizes context inertia in long-running agents.
-- [Instruction-induction conflict](../library/camassa-2026-instruction-induction-conflict.md) studies contrary examples in chat history, without agent tools.
-- [Evaluating Goal Drift](../library/arike-2025-goal-drift.md) studies goal adherence in a simulated trading environment.
 
 ## How should context be judged and loaded?
 
@@ -34,11 +32,18 @@ Start with the [comparison of repository context files](../syntheses/do-reposito
 ## What survives a handoff or compaction?
 
 - [Session compaction](../library/charcoal/16-session-compaction.md)
-- [Do context resets help long-running agents?](../syntheses/do-context-resets-help-long-running-agents.md) compares fixed-schedule resets on graded tasks; engineering outcomes remain untested. The [reset question](../questions/questions.md#when-should-an-agent-clear-its-context-and-what-must-carry-over) remains under investigation.
-- Reset studies: [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) and [Fork-and-Flush](../library/cai-2026-fork-and-flush.md).
-- Vendor guidance: [Effective context engineering for AI agents](../library/rajasekaran-2025-effective-context-engineering.md) recommends compaction, notes and sub-agents without a reported evaluation.
 - First-hand cases: [instruction budget](../experiences/goost-instruction-budget.md), [truncated report](../experiences/advance-report-truncation.md), [resume context](../experiences/concord-resume-context.md), and [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [preserve executable instructions](../lessons/preserve-executable-instructions.md) and [restore working state](../lessons/restore-working-state.md).
+
+## Does clearing context help a long-running agent?
+
+The [context resets synthesis](../syntheses/do-context-resets-help-long-running-agents.md) separates combined strategies from reset-only tests; its [research question](../questions/questions.md#when-should-an-agent-clear-its-context-and-what-must-carry-over) asks when to reset and what must carry over.
+
+- [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) reports a communicating team with resets leading on four optimization tasks, and a same-state test favouring forgetting on one.
+- [Fork-and-Flush](../library/cai-2026-fork-and-flush.md) reports fresh-context branches beating single runs on 12 of 13 graded tasks; clearing context alone helped on average but lost on five of 11.
+- [Do as I Say, Not as I Do](../library/camassa-2026-instruction-induction-conflict.md) shows contrary examples in chat history overriding an instruction in at least some conditions for every model tested.
+- [Evaluating Goal Drift](../library/arike-2025-goal-drift.md) measures drift through actions and through inaction in a simulated trading agent.
+- Vendor guidance: [Anthropic on compaction, notes and sub-agents](../library/rajasekaran-2025-effective-context-engineering.md), without measurements.
 
 ## Adjacent guides
 

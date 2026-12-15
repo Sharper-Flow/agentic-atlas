@@ -44,8 +44,9 @@ related = []
 - Limitations and unknowns: the post warns that aggressive compaction can
   lose "subtle but critical context," that runtime exploration is slower than
   precomputed retrieval, and that the right technique depends on the task.
-- Relations: this earlier advice concerns compaction and notes, not the reset
-  comparisons in [Tan et al.](tan-2026-scaling-discovery-requires-forgetting.md#from-the-same-plateaued-ahc014-state-forgetting-gained-more-than-continuing-at-lower-spend)
-  and [Cai et al.](cai-2026-fork-and-flush.md#fork-and-flush-ablations-both-improve-the-normalized-average).
-  Applying its warning about lost context to resets is an inference; the post
-  neither cites nor measures those later studies.
+- Relations: none. The post predates both reset studies. Its advice is
+  consistent with the resets studied by
+  [Tan et al.](tan-2026-scaling-discovery-requires-forgetting.md#from-the-same-plateaued-state-forgetting-gained-more-per-proposal-than-continuing-at-lower-spend)
+  and [Cai et al.](cai-2026-fork-and-flush.md#clearing-context-alone-beat-single-runs-on-average-but-not-on-every-task),
+  but it neither measures nor depends on them, and its compaction warning is
+  about compaction, not about a fresh start.

@@ -32,12 +32,25 @@ Copy this form into the register; replace prompts with supported details.
 
 - Topic: [Human supervision](../TOPICS.md#human-supervision)
 - Status: open.
-- Evidence: the [comparison](../syntheses/human-supervision.md) covers a
-  bundled-tool experiment and a self-report survey, neither measuring this cost.
+- Evidence: the [comparison](../syntheses/human-supervision.md) covers coding
+  experiments, observation and review records, and simulated robot models;
+  none measures this cost at equal quality.
 - Evidence needed: vary concurrency in the same harness; measure switching,
   intervention, review, rework and failures through independent acceptance and
   quality follow-up, including all human time.
 - Reopen if: task, harness, model or quality standards materially change.
+
+## Which parts of agent work most need human judgment, and how should they be presented to avoid over-reliance?
+
+- Topic: [Human supervision](../TOPICS.md#human-supervision)
+- Status: investigating.
+- Evidence: the [judgment synthesis](../syntheses/human-judgment-with-agents.md)
+  compares mixed collaboration results, incorrect persuasive output and
+  interventions that did not eliminate over-reliance.
+- Evidence needed: matched studies of expert and novice judgment, presentation,
+  verification, independent outcomes and all human effort in agent work.
+- Reopen if: models, tasks, expertise or presentation change, or new evidence
+  challenges a scoped answer.
 
 ## How are results independently checked and escalated?
 
@@ -114,18 +127,30 @@ Copy this form into the register; replace prompts with supported details.
   [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
 - Status: investigating.
 - Evidence: [synthesis](../syntheses/do-context-resets-help-long-running-agents.md).
-  [Tan et al.](../library/tan-2026-scaling-discovery-requires-forgetting.md#from-the-same-plateaued-ahc014-state-forgetting-gained-more-than-continuing-at-lower-spend)
-  compare forgetting with continuing from the same AHC014 plateau at equal
-  proposal count but unequal cost; [Cai et al.](../library/cai-2026-fork-and-flush.md#fork-and-flush-ablations-both-improve-the-normalized-average)
-  report a higher normalized mean for flush only than single runs over 11 tasks.
-  [Cai's timing tests](../library/cai-2026-fork-and-flush.md#fixed-schedules-and-plateau-triggers-have-mixed-evidence)
-  do not establish a general schedule. Neither study covers human-accepted
-  engineering work. [Charcoal's secondary account](../library/charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements)
-  reports summaries omitting user process constraints and scope exclusions;
-  omission is not observed violation.
-- Evidence needed: equal-budget comparisons on software engineering tasks
+  Combined strategies that reset context beat single or parallel runs on most
+  graded optimization tasks, but neither headline comparison isolates the
+  reset. Reset-focused tests are narrower: clearing context alone raised Cai
+  et al.'s 11-task average at a matched credit budget but lost on five tasks
+  ([flush only](../library/cai-2026-fork-and-flush.md#clearing-context-alone-beat-single-runs-on-average-but-not-on-every-task)),
+  and forgetting from the same plateaued AHC014 state gained more than
+  continuing over the same number of proposals
+  ([Tan et al.](../library/tan-2026-scaling-discovery-requires-forgetting.md#from-the-same-plateaued-state-forgetting-gained-more-per-proposal-than-continuing-at-lower-spend)).
+  On timing, small development runs found that a plateau trigger often never
+  fired and that two fixed schedules both beat single runs
+  ([schedules](../library/cai-2026-fork-and-flush.md#fixed-schedules-beat-single-runs-in-development-runs-a-plateau-trigger-often-never-fired));
+  which timing rule generalizes is unknown. On carry-over, the studies keep
+  the workspace or the best candidate, and Memento keeps the workspace and a
+  short note; secondary evidence that summaries drop process instructions more
+  often than feature requirements
+  ([session compaction](../library/charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements))
+  bears on retention, not on resets. No source covers human-accepted
+  engineering work.
+- Evidence needed: matched-budget comparisons on software engineering tasks
   that vary reset timing and what is carried over (workspace, notes, best
-  result, user constraints and exclusions), count all attempts and their cost,
-  and define acceptance (passing tests, review or merge).
-- Reopen if: a new model or harness changes whether resets help, or an
-  adaptive trigger beats a fixed schedule.
+  result, and the user's constraints and exclusions); measure both the
+  outcome and whether the agent still obeys the original constraints after
+  the reset; count all attempts and their cost; define acceptance (passing
+  tests, review or merge).
+- Reopen if: a new model or harness changes whether resets help, an adaptive
+  trigger fires reliably and beats a fixed schedule, or a reset that carries
+  constraints forward fails to preserve compliance.
