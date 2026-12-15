@@ -196,9 +196,16 @@ Copy this form into the register; replace prompts with supported details.
   Meta reports fewer tool calls and tokens per task on six tasks, with no
   success counts
   ([Ganeriwal et al.](../library/ganeriwal-2026-meta-precomputed-context-files.md#meta-reports-about-40-fewer-tool-calls-and-tokens-on-six-tasks)).
-  Stale files add a maintenance question: in a secondhand summary of one
-  preprint, agents often followed a stale test command, task success was
-  essentially unchanged and no run corrected the file
+  A stale line in a file changed agent behaviour without changing test
+  outcomes; the one effort cost resolved was about two extra tool calls per
+  run for one model on one stale command
+  ([Mehtiyev et al.](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#the-stale-test-command-failed-silently-and-task-success-did-not-show-the-cost)),
+  and measurable instructions were mostly followed always or never in real
+  commits
+  ([Voria et al.](../library/decision-governance/voria-2026-context-file-adherence.md#instructions-were-mostly-followed-always-or-never));
+  see the [rule lifecycle synthesis](../syntheses/rule-lifecycle.md#best-supported-answer).
+  Stale files add a maintenance question: agents often followed a stale test
+  command, task success was essentially unchanged and no run corrected the file
   ([lesson](../lessons/recovery-does-not-correct-instructions.md#observations-and-explanation)).
 - Evidence needed: matched tasks comparing no file, always-loaded and opt-in
   files while varying how much other documentation is available; count all
@@ -471,3 +478,26 @@ Copy this form into the register; replace prompts with supported details.
   router reports billed cost per accepted change with repeated runs, or
   when a budget signal is tested on coding tasks with repeated runs and
   review.
+
+## Once a correction becomes a standing rule, how is it kept followed, current and retired?
+
+- Topic: [Decision governance](../TOPICS.md#decision-governance),
+  [Context](../TOPICS.md#context), [Verification](../TOPICS.md#verification).
+- Status: open.
+- Evidence: the [rule lifecycle synthesis](../syntheses/rule-lifecycle.md#best-supported-answer).
+  Measurable context-file instructions were mostly followed always or never
+  in real commits. Learned rules checked at run time or injected when their
+  trigger fired were followed more than rules or corrections given as text,
+  in simulated-user and non-coding benchmarks. Stale paths changed agent
+  behaviour without changing test outcomes, and agents never repaired them.
+  In one personal harness, rule text kept growing and most replayed past
+  failures no longer occurred on a current model. Developers reviewing
+  proposed memories did better than automatic memory in one short study.
+- Evidence needed: on repository tasks over months and model upgrades, the
+  same rules compared as text, triggered injection and checks at matched
+  cost; a tested retirement step that replays a rule's trigger without it;
+  semantic staleness, not only paths; counts of accepted changes and human
+  review time.
+- Reopen if: a rule kept only as text is followed as reliably as a checked
+  one on coding tasks, or a retirement method removes rules without
+  regressions.

@@ -57,6 +57,7 @@ The [constraints synthesis](../syntheses/do-constraints-survive-compaction-and-h
 ## How do goals hold over a long task?
 
 - [Evaluating Goal Drift](../library/arike-2025-goal-drift.md): a stronger goal statement reduced drift under pressure. Some drift remained after a goal switch with the strong prompt, but switching had no weak-prompt control; inaction drift scores exceeded action scores.
+- [TellOnce](../library/decision-governance/zhou-2026-tellonce.md): user corrections stored as scoped, checked rules were followed more on later tasks than the same rules as text, with simulated users on non-coding benchmarks.
 - [Do as I Say, Not as I Do](../library/camassa-2026-instruction-induction-conflict.md): contrary examples in hardcoded chat histories drew tested models away from explicit instructions in some conditions, with substantial differences by model and task.
 - Synthesis: [Which agent rules help?](../syntheses/which-agent-rules-help.md#availability-is-not-compliance)
 - A [design walkthrough](../experiences/advance-architecture-design.md#example-one-work-item-through-proposed-act-points) explores keeping the required outcome fixed while changing how agents split and order the work. It illustrates a proposal, not a successful run.

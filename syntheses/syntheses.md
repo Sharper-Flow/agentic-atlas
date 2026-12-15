@@ -35,6 +35,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
   turn exit, action and check timing.
 - [Why we replaced our harnesses](why-we-replaced-our-harnesses.md) — selected
   cases from Goost through Concord, including repairs and their limits.
+- [Once a correction becomes a standing rule, how is it kept followed, current and retired?](rule-lifecycle.md) —
+  [decision governance](../TOPICS.md#decision-governance) and [context](../TOPICS.md#context);
+  rules delivered or checked where they apply were followed more, and retirement is untested.
 - [Should the structure of agent work be held in code, written by the model for each task, or evolved over time?](orchestration-structure.md) —
   [orchestration](../TOPICS.md#orchestration) and [cost and models](../TOPICS.md#cost-and-models);
   held structure helps, model-chosen and evolved structure are not yet shown to transfer.
