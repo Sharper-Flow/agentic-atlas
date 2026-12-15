@@ -15,7 +15,8 @@ Among agent pull requests, 47.3% of textual conflicts in a stratified sample
 came from pairs with no authored file in common
 ([Subramanian et al.](../library/subramanian-2026-mergegym-lineage.md#nearly-half-of-textual-conflicts-occurred-between-pull-requests-with-disjoint-authored-files)).
 What helped in the studies that tested it: separate worktrees with
-test-gated merges, which beat a shared workspace under the same manager
+test-gated merges, which beat a shared workspace under the same manager for
+one model, without reported uncertainty
 ([Geng and Neubig](../library/geng-2026-caid-asynchronous-swe-agents.md#separate-worktrees-beat-a-shared-workspace-with-the-same-manager)),
 and exact information about the concurrent change, given after it was
 finished or before work began
@@ -24,16 +25,18 @@ finished or before work began
 How often interference happens among parallel agents before review is
 unknown.
 For hand-over between sessions, one controlled study in synthetic worlds
-found that notes written from earlier notes lost most of what was learned,
-and that giving the note's writer the full record regained most of it
+found that a chain of short notes lost 19% to 48% of what one agent learned
+from its own history, that most of this loss came from writing each note
+from the previous note, and that giving the note's writer the full record
+regained most of it
 ([Liu](../library/liu-2026-agents-cannot-hand-over.md#writing-each-note-from-the-previous-note-caused-most-of-the-loss-changing-the-agent-caused-none));
 no study tests this on software work.
 
 ## Scope and currency
 
 - Last checked: 2026-12-15.
-- Version and scope: GPT-5-class models and GPT-5.5 with mini-swe-agent and
-  OpenHands on Django; Claude Opus 4.8, Claude Haiku 4.5 and GPT-5-Codex in
+- Version and scope: a GPT-5-class model with mini-swe-agent and OpenHands,
+  and GPT-5.5, on Django; Claude Opus 4.8, Claude Haiku 4.5 and GPT-5-Codex in
   the NP-Bench harness; Claude Sonnet 4.5, GLM 4.7 and MiniMax 2.5 on the
   OpenHands SDK (CAID); agent pull requests from the AIDev data set; Claude
   Opus 4.5 on the Claude Agent SDK for session hand-over; six GPT and
@@ -73,8 +76,8 @@ no study tests this on software work.
   Both can hold: the guarantee needs a common base as well as disjoint files.
 - **Information about the other change.** A complete message after the
   change recovered 82% of constructed runs (Xia et al.); an exact contract
-  change given up front took clean integration from 0 to 15 of 15 for one
-  model and 3 of 5 for another, while a vague warning did nothing (Muku).
+  change given up front took clean integration from 0 to 15 of 15, 5 of 5
+  and 3 of 5 for three models, while a vague warning did nothing (Muku).
   These are independent runs that agree in direction; both supply complete,
   accurate information, and neither tests messages agents write mid-work.
 - **Isolation and cost.** CAID's worktrees beat a shared workspace on both
@@ -82,7 +85,7 @@ no study tests this on software work.
   shared workspace used more iterations, and costs were not reported for this
   comparison), and CAID's
   gains over a single agent were significant in five of six comparisons, at
-  higher cost and without much runtime saving. Subramanian et al. find the exact merge
+  higher cost and longer runtime in all six. Subramanian et al. find the exact merge
   check costs a median 0.02 seconds, so predicting conflicts only pays when
   the check is expensive.
 - **Hand-over between sessions.** Young reports resuming from git history, a
@@ -91,8 +94,9 @@ no study tests this on software work.
   (five seeds per model). Neither compares this with resuming from a
   transcript. Liu's controlled study in synthetic worlds does compare
   hand-over forms: a fresh agent given the full record lost nothing, while
-  notes written from earlier notes lost most of what was learned, and a note
-  written from the record regained 70% to 82% of the loss for two models
+  writing each note from the previous note caused most of the hand-over
+  loss, and a note written from the record regained 70% to 82% of the loss
+  for two models on their ten highest-loss worlds
   ([Liu](../library/liu-2026-agents-cannot-hand-over.md#writing-each-note-from-the-previous-note-caused-most-of-the-loss-changing-the-agent-caused-none)).
   That qualifies a progress file rewritten each session from itself, but
   does not test Young's design or software work.
@@ -104,8 +108,8 @@ each covering a property the others miss. A textual merge check is cheap and
 exact for mergeability; tests on the combined result catch interface breaks
 the merge misses; and specific, complete information about concurrent
 changes prevents many of those breaks before they happen. The samples are
-small, two studies construct their failures deliberately, and none reports
-accepted changes or the cost of all attempts. A measured rate of interference
+small, two studies construct their failures deliberately, none reports
+accepted changes, and only CAID reports model spend, in an unstated unit. A measured rate of interference
 in unreviewed parallel work that is near zero would weaken the case for the
 second and third checks.
 

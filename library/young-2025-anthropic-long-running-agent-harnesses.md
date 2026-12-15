@@ -5,7 +5,7 @@ source = "Young, J. (Anthropic). Effective harnesses for long-running agents. An
 kind = "engineering blog post"
 date = "2025-11-26"
 topics = ["state-concurrency-and-recovery"]
-related = ["salle-2026-compaction", "advance-execution-recovery"]
+related = ["salle-2026-compaction", "advance-execution-recovery", "charcoal-communicating-with-agents"]
 +++
 
 # Effective harnesses for long-running agents
@@ -62,7 +62,9 @@ baseline, so each is graded limited and none is an evaluation.
   features and committed in clean states.
 - Limitations and unknowns: no ablation; the post does not say what happens
   under this design when a session ends mid-feature, for example after a
-  crash.
+  crash. The post says the demonstration is optimized for full-stack web-app
+  development and leaves open whether a multi-agent design would do better
+  ("Future work").
 - Relations: none.
 
 ### Anthropic reports agents marked features done without end-to-end tests until given browser automation
@@ -79,7 +81,11 @@ baseline, so each is graded limited and none is an evaluation.
 - Applicability: self-verification by the working agent; it is not
   independent verification.
 - Limitations and unknowns: "dramatically" is unquantified.
-- Relations: none.
+- Relations: supports
+  [Charcoal's request for evidence of the full behavior](charcoal/02-communicating-with-agents.md#request-evidence-of-the-full-behavior)
+  — "Testing"; Charcoal cites this post second-hand, through a reviewer, for
+  the same observation that agents marked features done without end-to-end
+  testing. Both rest on this one post, so the support is not independent.
 
 ### Anthropic reports the model was less likely to overwrite JSON than Markdown status files
 

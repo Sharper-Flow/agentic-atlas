@@ -5,7 +5,7 @@ source = "Geng, J., Neubig, G. Effective Strategies for Asynchronous Software En
 kind = "preprint"
 date = "2026-03-23"
 topics = ["state-concurrency-and-recovery", "orchestration", "cost-and-models"]
-related = []
+related = ["advance-briefs-source-verification", "advance-governance-transfer-screen"]
 +++
 
 # Effective Strategies for Asynchronous Software Engineering Agents (CAID)
@@ -23,6 +23,12 @@ related = []
 - Topics: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery),
   [Orchestration](../TOPICS.md#orchestration),
   [Cost and models](../TOPICS.md#cost-and-models).
+- Secondary accounts of this paper: the Advance
+  [writer-strategy comparison](advance/briefs/source-verification.md#a-matched-writer-strategy-comparison-remains-missing)
+  gives the Claude Sonnet 4.5 rows, and the Advance
+  [transfer screen](advance/governance/transfer-screen.md#protected-tests-and-parallelism-have-bounded-evidence)
+  attributes the headline gains to MiniMax 2.5. Both are second-hand reads
+  of this one study, not independent evidence; their figures match table 2.
 
 ## Evaluation setup
 
@@ -94,8 +100,9 @@ Shared by the claims below (sections 2 and 3).
 - Evidence and conditions: the table does not name the model; its
   single-agent and CAID scores match Claude Sonnet 4.5 in table 2. Iterations
   used are reported but costs are not: the shared workspace used more
-  iterations than worktrees on both benchmarks (190.0 against 168.3 and
-  335.9 against 313.3), so the comparison does not hold effort fixed.
+  iterations than worktrees on both benchmarks (PaperBench 190.0 against
+  168.3; Commit0-Lite 335.9 against 313.3), so the comparison does not hold
+  effort fixed.
 - Source quality and rationale: limited; the one comparison in the paper
   that isolates the workspace mechanism, without uncertainty reported.
 - Independent reproduction: unknown.
@@ -155,7 +162,7 @@ Shared by the claims below (sections 2 and 3).
 On two long-horizon benchmarks, a manager with engineers in separate
 worktrees and test-gated merges scored higher than a single agent on the
 same SDK for three models, significantly in five of six comparisons, at
-higher cost and without a large runtime saving. Separate worktrees beat a
+higher cost and longer runtime in every comparison. Separate worktrees beat a
 shared workspace under the same manager. Budgets were not matched, so the
 gain is not shown per unit of spend, and delegation quality and the number of
 engineers changed results as much as isolation did.

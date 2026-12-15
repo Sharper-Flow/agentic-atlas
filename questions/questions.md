@@ -204,8 +204,9 @@ Copy this form into the register; replace prompts with supported details.
   and scope constraints more often than feature requirements
   ([primary analysis](../library/salle-2026-compaction.md#swe-chat-summaries-omit-process-and-scope-constraints-more-often));
   omission is not itself a violation, and this measures retention, not resets.
-  In synthetic worlds, notes written from earlier notes lost most of what was
-  learned, while a note written from the full record regained most of it
+  In synthetic worlds, writing each note from the previous note caused most
+  of the hand-over loss, while a note written from the full record regained
+  most of that loss
   ([Liu](../library/liu-2026-agents-cannot-hand-over.md#writing-each-note-from-the-previous-note-caused-most-of-the-loss-changing-the-agent-caused-none)),
   which bears on what a carried-over note is written from.
   No source covers human-accepted

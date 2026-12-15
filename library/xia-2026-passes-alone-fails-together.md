@@ -19,11 +19,16 @@ related = ["muku-2026-np-bench-coordination-planner", "advance-execution-paralle
   [evaluation setup](#evaluation-setup).
 - Publication status: the arXiv comment says it was accepted to the 2nd
   Workshop on Explainable and Reliable Software Systems (EXPRESS 2026), as a
-  six-page paper; the review process is not described.
+  six-page paper, and the HTML full text gives proceedings DOI
+  10.1145/3842650.3843171; the review process is not described.
 - Stale triggers: the authors' planned study of parallel work before review,
   or messages generated during work rather than after it.
 - Topics: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery),
   [Verification](../TOPICS.md#verification).
+- Secondary account: the Advance
+  [parallel-merging record](advance/execution/parallel-merging.md#semantic-interference-rates-cannot-be-transferred-between-samples)
+  summarizes this paper's tier results; it is a second-hand read of this
+  study, not independent evidence, and its figures match the full text.
 
 ## Evaluation setup
 

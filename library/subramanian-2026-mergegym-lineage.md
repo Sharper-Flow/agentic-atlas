@@ -22,6 +22,10 @@ related = ["muku-2026-np-bench-coordination-planner", "advance-execution-paralle
   population-representative samples.
 - Topics: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery),
   [Verification](../TOPICS.md#verification).
+- Secondary account: the Advance
+  [parallel-merging record](advance/execution/parallel-merging.md#semantic-interference-rates-cannot-be-transferred-between-samples)
+  reports the 47.3% figure from the abstract only; it is a second-hand read
+  of this study, not independent evidence.
 
 ## Evaluation setup
 

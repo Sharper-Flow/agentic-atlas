@@ -119,7 +119,9 @@
   were hand-written. Both are recorded in the dispositions above.
 - New relations: MergeGym qualifies NP-Bench's disjoint-scope result; NP-Bench
   supports Xia et al.'s message-recovery result; Liu extends Salle et al. on
-  repeated compaction and qualifies Young's progress-file proposal.
+  repeated compaction and qualifies Young's progress-file proposal; Young
+  supports Charcoal's second-hand account of the same post. The CAID, Passes
+  Alone and MergeGym records link the Advance records that summarize them.
 - Existing question
   [When should an agent clear its context, and what must carry over?](../questions/questions.md#when-should-an-agent-clear-its-context-and-what-must-carry-over):
   Liu added to its evidence, as a result on what a carried-over note is
