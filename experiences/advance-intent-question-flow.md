@@ -1,0 +1,19 @@
+# Advance: question flow and readiness
+
+Topics: [Intent](../TOPICS.md#intent), [Orchestration](../TOPICS.md#orchestration)
+
+## Context and choices
+
+The December 2026 [question-flow proposal](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/grill-me-flow-sufficiency-and-reports-2026-12-11.md#L13-L27) separates a fresh elicitor from a model-free channel that queues questions, presents one at a time and persists answers. The suggested question records include dependencies, ownership, rationale, options and basis; [admission and ordering](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/grill-me-flow-sufficiency-and-reports-2026-12-11.md#L29-L99) prioritize eligible questions, withdraw stale ones and avoid asking facts that investigation can settle.
+
+The author proposes [explicit response dispositions](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/grill-me-flow-sufficiency-and-reports-2026-12-11.md#L126-L165), including delegation, deferral with trigger, correction and pause. The [readiness proposal](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/grill-me-flow-sufficiency-and-reports-2026-12-11.md#L190-L239) combines eight coverage conditions and an owner declaration with separate risk-scaled increment checks. A reference-set check cannot prove all requirements found. The [research report](../library/advance/intent/advance-intent-question-research.md#evidence) also warns that recommended answers can anchor decisions.
+
+The proposed hard conditions include dispositions, mapped ownership, confirmed clauses, observable examples for critical clauses, a challenge, named impacts and scope tags. The owner could waive a named condition with a reason; neither the agent nor question count would end the stage. The proposed tiers range from reversible routine work to reserved decisions requiring the owner. These are candidate mechanisms, not established controls ([readiness details](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/grill-me-flow-sufficiency-and-reports-2026-12-11.md#L207-L236)).
+
+## Reports and later qualification
+
+The proposal sketches an action-first [coverage report, away digest and end-of-work report](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/grill-me-flow-sufficiency-and-reports-2026-12-11.md#L243-L310), with a linked detailed ledger. Examples are illustrative, not measured sessions. A later [working proposal](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L168-L170) changes the recommendation display: critical questions are answered before the recommendation is shown. It also keeps mechanisms provisional.
+
+## Outcome and uncertainty
+
+No real session, acceptance outcome, cost or independent reproduction is established. A [later decision](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L138-L140) pauses experiments despite the proposal's earlier validation suggestion. No derived lesson is warranted yet.
