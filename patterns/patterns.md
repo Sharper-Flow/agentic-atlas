@@ -11,7 +11,7 @@ or patterns.
 - [Agent and tool pitfalls](agent-pitfalls.md): symptoms, safe recovery and
   proposed regression probes for agents, skills, CLI and MCP tools.
 - [Capability design](capability-design.md): choose and shape agents, skills,
-  CLI and MCP tools.
+  CLI and MCP tools, and decide which parts ship together or separately.
 - [Supervising concurrent agents](supervising-concurrent-agents.md): queue
   indicators and proposed ways to protect human judgment.
 - [Check the combined change](check-the-combined-change.md): proposal to check

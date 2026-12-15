@@ -5,7 +5,7 @@ source = "https://github.com/can1357/oh-my-pi"
 kind = "product documentation, source and repository history"
 date = ""
 topics = ["the-landscape", "context", "state-concurrency-and-recovery", "human-supervision"]
-related = ["advance-harness-baseline", "advance-harness-comparison", "boluk-2026-harness-problem", "boluk-2026-snapcompact"]
+related = ["advance-harness-baseline", "advance-harness-comparison", "boluk-2026-harness-problem", "boluk-2026-snapcompact", "composio-2026-pi-vs-omp"]
 +++
 
 # Oh My Pi: development history, memory and subagent construction
@@ -49,6 +49,14 @@ The repository documentation and prompt templates describe product design, not a
   [the landscape](../TOPICS.md#the-landscape).
 
 ## Evidence
+
+### omp builds its tools, language server and debugger into one release
+
+The [README](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L29-L31) describes omp as "complete out of the box, open all the way down" and counts "**60+** providers · **31** built-in tools · **14** lsp ops · **28** dap ops · **~80k** lines of Rust core". The language server is "wired into every write": a rename goes through `workspace/willRenameFiles` so imports update before the file moves ([lines 159–161](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L159-L161)). The README describes the built-in `edit` tool with the author's hashline format: "hashline patches with content-hash anchors and stale-anchor recovery" ([lines 227–229](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L227-L229), [line 287](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L287)); the settings reference at the same commit lists `sloppy`, another anchor-based mode, as the default `edit.mode` ([settings, line 883](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/docs/settings.md#L883)). Some built-in tools are "Setting-gated, off by default" ([line 331](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L331)). The README calls omp "a fork of Pi … rewritten as a coding-first surface" and "extended with a batteries-included coding workflow", whose ideas include "Include practical built-ins (tools, sessions, branching, subagents, extensibility)" ([lines 586–608](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L586-L608)).
+
+Extensions use the same surface as built-ins: "Same tool API, same slash-command registry, same hotkey table, same TUI primitives the built-ins use. Nothing is reserved" ([line 590](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L590)). Opening a repository loads its extensions, hooks, tools and MCP configuration by design; `--no-extensions` and `--trusted-extension` narrow that, and the README says these flags do not change the repository-trust model ([lines 610–619](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L610-L619)).
+
+These are the vendor's own counts and descriptions; Atlas did not verify the tool registry or line counts. The README's "Continuously tuned by real-world use" is a claim without a published method here; the author's public tuning evidence is the [edit-format benchmark](boluk-2026-harness-problem.md#hashline-beat-patch-for-14-of-16-models-on-mutation-reversal-tasks). Pi's README leaves subagents and plan mode to packages; see [omp began as a fork that added the features Pi declined](#omp-began-as-a-fork-that-added-the-features-pi-declined). One [whole-harness comparison](the-landscape/composio-2026-pi-vs-omp.md#the-minimal-parent-passed-more-tasks-at-lower-cost-than-the-integrated-fork) found the integrated fork slower and costlier on one model.
 
 ### Local memory is model-curated and injected per project
 

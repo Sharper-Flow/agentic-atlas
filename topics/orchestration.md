@@ -97,6 +97,8 @@ The first-hand [coordination scope case](../experiences/concord-coordination-sco
 An Advance report summarizes one study in which a [decision controller raised cost per attempt without raising the pass rate](../library/advance/briefs/controller-cost.md#a-decision-controller-increased-cost-without-increasing-pass-rate-in-one-test); benchmark pass is not an accepted engineering outcome.
 
 - Worked proposal: [compare delegation with direct work](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs).
+- Vendor report: Anthropic's [multi-agent research system](../library/orchestration/anthropic-2025-multi-agent-research-system.md) gained on breadth-first research at about fifteen times chat tokens and judged most coding tasks a poor fit; its eval is internal.
+- Proposal: [ship together or separate](../patterns/capability-design.md#ship-together-or-separate) weighs splitting decisions across agents against shared context.
 - Vendor rationale: [why OpenCode made delegation asynchronous](../library/opencode-2-0-announcement.md#let-the-primary-agent-keep-working-during-delegation). The announcement reports no cost or outcome measurement.
 - [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md) measures one manager-and-engineers design against a single agent: higher scores at higher cost, without budgets matched; see [parallel merging](state-concurrency-and-recovery.md#integrate-parallel-work).
 - [Model escalation](../concepts/glossary.md#model-escalation): a [simulated small-model-first cascade](../library/zhou-2026-timeout-cascades.md) and a [learned router after a few cheap turns](../library/son-2026-swe-router.md); see the [cost synthesis](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md).
