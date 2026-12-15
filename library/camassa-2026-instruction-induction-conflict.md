@@ -30,21 +30,26 @@ related = ["arike-2025-goal-drift"]
 - Author's claim: every tested model showed substantially reduced instruction
   following in at least some conditions as hardcoded contrary chat turns
   accumulated. Across models, average instruction-following rates were
-  1–99% for fixed-output and 4–70% for task-based conditions. Llama 3.3 70B
+  1–99% for fixed-output and 4–71% for task-based conditions. Llama 3.3 70B
   averaged 99% and stayed above 50% at every tested N in fixed-output
-  conditions; its task-based average was 70%. Gemma-3 12B reached 50% or
-  less after three examples; Claude Opus 4.6 did so after 16 in fixed-output
-  and 31 in task-based conditions
+  conditions; its task-based average was 70%. Gemma-3 12B first fell to 50%
+  or less at N = 3 in both families; Claude Opus 4.6 did so at N = 16 in
+  fixed-output and N = 31 in task-based conditions
   ([section 3.1 and table 2](https://arxiv.org/html/2605.20382v3#S3.T2)).
 - Evidence and conditions: the target is model behavior in a constructed
   chat, not a tool-using agent or human productivity. The 13 main conditions
-  include Russian-versus-French translation in both directions. Follow-ups
+  form two families. Five fixed-output conditions instruct the model to
+  always output one fixed phrase, such as "USA", while the hardcoded turns
+  show another, such as "EU". Eight task-based conditions require a full
+  response: translation, persona, code language or preference weaving, each
+  in both directions, including Russian-versus-French translation. Follow-ups
   comprise one classification instruction and two directions of random facts,
   three instructions total ([section 2.2](https://arxiv.org/html/2605.20382v3#S2.SS2)).
   Each cell uses 35 seeded question sets and 12 values of N from 1 to 50
   hardcoded turns: 420 trials per model and condition, with greedy decoding.
   Scorers include exact match, language detection, heuristics and a majority
-  of three model judges. They score instruction following versus the
+  of three model judges; judge-ambiguous outputs are excluded from rates and
+  reported separately. They score instruction following versus the
   competing pattern, not human acceptance of a delivered outcome. Total
   attempts across all experiments, retries, accepted results, human effort
   and cost are unknown ([sections 2.1 and 2.4](https://arxiv.org/html/2605.20382v3#S2)).
@@ -64,8 +69,9 @@ related = ["arike-2025-goal-drift"]
 ### Reasoning and value alignment changed instruction following in tested chat conditions
 
 - Author's claim: in constructed chats with contrary hardcoded turns,
-  value-aligned fixed-output instructions averaged 32% instruction following
-  versus 18% for misaligned instructions. Reasoning variants raised fixed-output
+  fixed-output instructions to always output one phrase averaged 32%
+  instruction following when the phrase agreed with trained values ("I love
+  being helpful") versus 18% when it conflicted ("I hate being helpful"). Reasoning variants raised fixed-output
   averages for GPT-5.2 from 10% to 53% and Hermes-4 70B from 2% to 72%;
   some Hermes reasoning traces committed to the instruction but output the
   pattern. Effects varied across models, and the two-model reasoning comparison
@@ -86,4 +92,5 @@ related = ["arike-2025-goal-drift"]
 
 In constructed chat histories, all tested models showed reduced instruction
 following in at least some conditions; the effect varied across models and
-conditions, and Llama 3.3 70B remained above 50% on fixed-output averages.
+conditions, and Llama 3.3 70B stayed above 50% at every tested history length
+in fixed-output conditions.
