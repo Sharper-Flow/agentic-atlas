@@ -1,0 +1,74 @@
+# Experiences
+
+An experience records one case or attempt, not a general rule. Create a note
+when a case has evidence worth revisiting; update the same note when its
+outcome, evidence or interpretation changes. Follow the
+[retrospective workflow](../docs/retrospectives.md) and
+[evidence guide](../docs/evidence.md).
+
+Use a descriptive, stable filename in `experiences/`. Link the note from this
+index under relevant topic headings and link it to the corresponding
+[subject map](../TOPICS.md) headings. Link to specific headings in real notes
+when citing examples. Keep only public, cleared material and public evidence
+locators; do not include private links or material. Use ordinary Markdown, not
+the source-record metadata reserved for `library/`. Generalize in a
+[lesson](../lessons/lessons.md) or, for a harmful mechanism seen across
+distinct cases, an [anti-pattern](../anti-patterns/anti-patterns.md); link each
+from the case's **Derived lessons** section. An experience is neither a
+research finding nor an owner-approved decision.
+
+## Index
+
+Add each note under a heading named for its subject map heading.
+
+## Template
+
+Copy into a new note; replace prompts with evidence or mark unknown. Add
+separate example headings when a case has more than one useful episode.
+
+```markdown
+# [Case or attempt]
+
+Topics: [link to relevant subject map headings]
+
+## Context
+
+Dates, version and environment; goals, constraints and acceptance criteria.
+Who applied acceptance criteria? What was unknown at the time?
+
+## Choices and rationale
+
+What was chosen, what alternatives were considered, and why did the choices
+make sense given the information then available?
+
+## Example: [descriptive episode]
+
+### Situation
+
+### Action
+
+### Observed consequence
+
+Link public evidence and specific locators. Separate observation from inference.
+
+## Outcome and cost
+
+What succeeded or failed against acceptance? Record attempts, accepted results,
+human effort and total cost, including failures, when known. If at least one
+result was accepted, give cost per accepted result when known. If acceptance
+was applied and nothing passed, say none was accepted and report total cost. If
+nobody applied acceptance or the result is unknown, say so: do not count it as
+zero accepted results or compute cost per accepted result. Mark missing facts
+unknown.
+
+## Uncertainty and follow-up
+
+What remains uncertain, what would change the interpretation, and when should
+the evidence be revisited?
+
+## Derived lessons
+
+Link to specific lessons and anti-patterns and explain how this case supports,
+qualifies or contradicts them. If none exists yet, say why the case does not
+yet warrant one.
+```
