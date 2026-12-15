@@ -28,6 +28,13 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - Concord report: [Obligation bands](../library/concord/obligation-bands.md) proposes evidence obligations by maturity and audience commitment.
 - Concord report: [Binding goals to outcomes](../library/concord/goal-to-outcome-binding.md) separates an objective, its checks and revisable candidates.
 
+## Clarify before generating, and check more than the outcome
+
+- [ClarifyGPT](../library/intent/mu-2024-clarifygpt.md) uses disagreement among sampled programs as the trigger for asking.
+- [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): a presence check on a summary is not a safety check.
+- [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): deterministic grading of prohibited actions found missed controls that completion scores hide.
+- [When "Must" Becomes "Maybe"](../library/intent/sun-2026-must-becomes-maybe.md): an authorization check prevented forbidden actions while the handoff stayed damaged, so a clean outcome can hide a lost rule.
+
 ## Interpret checks and their limits
 
 - Synthesis: [did the tool run?](../syntheses/did-the-tool-run.md) distinguishes turn exit, action and check timing.
