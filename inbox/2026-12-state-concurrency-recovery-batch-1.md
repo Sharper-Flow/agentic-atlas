@@ -105,6 +105,9 @@
 - [Cursor, scaling long-running agents](https://cursor.com/blog/scaling-agents)
   and [Gas Town architecture](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/parallel-agents-merging/01-findings.md#L37):
   left to the landscape batch, which owns them.
+  Update: the [landscape batch](2026-12-the-landscape-batch-1.md) curated
+  [lin-2026-cursor-scaling-agents](../library/the-landscape/lin-2026-cursor-scaling-agents.md)
+  and [gastown-2026-source-reading](../library/the-landscape/gastown-2026-source-reading.md).
 - LangGraph durable execution and database optimistic-concurrency papers:
   rejected; the notes report no usable content or did not open them.
 

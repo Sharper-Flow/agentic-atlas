@@ -34,12 +34,21 @@
 - [Camassa and Shiller, "Do as I Say, Not as I Do", arXiv 2605.20382](https://arxiv.org/abs/2605.20382):
   deferred; cited by Breunig on contradictory examples in history, to curate
   in a batch on context resets.
+  Update: curated in [Context batch 2](2026-12-context-batch-2.md) as
+  [camassa-2026-instruction-induction-conflict](../library/camassa-2026-instruction-induction-conflict.md).
 - [Cai et al., "Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents", arXiv 2610.07447](https://arxiv.org/abs/2610.07447):
   deferred; cited by Breunig on context inertia, same later batch.
+  Update: curated in [Context batch 2](2026-12-context-batch-2.md) as
+  [cai-2026-fork-and-flush](../library/cai-2026-fork-and-flush.md).
 - [Tan et al., "Scaling Discovery Requires Forgetting", arXiv 2610.20563](https://arxiv.org/abs/2610.20563):
   deferred; cited by Breunig on context inertia, same later batch.
+  Update: curated in [Context batch 2](2026-12-context-batch-2.md) as
+  [tan-2026-scaling-discovery-requires-forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md).
 - Anthropic's Memento harness, as described in Breunig's talk (context inertia
   section): deferred; no public primary source located yet.
+  Update: [Context batch 2](2026-12-context-batch-2.md) links Anthropic's
+  [October 2026 report](https://www.anthropic.com/research/self-replicating-ai)
+  as the primary source; it stays deferred as a record.
 
 ## Knowledge changes
 
