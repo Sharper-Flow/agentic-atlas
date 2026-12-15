@@ -28,7 +28,7 @@ The submission provides inspectable artifacts, but its own report and regrading 
 
 The [metadata](https://github.com/SWE-bench/experiments/blob/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260901_mini-v2.4.2_gemini-3-5-flash/metadata.yaml) reports 39.03 calls per instance. Atlas summed `api_calls` in the 441 keyed entries of [per-instance details](https://github.com/SWE-bench/experiments/blob/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260901_mini-v2.4.2_gemini-3-5-flash/per_instance_details.json): 19,515 calls. Dividing by 441 gives 44.25 per listed attempt; dividing by 500 gives 39.03 per suite item. The records do not establish whether the other 59 items consumed any calls.
 
-This artifact-based accounting **extends** [Vals's stock harness scores and costs](vals-2026-harness-benchmark.md#stock-harness-scores-and-costs-vary-by-model) with inspectable per-instance call counts and a denominator distinction. Vals evaluates a different benchmark and reports monetary cost per test; neither submission replicates the other or establishes cost per human-accepted result.
+This artifact-based accounting **extends** [Vals's stock harness scores and costs](vals-2026-harness-benchmark.md#stock-harness-scores-and-costs-vary-by-model) with inspectable per-instance call counts and a denominator distinction. Vals evaluates a different composite task set, including SWE-bench Multimodal rather than Verified, and reports monetary cost per test; neither submission replicates the other or establishes cost per human-accepted result.
 
 ### One instance joins submission, patch and recorded verdict
 

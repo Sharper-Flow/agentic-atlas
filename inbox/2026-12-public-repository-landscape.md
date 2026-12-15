@@ -160,6 +160,13 @@ submission. [What to keep from specification workflows](../syntheses/what-to-kee
 compares the accounts and incident with the existing staged exercise study.
 They do not establish that one workflow beats another in production.
 
+The [single-run cost comparison](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md)
+retains its scope. [TokenEconomizer](../library/li-2026-tokeneconomizer.md#early-tasks-could-cost-more-than-the-default)
+adds a different question: how many tasks share the cost of learning about a
+repository? Its cache-weighted estimate is not a bill. The [SWE-bench audit](../library/swe-bench-2026-mini-gemini-run.md#call-averages-depend-on-the-denominator-and-missing-attempts)
+shows how the denominator changes a reported mean, not which intervention
+lowers cost. Neither result contradicts the single-run findings.
+
 The [verification](../questions/questions.md#how-are-results-independently-checked-and-escalated)
 and [accepted-result cost](../questions/questions.md#when-does-delegation-or-reduced-peak-context-reduce-cost-per-accepted-change)
 questions remain open. No new term is needed. Across the sample, comparable

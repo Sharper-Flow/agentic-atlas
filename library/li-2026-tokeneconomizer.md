@@ -39,7 +39,7 @@ categories separately, including cache reads
 The authors report 18.4–30.9% lower mean cache-aware cost per task across
 five agent–model pairs. First-attempt test passage rose for Sonnet 5 in
 Claude Code and Copilot CLI and for GPT-5.6 Terra and Sol in Codex. It fell
-from 74% to 73% for Opus 4.8 in Claude Code, the largest cost saving
+from 74% to 73% for Opus 4.8 in Claude Code, the pair with the largest cost saving
 ([Table 1](https://arxiv.org/html/2610.22732v1#S4.T1)). The table reports
 variation across seeds, not a test of equivalent quality. The matched tasks
 support comparison within these streams, not an estimate of human review
