@@ -27,6 +27,12 @@ static code shows missing exit status and empty output can yield green. Runtime
 frequency is unknown; the [implementation](https://github.com/JRedeker/goost/blob/ee02a5dde9420b233e2298a8cbcfb8eb0668ee05/plugin/index.ts#L448-L473)
 is not an observed incident.
 
+On the owner's host, a check stopped at "deployed and registered" although the
+requested effect needed a restart
+([live effect](../experiences/host-unverified-effects.md#example-registration-was-mistaken-for-live-effect)).
+The grader there tested deployment, not the effect. See also
+[proving the document instead of the behaviour](../anti-patterns/proving-the-document-instead-of-the-behaviour.md#cases-and-evidence).
+
 ### A score can miss a constraint in two different places
 
 In the [screenshot pilot](../experiences/concord-instruction-pilot.md#example-a-missing-screenshot-requirement-changes-interpretation),

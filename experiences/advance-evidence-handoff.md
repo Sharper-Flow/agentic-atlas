@@ -24,6 +24,36 @@ On July 25, the reporter used the disposition workaround for each blocked task. 
 
 The returned `recorded` status did not guarantee that the consumer could resolve the run. The disposition workaround unblocked the July 25 changes, but did not clear the later blockers. The comment reports that acceptance completed only because an earlier disposition for that task's older run ID was already durable.
 
+## Example: Proof gains persistence and writer attribution
+
+### Situation
+
+Advance's authors sought evidence that survived a session. The
+[January 22 change](https://github.com/Sharper-Flow/Advance/commit/9c85d64b2f5bd69ce7da1f667c879f7ab4aff5d9)
+added TDD evidence schemas and persistent phase tracking. Its author claimed
+an advantage over Goost because TDD evidence persisted across sessions; that
+claim is not an independent comparison.
+
+### Action
+
+By July, Advance's report and acceptance gates attempted to consume recorded
+test-run IDs, as the handoff example above describes. On August 4,
+[archive proof](https://github.com/Sharper-Flow/Advance/commit/48946c863520dd5dbd02492e4ef0ee8186532934)
+was changed to require a workflow-writer-attributable projection envelope and
+terminal workflow status, rejecting a stale plain-JSON archived stamp as proof.
+A [subsequent correction](https://github.com/Sharper-Flow/Advance/commit/b7a54cda4749c2ceb5dbe058dbfe7591f3c7c7fb)
+fixed the proof reader's path after review found it would not find the actual
+projection.
+
+### Observed consequence
+
+The archive commit reports a regression for the stale-stamp case, while the
+path correction shows why a proof rule also needs to reach the real artifact.
+Advance's final [README](https://github.com/Sharper-Flow/Advance/blob/c10573e6d3ad771159ea1872f5b477f3c06934a2/README.md#L60-L73)
+still names fake verification as a failure mode. The sources reviewed here
+do not establish a reversal toward weaker binding; this limited review is not
+proof that no reversal occurred.
+
 ## Outcome and cost
 
 The reporter says the two July 25 changes shipped after manual disposition recovery on every proof-bearing task. The later change reached acceptance only through an earlier durable disposition. Total attempts, human effort and cost are unknown. Both reports come from the same reporter, so they are repeated observations, not independent reproduction.
@@ -34,4 +64,4 @@ The mechanism is unconfirmed. The original report asked whether producer and con
 
 ## Derived lessons
 
-The unresolvable recorded test IDs support [binding evidence to a subject and producer at the consumer](../lessons/transport-evidence-identity.md#observations-and-explanation), though the handoff failure's mechanism remains unconfirmed. The `recorded` status that the report could not resolve is one case of [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md#a-recorded-test-run-was-invisible-to-its-consumer).
+The unresolvable recorded test IDs and the later writer-attributable archive proof support [binding evidence to a subject and producer at the consumer](../lessons/transport-evidence-identity.md#observations-and-explanation), though the handoff failure's mechanism remains unconfirmed. The `recorded` status that the report could not resolve is one case of [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md#a-recorded-test-run-was-invisible-to-its-consumer).

@@ -32,6 +32,25 @@ line-count cutoff with a
 [scope test](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope),
 retaining independent review.
 
+Advance [reverted a runtime hint](../experiences/advance-mechanism-culls.md#example-a-duplicate-runtime-hint-was-reverted)
+that its author said duplicated guidance agent files already carried. When it
+later [deleted documentation-content tests](../experiences/advance-mechanism-culls.md#example-dead-workflow-and-verification-surfaces-were-culled),
+the retained behavioural tests did not establish equivalent coverage of
+instructions or requirements.
+
+Some removals recorded what they found. The owner's private host records
+describe removing a status plugin with successor criteria written at removal;
+an in-process design met those criteria about three months later
+([removal criteria](../experiences/host-removal-records.md#example-removal-named-what-could-replace-the-status-plugin),
+[status context](../experiences/agent-status-visibility.md#example-a-host-status-plugin-froze-tab-creation)).
+The same host kept a do-not-revive list of rolled-back approaches
+([other removals](../experiences/host-removal-records.md#example-other-removals-recorded-different-boundaries)).
+Concord's retirements carry stated reasons in decisions such as CD-0249
+([subtraction wave](../experiences/concord-subtraction-wave.md#example-planning-copies-and-per-decision-proof-ledgers-retire)),
+and its change rules require a test deletion to cite the clause that retires
+the behaviour ([removal records](../experiences/host-removal-records.md#uncertainty-and-follow-up)).
+No record shows that these reasons prevented a revival or a lost protection.
+
 ## Applying the lesson
 
 Map each control to the failure it detects, its owner, evidence of use and a
@@ -40,6 +59,9 @@ silent model swap, missing scan or unsafe repair still surface? Prefer one clear
 recovery path where capabilities overlap, but retain escalation for ambiguous
 or destructive actions. A rarely used control may be essential for a rare,
 high-impact event; keeping it has maintenance and cognitive costs.
+At removal, record the failure or upkeep that justified it, what now covers
+the risk, and what a successor would need to show; the record keeps the
+reasoning available when someone proposes the control again.
 
 ### Test what the second check adds
 
@@ -107,4 +129,10 @@ operator effort after deployment.
 
 The [claim rubric](../docs/evidence.md#claim-rubric) distinguishes absent
 evidence from a negative result; new incident or coverage evidence could change
-which controls are safe to retire.
+which controls are safe to retire. Rae et al. describe controls that are
+easier to add than to remove
+([ratchet](../library/rae-2018-safety-clutter.md#addition-and-removal-pressures-produce-a-ratchet))
+and warn that redundancy can contribute to safety
+([redundancy](../library/rae-2018-safety-clutter.md#redundancy-can-contribute-to-safety)):
+both a recorded reason for removal and a check of what the control protects
+address that tension.

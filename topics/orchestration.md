@@ -2,7 +2,7 @@
 
 [Subject map](../TOPICS.md#orchestration) — How is work split, coordinated and adapted?
 
-Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md), a synthesis of selected first-hand cases, and [multi-agent failures](../library/charcoal/18-multi-agent-failures.md) for handoff loss, stopping and verification.
+Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md), a synthesis of selected first-hand cases; [what the harness evolution selected for](../syntheses/what-the-harness-evolution-selected-for.md), which reads the same history for recurring pressures; and [multi-agent failures](../library/charcoal/18-multi-agent-failures.md) for handoff loss, stopping and verification.
 
 ## When does work need an agent?
 
@@ -81,6 +81,12 @@ The [orchestration structure synthesis](../syntheses/orchestration-structure.md)
 - Recovery: [retry safety depends on the receiver and key lifetime](../library/advance/execution/recovery.md#retry-safety-depends-on-the-receiver-and-key-lifetime). [Lease expiry alone cannot stop an old writer](../library/advance/execution/recovery.md#lease-expiry-alone-cannot-fence-an-old-writer).
 - Evaluation: [local trace replay cannot establish global causation](../library/advance/briefs/observability-and-evaluation.md#replaying-a-local-trace-window-does-not-establish-global-causation), and [a successful task can fail a process criterion](../library/advance/briefs/observability-and-evaluation.md#a-successful-task-can-fail-a-process-criterion).
 - First-hand case: [a routing timeout replayed an authorized native dispatch](../experiences/concord-dispatch-timeout-replay.md#example-a-timeout-replayed-an-already-consumed-native-subtask).
+
+## Which coordination machinery is worth keeping?
+
+- First-hand removals: [Advance's mechanism culls](../experiences/advance-mechanism-culls.md) retired a duplicate runtime hint and dead workflow surfaces; [Concord's subtraction wave](../experiences/concord-subtraction-wave.md) retired a planning mirror, a checkpoint barrier and agent-facing planning operations; [host removal records](../experiences/host-removal-records.md) kept successor criteria and do-not-revive entries. None measures a removal's effect on accepted work.
+- Standing instructions per role: [Advance's instruction budgets](../experiences/advance-instruction-budget.md) report byte and line cuts, not behavioural equivalence.
+- Status across parallel sessions: [agent status kept being rebuilt](../experiences/agent-status-visibility.md) through terminal markers, closing lines and harness views.
 
 ## What does delegation cost?
 

@@ -10,7 +10,8 @@ with finished work they could neither accept nor restart.
 These cases suggest a [test for replacement](../lessons/replace-the-boundary.md#applying-the-lesson):
 when fixing one command still leaves people reconciling the rest of the
 system, reconsider how the system divides responsibility. They don't show
-that either successor was the only way forward.
+that either successor was the only way forward. A companion synthesis reads
+the same history for [what the evolution selected for](what-the-harness-evolution-selected-for.md).
 
 ## From instructions to structured work
 

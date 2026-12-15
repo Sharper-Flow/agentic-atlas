@@ -17,7 +17,10 @@ In [Advance's handoff](../experiences/advance-evidence-handoff.md#example-a-reco
 IDs marked recorded that the report consumer could not resolve. A manual
 disposition unblocked the first cases but did not consistently clear later
 blockers; the later change reached acceptance through an earlier durable
-disposition. The mechanism remains unconfirmed.
+disposition. The mechanism remains unconfirmed. Advance's August archive
+proof later required a workflow-writer-attributable envelope and rejected a
+stale plain stamp; a follow-up fixed the reader's path to the real artifact
+([proof attribution](../experiences/advance-evidence-handoff.md#example-proof-gains-persistence-and-writer-attribution)).
 
 In [Concord's report identity case](../experiences/concord-report-identity.md#example-copied-identity-rejected-substantive-results),
 [issue 962](https://github.com/Sharper-Flow/concord/issues/962) reports three

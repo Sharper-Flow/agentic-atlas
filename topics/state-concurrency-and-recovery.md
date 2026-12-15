@@ -25,6 +25,8 @@ For an uncertain write, compare the [MCP 2026-07-28 error contract](../library/m
 - Concord report: [Mechanism hardening](../library/concord/mechanism-hardening.md) compares authority, storage concurrency and checkpoint boundaries across durable-execution and agent-state systems.
 - Concord report: [Impact propagation](../library/concord/impact-propagation.md) separates keyed notices from acknowledgment and freshness checks.
 - Concord report: [Workflow composition](../library/concord/workflow-composition.md) compares independent recovery with parent/child execution.
+- First-hand case: [parallel sessions moved cost onto one machine](../experiences/host-parallel-load.md), adding maintenance latency to the [host tuning case](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
+- First-hand case: [deployed was not the same as in effect](../experiences/host-unverified-effects.md), including nightly maintenance that kept failing while about 210 GB accumulated.
 
 ## Integrate parallel work
 
@@ -55,6 +57,7 @@ and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
 ## Recover after interruption or refusal
 
 - [Interruption timing](../library/human-supervision/bailey-iqbal-interruption-timing.md) reports shorter resumption lag at previously identified low-workload boundaries in prescribed tasks.
+- [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md) measures what a successor coding agent rediscovers when it takes over an interrupted task.
 - First-hand cases: [overlapping recovery tools](../experiences/advance-recovery-tools.md), [refusals that blocked recovery](../experiences/concord-refusal-replay.md), [post-commit checkpoint](../experiences/concord-durable-acknowledgement.md).
 - Lesson: [recover after refusal](../lessons/recover-after-refusal.md).
 - SQLite documents [reader-blocked WAL checkpoints](../library/sqlite-wal.md#a-reader-can-prevent-wal-checkpoint-completion-and-reset), the mechanism behind the post-commit checkpoint case.
@@ -63,6 +66,7 @@ and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
 - A [crash-and-resume walkthrough](../experiences/advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment) explores liveness during a store outage; its token cost is an estimate in a paper scenario.
 - First-hand case: [preventing a timeout replay did not repair persisted session history](../experiences/concord-dispatch-timeout-replay.md#observed-consequence).
 - First-hand case: Concord's [effect-aware retry investigation](../experiences/concord-effect-aware-retry.md) narrowed safe retry to enforced containment; host cancellations exhausted its own attempt limit.
+- Research question: [does the documented recovery path work without the failed component?](../questions/questions.md#after-a-refusal-or-failed-gate-how-often-does-the-documented-recovery-path-work-without-the-failed-component)
 
 ## How should work pass from one session to the next?
 

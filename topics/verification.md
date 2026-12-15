@@ -27,6 +27,7 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - The [constraint-delivery design note](../library/advance/governance/constraint-delivery.md) proposes testing the checker itself; a traceability link alone cannot prove a predicate is correct.
 - Concord report: [Obligation bands](../library/concord/obligation-bands.md) proposes evidence obligations by maturity and audience commitment.
 - Concord report: [Binding goals to outcomes](../library/concord/goal-to-outcome-binding.md) separates an objective, its checks and revisable candidates.
+- First-hand case: Concord's [goal binding](../experiences/concord-goal-binding.md) assigns independent review to judge whether delivery meets the stated goal; it names failure classes, not prevented incidents.
 
 ## Clarify before generating, and check more than the outcome
 
@@ -66,6 +67,8 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - A [result-synthesis brief](../library/advance/briefs/result-synthesis.md) summarizes synthetic evidence that similar text does not identify independent sources. Reliable provenance remains open.
 - A [decision-controller survey](../library/advance/briefs/controller-cost.md) reports higher cost without a pass-rate gain in one benchmark; accepted engineering outcomes were not measured.
 - A [budget survey](../library/advance/briefs/budgets-and-stopping.md) describes thresholds that may overshoot and stopping costs that depend on serving conditions; the reported systems were not run by the brief's author.
+- Anti-pattern: [proving the document instead of the behaviour](../anti-patterns/proving-the-document-instead-of-the-behaviour.md), with first-hand cases of [Advance's citation gate](../experiences/advance-mechanism-culls.md#example-dead-workflow-and-verification-surfaces-were-culled), [Concord's per-decision coverage records](../experiences/concord-subtraction-wave.md#example-planning-copies-and-per-decision-proof-ledgers-retire) and [host effects that were deployed but not live](../experiences/host-unverified-effects.md).
+- [Safety clutter](../library/rae-2018-safety-clutter.md) describes visible safety activity standing in for operational safety.
 
 ## Review size and timing
 
@@ -101,6 +104,7 @@ The [independent verification synthesis](../syntheses/independent-verification.m
 - An Advance [survey of model judges](../library/advance/briefs/decision-ready-evidence.md) reports false rejection of correct code under one model and study setup; running tests reduced but did not eliminate it.
 - A [source reading of review records](../library/advance/harness/concord-review.md) distinguishes recorded reviewer identity from verified independence; it did not test the system at runtime.
 - Advance's [independent-acceptance hypothesis](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers) and [validation questions](../experiences/advance-questions.md#foundational-questions-crosswalk) record design concerns, not validated controls.
+- Monitoring automation: [Ironies of Automation](../library/human-supervision/bainbridge-1983-ironies-of-automation.md) and [complacency and bias](../library/human-supervision/parasuraman-manzey-2010-complacency-and-bias.md) describe why people miss failures of reliable automation; [pop-up fatigue](../library/human-supervision/bravo-lillo-2014-pop-up-fatigue.md) measures habituation to repeated dialogs.
 
 ## Protect tests and check combined changes
 
