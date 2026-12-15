@@ -16,4 +16,8 @@ The author proposes an [ownership pass, repository investigation, coverage grid 
 
 ## Outcome and uncertainty
 
-This is documented design, not evidence of use or an accepted implementation. The proposal states that no study measures later contract silence and gives no expected rate; actual acceptance, effort, costs and independent reproduction are unknown. A revised agreement or a pilot could change the interpretation. The [Charcoal research record](../library/advance/intent/advance-intent-charcoal.md#evidence) supplies related background, not independent validation of this design. No derived lesson is warranted from an untested case alone.
+This is documented design, not evidence of use or an accepted implementation. The proposal states that no study measures later contract silence and gives no expected rate; actual acceptance, effort, costs and independent reproduction are unknown. A revised agreement or a pilot could change the interpretation. The [Charcoal research record](../library/advance/intent/advance-intent-charcoal.md#evidence) supplies related background, not independent validation of this design.
+
+## Derived lessons
+
+None yet: an untested proposal, whose narrowing of P1 Advance never approved, cannot support a general lesson. The case does not bear on the [scope-change lesson](../lessons/advance-scope-changes.md): it matches decisions to ownership records but reports no case of a recorded set missing a later change.

@@ -12,4 +12,12 @@ The proposed [bring-up](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937e
 
 ## Outcome and uncertainty
 
-The [backing research](../library/advance/intent/advance-intent-brownfield-research.md#evidence) is mostly secondary and supports investigation, not a proven migration. The proposal's worked repository is illustrative; its context and effort estimates are not measured results. The claim that first-touch adoption causes no extra misses is [explicitly untested](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/brownfield-and-cold-start-2026-12-11.md#L166-L185). The proposal's bring-up experiment, E12, cites an earlier clearance to run; Advance decision [D-18, "No pilot yet"](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L140) later superseded it, and nothing ran. Acceptance, costs and independent reproduction are unknown; no derived lesson is warranted yet.
+The [backing research](../library/advance/intent/advance-intent-brownfield-research.md#evidence) is mostly secondary and supports investigation, not a proven migration. The proposal's worked repository is illustrative; its context and effort estimates are not measured results. The claim that first-touch adoption causes no extra misses is [explicitly untested](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/brownfield-and-cold-start-2026-12-11.md#L166-L185). The proposal's bring-up experiment, E12, cites an earlier clearance to run; Advance decision [D-18, "No pilot yet"](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L140) later superseded it, and nothing ran. Acceptance, costs and independent reproduction are unknown.
+
+## Uncertainty and follow-up
+
+Whether first-touch adoption misses obligations, and what a bring-up costs on a real repository, is unknown; the carry-over analysis did not verify actual repository contents. Revisit when a bring-up runs on a pinned repository or a later revision changes the adoption rules.
+
+## Derived lessons
+
+None yet. The case bears on the [scope-change lesson](../lessons/advance-scope-changes.md#applying-the-lesson) without testing it: first-touch adoption adds clauses to an area over time, the kind of addition the lesson warns an earlier recorded set can miss. Because the proposal's claim of no extra misses is untested, the case neither supports nor contradicts the lesson.

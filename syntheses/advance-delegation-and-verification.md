@@ -10,22 +10,21 @@ total cost. This is an accounting condition, not a demonstrated Advance result. 
 [omp construction probe](../library/advance/harness/baseline.md#restricting-tools-reduced-constructed-first-request-characters)
 reduced characters without running a task; the
 [proposed evaluation](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts)
-would measure accepted results but was not run. Neither establishes a saving.
+would count accepted results against all attempts but was not run. Neither
+establishes a saving.
 
 Independent checking can expose faults the builder's checks missed, but a
 separate checker is not automatically correct or independent of the same
-requirements and evidence. The
-[seeded-fault study summary](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider)
-reports more faults found with fresh-context verification than builder-authored
-tests. The gains concentrated in a few faults and in one or two of three
-services, depending on which Advance summary is read. The study
-used another provider's model only as a **replacement** verifier, never as an
-addition; that replacement detected fewer faults, but it was also the weaker
-model, so provider and capability are confounded. The two-phase verifier's
-release gate also blocked correct programs at a high rate. Advance's
-[later correction](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence)
-of its own earlier summary, not a second study, establishes this reading:
-the study cannot separate context independence from model independence.
+requirements and evidence. In one small seeded-fault study, which Advance
+summarized twice, a fresh-context verifier
+[found more faults](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider)
+than the builder's own tests. The gain concentrated in a few faults and
+services. The study used another provider's model only as a weaker
+**replacement** verifier, never as an addition, and its release gate blocked
+correct programs at a high rate. Advance's
+[later correction](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence),
+a re-read of the same study rather than a second one, concludes that the study
+cannot separate context independence from model independence.
 An escalation path must distinguish a repairable failure from an ambiguous
 requirement or protected owner decision. The path below is a proposal, not a
 demonstrated Advance process.
@@ -48,65 +47,101 @@ documents the pilot boundary and outcome uncertainty.
 ## Sources, dependencies and competing evidence
 
 The [feedback and acceptance synthesis](feedback-and-acceptance.md) separates
-repair feedback from proof of acceptance. It draws on Charcoal's accounts,
-some of which describe the same studies as records in the Advance collection; those
-reports are not independent evidence.
+repair feedback from proof of acceptance using Charcoal's accounts. Its
+OpenCode hook result and Advance's
+[source reading of the same hook](../library/advance/harness/comparison.md#tool-hooks-do-not-establish-process-isolation)
+are separate works with different methods and versions; neither reproduces the
+other. Some Advance records cited here, such as the ImpossibleBench accounts
+below, report the same studies as Charcoal chapters; those reports are not
+independent evidence.
 
-The [omp case](../experiences/advance-harness-baseline.md#observed-consequence)
+**Request size.** The [omp case](../experiences/advance-harness-baseline.md#observed-consequence)
 and [baseline record](../library/advance/harness/baseline.md#restricting-tools-reduced-constructed-first-request-characters)
-describe the same probe, not two replications: 31,531 constructed characters
-with default tools versus 17,336 with four tools, without provider calls or
-task acceptance. A shorter placeholder prompt reduced characters further but
-may omit necessary rules. In contrast, an
+describe one probe on omp 19.4.11, not two replications: 31,531 constructed
+characters with default tools versus 17,336 with four tools, without provider
+calls or task acceptance. The [first-request report](../library/advance/harness/first-requests.md#pi-and-omp-counts-used-library-construction-instead-of-capture)
+gives the same default by the same authors and method. A 1,200-character
+placeholder prompt cut the total to 7,587 but replaces generated blocks that a
+real prompt may need. In a separate
 [extension probe](../library/advance/harness/package-audit.md#loading-an-extension-did-not-demonstrate-its-task-value)
-found an extension added prompt characters and another failed to load; it did
-not test their task value. These different configurations do not establish a
-net cost comparison.
+on omp 19.5.1, four of nine extension packages failed to load, and one that
+loaded added 4,723 prompt characters; no package ran a task. The configurations differ, so
+they establish no net cost comparison.
 
-The [dynamic orchestration survey](../library/advance/execution/dynamic-orchestration.md#executing-and-choosing-a-plan-are-different-problems)
-reports improved execution of declared plans in benchmark settings, while
-model selection of planning mode often failed to beat a task-blind default;
-generated workflows cost more and a smaller model lost to a fixed scaffold.
-These results pull in different directions but do not contradict each other:
-execution and route selection differ, and some gains used extra budget.
+**Plans and delegation.** The [dynamic orchestration survey](../library/advance/execution/dynamic-orchestration.md#executing-and-choosing-a-plan-are-different-problems)
+reports that a deterministic executor raised success on declared plans in
+benchmark settings, partly by spending more execution budget, while models'
+own choice of planning mode was no better than a task-blind default. Per-query
+generated workflows beat fixed ones at higher cost (about $35 against $15, and
+$271 against $25); with a small model, a fixed workflow won (65.4% against
+51.0%). These results do not contradict each other: executing a route and
+choosing one are different problems.
 Two further reports qualify delegation as a default. The
 [budget survey](../library/advance/briefs/budgets-and-stopping.md#equal-budget-comparisons-did-not-favor-adding-agents)
-relays that single agents matched or beat multi-agent systems at equal
-thinking-token budgets on two reasoning benchmarks, and that a subagent
-spawned only at a narrow dependency boundary used about the same tokens,
-beat a single agent on two of four benchmarks and trailed on another. A
-[vendor-reported audit](../library/advance/briefs/decision-ready-evidence.md#forcing-review-or-a-specialist-subagent-raised-cost-in-a-planted-pattern-audit)
-of a support-desk agent attributes 55% extra cost to forcing a specialist
-subagent and 89% to reviewing every tool call. Neither measures accepted
-engineering changes, and the audit's planted results are illustrative. The
+relays Tran and Kiela's finding that single agents matched or beat
+multi-agent systems at equal thinking-token budgets on two reasoning
+benchmarks. It also relays SAIGE, which spawns a subagent only at a narrow
+dependency boundary: it used about the same tokens as a single agent, beat it
+on two of four benchmarks and trailed on Terminal Bench 2.1 (75.50 against
+76.71). A [press account of an Anthropic audit](../library/advance/briefs/decision-ready-evidence.md#forcing-review-or-a-specialist-subagent-raised-cost-in-a-planted-pattern-audit)
+of a support-desk agent reports about 55% extra cost from forcing a specialist
+subagent and 89% from reviewing every tool call. Neither measures accepted
+engineering changes, and Anthropic called the planted results illustrative.
+
+**Parallel writers.** The
 [writer-strategy survey](../library/advance/briefs/source-verification.md#a-matched-writer-strategy-comparison-remains-missing)
 found no matched comparison of parallel writers against one writer with
-parallel readers or reviewers. Its reported worst time efficiency for one
-shared-workspace arm on PaperBench is not a result for professional code edits.
-A [later summary read](../library/advance/governance/transfer-screen.md#protected-tests-and-parallelism-have-bounded-evidence)
-found the parallel arms' gains model- and repository-dependent, with an
-opposite result on another model.
-The [stopping survey](../library/advance/briefs/budgets-and-stopping.md#stopping-savings-depend-on-the-serving-regime)
-also reports savings under cache forking but extra cost under repeated
-black-box prefilling for a reasoning study. Serving details can reverse a cost
-claim; those tasks are not engineering changes.
+parallel readers or reviewers. On Sonnet models it reports CAID's worktrees
+with a test-gated merge beating a single agent (59.1 against 53.1 on
+Commit0-Lite; 63.3 against 57.2 on PaperBench), and STORM's shared workspace
+beating worktrees on weighted Commit0-Lite (46.2 against 24.6) with the worst
+PaperBench time efficiency. A
+[later summary read](../library/advance/governance/transfer-screen.md#protected-tests-and-parallelism-have-bounded-evidence)
+finds the gains model-dependent: CAID's headline gains came from MiniMax 2.5,
+STORM fell below a single agent on DeepSeek V4 Pro (63.2 against 65.2), and
+plain worktrees fell below a single agent on Qwen (57.4 against 75.3) and
+DeepSeek (44.0 against 65.2). Neither paper reports run-level variance, and
+none of these benchmarks measures professional code edits.
 
-For checking, the [seeded-fault study](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider)
-is narrow and confounded by capability, concentrated faults and a harness bug.
-On raw evidence its release gate blocked a correct program in 14 of 15
-two-phase verifier units, against none for builder-only checking, so a fresh-context
-checker can over-reject; false blocks need measuring alongside detection
-([correction note](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-closure-round8/R8-E-full-text-reads-and-transfer-screen.md#L58-L62)). The
-[model-judge survey](../library/advance/briefs/decision-ready-evidence.md#a-richer-judging-prompt-can-move-false-rejection-in-the-wrong-direction)
-reports that a richer prompt reduced false acceptance but increased false
-rejection for one judge; tests reduced false rejection in two settings. Tests
-also have coverage limits. The
+**Serving costs.** The [stopping survey](../library/advance/briefs/budgets-and-stopping.md#stopping-savings-depend-on-the-serving-regime)
+reports that one learned stopping policy saved 32.2% of tokens with KV-cache
+forking but cost 120.9% extra under repeated black-box prefilling. Serving
+details can reverse a cost claim; those math, science and knowledge
+benchmarks are not engineering changes.
+
+**Checking.** The [seeded-fault study](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider),
+*Who Verifies the Builder?*, seeded 46 faults into three small Python
+services. The builder's tests detected 85.1%, a same-model two-phase verifier
+95.4%, and the same verifier on the other provider's model 85.1%. Only 12
+faults were informative. Advance's two accounts place the effect differently:
+the first report in one service, the later note in one third-party service
+plus the authors' own, with none for the Loans service. They also describe the
+harness bug differently: it affected 282 of 323 invalid tests, or invalidated
+282 of 323 tests. On raw evidence the release gate blocked a correct program
+in 14 of 15 two-phase verifier units, against none for builder-only checking,
+so a fresh-context checker can over-reject; false blocks need measuring
+alongside detection
+([correction note](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-closure-round8/R8-E-full-text-reads-and-transfer-screen.md#L58-L62)).
+The [model-judge survey](../library/advance/briefs/decision-ready-evidence.md#a-richer-judging-prompt-can-move-false-rejection-in-the-wrong-direction)
+reports that a richer prompt cut GPT-4o's false acceptance to about zero but
+raised its false rejection of correct code from 26–36% to 73–88%. Running the
+code against tests cut false rejection from 55% to 16% and from 69% to 29%.
+Tests also have coverage limits.
+
+Protecting tests trades off too. Two Advance accounts of ImpossibleBench,
+whose tests contradict the specification by design,
+[report](../library/advance/execution/verification.md#hidden-tests-trade-off-benchmark-cheating-and-legitimate-performance)
+that hiding tests nearly eliminated cheating but hurt legitimate performance,
+and that read-only tests blocked test edits but
+[not special-casing](../library/advance/governance/transfer-screen.md#protected-tests-and-parallelism-have-bounded-evidence).
+Transfer to ordinary development is limited. The
 [parallel integration survey](../library/advance/execution/parallel-merging.md#clean-text-merges-do-not-establish-a-working-integration)
-reports clean text merges that broke builds or tests in a human-developer study;
-this supports checking combined state, not an agent failure rate. Shared
-requirements, stale evidence and hidden dependencies remain possible common
-failures, as the [independent-acceptance hypothesis](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers)
-explicitly warns.
+reports that textually clean merges broke builds or tests in a study of human
+developers; its "a third" share has an unclear denominator. This supports
+checking the combined state, not an agent failure rate. Shared requirements,
+stale evidence and hidden dependencies remain possible common failures, as
+the [independent-acceptance hypothesis](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers)
+warns.
 
 ## Worked example: a scoped change with an ambiguous rule
 
@@ -165,9 +200,10 @@ rejection. Measure missed or stale constraints, changed requirements and
 cross-branch interference as well as accepted outcomes. The
 [seeded evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md#a-rule-being-delivered-and-a-rule-being-obeyed-are-different-measurements)
 proposes separating rule delivery from obedience; it is unrun, and mechanical
-checks themselves need validation. Compare checker contexts and models while
-controlling capability and budget. Test escalation with known ambiguities,
-unavailable owners and stale evidence, not only seeded code faults.
+checks themselves need validation. Its cost measure does not name human effort
+separately. Compare checker contexts and models while controlling capability
+and budget. Test escalation with known ambiguities, unavailable owners and
+stale evidence, not only seeded code faults.
 
 These comparisons could show that a leaner or delegated route saves money at
 equivalent accepted quality, or that its omissions and overhead erase the
@@ -179,6 +215,14 @@ and [verification question](../questions/questions.md#how-are-results-independen
 
 ## Revisions
 
+- 2026-12-14: Aligned claims with the revised records. Added the seeded-fault
+  study's figures and Advance's two differing accounts of where its effect
+  fell and of the harness bug; the per-model CAID, STORM and worktree
+  reversals; the four failed extension loads; ImpossibleBench's
+  protected-test trade-off; and the unclear merge-failure denominator.
+  Named the delegation studies, corrected the planning-mode result to "no
+  better than" a task-blind default, and replaced the unsupported shared-study
+  claim about the feedback synthesis with the OpenCode hook relation.
 - 2026-12-14: Linked the Charcoal-based synthesis and noted shared studies.
 - 2026-12-14: Initial comparison of the pinned Advance records and their
   stated evidence boundaries; no operational decision is implied. The

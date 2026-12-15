@@ -14,4 +14,12 @@ The proposed catalogue covers success and proof, scope, risk, data, budgets, mai
 
 ## Outcome and uncertainty
 
-The Advance [agreement](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L125-L132) specifies one question at a time for the person, batching for the agent, and no early question cap. It approves neither the proposed catalogue nor a technology. Later, an Advance [working proposal](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L169) put the contract in the repository beside the code, qualifying the earlier protected-store description. The proposed comparison and miss measures remain unvalidated; acceptance, costs and independent reproduction are unknown. No derived lesson is warranted yet.
+The Advance [agreement](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L125-L132) specifies one question at a time for the person, batching for the agent, and no early question cap. It approves neither the proposed catalogue nor a technology. Later, an Advance [working proposal](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L169) put the contract in the repository beside the code, qualifying the earlier protected-store description. The proposed comparison and miss measures remain unvalidated; acceptance, costs and independent reproduction are unknown.
+
+## Uncertainty and follow-up
+
+Whether draft-first questions, catalogue dispositions and an independent challenge reduce later user-owned questions is unknown; no session measured misses or context cost. Revisit if Advance runs the proposed comparison, approves the catalogue, or a later source revision changes where the contract is kept.
+
+## Derived lessons
+
+No lesson is derived from this case. Its warning that untagged clauses threaten coverage is consistent with the [scope-change lesson](../lessons/advance-scope-changes.md#applying-the-lesson)'s caveat that a fresh applicability query is only as complete as its inputs, but it is the author's design reasoning, not an observed miss, so it adds no case to that lesson. A lesson about elicitation would need at least a run of the proposed workflow.

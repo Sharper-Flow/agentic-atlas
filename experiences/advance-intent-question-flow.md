@@ -16,4 +16,12 @@ The proposal sketches an action-first [coverage report, away digest and end-of-w
 
 ## Outcome and uncertainty
 
-No real session, acceptance outcome, cost or independent reproduction is established. The proposal expected a pilot to measure default acceptance and context cost, but Advance decision [D-18, "No pilot yet"](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L140) stopped experiments for now. No derived lesson is warranted yet.
+No real session, acceptance outcome, cost or independent reproduction is established. The proposal expected a pilot to measure default acceptance and context cost, but Advance decision [D-18, "No pilot yet"](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L140) stopped experiments for now.
+
+## Uncertainty and follow-up
+
+Whether one-at-a-time presentation, explicit dispositions and the readiness conditions improve the resulting contract, and at what owner effort, is unknown. Recommended answers may anchor decisions; the later answer-before-recommendation change is untested. Revisit when a pilot measures default acceptance and context cost, or a later revision settles the mechanisms.
+
+## Derived lessons
+
+None yet: the case documents proposed mechanisms and one provisional display change, with no session or outcome to generalize from. It does not concern recorded dependency sets, so it neither supports nor qualifies the [scope-change lesson](../lessons/advance-scope-changes.md).
