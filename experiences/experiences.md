@@ -19,7 +19,49 @@ research finding nor an owner-approved decision.
 
 ## Index
 
-Add each note under a heading named for its subject map heading.
+### Context
+
+- [Shorter instructions, disputed baseline and unknown behavioral effect](goost-instruction-budget.md)
+- [Truncated report obscured work](advance-report-truncation.md)
+- [Resume view missed working context](concord-resume-context.md)
+- [Rubric missed a screenshot requirement](concord-instruction-pilot.md)
+
+### Intent
+
+- [Missing exit status could produce green](goost-contract-checks.md)
+- [From Goost's contracts to structured work](goost-to-advance.md)
+
+### Information organization
+
+- [Tidy views required human cleanup](advance-manual-cleanup.md)
+
+### Orchestration
+
+- [Repetition guard and strict loop instructions](goost-loop-guard.md)
+- [Softened continuation left ready tasks](advance-task-loop.md)
+- [Compressed templates blocked research delegation](advance-research-templates.md)
+- [Copied identity rejected worker results](concord-report-identity.md)
+- [Coordination scope and cost](concord-coordination-scope.md)
+
+### Verification
+
+- [Test ID could not be resolved by report](advance-evidence-handoff.md)
+- [Review digest did not identify a new evaluation](concord-review-baseline.md)
+
+### State, concurrency and recovery
+
+- [Workflow store and recovery](advance-workflow-store.md)
+- [Archive success disagreed with show and list](advance-archive-state.md)
+- [Operators faced overlapping repair tools](advance-recovery-tools.md)
+- [Advance to Concord transition](advance-to-concord.md)
+- [Parallel migration and state](concord-parallel-migration.md)
+- [Refusals blocked recovery](concord-refusal-replay.md)
+- [Checkpoint failed after commit](concord-durable-acknowledgement.md)
+
+### Cost and models
+
+- [Registry cost and state](concord-registry-cost.md)
+- [Delegation cutoff and coordination cost](concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope)
 
 ## Template
 

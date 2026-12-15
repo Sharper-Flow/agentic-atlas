@@ -43,7 +43,13 @@ Copy this form into the register; replace prompts with supported details.
 
 - Topic: [Verification](../TOPICS.md#verification)
 - Status: open.
-- Evidence: [Feedback and acceptance](../syntheses/feedback-and-acceptance.md)
+- Evidence: In Goost, [static code inspection](../experiences/goost-contract-checks.md#example-missing-exit-status-can-yield-a-green-inferred-result)
+  found that missing exit status and empty output could yield green; runtime
+  frequency is unknown. In Concord, a [review baseline](../experiences/concord-review-baseline.md#example-a-digest-correction-was-not-a-new-evaluation)
+  paired historical runs with a different digest; the correction was not a new
+  evaluation. The [instruction pilot](../experiences/concord-instruction-pilot.md#example-a-missing-screenshot-requirement-changes-interpretation)
+  omitted a screenshot requirement from its rubric; the small, combined
+  comparison establishes neither regression nor safety. [Feedback and acceptance](../syntheses/feedback-and-acceptance.md)
   compares checks that helped repair with checks that missed defects.
   [Protected acceptance tests](../library/charcoal/15-test-strategy.md#separate-ownership-of-acceptance-from-implementation)
   are a proposal, not a tested assignment of decision rights.
