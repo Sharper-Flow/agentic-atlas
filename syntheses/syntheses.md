@@ -22,6 +22,8 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [Do repository context files help coding agents?](do-repository-context-files-help-coding-agents.md) — [Context](../TOPICS.md#context)
 - [Why we replaced our harnesses](why-we-replaced-our-harnesses.md) — selected
   cases from Goost through Concord, including repairs and their limits.
+- [What OpenCode learned while redesigning its harness](opencode-team-lessons.md) —
+  the team's reasons for V2, with limits on what transfers.
 - [Where should review sit in an agentic workflow, and what makes it independent?](review-placement.md) —
   [verification](../TOPICS.md#verification) and [orchestration](../TOPICS.md#orchestration);
   placement remains unresolved.
