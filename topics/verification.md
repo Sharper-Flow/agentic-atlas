@@ -40,6 +40,7 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)
 - [Charcoal’s source register and verification limits](../library/charcoal/sources.md)
 - Contracts: [GNU grep exit status](../library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception) and [MCP error channels](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors).
+- Contract revision: [MCP 2026-07-28](../library/mcp-2026-07-28.md#tool-definitions-permit-expressive-schemas-but-do-not-prove-correct-use) keeps output-schema validation guidance and broadens schemas; it supersedes the 2025-11-25 record for that revision.
 - Proposal: [interpret a CLI nonzero exit](../patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation).
 - Check symptoms: [apparent success](../patterns/agent-pitfalls.md#check-apparent-success-does-not-establish-a-pass) and [real evidence rejected as missing](../patterns/agent-pitfalls.md#handoff-real-evidence-is-rejected-as-missing). The [check-label anti-pattern](../anti-patterns/treating-a-check-label-as-sufficient-proof.md) compares the risks.
 - Proposal: [diagnose repeated agent mistakes](../patterns/agent-pitfalls.md#diagnose-repeated-agent-mistakes), including grader errors.

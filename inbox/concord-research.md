@@ -39,7 +39,8 @@
   product documentation, not an evaluation.
 - [Oh My Pi](https://github.com/can1357/oh-my-pi): curated,
   [record](../library/oh-my-pi.md). Introduces documented model-curated memory
-  without a human approval step; product documentation, not an evaluation.
+  whose cited pipeline describes no human approval step; product
+  documentation, not an evaluation.
 
 ### Concord research reports
 

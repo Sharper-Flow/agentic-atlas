@@ -18,6 +18,7 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - Vendor rationale: [why OpenCode made the shared service the default](../library/opencode-2-0-announcement.md#make-the-shared-service-the-default) and [why the host replays plugin changes](../library/opencode-reloaded.md#rebuild-registries-by-replaying-registered-changes).
 - [Beads](../library/beads.md) documents Dolt storage and distinct local and distributed concurrency boundaries.
 - [Oh My Pi](../library/oh-my-pi.md) documents model-curated project memory; its effect is untested.
+- [MCP 2026-07-28](../library/mcp-2026-07-28.md#error-channels-and-additional-input-results-have-different-meanings) keeps the two error channels and adds retried `input_required` results; neither error channel establishes whether a failed write took effect.
 - A [research note on staleness](../library/advance/governance/promotion-and-staleness.md) distinguishes undoing authority from invalidating dependent work; its proposed invalidation mechanisms are untested.
 - An Advance [research report](../library/advance/execution/piece-contracts.md) describes how a newly applicable rule can be absent from a prior read set. Its proposed agent-harness controls are untested analogies.
 - The [scope-change lesson](../lessons/advance-scope-changes.md) draws a design-review caution from paper walkthroughs, not a measured failure rate.
