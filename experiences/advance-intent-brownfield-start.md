@@ -4,6 +4,8 @@ Topics: [Intent](../TOPICS.md#intent), [Adoption](../TOPICS.md#adoption), [Secur
 
 ## Context and choices
 
+This proposal belongs to the [December 2026 Advance v2 redesign](advance-foundation.md#context), not the earlier Advance-to-Concord transition.
+
 The December 2026 [bring-up proposal](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/brownfield-and-cold-start-2026-12-11.md#L8-L35) treats an empty project as an entry point to the same proposed stages as an existing repository. Existing material becomes evidence or candidate records rather than authority merely because it was found; already-enforced checks continue. The author proposes classifying facts, enforced rules, engineering conventions, product intent and authority claims separately.
 
 The distinction addresses two risks: existing behavior may be accidental, but removing it may harm users. The author suggests a [preservation clause and protected-invariant questions](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/brownfield-and-cold-start-2026-12-11.md#L71-L77), plus first-touch elicitation and baseline ratchets for new violations. The proposed [cold-start and migration approach](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/brownfield-and-cold-start-2026-12-11.md#L97-L128) omits preservation where nothing exists and treats prior governance artifacts as candidates, not automatically accepted intent.

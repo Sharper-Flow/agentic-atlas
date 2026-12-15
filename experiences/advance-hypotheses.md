@@ -4,6 +4,8 @@ Topics: [Context](../TOPICS.md#context), [Orchestration](../TOPICS.md#orchestrat
 
 ## Context
 
+These hypotheses belong to the [December 2026 Advance v2 redesign](advance-foundation.md#context), not the earlier Advance-to-Concord transition.
+
 Advance v2 explored an agentic engineering harness in December 2026. Its [hypothesis index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/hypotheses/README.md#L1-L5) and [hypothesis register](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/hypotheses/architectural-hypotheses.md#L1-L19) distinguish proposals from validated architecture. This is design history, not an Atlas decision or an observed production outcome.
 
 ## Hypotheses and disconfirmers

@@ -12,7 +12,7 @@ related = ["advance-governance-schema-precedents"]
 
 ## Scope and currency
 
-This 2026-12-11 design note was checked 2026-12-14 at the pinned revision
+This 2026-12-11 design note for the [December 2026 Advance v2 redesign](../../../inbox/advance-v2.md) was checked 2026-12-14 at the pinned revision
 above. It [calls itself](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-designs/g2-verifying-mandatory-constraint-delivery.md#L3)
 theoretical, with options only and no decisions. Revisit after a real
 serialized-prompt test or a base-harness change. Topics:

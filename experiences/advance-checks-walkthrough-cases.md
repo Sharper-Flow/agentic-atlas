@@ -4,6 +4,8 @@ Topics: [verification](../TOPICS.md#verification), [security and trust](../TOPIC
 
 ## Context and limits
 
+These simulations belong to the [December 2026 Advance v2 redesign](advance-foundation.md#context), not the earlier Advance-to-Concord transition.
+
 These are hypothetical paths through one Advance design exercise, not actual work or proof that a control works. The [first pass](../library/advance/checks/advance-checks-first-walks.md#simulations-expose-joins-between-intent-and-enforcement) used eight simulations; the [second pass](../library/advance/checks/advance-checks-second-walks.md#combined-proposals-introduce-new-contradictions) re-walked those eight while assuming concurrent proposals and recommended answers, then added six. Its hypothetical assumptions are not decisions. [Method and limits](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/end-to-end-walkthroughs-second-pass/00-method-and-combined-design.md#L1-L7) and [yardstick](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/end-to-end-walkthroughs-second-pass/00-method-and-combined-design.md#L25-L37). Estimated tokens, times, failures and resulting fixes below are properties of the paper scenarios, not observations from a pilot. The [design experience](advance-checks-design-walks.md) reconciles the later local-gate placement with the older trust-boundary proposals.
 
 ## 1. Invoice date-filter defect

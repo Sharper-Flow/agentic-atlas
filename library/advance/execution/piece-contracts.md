@@ -12,7 +12,7 @@ related = []
 
 ## Scope and currency
 
-Checked 2026-12-14 at the pinned revision. The report is [theoretical](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/piece-contracts/01-prior-art-contracts-integration-consistency.md#L3-L5): it selects no technology, labels every transfer to Advance as untested inference, and read every web source as a fetch-tool summary, with no full-text paper reads. Revisit with direct sources and tests across Advance's pieces. Topics: [State, concurrency and recovery](../../../TOPICS.md#state-concurrency-and-recovery), [Verification](../../../TOPICS.md#verification).
+Checked 2026-12-14 at the pinned revision. For the [December 2026 Advance v2 redesign](../../../inbox/advance-v2.md), the report is [theoretical](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/piece-contracts/01-prior-art-contracts-integration-consistency.md#L3-L5): it selects no technology, labels every transfer to Advance as untested inference, and read every web source as a fetch-tool summary, with no full-text paper reads. Revisit with direct sources and tests across Advance's pieces. Topics: [State, concurrency and recovery](../../../TOPICS.md#state-concurrency-and-recovery), [Verification](../../../TOPICS.md#verification).
 
 ## Evidence
 

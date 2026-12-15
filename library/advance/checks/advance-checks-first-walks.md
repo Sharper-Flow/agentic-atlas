@@ -12,7 +12,7 @@ related = []
 
 ## Scope and currency
 
-The Advance authors describe eight paper simulations of their proposed harness design, plus notes on event-log retention and act-point mismatches. They wrote no code, ran no experiments and selected no technology. [Report index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/end-to-end-walkthroughs/README.md#L1-L20). Last checked: 2026-12-14, against the pinned index. New implementation or pilot evidence would change applicability. Topics: [verification](../../../TOPICS.md#verification), [state, concurrency and recovery](../../../TOPICS.md#state-concurrency-and-recovery), [cost and models](../../../TOPICS.md#cost-and-models).
+The Advance authors describe eight paper simulations of the proposed harness design for the [December 2026 Advance v2 redesign](../../../inbox/advance-v2.md), plus notes on event-log retention and act-point mismatches. They wrote no code, ran no experiments and selected no technology. [Report index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/end-to-end-walkthroughs/README.md#L1-L20). Last checked: 2026-12-14, against the pinned index. New implementation or pilot evidence would change applicability. Topics: [verification](../../../TOPICS.md#verification), [state, concurrency and recovery](../../../TOPICS.md#state-concurrency-and-recovery), [cost and models](../../../TOPICS.md#cost-and-models).
 
 ## Evidence
 

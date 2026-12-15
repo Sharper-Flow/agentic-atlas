@@ -4,6 +4,8 @@ Topics: [cost and models](../TOPICS.md#cost-and-models), [the landscape](../TOPI
 
 ## Context
 
+This measurement was part of the [December 2026 Advance v2 redesign](advance-foundation.md#context), not the earlier Advance-to-Concord transition.
+
 On 2026-12-11 the Advance researchers examined first-request overhead for omp coding-agent 19.4.11. The empty-project setup excluded extensions, provider calls and project context. A production acceptance criterion was not reported.
 
 ## Choices and rationale

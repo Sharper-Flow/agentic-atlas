@@ -4,6 +4,8 @@ Topics: [Intent](../TOPICS.md#intent), [Orchestration](../TOPICS.md#orchestratio
 
 ## Context and choices
 
+This proposal belongs to the [December 2026 Advance v2 redesign](advance-foundation.md#context), not the earlier Advance-to-Concord transition.
+
 The December 2026 [question-flow proposal](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/grill-me-flow-sufficiency-and-reports-2026-12-11.md#L13-L27) separates a fresh elicitor from a model-free channel that queues questions, presents one at a time and persists answers. The suggested question records include dependencies, ownership, rationale, options and basis; [admission and ordering](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/grill-me-flow-sufficiency-and-reports-2026-12-11.md#L29-L99) prioritize eligible questions, withdraw stale ones and avoid asking facts that investigation can settle.
 
 The author proposes [explicit response dispositions](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/grill-me-flow-sufficiency-and-reports-2026-12-11.md#L126-L165), including delegation, deferral with trigger, correction and pause. The [readiness proposal](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/grill-me-flow-sufficiency-and-reports-2026-12-11.md#L190-L239) combines eight coverage conditions and an owner declaration with separate risk-scaled increment checks. A reference-set check cannot prove all requirements found. The [research report](../library/advance/intent/advance-intent-question-research.md#evidence) also warns that recommended answers can anchor decisions.

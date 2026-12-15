@@ -4,6 +4,8 @@ Topics: [Intent](../TOPICS.md#intent), [Verification](../TOPICS.md#verification)
 
 ## Context and choices
 
+This proposal belongs to the [December 2026 Advance v2 redesign](advance-foundation.md#context), not the earlier Advance-to-Concord transition.
+
 The December 2026 [gap-finder proposal](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/elicitation-gap-finder-proposal-2026-12-11.md#L1-L14) responds to an interest in comparing answers and understandings. Its author argues that similarity cannot expose an absent concern without a reference set, and that similarity can confuse opposing statements. The associated [research report](../library/advance/intent/advance-intent-gap-analysis.md#evidence) reports limited, often simulated evidence and no direct comparison with a checklist plus independent reviewer.
 
 The [proposed design](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/elicitation-gap-finder-proposal-2026-12-11.md#L16-L37) layers a concern catalogue, implication map, vector matching, divergent readings, reference examples and critique. A service could raise candidates but could not close a gap, assign ownership or suppress a question. The author suggests comparing it with a catalogue and independent reviewer on seeded omissions before further investment.

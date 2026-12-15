@@ -4,7 +4,7 @@ Topics: [Intent](../TOPICS.md#intent), [Context](../TOPICS.md#context), [Informa
 
 ## Context
 
-In December 2026, Advance's TurboGoost design attempted to define a successor
+In December 2026, the Advance v2 TurboGoost redesign attempted to define a successor
 agentic engineering harness before choosing its implementation. The
 [core index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/README.md#L5-L35)
 separated agreements from proposals, hypotheses, open questions and living
@@ -12,6 +12,8 @@ synthesis. The [foundation index](https://github.com/Sharper-Flow/Advance/blob/1
 identified the foundational consolidation as the project's authority and the
 project-settings mirror as subordinate to the settings. These are historical
 design records, not runtime evidence or decisions for Atlas.
+
+This design came after [Concord's July–August design and bootstrap](advance-to-concord.md#context) and Advance's [October recommendation of Concord](advance-to-concord.md#outcome-and-cost). The [earlier replacement history](../syntheses/why-we-replaced-our-harnesses.md#from-advances-repair-burden-to-concord) does not establish why the later redesign began. The v2 [agreements](advance-agreements.md#choices-and-rationale) identify Concord as a comparison and TurboGoost as an intended successor, not a selected base.
 
 ## Choices and rationale
 

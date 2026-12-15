@@ -12,7 +12,7 @@ related = []
 
 ## Scope and currency
 
-This 2026-12-11 Advance report specifies a seeded evaluation of whether coding agents receive and obey the mandatory rules in scope for an edit. The report labels the specification a hypothesis and says none of it has been run. This record checked the pinned report on 2026-12-14. The report takes benchmark designs second-hand from earlier Advance research rather than fetching them again. New benchmark methods, model versions or a completed evaluation could change its assessment. Topics: [verification](../../../TOPICS.md#verification), [context](../../../TOPICS.md#context), [cost and models](../../../TOPICS.md#cost-and-models).
+This 2026-12-11 Advance report for the [December 2026 Advance v2 redesign](../../../inbox/advance-v2.md) specifies a seeded evaluation of whether coding agents receive and obey the mandatory rules in scope for an edit. The report labels the specification a hypothesis and says none of it has been run. This record checked the pinned report on 2026-12-14. The report takes benchmark designs second-hand from earlier Advance research rather than fetching them again. New benchmark methods, model versions or a completed evaluation could change its assessment. Topics: [verification](../../../TOPICS.md#verification), [context](../../../TOPICS.md#context), [cost and models](../../../TOPICS.md#cost-and-models).
 
 ## Evidence
 

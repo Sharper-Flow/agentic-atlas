@@ -6,6 +6,8 @@ Topics: [Decision governance](../TOPICS.md#decision-governance),
 
 ## Context
 
+These proposals belong to the [December 2026 Advance v2 redesign](advance-foundation.md#context), not the earlier Advance-to-Concord transition.
+
 In December 2026, Advance turned the intent and governance direction into
 candidate mechanisms for TurboGoost. The
 [proposal index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/README.md#L1-L15)

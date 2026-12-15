@@ -25,3 +25,21 @@ The [first](../library/advance/checks/advance-checks-first-walks.md#simulations-
 ## Related research and revision
 
 This caution extends the [second walkthrough report](../library/advance/checks/advance-checks-second-walks.md#combined-proposals-introduce-new-contradictions) by connecting its scope and consumer cases as a review question, without treating them as independent examples. Revisit the lesson if a pinned implementation and independent tests show the coverage and costs of narrow checks versus fresh discovery, including cases where predicates or consumer analysis are incomplete.
+
+The simulated [export amendment](../experiences/advance-checks-walkthrough-cases.md#4-amendment-during-export-work)
+**supports** [checking the grader as well as the subject](check-the-grader.md#insight-and-context):
+an apparently current set of cited clauses can omit a newly applicable
+requirement, just as a rubric can omit a requirement. The amendment is a paper
+scenario; the grader lesson's pilot is a different case, not a replication.
+The scope caution also **qualifies** [evidence identity](transport-evidence-identity.md#insight-and-context):
+binding a result to the right subject and producer does not establish that the
+requirements or consumers checked were complete. Neither case establishes that
+fresh discovery solves identity or grader coverage.
+
+The [control-flow compression anti-pattern](../anti-patterns/compressing-away-control-flow.md#temptation-and-mechanism)
+concerns omitted executable instructions, not discovery of changed membership;
+the walkthroughs do not provide another case of that mechanism.
+
+2026-12-15: Compared the scope caution with the grader and evidence-identity
+lessons and the control-flow compression anti-pattern; retained the distinct
+mechanisms and the simulated evidence boundary.

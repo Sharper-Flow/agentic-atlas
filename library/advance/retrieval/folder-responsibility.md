@@ -12,7 +12,7 @@ related = []
 
 ## Scope and currency
 
-Theoretical comparison dated 2026-12-11, checked 2026-12-14. Product changes to tool permissions and path-triggered loading could stale specific claims. Topics: [Information organization](../../../TOPICS.md#information-organization), [Security and trust](../../../TOPICS.md#security-and-trust).
+Theoretical comparison for the [December 2026 Advance v2 redesign](../../../inbox/advance-v2.md), dated 2026-12-11 and checked 2026-12-14. Product changes to tool permissions and path-triggered loading could stale specific claims. Topics: [Information organization](../../../TOPICS.md#information-organization), [Security and trust](../../../TOPICS.md#security-and-trust).
 
 ## Evidence
 

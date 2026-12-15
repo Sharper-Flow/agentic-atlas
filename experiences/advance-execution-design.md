@@ -4,6 +4,8 @@ Topics: [Orchestration](../TOPICS.md#orchestration), [State, concurrency and rec
 
 ## Context
 
+These proposals belong to the [December 2026 Advance v2 redesign](advance-foundation.md#context), not the earlier Advance-to-Concord transition.
+
 Advance v2 explored an agentic engineering harness in December 2026. The sources below are design documents, not evidence that the proposed harness was built or used. They sought low peak per-request context, independent verification and protected authority while supporting parallel work. The proposed mechanisms were not uniformly approved, and no technology or base harness was selected. The [parallel merge document](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/parallel-agents-and-merging-2026-12-11.md#L1-L5) reports approval of the merge direction; the [recovery](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/crash-recovery-and-safe-concurrency-2026-12-11.md#L1-L6), [piece contracts](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/piece-contracts-and-stamp-consistency-2026-12-11.md#L1-L5), [model slots](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/model-slots-and-layered-decision-model-2026-12-11.md#L1-L6) and [dynamic orchestration](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/dynamic-code-orchestration-2026-12-12.md#L1-L6) documents call their mechanisms proposals.
 
 ## Dynamic route and protected fence

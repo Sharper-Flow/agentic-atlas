@@ -5,14 +5,14 @@ source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd3
 kind = "research overview"
 date = "2026-12-11"
 topics = ["context", "cost-and-models", "verification"]
-related = ["advance-retrieval-naming", "advance-retrieval-context-quality", "charcoal-architecture-documentation", "charcoal-greenfield-context"]
+related = ["advance-retrieval-naming", "advance-retrieval-context-quality", "charcoal-architecture-documentation", "charcoal-greenfield-context", "gloaguen-2026-evaluating-agents-md"]
 +++
 
 # Advance recheck of context-file efficiency
 
 ## Scope and currency
 
-This 2026-12-11 Advance report rechecks studies of context files and coding-agent instructions; it states that it makes no decisions. This record checked the pinned report on 2026-12-14. The report's author read papers through a summarizing fetch tool, not raw text, and states read depth per source. New agents, tasks or direct paper checks could change the comparisons. Topics: [context](../../../TOPICS.md#context), [cost and models](../../../TOPICS.md#cost-and-models), [verification](../../../TOPICS.md#verification).
+This 2026-12-11 report for the December 2026 Advance v2 redesign rechecks studies of context files and coding-agent instructions; it states that it makes no decisions. This record checked the pinned report on 2026-12-14. The report's author read papers through a summarizing fetch tool, not raw text, and states read depth per source. New agents, tasks or direct paper checks could change the comparisons. Topics: [context](../../../TOPICS.md#context), [cost and models](../../../TOPICS.md#cost-and-models), [verification](../../../TOPICS.md#verification).
 
 ## Evidence
 
@@ -29,6 +29,8 @@ This **extends** [Charcoal's greenfield transfer limit](../../charcoal/03-greenf
 ### Underpowered correctness tests do not establish equivalence
 
 The report describes a context-file study (arXiv 2607.27250, called REALM in Charcoal's register) on three Python repositories, with 15–17 tasks per agent and 288 evaluated runs. It compared no file, always-on and selective injection with Claude Code (sonnet-4-6) and Codex CLI (gpt-5.5). Pass rates were 53.3, 55.6 and 55.6 for Claude and 58.8, 56.9 and 52.9 for Codex; omnibus p = 1.000 and 0.66. The study states it was underpowered, so it does not show that context files have no correctness effect. The report also describes Gloaguen et al. (arXiv 2602.11988), with four agents each sampled once; the report's author read about 100,000 of its 120,036 characters. Model-generated files raised cost by 20–23% and developer-written files by up to 19%, unlike the paired study's runtime direction. Neither file type changed success significantly against no file; only generated versus developer-written files differed significantly (p = 0.038). Different agents, files, tasks and measures limit comparison, and neither study tests mandatory project-specific constraints. Independent reproduction, artifact functionality and human effort are unknown. [Report, Gloaguen et al.](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-research/round2-a-context-and-enforcement-deep-read.md#L28-L32); [REALM and overall reading](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-research/round2-a-context-and-enforcement-deep-read.md#L36-L37).
+
+The Advance report **supports** [Gloaguen et al.'s main success comparison](../../gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison) and [inference-cost comparison](../../gloaguen-2026-evaluating-agents-md.md#context-files-raised-inference-cost-per-instance): [Advance, lines 28–32](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-research/round2-a-context-and-enforcement-deep-read.md#L28-L32), and the primary record describe the same arXiv:2602.11988 study, not independent evidence. The primary record locates the success and cost figures in section 4.2, tables 3 and 2 respectively.
 
 This **qualifies** [the context-quality review's interpretation of always-loaded overviews](../retrieval/context-quality.md#smaller-context-must-still-be-sufficient-and-faithful): the underpowered always-on versus selective-injection comparison found no significant correctness difference, so the distinction between those interventions remains untested for correctness. The context-quality report rests partly on the same Gloaguen et al. study, cited through the naming report's finding F3, so the two records are not independent.
 

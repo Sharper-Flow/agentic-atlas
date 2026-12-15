@@ -12,7 +12,7 @@ related = []
 
 ## Scope and currency
 
-This multipart Advance research report considers how an agent harness should start on an existing repository or an empty project. Checked 2026-12-14 at the pinned Advance revision; new recovery studies, changed repository practices or a real bring-up could change the assessment. Topics: [Intent](../../../TOPICS.md#intent), [Adoption](../../../TOPICS.md#adoption), [Security and trust](../../../TOPICS.md#security-and-trust).
+This multipart research report for the December 2026 Advance v2 redesign considers how an agent harness should start on an existing repository or an empty project. Checked 2026-12-14 at the pinned Advance revision; new recovery studies, changed repository practices or a real bring-up could change the assessment. Topics: [Intent](../../../TOPICS.md#intent), [Adoption](../../../TOPICS.md#adoption), [Security and trust](../../../TOPICS.md#security-and-trust).
 
 ## Evidence
 
@@ -23,5 +23,7 @@ The Advance [evidence review](https://github.com/Sharper-Flow/Advance/blob/1b9ad
 ### Existing checks can guide incremental adoption
 
 The [review](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/brownfield-and-cold-start/01-evidence.md#L42-L57) cites Sadowski et al.'s account of Google's static analysis: findings shown only on changed code in review, and a check promoted to a compile error only after existing instances were fixed. That is one large organization's practice, read as a summary, not a trial of agent adoption on first touch. The review treats CODEOWNERS entries and authorship as maintenance signals, not evidence of who owns a decision; their applicability varies.
+
+The cited work is Sadowski et al., “Lessons from building static analysis tools at Google” ([review, line 53](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/brownfield-and-cold-start/01-evidence.md#L53)), not the distinct Sadowski et al. study “Modern code review: a case study at Google.” The shared author and organization do not establish a shared study.
 
 Most external evidence was read through summaries. The [carry-over analysis](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/brownfield-and-cold-start/02-concord-carry-over.md#L1-L20) relies on an earlier read of about 13 of Concord's 113 decision records and leaves product-repository contents unverified. This qualifies [the bring-up design](../../../experiences/advance-intent-brownfield-start.md#context-and-choices): discovered behavior does not establish intended behavior. The [review](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/brownfield-and-cold-start/01-evidence.md#L73-L76) found no study comparing adoption on first touch with an up-front inventory. Artifact status and independent reproduction are unknown.

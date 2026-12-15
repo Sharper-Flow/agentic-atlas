@@ -4,6 +4,8 @@ Topics: [Information organization](../TOPICS.md#information-organization), [Cont
 
 ## Context
 
+This investigation belongs to the [December 2026 Advance v2 redesign](advance-foundation.md#context), not the earlier Advance-to-Concord transition.
+
 In December 2026, Advance investigated how names, hierarchy and navigation could make both a harness and its outputs discoverable. The project distinguished durable material from back-stock and treated the size of context visible in one request as a leading measure, without sacrificing necessary constraints. The agreements also require deterministic delivery of mandatory rules; retrieval is evidence, not authority. [Agreements](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L17-L28), [information architecture](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L54-L67), [measure and tiers](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L101-L114).
 
 ## Choices and rationale

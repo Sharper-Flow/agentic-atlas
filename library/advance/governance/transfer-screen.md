@@ -14,7 +14,7 @@ related = ["advance-execution-verification", "charcoal-test-strategy", "charcoal
 
 The [Advance index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/README.md#L19) dates this report series to 2026-12-11. The individual publication date is unknown.
 
-Advance's round-eight research note was checked 2026-12-14 at the
+The [December 2026 Advance v2 redesign](../../../inbox/advance-v2.md)'s round-eight research note was checked 2026-12-14 at the
 pinned revision above. It [calls itself](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-closure-round8/R8-E-full-text-reads-and-transfer-screen.md#L3)
 research only, with nothing agreed. Its external reads were
 [summaries, not raw full texts](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-closure-round8/R8-E-full-text-reads-and-transfer-screen.md#L5-L15);

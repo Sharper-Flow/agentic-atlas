@@ -4,6 +4,8 @@ Topics: [Intent](../TOPICS.md#intent), [Decision governance](../TOPICS.md#decisi
 
 ## Context and evidence
 
+These questions belong to the [December 2026 Advance v2 redesign](advance-foundation.md#context), not the earlier Advance-to-Concord transition.
+
 In December 2026 Advance v2 assembled questions, options, decisions and research gaps for an agentic engineering design. The [question index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/open-questions/README.md#L1-L14) maps the original notes. This record summarizes their engineering history at the pinned revision; it records Advance's choices, not Atlas decisions. It omits personal details and conversation transcripts.
 
 The source is strong evidence of the design's documented evolution, not of effectiveness, adoption or independent reproduction. The [working skeleton and concurrency proposal](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L101-L108) remained provisional. The later pilot hold superseded earlier experiment clearance. No acceptance outcome, effort or total cost is established by this design record; revisit when measured results or a later revision become available.

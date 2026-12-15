@@ -4,6 +4,8 @@ Topics: [Intent](../TOPICS.md#intent), [Context](../TOPICS.md#context)
 
 ## Context and choices
 
+This proposal belongs to the [December 2026 Advance v2 redesign](advance-foundation.md#context), not the earlier Advance-to-Concord transition.
+
 The December 2026 [elicitation proposal](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/intent-contract-elicitation-proposal-2026-12-11.md#L1-L19) adapts Charcoal findings to user-owned intent while leaving engineering design to an agent-governed plan. The author proposes draft-first questions, investigation of facts before asking, recommendations with consequences, dependency ordering, explicit catalogue dispositions and an independent challenge. The rationale is to expose consequential omissions without loading the whole contract into every task ([minimum context](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/intent-contract-elicitation-proposal-2026-12-11.md#L32-L40)).
 
 The proposal extends [Charcoal's report that drafting helped before the first answer](../library/charcoal/08-research-and-elicitation-loops.md#drafting-helped-before-the-first-answer) to a draft-first Advance workflow. The reported ReqClarifyBench result used simulated users, greenfield tasks and one coding model; the proposal is not an independent replication or validation of that workflow.

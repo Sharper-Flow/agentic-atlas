@@ -36,7 +36,7 @@ Topics: [Context](../TOPICS.md#context),
 
 ## Scope and currency
 
-Last checked: 2026-12-14. Advance v2 is a December 2026 theoretical design,
+Last checked: 2026-12-15. Advance v2 is a December 2026 theoretical design,
 not an implemented harness or an accepted engineering outcome. The external
 studies are reported through research summaries, with varying models, tasks,
 budgets and incomplete access to primary methods. Independent reproduction is
@@ -54,6 +54,36 @@ are separate works with different methods and versions; neither reproduces the
 other. Some Advance records cited here, such as the ImpossibleBench accounts
 below, report the same studies as Charcoal chapters; those reports are not
 independent evidence.
+
+**Relations to other syntheses.** The request-size probe **supports** the
+[repository-context synthesis's cost limitation](do-repository-context-files-help-coding-agents.md#agreement-and-conflict):
+the [omp probe](../library/advance/harness/baseline.md#restricting-tools-reduced-constructed-first-request-characters)
+counts constructed first-request characters without running a task, whereas
+Gloaguen et al. report inference dollars per benchmark instance and Meta
+reports tokens and tool calls on six tasks. None measures total cost per
+accepted change; the different units and interventions do not establish a
+contradiction or a saving.
+
+The seeded-fault comparison **qualifies** the
+[review-placement synthesis's account of reviewer independence](review-placement.md#interpretation-and-limits):
+Advance's [correction](../library/advance/governance/transfer-screen.md#small-studies-do-not-separate-context-and-model-independence)
+reports a same-model, fresh-context verifier with execution finding more seeded
+faults than builder tests, but the weaker other-provider model was a replacement,
+not an added verifier. This does not isolate model from context or establish
+where review should sit. The two Advance reports summarize one study, not two
+independent confirmations.
+
+Xiang et al.'s [static-review experiment](../library/code-review/xiang-2026-cross-model-code-review.md#static-review-effects-differed-by-writer-and-reviewer-on-livecodebench)
+**supports** the [review-placement synthesis's model-specific account](review-placement.md#best-supported-answer):
+on 116 contest tasks, same-model
+review improved Codex drafts but left Claude drafts unchanged, while cross-model
+Claude review improved Codex drafts and cross-model Codex review reduced Claude
+drafts' pass rate against their respective solo baselines. The direct comparison
+between cross-model orderings was not significant after adjustment. Xiang's
+reviewers could not execute tests, and hidden-test pass rates on final programs
+are not seeded-fault detection or human acceptance; the studies do not directly
+compare the value of context and provider independence. The review-placement
+synthesis cites the same Xiang study, not an independent reproduction.
 
 **Request size.** The [omp case](../experiences/advance-harness-baseline.md#observed-consequence)
 and [baseline record](../library/advance/harness/baseline.md#restricting-tools-reduced-constructed-first-request-characters)
@@ -215,6 +245,10 @@ and [verification question](../questions/questions.md#how-are-results-independen
 
 ## Revisions
 
+- 2026-12-15: Compared the repository-context and review-placement syntheses
+  with the request-size probe, Xiang's same- and cross-model results, and
+  Advance's corrected provider-verifier account; retained their differing
+  measures and study limits.
 - 2026-12-14: Aligned claims with the revised records. Added the seeded-fault
   study's figures and Advance's two differing accounts of where its effect
   fell and of the harness bug; the per-model CAID, STORM and worktree

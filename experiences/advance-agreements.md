@@ -4,7 +4,7 @@ Topics: [Decision governance](../TOPICS.md#decision-governance), [Orchestration]
 
 ## Context
 
-In December 2026, Advance developed governance and orchestration agreements
+In December 2026, the Advance v2 redesign developed governance and orchestration agreements
 for the proposed TurboGoost harness. The [agreements index](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/README.md#L1-L8)
 reserved agreement status for owner-approved material. Its [derived overview](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/agreements-at-a-glance.md#L1-L40)
 deferred to the detailed principles when inconsistent. The
@@ -17,7 +17,7 @@ not a functioning system or an Atlas decision.
 The [principles](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L5-L32)
 treated engineering as iterative discovery; executable, evolving
 orchestration was a research direction rather than a fixed pipeline.
-Concord was a source of ideas, not an authorized redesign or chosen base;
+The principles identify TurboGoost as intended to replace Concord. Concord was a comparison and source of ideas, not an authorized redesign or chosen base;
 omp.sh was a working assumption, not a commitment. Investigate before
 reinventing, verify independently, and capture evidence rather than depend on
 agent narration. Architectural discoverability was a goal, not an established
@@ -25,6 +25,8 @@ effect of file size or proximity. The owner later called Concord not a good
 enough base because of rigid workflows and asked for highly dynamic code
 orchestration; the record states that neither statement dropped a kept
 element or selected a mechanism.
+
+The [earlier Advance-to-Concord account](advance-to-concord.md#context) dates Concord's initial design to July 2026; the [replacement synthesis](../syntheses/why-we-replaced-our-harnesses.md#from-advances-repair-burden-to-concord) discusses that earlier transition. Neither establishes a cause for the December redesign or evidence that TurboGoost replaced Concord in operation.
 
 The [working framework and discovery principles](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L13-L32)
 kept three pillars as a reconstruction, not verified original naming, and

@@ -6,6 +6,8 @@ The [individual walkthrough cases](advance-checks-walkthrough-cases.md) trace ea
 
 ## Context
 
+These design walks belong to the [December 2026 Advance v2 redesign](advance-foundation.md#context), not the earlier Advance-to-Concord transition.
+
 In December 2026, Advance explored an agentic engineering harness through paper simulations and a threat model. The authors sought independent acceptance, bounded context, current evidence and enforceable authority. The simulations were not executions, and their proposed fixes were not approvals. [First-pass status](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/end-to-end-walkthrough-findings-2026-12-11.md#L1-L6); [second-pass status](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/proposals/second-pass-walkthrough-findings-2026-12-11.md#L1-L6).
 
 ## Choices and rationale

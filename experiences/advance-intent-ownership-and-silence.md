@@ -4,6 +4,8 @@ Topics: [Intent](../TOPICS.md#intent), [Decision governance](../TOPICS.md#decisi
 
 ## Context
 
+These ownership questions belong to the [December 2026 Advance v2 redesign](advance-foundation.md#context), not the earlier Advance-to-Concord transition.
+
 In December 2026, Advance explored how a coding agent should handle a material choice not settled by an Intent Contract. Advance's approved principle [P1](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L91) reserves to the project owner any contract-silent choice that changes outcome, cost or risk. A later [clarification](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core/agreements/principles-and-decisions.md#L116-L122) says whoever owns the domain decides, with ownership set by responsibility, and calls for extensive up-front elicitation of owner decisions. It leaves unclear or straddling domains, and how ownership is recorded, to proposals.
 
 ## Choices and rationale

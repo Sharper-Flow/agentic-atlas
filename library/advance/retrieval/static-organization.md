@@ -12,7 +12,7 @@ related = []
 
 ## Scope and currency
 
-One project-folder snapshot, 2026-12-11; checked 2026-12-14. Relevant to [information organization](../../../TOPICS.md#information-organization) and [context](../../../TOPICS.md#context). A different snapshot, tokenizer or layout makes the figures stale.
+One project-folder snapshot from the [December 2026 Advance v2 redesign](../../../inbox/advance-v2.md), dated 2026-12-11; checked 2026-12-14. Relevant to [information organization](../../../TOPICS.md#information-organization) and [context](../../../TOPICS.md#context). A different snapshot, tokenizer or layout makes the figures stale.
 
 ## Evidence
 
