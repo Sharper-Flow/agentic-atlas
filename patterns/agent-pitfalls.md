@@ -9,13 +9,15 @@ following symptom-first probes when building, using or refining agents, skills,
 command-line tools and Model Context Protocol (MCP) tools. These are proposed
 checks, not reports of experiments or claims about frequency. The linked
 contracts describe specific systems; verify the actual version and authority
-before applying them elsewhere. The four symptoms below are a starting set,
+before applying them elsewhere. The symptoms below are a starting set,
 not a complete catalog of agent or tool pitfalls.
 
 - [Agent: rejected request, tool call](#agent-a-rejected-request-still-caused-a-tool-call)
 - [Skill: instruction not loaded](#skill-the-relevant-instruction-is-never-loaded)
 - [CLI: nonzero exit](#cli-a-nonzero-exit-is-treated-as-a-failed-operation)
 - [MCP: error and retry](#mcp-an-error-response-is-mistaken-for-a-safe-retry)
+- [Check: apparent success](#check-apparent-success-does-not-establish-a-pass)
+- [Repeated agent mistakes](#diagnose-repeated-agent-mistakes)
 
 ## Agent: a rejected request still caused a tool call
 
@@ -112,6 +114,63 @@ distinct error handling, not success. Simulate a write that commits before its
 response is lost: accept reconciliation showing one effect and no blind replay.
 An authorized idempotent retry should still leave exactly one effect.
 
+## Check: apparent success does not establish a pass
+
+**Why.** A green label or evidence reference may not establish that the check
+finished, tested the current subject, or covered the requirement. In
+[Goost's static code](../experiences/goost-contract-checks.md#example-missing-exit-status-can-yield-a-green-inferred-result),
+missing exit status and empty output could yield green; an incident is not
+reported. In [Concord's baseline](../experiences/concord-review-baseline.md#example-a-digest-correction-was-not-a-new-evaluation),
+digest edits relabeled an earlier run without a fresh measurement. A separate
+[pilot rubric](../experiences/concord-instruction-pilot.md#example-a-missing-screenshot-requirement-changes-interpretation)
+omitted a requirement. These are different mechanisms, not evidence of one cause.
+
+**Do now.** Treat missing status, an unresolved run or an unverified subject as
+unknown, not passed. Inspect the actual run, completion and diagnostics, the
+tested revision and environment, and the check's scope against the required
+outcome. If the subject changed or the evidence cannot establish its identity,
+run an authorized fresh check against the current subject; if a write may have
+occurred, reconcile its effect before retrying. Report unresolved gaps.
+
+**Check.** In controlled fixtures, separately remove exit status, supply a
+successful run for a different revision, and omit a required case from the
+grader. Accept unknown, subject mismatch and a detected coverage gap,
+respectively, not a pass. Also run a completed, correctly bound and sufficiently
+scoped check: accept its actual verdict. Seed a violation and a compliant case
+to check the grader, not just its output format. These are proposed probes, not
+proof of general check completeness.
+
+## Diagnose repeated agent mistakes
+
+For a recurring mistake, preserve a representative trace, task, instructions,
+tool versions, current state and expected outcome before changing the system.
+For example, an agent repeatedly omits a required verification step. First
+establish whether the step was actually required and whether the run completed;
+an incomplete trace is not evidence that the agent skipped it.
+
+1. **Discovery:** Was the instruction available and loaded at the decision
+   point? Inspect the effective prompt and skill activation. If not, compare
+   explicit loading or a clearer discovery description with the current route.
+2. **Compliance:** If the agent saw an unambiguous instruction, did the trace
+   show a conflicting action? Compare a clearer instruction with enforcement at
+   the actual tool boundary. Seeing the instruction alone does not prove why
+   the agent acted.
+3. **State:** Compare the revision, run identity and authoritative state used
+   by the agent with the current subject. Refresh stale context or evidence;
+   do not relabel an old run.
+4. **Grader:** Compare the verdict and rubric with the actual requirement and
+   execution. A bad grader may call a compliant refusal a failure or a missing
+   check a pass. Test known compliant and violating cases.
+
+These possibilities can overlap. Compare alternatives against the unchanged
+baseline on representative valid, invalid and held-out tasks, with the same
+versions, permissions and budget. Record attempts, failures, human effort and
+accepted results; change one material factor where practical. Verify the
+proposed change at the affected boundary and recheck for regressions, rather
+than treating a rewritten instruction as proof. Stop when sufficient evidence
+supports the outcome, or when authority, safe execution, budget or evidence is
+missing; report the unresolved cause rather than stacking speculative fixes.
+
 ## Example response
 
 “The [MCP 2025-11-25 error contract](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
@@ -121,10 +180,11 @@ write's effect remains unknown.”
 
 ## Evidence and counterevidence
 
-Each section links source records for documented contracts of specific systems.
-The sources provide contracts, not observed runs, prevalence or comparative
-counterevidence; independent reproduction and contrary runtime evidence remain
-unknown.
+The contract sections cite documented contracts of specific systems. The
+apparent-success section also cites project reports and static code, with their
+different limits stated there. The diagnosis is a proposal, not a measured
+intervention. Prevalence, comparative effectiveness and independent
+reproduction remain unknown.
 
 ## Alternatives
 

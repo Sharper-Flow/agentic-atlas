@@ -23,6 +23,10 @@ not an owner-approved decision.
 
 - [Compressing away control flow](compressing-away-control-flow.md)
 
+### Verification
+
+- [Treating a check label as sufficient proof](treating-a-check-label-as-sufficient-proof.md)
+
 ## Template
 
 Copy into a new note; replace prompts with evidence or mark unknown.
