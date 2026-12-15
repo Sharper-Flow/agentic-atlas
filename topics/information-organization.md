@@ -21,7 +21,7 @@ Start with [repository structure](../library/charcoal/05-repository-structure.md
 - [Charcoal's source register and verification limits](../library/charcoal/sources.md)
 - First-hand case: [manual cleanup](../experiences/advance-manual-cleanup.md).
 
-## Advance v2 design and research (December 2026)
+## Advance v2 (December 2026)
 
 [Advance v2 batch entry point](../inbox/advance-v2.md).
 

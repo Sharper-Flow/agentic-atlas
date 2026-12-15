@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd3
 kind = "research note"
 date = "2026-12-11"
 topics = ["verification", "orchestration", "context"]
-related = ["advance-execution-verification", "charcoal-test-strategy", "charcoal-agent-rules", "charcoal-communicating-with-agents"]
+related = ["advance-execution-verification", "advance-checks-threat-evidence", "charcoal-test-strategy", "charcoal-agent-rules", "charcoal-communicating-with-agents"]
 +++
 
 # Evidence corrections and transfer screen
@@ -57,7 +57,11 @@ read limit transfer to normal development; the author grades it M.
 This **qualifies** [Charcoal's account of a passing score rewarding the wrong behavior](../../charcoal/15-test-strategy.md#a-passing-score-can-reward-the-wrong-behavior):
 the Advance summary describes the limits of read-only tests in the same
 ImpossibleBench study. The records report the same work through different
-secondary sources, not independent evidence.
+secondary sources, not independent evidence. The
+[verification record](../execution/verification.md#hidden-tests-trade-off-benchmark-cheating-and-legitimate-performance)
+holds an earlier Advance read of the same benchmark, and the
+[threat-model record](../checks/advance-checks-threat-evidence.md#read-only-checks-do-not-establish-semantic-correctness)
+reuses this summary; neither is a further study.
 
 The [parallel-work comparison](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-closure-round8/R8-E-full-text-reads-and-transfer-screen.md#L47-L51)
 corrects a headline gain for CAID (+14.7 on Commit0, +25.6 on PaperBench):

@@ -19,7 +19,7 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - First-hand cases: [overlapping recovery tools](../experiences/advance-recovery-tools.md), [refusals that blocked recovery](../experiences/concord-refusal-replay.md), [post-commit checkpoint](../experiences/concord-durable-acknowledgement.md).
 - Lesson: [recover after refusal](../lessons/recover-after-refusal.md).
 
-## Advance v2 — December 2026
+## Advance v2 (December 2026)
 
 Start the batch at [Advance v2 intake](../inbox/advance-v2.md).
 

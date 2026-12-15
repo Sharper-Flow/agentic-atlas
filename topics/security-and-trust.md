@@ -11,7 +11,7 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 - [Context quality: judge what an agent receives](../library/charcoal/17-context-quality-cafes.md)
 - [CAFE(S)](../library/houck-2026-cafes-context-quality.md)
 
-## Advance v2 — December 2026
+## Advance v2 (December 2026)
 
 Start the batch at [Advance v2 intake](../inbox/advance-v2.md).
 

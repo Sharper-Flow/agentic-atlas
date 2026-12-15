@@ -52,7 +52,7 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - Cases: [unresolvable test ID](../experiences/advance-evidence-handoff.md), [review baseline digest](../experiences/concord-review-baseline.md), [inferred check results](../experiences/goost-contract-checks.md), [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [check the grader](../lessons/check-the-grader.md) and [transport evidence identity](../lessons/transport-evidence-identity.md).
 
-## Advance v2 — December 2026
+## Advance v2 (December 2026)
 
 Start the batch at [Advance v2 intake](../inbox/advance-v2.md).
 

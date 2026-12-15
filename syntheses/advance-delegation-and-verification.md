@@ -158,12 +158,14 @@ raised its false rejection of correct code from 26–36% to 73–88%. Running th
 code against tests cut false rejection from 55% to 16% and from 69% to 29%.
 Tests also have coverage limits.
 
-Protecting tests trades off too. Two Advance accounts of ImpossibleBench,
+Protecting tests trades off too. Two Advance reads of ImpossibleBench,
 whose tests contradict the specification by design,
 [report](../library/advance/execution/verification.md#hidden-tests-trade-off-benchmark-cheating-and-legitimate-performance)
 that hiding tests nearly eliminated cheating but hurt legitimate performance,
 and that read-only tests blocked test edits but
 [not special-casing](../library/advance/governance/transfer-screen.md#protected-tests-and-parallelism-have-bounded-evidence).
+The [threat-model record](../library/advance/checks/advance-checks-threat-evidence.md#read-only-checks-do-not-establish-semantic-correctness)
+reuses the later read; it is not a third read.
 Transfer to ordinary development is limited. The
 [parallel integration survey](../library/advance/execution/parallel-merging.md#clean-text-merges-do-not-establish-a-working-integration)
 reports that textually clean merges broke builds or tests in a study of human
@@ -248,7 +250,8 @@ and [verification question](../questions/questions.md#how-are-results-independen
 - 2026-12-15: Compared the repository-context and review-placement syntheses
   with the request-size probe, Xiang's same- and cross-model results, and
   Advance's corrected provider-verifier account; retained their differing
-  measures and study limits.
+  measures and study limits. Noted that the threat-model record's
+  ImpossibleBench account reuses Advance's round-eight read.
 - 2026-12-14: Aligned claims with the revised records. Added the seeded-fault
   study's figures and Advance's two differing accounts of where its effect
   fell and of the harness bug; the per-model CAID, STORM and worktree

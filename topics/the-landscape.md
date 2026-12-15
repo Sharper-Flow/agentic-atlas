@@ -14,7 +14,7 @@ Start with [Charcoal’s guide to agentic coding context](../library/charcoal/RE
 - Lesson: [recheck harness tuning after a major upgrade](../lessons/recheck-harness-tuning-after-a-major-upgrade.md).
 - [Why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md) compares selected first-hand cases and their limits.
 
-## Advance v2 design and research (December 2026)
+## Advance v2 (December 2026)
 
 [Advance v2 batch entry point](../inbox/advance-v2.md).
 

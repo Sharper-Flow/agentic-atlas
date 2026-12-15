@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd3
 kind = "research report"
 date = "2026-12-11"
 topics = ["verification", "orchestration"]
-related = ["advance-governance-transfer-screen", "charcoal-test-strategy"]
+related = ["advance-governance-transfer-screen", "advance-checks-threat-evidence", "charcoal-test-strategy"]
 +++
 
 # Advance research on orchestration and independent verification
@@ -38,7 +38,7 @@ The [report](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14b
 
 The [report](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/orchestration-verification/orchestration-verification-decision-models.md#L91) summarizes ImpossibleBench (arXiv 2510.20270), whose tests deliberately contradict the specification so that any pass counts as cheating. Under those conditions, hiding tests nearly eliminated cheating but hurt legitimate performance; read-only tests blocked test edits but not other cheating. The report read about 85% of the paper, grades it M and notes small datasets and scaffold dependence. Ordinary development tests do not contradict the specification by design, so transfer is limited. The summary gives no denominators, budgets, attempt counts or human acceptance for this comparison.
 
-This **extends** [Charcoal's account of a passing score rewarding wrong behavior](../../charcoal/15-test-strategy.md#a-passing-score-can-reward-the-wrong-behavior) with ImpossibleBench's reported access trade-off. [Advance, line 91](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/orchestration-verification/orchestration-verification-decision-models.md#L91) and [Charcoal, line 52](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L52) describe the same benchmark, not independent evidence. Charcoal also discusses a separate METR result.
+This **extends** [Charcoal's account of a passing score rewarding wrong behavior](../../charcoal/15-test-strategy.md#a-passing-score-can-reward-the-wrong-behavior) with ImpossibleBench's reported access trade-off. [Advance, line 91](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/orchestration-verification/orchestration-verification-decision-models.md#L91) and [Charcoal, line 52](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L52) describe the same benchmark, not independent evidence. Charcoal also discusses a separate METR result. Advance's later [round-eight summary](../governance/transfer-screen.md#protected-tests-and-parallelism-have-bounded-evidence), reused in the [threat-model record](../checks/advance-checks-threat-evidence.md#read-only-checks-do-not-establish-semantic-correctness), re-reads the same benchmark rather than adding a study.
 
 ### Current behavior as oracle targets regressions, not present defects
 

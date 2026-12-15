@@ -33,7 +33,7 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - First-hand case: [OpenCode host tuning across a major upgrade](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lessons: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md) and [recheck harness tuning after a major upgrade](../lessons/recheck-harness-tuning-after-a-major-upgrade.md).
 
-## Advance v2 design and research (December 2026)
+## Advance v2 (December 2026)
 
 [Advance v2 batch entry point](../inbox/advance-v2.md).
 
