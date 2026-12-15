@@ -24,6 +24,13 @@ line below is Atlas inference from the linked claims beneath it.
     ([Claude Code](../library/code-review/claude-code-best-practices-review.md#a-fresh-subagent-is-not-necessarily-a-different-or-stronger-model)).
     Atlas inference: a separate context alone is therefore a weaker form of
     independence than external feedback.
+  - A same-model verifier in a fresh context that wrote and ran its own
+    tests from the specification detected more seeded faults than the
+    builder's tests in one small registered study
+    ([Sion and April](../library/verification/sion-2026-who-verifies-the-builder.md#a-fresh-context-verifier-detected-more-seeded-faults-than-the-builders-own-tests)).
+    That verifier had both a separate context and executable checks, so it
+    does not separate the two; see the
+    [independent verification synthesis](independent-verification.md).
 - **Model judges of their own output were not neutral in the tested settings,
   and swapping models did not reliably help.** In summarization, evaluators
   favoured their own generations
@@ -36,6 +43,10 @@ line below is Atlas inference from the linked claims beneath it.
   self-review. The direct comparison between the two cross-model orderings
   was not significant
   ([Xiang et al.](../library/code-review/xiang-2026-cross-model-code-review.md#static-review-effects-differed-by-writer-and-reviewer-on-livecodebench)).
+  In test-based verification of small services, a verifier from another
+  provider detected fewer seeded faults than the same-model verifier, with
+  provider confounded by capability
+  ([Sion and April](../library/verification/sion-2026-who-verifies-the-builder.md#a-verifier-from-another-provider-detected-fewer-faults-than-the-same-model-verifier)).
   Review also cost money and sometimes broke drafts that had passed
   ([Xiang et al.](../library/code-review/xiang-2026-cross-model-code-review.md#review-added-cost-and-sometimes-regressed-passing-drafts)).
 - **Two common arguments for early, small human reviews, a fixed line limit
@@ -164,3 +175,5 @@ remains open. It sits under the broader question
 ## Revisions
 
 - 2026-12-14: created from the [review placement batch](../inbox/review-placement.md).
+- 2026-12-15: added the fresh-context and other-provider verifier results from
+  [verification batch 1](../inbox/2026-12-verification-batch-1.md).

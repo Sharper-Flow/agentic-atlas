@@ -69,10 +69,20 @@ Copy this form into the register; replace prompts with supported details.
   [review placement synthesis](../syntheses/review-placement.md) covers who
   reviews and where, for the narrower
   [review placement question](#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent).
-- Evidence needed: source claims and practical evaluations of independent
-  checking and escalation, including their scope and limitations.
-- Reopen if: new evidence or changed conditions materially challenge a
-  scoped answer.
+  The [independent verification synthesis](../syntheses/independent-verification.md)
+  compares a fresh-context verifier with the builder's own tests in
+  [one small registered study](../library/verification/sion-2026-who-verifies-the-builder.md#a-fresh-context-verifier-detected-more-seeded-faults-than-the-builders-own-tests),
+  where a [verifier from another provider](../library/verification/sion-2026-who-verifies-the-builder.md#a-verifier-from-another-provider-detected-fewer-faults-than-the-same-model-verifier)
+  did not add detection; all its faults were seeded.
+- Evidence needed: on repository-scale tasks where builders make real
+  errors, compare the builder's tests, a fresh-context verifier writing from
+  the specification, and a verifier from another model, with the builder
+  unable to see or edit the verifier's checks. Count escaped defects, false
+  blocks, all attempts and human review time against accepted results.
+  Escalation evidence is not yet curated.
+- Reopen if: such a comparison reverses the fresh-context or cross-provider
+  result, or a new model or harness changes how often builders game visible
+  checks.
 
 ## When do repository context files improve accepted results per unit cost?
 
