@@ -4,6 +4,7 @@
 import argparse
 import collections
 import html
+import itertools
 import math
 from pathlib import Path
 import re
@@ -106,9 +107,13 @@ def collect(readme):
     finish_question()
     glossary = sum(line.startswith("## ") and line != "## Term template"
                    for line in lines_outside_fences((ROOT / "concepts/glossary.md").read_text()))
-    hypothesis_rows = [line for line in section_lines(readme, "Working hypotheses")
-                       if line.startswith("|")]
-    hypotheses = max(0, len(hypothesis_rows) - 2)
+    section = list(section_lines(readme, "Working hypotheses"))
+    separator = next((i for i, line in enumerate(section)
+                      if re.fullmatch(r"\|(\s*:?-{3,}:?\s*\|)+\s*", line)), None)
+    if separator is None:
+        raise ValueError("README Working hypotheses section has no table")
+    hypotheses = sum(1 for _ in itertools.takewhile(lambda line: line.startswith("|"),
+                                                    section[separator + 1:]))
     ranked = sorted(((names[p.stem], topic_counts[p.stem]) for p in topics),
                     key=lambda item: (-item[1], item[0]))
     return dict(counts, topics=len(topics), sources=sources, claims=claims,
