@@ -94,6 +94,21 @@ failed integration needs diagnosis and repair, not a waived result. The
 discusses broader stale-input limits; it too is a proposal. Checks alone do not
 resolve conflicting requirements or grant authority to land a change.
 
+Binding a result to its base, changes, order and test inputs does not show
+that the requirements it checked are complete. In a
+[simulated export amendment](../lessons/advance-scope-changes.md#observations-and-explanation),
+checking revisions of the previously cited clauses misses a newly added email
+opt-in clause. When the set of applicable requirements may have gained members,
+query it again and compare the result with the earlier set; rerunning the same
+check cannot find a requirement it never covered. The fresh query can also be
+incomplete. Then decide which evidence the new requirement affects: a result
+whose landing state, inputs and covered obligations are unchanged still proves
+what it covered, and the new requirement needs its own check. The
+[second walk of that case](../experiences/advance-checks-walkthrough-cases.md#4-amendment-during-export-work)
+proposes retaining suitable work by recorded decision and re-gating it rather
+than reverting it. These are paper walkthroughs, not observed runs; they do not
+show that rediscovery works or how often scope changes are missed.
+
 ## Revisit triggers
 
 Reconsider the mechanism and whether parallel work is worthwhile when comparable

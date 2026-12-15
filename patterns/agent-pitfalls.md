@@ -95,25 +95,43 @@ contract.
 
 ## MCP: an error response is mistaken for a safe retry
 
-**Why.** The Model Context Protocol (MCP) 2025-11-25 tools specification
-distinguishes [two error channels](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors):
+**Why.** The Model Context Protocol (MCP) tools specifications for
+[2025-11-25](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
+and [2026-07-28](../library/mcp-2026-07-28.md#error-channels-and-additional-input-results-have-different-meanings)
+distinguish two error channels:
 JSON-RPC protocol errors and tool results with `isError: true`. Neither
-channel alone proves whether a write took effect.
+channel alone proves whether a write took effect. The newer version's
+`input_required` result asks for more input; it is not either error.
 
 **Do now.** Inspect the error channel and tool-specific contract. Correct an
 invalid request only when authorized. After a timeout or uncertain write,
-reconcile authoritative state or use a documented idempotency mechanism before
-any retry; if the effect cannot be established, stop and report uncertainty.
+reconcile authoritative state before retrying. A negative read that could be
+stale or incomplete does not disprove an effect. Retry only after confirmed no
+effect, or replay under a documented mechanism whose receiver still holds this
+action's key; otherwise stop and report uncertainty. A confirmed effect needs
+no replay.
 
 **When building.** Surface both error channels, preserve actionable details,
 and document effect state, safe reconciliation and idempotency for writes.
+For replay, store the key durably so a restarted caller reuses it for the same
+intended action. A key generated per run is lost with that run, and the
+receiver deduplicates only while it retains the key;
+[Advance's secondary summary](../library/advance/execution/recovery.md#retry-safety-depends-on-the-receiver-and-key-lifetime)
+reports retention as short as 24 hours in some receivers.
 Validate structured results when the tool provides an
 [output schema](../library/mcp-tools-2025-11-25.md#mcp-clients-should-validate-structured-results-against-an-output-schema).
 
 **Check.** Feed a client a protocol error and an `isError: true` result; accept
-distinct error handling, not success. Simulate a write that commits before its
-response is lost: accept reconciliation showing one effect and no blind replay.
-An authorized idempotent retry should still leave exactly one effect.
+distinct error handling, not success. Simulate four lost responses:
+
+- The write committed and the caller can confirm it. Expect no replay.
+- The receiver confirms it refused the write before any effect. Check that
+  one authorized retry produces one effect.
+- The write committed and the receiver still deduplicates the same action.
+  Replay with the original key; expect one effect in total.
+- The write committed but reads lag. Restart the caller after the key expires
+  and read before the effect becomes visible. Expect the caller to report
+  uncertainty and stop, not replay with the expired key.
 
 ## Check: apparent success does not establish a pass
 
@@ -242,6 +260,21 @@ authoritative state before any authorized retry. Until that check succeeds, the
 write's effect remains unknown.”
 
 ## Evidence and counterevidence
+
+For the MCP retry section, Advance's
+[secondary recovery summary](../library/advance/execution/recovery.md#retry-safety-depends-on-the-receiver-and-key-lifetime)
+reports that a retried effect happens once only if the receiver deduplicates
+with a key that survives restarts. It grades the mechanism high from
+paraphrased Temporal documentation and its other sources medium;
+independent reproduction is unknown. In Concord's
+[installation-key repair](../experiences/concord-durable-acknowledgement.md#uncertainty-and-follow-up),
+a fault fixture committed a revision while rollback reported an error, and the
+earlier code told callers retry was safe. A project reviewer repeated the
+failing test; no operational incident is reported. Both support reconciling
+or deduplicating before retry. The
+[acknowledgement anti-pattern's countercase](../anti-patterns/overclaiming-an-acknowledgement.md#a-failed-response-did-not-rule-out-a-committed-write)
+qualifies the pitfall: an old Concord checkpoint failed after commit and
+reported a possible effect, so not every failed response wrongly rules one out.
 
 The contract sections cite documented contracts of specific systems. The
 apparent-success and handoff sections also cite project reports and static
