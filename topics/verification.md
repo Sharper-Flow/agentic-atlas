@@ -1,0 +1,49 @@
+# Verification
+
+[Subject map](../TOPICS.md#verification) — How are results independently checked and escalated?
+
+Start with the [feedback and acceptance synthesis](../syntheses/feedback-and-acceptance.md), then the [open question on independent checking and escalation](../questions/questions.md#how-are-results-independently-checked-and-escalated).
+
+For reviewer choice and timing, see the [review placement synthesis](../syntheses/review-placement.md) and the narrower [open question on placement and independence](../questions/questions.md#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent). The synthesis identifies no direct comparison of review placements in its curated sources.
+
+## Specify and check the result
+
+- [Task briefs: outcome and proof](../library/charcoal/01-task-briefs.md)
+- [Architecture documentation: changes and invariants](../library/charcoal/06-architecture-documentation.md)
+- [Research and elicitation: carry answers into the specification](../library/charcoal/08-research-and-elicitation-loops.md)
+- [Elicitation methods: checkable obligations](../library/charcoal/11-elicitation-methods.md)
+- [Test strategy: implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
+- [Static checks: diagnostic feedback](../library/charcoal/13-static-checks.md)
+
+## Interpret checks and their limits
+
+- [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
+- [Agent tooling: selection and feedback](../library/charcoal/10-agent-tooling.md)
+- [Multi-agent failures: handoffs, stopping and verification](../library/charcoal/18-multi-agent-failures.md)
+- [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)
+- [Charcoal’s source register and verification limits](../library/charcoal/sources.md)
+- Contracts: [GNU grep exit status](../library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception) and [MCP error channels](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors).
+- Proposal: [interpret a CLI nonzero exit](../patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation).
+- Practitioner guidance: [CLI output streams](../library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams), [exit codes](../library/cli-interface-guidelines.md#cli-guidelines-recommend-success-and-failure-exit-codes) and [noninteractive input](../library/cli-interface-guidelines.md#cli-guidelines-recommend-noninteractive-input-behavior). These recommendations are not universal command contracts.
+- Capability-design proposals: [choosing a CLI tool](../patterns/capability-design.md#cli-tool) and [choosing an MCP tool](../patterns/capability-design.md#mcp-tool).
+
+## Review size and timing
+
+- Cisco: [report](../library/code-review/cohen-2006-cisco-largest-case-study.md), [study chapter](../library/code-review/cohen-cisco-case-study-chapter.md) and [critique](../library/code-review/aptekar-cassels-2017-bogus-code-review-study.md).
+- Experiments: [small changes](../library/code-review/baum-2019-working-memory-change-ordering.md) and [change decomposition](../library/code-review/di-biase-2019-change-decomposition.md).
+- Late-fix costs: [defect reduction list](../library/code-review/boehm-basili-2001-defect-reduction-top-10.md) and [delayed issue effect](../library/code-review/menzies-2017-delayed-issue-effect.md).
+
+## Human and model reviewers
+
+- Human review: [Microsoft](../library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google](../library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](../library/code-review/rigby-bird-2013-convergent-review-practices.md) and [coverage, discussion and expertise](../library/code-review/mcintosh-2016-review-practices-software-quality.md).
+- Self-review and independence: [intrinsic self-correction](../library/code-review/huang-2024-llms-cannot-self-correct.md), [self-correction survey](../library/code-review/kamoi-2024-when-llms-self-correct.md), [self-preference](../library/code-review/panickssery-2024-self-preference.md), [cross-model review](../library/code-review/xiang-2026-cross-model-code-review.md) and [MapCoder debugging](../library/code-review/islam-2024-mapcoder.md).
+- AI review at the pull request: [AutoCommenter](../library/code-review/vijayvergiya-2024-autocommenter.md), [CodeRabbit feedback](../library/code-review/lin-2026-coderabbit-reviews-in-the-wild.md) and [Claude Code reviewer placement](../library/code-review/claude-code-best-practices-review.md).
+
+## First-hand cases and lessons
+
+- Cases: [unresolvable test ID](../experiences/advance-evidence-handoff.md), [review baseline digest](../experiences/concord-review-baseline.md), [inferred check results](../experiences/goost-contract-checks.md), [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
+- Lessons: [check the grader](../lessons/check-the-grader.md) and [transport evidence identity](../lessons/transport-evidence-identity.md).
+
+## Adjacent guides
+
+[Intent](intent.md) · [Orchestration](orchestration.md) · [Human supervision](human-supervision.md) · [Cost and models](cost-and-models.md)

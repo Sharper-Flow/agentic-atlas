@@ -1,0 +1,16 @@
+# Adoption
+
+[Subject map](../TOPICS.md#adoption) — How does introducing agentic work differ across projects?
+
+Start with [greenfield context for the first slice](../library/charcoal/03-greenfield-context.md) and [foundation order](../library/charcoal/04-foundation-order.md) for constraints that shape initial work.
+
+## Feedback and existing context
+
+- [Static checks: when diagnostic feedback helps](../library/charcoal/13-static-checks.md)
+- [Meta precomputed context files](../library/ganeriwal-2026-meta-precomputed-context-files.md)
+- [AutoCommenter randomized rollout](../library/code-review/vijayvergiya-2024-autocommenter.md)
+- The [context-file synthesis](../syntheses/do-repository-context-files-help-coding-agents.md) and its [research question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost) compare evidence under different documentation conditions.
+
+## Adjacent guides
+
+[Context](context.md) · [Intent](intent.md) · [Verification](verification.md) · [The landscape](the-landscape.md)
