@@ -104,9 +104,9 @@ evaluation. Cursor sells the product the experiments promote.
 - One vendor reports that locks throttled many agents and that a
   planner-worker split with a judge sustained week-long runs; no comparison
   is measured.
-- Large output and passing CI were reported; review-based acceptance was
-  reported for one change, and outside checks of the browser found it ran
-  with glitches and rated its maintainability very low.
+- Large output and passing CI were reported; a merge was reported for one
+  change, with no stated acceptance criteria, and outside checks of the
+  browser found it ran with glitches and rated its maintainability very low.
 
 ## Hypotheses
 
