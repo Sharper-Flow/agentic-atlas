@@ -1,7 +1,7 @@
 # Advance v2: research and engineering history
 
 - Origin: supplied public [core](https://github.com/Sharper-Flow/Advance/tree/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/core) and [research](https://github.com/Sharper-Flow/Advance/tree/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research) folders, pinned to `1b9ad6b937ebe029b6e14bfd380ba45185abfd21`. This was not a search.
-- Scope: selective curation of research and public engineering-history summaries. The supplied inventory counted 58 core files, including indexes and three HTML views, and 205 research files. These counts are not independent verification of coverage.
+- Scope: 16 engineering-history notes cover all 58 core files, including indexes and three HTML views. The 39 research records draw selectively from the 205 files in the [research collection](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/README.md). They summarize the reports, not every paper cited in them.
 - Limits: Advance v2 describes a theoretical design, not an accepted implementation outcome. Research reports often summarize other studies; shared sources and runs are not independent replication. See each record for source access, conditions and uncertainty.
 
 ## Where should I start?
@@ -81,4 +81,4 @@ Each entry links the pinned public report or report collection and its curated A
 
 The [delegation and verification synthesis](../syntheses/advance-delegation-and-verification.md) compares checking, coordination and cost evidence without claiming a demonstrated Advance saving. The [scope-change lesson](../lessons/advance-scope-changes.md) connects simulated applicability and consumer-discovery gaps. The [glossary](../concepts/glossary.md) and [open questions](../questions/questions.md) retain terms and unresolved questions rather than treating proposals as decisions.
 
-The remaining material in the supplied folders is deferred, not rejected or exhaustively assessed. Selection favored reports that illuminate intent, governance, checks, execution, retrieval, harness constraints, or evaluation, and core design cases that explain those questions. Indexes and HTML views are navigation aids rather than independent results. Further depth should be selected when it supplies a distinct claim, a missing primary-source check, a contradictory case, or a relevant implementation outcome; retain the pinned provenance and avoid counting repeated accounts as replications.
+The remaining research is deferred, not rejected or exhaustively assessed. Selection favored measured comparisons, counterexamples, corrections and reports that explain a design trade-off. Indexes, archived copies and alternate renderings do not count as independent results. Revisit the remaining research for distinct claims, missing primary-source checks, contradictory cases or implementation outcomes.
