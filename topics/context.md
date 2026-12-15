@@ -26,6 +26,8 @@ Start with the [comparison of repository context files](../syntheses/do-reposito
 - [Meta's precomputed context files](../library/ganeriwal-2026-meta-precomputed-context-files.md)
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
 - [Tool server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
+- Source reading: [OpenCode v2.5.1 tool placement and compaction](../library/opencode-v2-5-1-source.md).
+- Lesson: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md).
 
 ## What survives a handoff or compaction?
 

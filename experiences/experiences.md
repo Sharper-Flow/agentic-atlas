@@ -57,11 +57,17 @@ research finding nor an owner-approved decision.
 - [Parallel migration and state](concord-parallel-migration.md)
 - [Refusals blocked recovery](concord-refusal-replay.md)
 - [Checkpoint failed after commit](concord-durable-acknowledgement.md)
+- [OpenCode host tuning across a major upgrade](opencode-host-tuning-across-a-major-upgrade.md)
 
 ### Cost and models
 
 - [Registry cost and state](concord-registry-cost.md)
 - [Delegation cutoff and coordination cost](concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope)
+- [OpenCode host tuning across a major upgrade](opencode-host-tuning-across-a-major-upgrade.md)
+
+### The landscape
+
+- [OpenCode host tuning across a major upgrade](opencode-host-tuning-across-a-major-upgrade.md)
 
 ## Template
 
