@@ -46,7 +46,9 @@ Copy this form into the register; replace prompts with supported details.
 - Status: investigating.
 - Evidence: the [judgment synthesis](../syntheses/human-judgment-with-agents.md)
   compares mixed collaboration results, incorrect persuasive output and
-  interventions that did not eliminate over-reliance.
+  interventions that did not eliminate over-reliance. Expert debugging of
+  human-written Pascal and a conceptual account of intuition do not directly
+  measure experts judging agent output.
 - Evidence needed: matched studies of expert and novice judgment, presentation,
   verification, independent outcomes and all human effort in agent work.
 - Reopen if: models, tasks, expertise or presentation change, or new evidence
@@ -73,12 +75,27 @@ Copy this form into the register; replace prompts with supported details.
   [review placement synthesis](../syntheses/review-placement.md) covers who
   reviews and where, for the narrower
   [review placement question](#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent).
+  [Did the tool run?](../syntheses/did-the-tool-run.md) separates action from turn exit and check timing.
+  [Overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md#cases-and-evidence)
+  traces tool statuses that promised more than the next reader could check.
 - Evidence needed: matched checker evaluations with known faults, ambiguous
   requirements, false acceptances and rejections, version changes and unavailable
   owners; include source claims, actual escalation outcomes and independent
   adjudication, with their scope and limitations.
 - Reopen if: new evidence or changed conditions materially challenge a
   scoped answer.
+
+## When does moving evidence help more than shortening the input?
+
+- Topic: [Context](../TOPICS.md#context), [Cost and models](../TOPICS.md#cost-and-models).
+- Status: open.
+- Evidence: the [long-input synthesis](../syntheses/long-input-position-and-length.md#position-effects-differ-across-tested-tasks)
+  compares position findings in different retrieval tasks and models; neither
+  establishes the best arrangement for a coding agent.
+- Evidence needed: matched engineering tasks comparing evidence movement at
+  fixed length with shortening at fixed position, preserving necessary evidence
+  and instructions; measure accepted outcomes and total cost across all attempts.
+- Reopen if: models, harnesses, tasks or acceptance standards change.
 
 ## When does delegation or reduced peak context reduce cost per accepted change?
 
@@ -89,7 +106,10 @@ Copy this form into the register; replace prompts with supported details.
   contrasts a model-free prompt-size probe with mixed orchestration and serving
   results. None measures the complete accepted-change cost for Advance.
   The [human supervision comparison](../syntheses/human-supervision.md#best-supported-answer)
-  examines the human-time component separately.
+  examines the human-time component separately. The
+  [combined-change proposal](../patterns/check-the-combined-change.md#trade-offs-and-cost-per-accepted-result)
+  adds integration checks to parallel writing; its cost per accepted result is
+  unknown.
 - Evidence needed: matched single-loop, parallel-reader and parallel-writer
   comparisons with equal acceptance criteria, actual request sizes and serving
   costs, all attempts, integration, verification, rework and human effort.
@@ -110,6 +130,10 @@ Copy this form into the register; replace prompts with supported details.
   Meta reports fewer tool calls and tokens per task on six tasks, with no
   success counts
   ([Ganeriwal et al.](../library/ganeriwal-2026-meta-precomputed-context-files.md#meta-reports-about-40-fewer-tool-calls-and-tokens-on-six-tasks)).
+  Stale files add a maintenance question: in a secondhand summary of one
+  preprint, agents often followed a stale test command, task success was
+  essentially unchanged and no run corrected the file
+  ([lesson](../lessons/recovery-does-not-correct-instructions.md#observations-and-explanation)).
 - Evidence needed: matched tasks comparing no file, always-loaded and opt-in
   files while varying how much other documentation is available; count all
   attempts and their cost, and state what qualifies as an accepted result
@@ -205,3 +229,28 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: not applicable while open. Revisit when a replication with a
   second model or a study of an agent's own output store reports accepted
   results per unit cost.
+
+## When does a structural boundary against untrusted content hold, and at what utility cost?
+
+- Topic: [Security and trust](../TOPICS.md#security-and-trust),
+  [Orchestration](../TOPICS.md#orchestration)
+- Status: open.
+- Evidence: the [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-content-hold.md).
+  Recognition-based defenses
+  [failed under adaptive attack](../library/security-and-trust/nasr-2025-attacker-moves-second.md#twelve-defenses-were-bypassed-by-adaptive-attacks-most-above-90).
+  Plan-first designs stopped fixed attacks
+  ([CaMeL](../library/security-and-trust/debenedetti-2025-camel.md#camel-stopped-agentdojos-injection-attacks-within-its-threat-model),
+  [multi-CaMeL](../library/security-and-trust/peters-gill-2026-multi-camel.md#multi-camel-had-no-successful-attacks-on-multiagentdojo))
+  but were not attacked adaptively, and leave
+  [branch steering](../library/security-and-trust/foerster-2026-camel-computer-use.md#untrusted-data-steered-execution-among-planned-branches).
+  For agents gaming their own checks, an
+  [escalation tool with a policy](../library/security-and-trust/gomez-2026-escalation-channels.md#an-escalation-tool-plus-a-policy-cut-hacking-from-236-to-53)
+  reduced hacking on defective contest problems.
+- Evidence needed: an adaptive red-team of a plan-first design within its
+  threat model; a coding-agent evaluation on real repositories that injects
+  instructions through issues, dependencies or files, reporting attack
+  success, task success and cost per accepted change; branch-steering rates
+  for coding tasks; escalation uptake and misuse with several agents.
+- Reopen if: a scoped answer is recorded and an adaptive attack, a
+  non-tree topology or a new model family changes the attack-success or
+  utility trade-off.
