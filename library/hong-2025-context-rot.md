@@ -28,12 +28,14 @@ related = ["liu-2024-lost-in-the-middle"]
 - Author's claim, source and locator: models "do not use their context
   uniformly," and performance "grows increasingly unreliable as input length
   grows" (report summary and results).
-- Evidence and conditions: controlled variations of input length with
-  needle-question similarity, distractors and haystack structure held or
-  varied; on LongMemEval, full inputs of about 113k tokens scored lower than
-  focused inputs of about 300 tokens.
-- Source quality and rationale: moderate; methods and code are public, but
-  the authors are a retrieval vendor with an interest in the result.
+- Evidence and conditions: 18 models; input length varied with
+  needle-question similarity, distractors and haystack structure; on
+  LongMemEval, full inputs of about 113k tokens scored lower than focused
+  inputs of about 300 tokens.
+- Source quality and rationale: limited. Methods and code are public, which is
+  a strength, but Chroma sells retrieval infrastructure and has a material
+  interest in showing that long inputs degrade, so the rubric's
+  conflict-of-interest limit applies.
 - Independent reproduction: artifacts available (code at
   [chroma-core/context-rot](https://github.com/chroma-core/context-rot) and
   data via a linked folder); functional status and independent re-runs unknown.
@@ -41,10 +43,27 @@ related = ["liu-2024-lost-in-the-middle"]
 - Limitations and unknowns: the authors say the evaluation "is not exhaustive
   of real-world use cases"; it does not explain the mechanism or fully
   separate task difficulty from length.
-- Relations: supports
+- Relations: none. This is a length result; position is recorded separately
+  [below](#needle-position-showed-no-notable-effect-on-one-needle-task).
+
+### Needle position showed no notable effect on one needle task
+
+- Author's claim, source and locator: testing across 11 needle positions, the
+  authors found no notable variation in performance for their specific
+  needle-in-a-haystack task (Results, Needle-Question Similarity).
+- Evidence and conditions: the needle-question similarity experiment, 18 models.
+- Source quality and rationale: limited, for the conflict of interest above;
+  the position analysis is brief.
+- Independent reproduction: unknown; code and data are available from the
+  [chroma-core/context-rot](https://github.com/chroma-core/context-rot) repository.
+- Applicability: this needle task only; position is not analysed in the other
+  experiments.
+- Limitations and unknowns: different tasks and newer models than Liu et al.,
+  so this is neither a replication nor a refutation.
+- Relations: qualifies
   [performance falls when relevant information sits mid-context](liu-2024-lost-in-the-middle.md#performance-falls-when-relevant-information-sits-in-the-middle-of-a-long-input)
-  — both find degradation with longer inputs; this report varies length and
-  distractors rather than position, with newer models.
+  — warns against generalizing that position effect to newer models and this
+  kind of task; the tasks differ, so the results are not directly comparable.
 
 ### Shuffled haystacks outperformed coherent ones
 
@@ -52,10 +71,10 @@ related = ["liu-2024-lost-in-the-middle"]
   coherence consistently hurts model performance"; shuffled haystacks gave
   better results across the models tested (haystack structure experiment).
 - Evidence and conditions: the same needles placed in original versus shuffled
-  surrounding text.
-- Source quality and rationale: moderate, as above; a counter-intuitive result
-  from one team.
-- Independent reproduction: unknown.
+  surrounding text, 18 models.
+- Source quality and rationale: limited, for the conflict of interest noted
+  in the length claim; a counter-intuitive result from one team.
+- Independent reproduction: unknown; code available.
 - Applicability: unknown for structured engineering context such as code or
   specifications.
 - Limitations and unknowns: no mechanism is offered.
@@ -63,5 +82,6 @@ related = ["liu-2024-lost-in-the-middle"]
 
 ## Findings
 
-Longer inputs reduced reliability across all 18 models tested, and more
-relevant, focused input helped. These are retrieval tasks, not agent work.
+Longer inputs reduced reliability across the 18 models tested, and focused
+input helped; needle position did not matter on one needle task. These are
+retrieval tasks, not agent work.

@@ -35,11 +35,11 @@ related = ["hong-2025-context-rot"]
   answering and key-value retrieval.
 - Source quality and rationale: strong for the tested models and tasks;
   peer-reviewed with a controlled design.
-- Independent reproduction: the broader length and position effect is widely
-  reported since, for example by
-  [Chroma's context rot report](hong-2025-context-rot.md#performance-degrades-unevenly-as-input-length-grows-even-on-simple-tasks),
-  but that report tests length and distractors rather than repeating this
-  design; no direct replication was checked for this record.
+- Independent reproduction: unknown; no direct replication was checked for
+  this record. Artifact status unknown. A later test on a different task with
+  newer models found
+  [no notable position effect](hong-2025-context-rot.md#needle-position-showed-no-notable-effect-on-one-needle-task);
+  the tasks and models differ, so the results are not directly comparable.
 - Applicability: partial for coding agents; the tasks are retrieval and
   question answering, not software engineering, and the models are older.
 - Limitations and unknowns: model-dependent; whether the U-shaped pattern holds

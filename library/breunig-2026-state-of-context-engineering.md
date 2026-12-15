@@ -5,7 +5,7 @@ source = "Breunig, D. The State of Context Engineering: The Job is Knowing When 
 kind = "talk transcript"
 date = "2026-10-24"
 topics = ["context", "orchestration", "state-concurrency-and-recovery"]
-related = ["hong-2025-context-rot"]
+related = []
 +++
 
 # The State of Context Engineering
@@ -25,7 +25,7 @@ related = ["hong-2025-context-rot"]
 
 ## Evidence
 
-### Breunig names four context failure modes
+### Breunig proposes four context failure modes
 
 - Author's claim, source and locator: **poisoning** ("when something gets into
   the context that shouldn't be there"), **distraction** (the context grows so
@@ -33,24 +33,26 @@ related = ["hong-2025-context-rot"]
   (extraneous facts influence the model in ways not well understood) and
   **clash** (tools, skills and other information conflict) (slide "More
   Context, More Problems").
-- Evidence and conditions: practitioner taxonomy illustrated with cited
-  reports, such as the Gemini 2.5 technical report's Pokémon agent.
+- Evidence and conditions: a practitioner's taxonomy, illustrated with cited
+  reports such as the Gemini 2.5 technical report's Pokémon agent. It
+  interprets failures; it does not measure them.
 - Source quality and rationale: limited; an expert synthesis, not a study.
 - Independent reproduction: not applicable.
 - Applicability: long-running agents generally.
 - Limitations and unknowns: the categories overlap and are not measured.
-- Relations: supports
-  [performance degrades unevenly with length](hong-2025-context-rot.md#performance-degrades-unevenly-as-input-length-grows-even-on-simple-tasks)
-  — distraction describes the same pattern at agent scale; no new measurement.
+- Relations: none. As an illustration only, "distraction" describes the kind
+  of degradation that
+  [Context Rot](hong-2025-context-rot.md#performance-degrades-unevenly-as-input-length-grows-even-on-simple-tasks)
+  measures; the talk does not show that distraction explains that result.
 
-### The job is moving context assembly from model calls into deterministic code
+### Breunig recommends moving context assembly from model calls into deterministic code
 
 - Author's claim, source and locator: "We're moving more and more of the work
   of assembling context from probabilistic model calls to deterministic code";
   six tactics recur: augmentation, tool loadout, quarantine, pruning,
   offloading and summarization (slide "Tactics for Context Engineering").
 - Evidence and conditions: argument plus a demonstration adding four tactics
-  to a small agent loop; an anecdote of an enterprise team whose agents
+  to a small agent loop, and an anecdote of an enterprise team whose agents
   degraded with 600 skills loaded at startup.
 - Source quality and rationale: limited; argued and illustrated, not evaluated.
 - Independent reproduction: not applicable.
@@ -58,28 +60,32 @@ related = ["hong-2025-context-rot"]
 - Limitations and unknowns: no comparison of the tactics' costs or effects.
 - Relations: none.
 
-### Long-running agents show context inertia, and the cited fixes clear context while keeping the environment
+### Breunig hypothesizes context inertia in long-running agents
 
 - Author's claim, source and locator: models "hyper-focus on a hypothesis,
   subtask, or goal in their context, and keep pursuing it after they should
-  stop." Cited fixes clear context and keep the workspace: Anthropic's
-  Memento harness (a note about every 90 minutes, then a cleared context);
-  Microsoft Research's Fork-and-Flush; and UC Berkeley's "Scaling Discovery
-  Requires Forgetting," where on one optimization task (AHC014) four agents
-  with forgetting scored 1,144,695 against 1,007,073 for four parallel agents
-  and 961,136 for one agent (context inertia section).
-- Evidence and conditions: figures as Breunig reports them; the underlying
-  papers were not read for this record.
-- Source quality and rationale: limited until the cited sources are curated;
-  the Berkeley figure is a single task.
+  stop." The fixes he cites clear context and keep the workspace: Anthropic's
+  Memento harness (a note about every 90 minutes, then a cleared context),
+  Fork-and-Flush (Cai et al., [arXiv 2610.07447](https://arxiv.org/abs/2610.07447))
+  and Scaling Discovery Requires Forgetting (Tan et al.,
+  [arXiv 2610.20563](https://arxiv.org/abs/2610.20563)) (context inertia
+  section).
+- Evidence and conditions: the talk cites single-task comparisons, such as one
+  optimization task in Tan et al. Its slide figures are best-of-replicate
+  scores per configuration, not averages, so precise values are left for
+  intake of the primary papers.
+- Source quality and rationale: limited until the cited papers are curated.
 - Independent reproduction: unknown.
 - Applicability: long-running and exploratory agent work.
 - Limitations and unknowns: his advice to treat about 200,000 tokens as a
-  warning point is personal practice, not a measured threshold.
+  warning point is personal practice, not a measured threshold. The slide alt
+  text credits Fork-and-Flush for a result the transcript attributes to Tan
+  et al.
 - Relations: none.
 
 ## Hypotheses
 
-Clearing context while keeping the workspace helps long-running agents. Curating
-the cited Memento, Fork-and-Flush and forgetting papers would test whether the
-evidence holds beyond single tasks.
+Breunig's hypothesis: clearing context while keeping the workspace helps
+long-running agents. It would be weakened if repeated comparisons at equal
+budget, across several tasks, showed no improvement from resets. Curating the
+cited Memento, Fork-and-Flush and forgetting papers is the next test.

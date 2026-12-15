@@ -5,7 +5,7 @@ source = "Houck, B., Kanat-Alexander, M., Kalliamvakou, E., Storey, M.-A., Forsg
 kind = "position article"
 date = "2026-09-24"
 topics = ["context", "security-and-trust", "intent"]
-related = ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "ganeriwal-2026-meta-precomputed-context-files", "gloaguen-2026-evaluating-agents-md"]
+related = ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "ganeriwal-2026-meta-precomputed-context-files"]
 +++
 
 # CAFE(S): Your Agent Is Only As Good As Its Context
@@ -26,8 +26,13 @@ related = ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "ganeriwal-20
   [Security and trust](../TOPICS.md#security-and-trust),
   [Intent](../TOPICS.md#intent).
 - Shared study or run: none; the article reports no new data. DX also
-  publishes it as a gated whitepaper; secondary summaries disagree on the
-  number of smells (13 or 18), and the article's own table has 18 rows.
+  publishes it as a gated whitepaper.
+- Citation dependencies: the bibliography
+  ([Crossref record](https://api.crossref.org/works/10.1145/3847288)) cites
+  [Lost in the Middle](liu-2024-lost-in-the-middle.md),
+  [Context Rot](hong-2025-context-rot.md) and
+  [Meta's context-files post](ganeriwal-2026-meta-precomputed-context-files.md).
+  Agreement with those sources is therefore not independent corroboration.
 
 ## Evidence
 
@@ -38,9 +43,10 @@ related = ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "ganeriwal-20
   authors name measurement as future work.
 - Evidence and conditions: a definition and position paper. Its support is
   cited cases, incidents and prior literature (32 references), not a new study.
-- Source quality and rationale: limited as evidence for any outcome, because no
-  method or data is reported; strong as a considered vocabulary from authors
-  of established developer-productivity frameworks.
+- Source quality and rationale: authoritative for what the authors define,
+  since the definition is theirs; limited as evidence that using the framework
+  improves outcomes, because no method or data is reported. The authors'
+  reputation does not supply that evidence.
 - Independent reproduction: not applicable; there is no result to reproduce.
 - Applicability: any harness or team that assembles context for an agent.
 - Limitations and unknowns: it does not say how to score the properties, so it
@@ -60,8 +66,8 @@ related = ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "ganeriwal-20
   the others miss.
 - Evidence and conditions: conceptual argument; each property is illustrated
   with cited failures.
-- Source quality and rationale: limited, as for the definition above; the
-  taxonomy is argued, not tested.
+- Source quality and rationale: authoritative as the authors' definition;
+  limited as evidence, because the taxonomy is argued, not tested.
 - Independent reproduction: unknown; no study of the taxonomy's validity was found.
 - Applicability: the "translation from intent into context" layer; the
   authors exclude model evaluation and harness design.
@@ -77,15 +83,15 @@ related = ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "ganeriwal-20
   content should be removed before optimizing for length (efficiency
   definition and "good enough" discussion).
 - Evidence and conditions: argument, citing length-degradation studies.
-- Source quality and rationale: limited; the cited degradation evidence is
-  stronger than the prescription built on it.
+- Source quality and rationale: limited; a prescription. The authors cite
+  length and position studies, including
+  [Lost in the Middle](liu-2024-lost-in-the-middle.md#performance-falls-when-relevant-information-sits-in-the-middle-of-a-long-input)
+  and [Context Rot](hong-2025-context-rot.md#performance-degrades-unevenly-as-input-length-grows-even-on-simple-tasks),
+  as background; the prescription adds no evidence for those effects.
 - Independent reproduction: not applicable.
 - Applicability: any context assembly that trades completeness against size.
 - Limitations and unknowns: no threshold or measure is given.
-- Relations: supports
-  [performance falls when relevant information sits mid-context](liu-2024-lost-in-the-middle.md#performance-falls-when-relevant-information-sits-in-the-middle-of-a-long-input)
-  — the authors cite that paper as the mechanism behind efficiency failures;
-  their claim is a prescription, the target is a measurement.
+- Relations: none.
 
 ### Many context failures come from information that is present but unfit
 
@@ -117,12 +123,12 @@ related = ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "ganeriwal-20
 - Applicability: repository context files and other shared, reused context.
 - Limitations and unknowns: untested. A controlled evaluation found that
   always-loaded repository context files did not significantly improve task
-  success ([Gloaguen et al.](gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success)),
+  success ([Gloaguen et al.](gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison)),
   which bears on how much always-loaded content is worth.
-- Relations: supports
-  [Meta's opt-in context files](ganeriwal-2026-meta-precomputed-context-files.md#meta-reports-opt-in-compact-context-files-loaded-only-when-relevant)
-  — both favour loading narrow context only where relevant; neither
-  measures the placement effect itself.
+- Relations: none. The recommendation agrees with
+  [Meta's opt-in design](ganeriwal-2026-meta-precomputed-context-files.md#meta-reports-opt-in-compact-context-files-loaded-only-when-relevant),
+  which the authors cite; agreement is not validation, and neither measures
+  the placement effect.
 
 ## Findings
 
