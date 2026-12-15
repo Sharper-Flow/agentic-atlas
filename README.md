@@ -6,6 +6,9 @@
 
 Research on how AI agents can do professional software engineering well, and on the harnesses and workflows that direct, inform, coordinate and check them. It spans the theory of agentic development, how agentic work is organized in practice, and how the systems that run agents should be designed. It treats engineering as continuous discovery of both the problem and the solution, and tries to avoid converting uncertainty into false certainty.
 
+Building or troubleshooting agents, skills, CLI or MCP tools?
+Start with [pitfalls and proposed checks](patterns/agent-pitfalls.md).
+
 ## Purposes
 
 - Learn before building. Find what research, practice and existing tools already show, so nothing is reinvented without reason.
@@ -21,6 +24,7 @@ Research on how AI agents can do professional software engineering well, and on 
 - [Intent](TOPICS.md#intent): drawing out what a person wants early, finding the gaps, and keeping goals and constraints intact as work changes hands.
 - [Decision governance](TOPICS.md#decision-governance): who decides what, how rules carry strength and are enforced, and how knowledge is promoted, revised or rolled back.
 - [Orchestration](TOPICS.md#orchestration): how work is split, delegated, coordinated and adapted, including coordination written as code rather than fixed sequences.
+- [Human supervision](TOPICS.md#human-supervision): supervisory capacity, attention, interruptions, trust calibration, decision fatigue and situational awareness.
 - [Verification](TOPICS.md#verification): how results are checked independently of the agent that produced them, and when to escalate.
 - [Information organization](TOPICS.md#information-organization): naming, grouping and hierarchy that make code and records easy for agents to navigate.
 - [State, concurrency and recovery](TOPICS.md#state-concurrency-and-recovery): memory that outlasts a run, parallel agents and merging, and resuming after failure.
@@ -56,7 +60,9 @@ count against it:
   comparable cost would count against this prediction.
 - Whether delegation, more agents or extra context reduce cost per accepted
   result depends on the task. Consistent savings across task types at equal
-  quality would count against this prediction.
+  quality would count against this prediction. The [human supervision comparison](syntheses/human-supervision.md)
+  qualifies this hypothesis: measured throughput and perceived workload do not
+  establish human time per independently accepted change at equal quality.
 - Rules enforced by the environment hold more reliably than rules stated only
   in prompts. A reproducible adversarial evaluation in which prompt-only rules
   hold as reliably under comparable conditions would count against this
