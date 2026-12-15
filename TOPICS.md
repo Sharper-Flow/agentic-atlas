@@ -2,6 +2,8 @@
 
 These stable slugs organize research, not claims or citations. Link notes to
 the relevant heading and add links to real records here as they arrive.
+Browse [open questions](questions/questions.md), [syntheses](syntheses/syntheses.md),
+and the [glossary](concepts/glossary.md) alongside this map.
 
 ## Context
 
