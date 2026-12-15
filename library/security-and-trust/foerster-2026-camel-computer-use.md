@@ -56,7 +56,7 @@ Shared by the claims below (sections 3 and 4, appendices D to F).
 - Author's claim, source and locator: single-shot planning "retain[s] up to
   57% of the performance of frontier models while improving performance for
   smaller open-source models by up to 19%" (abstract, section 6).
-- Evidence and conditions: on all tasks with UI-TARS, CaMeL-NOVA reached
+- Evidence and conditions: [evaluation setup](#evaluation-setup). on all tasks with UI-TARS, CaMeL-NOVA reached
   29.0% (107 of 369, counting 30 tasks OSWorld scores as success by
   default) against 24.4% for UI-TARS alone (table 1). On a 60-task set,
   NOVA's prompting raised UI-TARS from 11 of 60 to 35 of 60 at pass@3 against
@@ -105,7 +105,7 @@ Shared by the claims below (sections 3 and 4, appendices D to F).
   undefended agent, while Fides-NOVA adds 29.6× because it re-invokes the
   planner with the full history at every execution step"; adding
   multi-model consensus raises CaMeL-NOVA to 6.57× (section 4, appendix F).
-- Evidence and conditions: Fides-NOVA reached comparable utility (33.3%
+- Evidence and conditions: [evaluation setup](#evaluation-setup). Fides-NOVA reached comparable utility (33.3%
   pass@1, 66.7% pass@5 on the 60-task set).
 - Source quality and rationale: limited; token multiples, not dollars.
 - Independent reproduction: unknown.

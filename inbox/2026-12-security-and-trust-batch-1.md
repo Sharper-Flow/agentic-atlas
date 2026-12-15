@@ -11,6 +11,10 @@
   untrusted content holds, or whether an agent games its own checks, with
   counterevidence included deliberately. Guidance, catalogues, incident
   reports and news are deferred below.
+- Overlap with main: the Advance threat-model research record on main
+  summarizes EvilGenie and Gomez secondhand; those two records link to it
+  as the same studies, not independent evidence. Its incident accounts
+  (TrustFall, GitSpawn, s1ngularity, MCPoison) remain deferred here.
 
 ## Dispositions
 

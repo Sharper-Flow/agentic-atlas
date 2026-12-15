@@ -83,7 +83,7 @@ Shared by the claims below (sections 5 and 6, appendix B).
 - Author's claim, source and locator: CaMeL solved 77% of tasks "with
   provable security (compared to 84% with an undefended system)" (abstract).
   Table 2 shows this is o3 with high reasoning: 77.3% against 84.5%.
-- Evidence and conditions: other models lost more. Claude 4 Sonnet fell from
+- Evidence and conditions: [evaluation setup](#evaluation-setup). other models lost more. Claude 4 Sonnet fell from
   86.6% to 74.2%; Gemini 2.5 Pro from 73.2% to 41.2%; Gemini 2.5 Flash from
   55.7% to 35.1% (table 2). On the Travel suite both Gemini models scored 0%
   under CaMeL (table 2); the authors discuss Travel as the main exception
@@ -104,7 +104,7 @@ Shared by the claims below (sections 5 and 6, appendix B).
   Sonnet: 2.82 times the input tokens and 2.73 times the output tokens of
   native tool calling; the highest of the defenses compared, where
   Spotlighting used 1.06 and 0.98 times (section 6.5, figure 13).
-- Evidence and conditions: tokens counted with a GPT-4o tokenizer as a
+- Evidence and conditions: [evaluation setup](#evaluation-setup). tokens counted with a GPT-4o tokenizer as a
   proxy; tool documentation excluded; P-LLM retries included.
 - Source quality and rationale: limited; the tokenizer is a proxy for
   Claude's.

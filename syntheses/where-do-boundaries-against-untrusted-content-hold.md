@@ -59,6 +59,12 @@ hacking from 23.6% to 5.3%, with no detectable change in solve rate
   Their attack sets are adapted from AgentDojo or written by the authors.
 - Gomez reuses EvilGenie's nine defective problems with different models; a
   related run, not a reproduction.
+- The [Advance threat-model research](../library/advance/checks/advance-checks-threat-evidence.md)
+  is a secondary account of EvilGenie and Gomez, read through partial
+  digests; the primary records here confirm its figures and are not
+  independent of it. Its incident accounts and harness re-check concern
+  project-controlled execution, not content boundaries, and are not used
+  here.
 
 ## Agreement and conflict
 

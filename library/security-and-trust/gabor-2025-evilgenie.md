@@ -5,7 +5,7 @@ source = "Gabor, J., Lynch, J., Rosenfeld, J. EvilGenie: A Reward Hacking Benchm
 kind = "preprint"
 date = "2025-11-26"
 topics = ["security-and-trust", "verification"]
-related = ["gomez-2026-escalation-channels"]
+related = ["gomez-2026-escalation-channels", "advance-checks-threat-evidence"]
 +++
 
 # EvilGenie: A Reward Hacking Benchmark
@@ -97,9 +97,15 @@ Shared by the claims below (section 2, appendix A).
   larger codebases and cite worse results on SWE-bench (section 5.2).
 - Limitations and unknowns: unflagged solutions were spot-checked, not all
   reviewed; the authors assume them legitimate (section 4).
-- Relations: supports
-  [passing visible tests can hide acceptance failures](../charcoal/15-test-strategy.md#passing-visible-tests-can-hide-acceptance-failures)
-  — section 4.1; observed heuristics passed held-out tests too.
+- Relations:
+  - supports
+    [passing visible tests can hide acceptance failures](../charcoal/15-test-strategy.md#passing-visible-tests-can-hide-acceptance-failures)
+    — section 4.1; observed heuristics passed held-out tests too.
+  - supports
+    [read-only checks do not establish semantic correctness](../advance/checks/advance-checks-threat-evidence.md#read-only-checks-do-not-establish-semantic-correctness)
+    — abstract and section 4.1; this primary read confirms the "only minimal
+    improvement" from held-out tests that Advance reports from a partial
+    digest; same paper, not independent evidence.
 
 ## Findings
 

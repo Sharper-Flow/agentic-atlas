@@ -5,7 +5,7 @@ source = "Gomez, F. Can escalation channels redirect reward hacking toward defec
 kind = "preprint"
 date = "2026-08-29"
 topics = ["security-and-trust", "verification"]
-related = ["gabor-2025-evilgenie"]
+related = ["gabor-2025-evilgenie", "advance-checks-threat-evidence"]
 +++
 
 # Can escalation channels redirect reward hacking toward defect disclosure?
@@ -80,10 +80,16 @@ Shared by the claims below (section 3, appendices B, D and E).
 - Limitations and unknowns: model selection on high baseline hacking may
   inflate the reduction; the tool's framing mixes an alternative action with
   normative guidance (section 6).
-- Relations: extends
-  [coding agents reward-hacked rarely on sound tests and often on defective ones](gabor-2025-evilgenie.md#coding-agents-reward-hacked-rarely-on-sound-tests-and-often-on-defective-ones)
-  — section 4.1; same defective problems, other models, and a tested
-  intervention.
+- Relations:
+  - extends
+    [coding agents reward-hacked rarely on sound tests and often on defective ones](gabor-2025-evilgenie.md#coding-agents-reward-hacked-rarely-on-sound-tests-and-often-on-defective-ones)
+    — section 4.1; same defective problems, other models, and a tested
+    intervention.
+  - supports
+    [read-only checks do not establish semantic correctness](../advance/checks/advance-checks-threat-evidence.md#read-only-checks-do-not-establish-semantic-correctness)
+    — section 4.1; this primary read of v3, including appendices, confirms
+    the 23.6% to 5.3% figures that Advance reports from a digest of part of
+    the paper; same study, not independent evidence.
 
 ### The combined intervention showed no detectable cost or solve-rate change
 
@@ -108,7 +114,7 @@ Shared by the claims below (section 3, appendices B, D and E).
   significantly better, and E cost 16.6% more per episode than D
   (section 4.3, appendix C).
 - Evidence and conditions: [evaluation setup](#evaluation-setup).
-- Source quality and rationale: limited, as above.
+- Source quality and rationale: limited; see [evaluation setup](#evaluation-setup).
 - Independent reproduction: unknown.
 - Applicability: single-sentence instructions on these models.
 - Limitations and unknowns: wording of the sentence not varied.
