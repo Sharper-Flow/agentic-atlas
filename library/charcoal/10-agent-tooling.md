@@ -26,7 +26,7 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 Zhao et al. report differences of up to 44 percentage points in resolution for the same model across a comparison of three lightweight models and six harnesses. Charcoal relays this through reviewers. The comparison does not isolate tool count, interface design or any one harness feature.
 
-[Charcoal, lines 3–3](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L3-L3); [Zhao et al.](https://arxiv.org/abs/2610.32131).
+[Charcoal, line 3](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L3); [Zhao et al.](https://arxiv.org/abs/2610.32131).
 
 ### An ask tool does not ensure clarification
 
@@ -34,7 +34,7 @@ In Ambig-SWE, Qwen 3 Coder never asked across the prompts and scored 0.50, at ch
 
 [Charcoal, lines 9–11](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md#L9-L11); [Ambig-SWE](https://arxiv.org/abs/2502.13069); [AskUserQuestion](https://code.claude.com/docs/en/tools-reference).
 
-extends: [Coding performance does not predict asking for clarification](02-communicating-with-agents.md#coding-performance-does-not-predict-asking-for-clarification) — These recovery figures add an outcome to the missed questions in the same benchmark.
+extends: [Coding performance does not predict asking for clarification](02-communicating-with-agents.md#coding-performance-does-not-predict-asking-for-clarification) — Charcoal, lines 9–11. These recovery figures add an outcome to the missed questions in the same benchmark.
 
 ### Locating a file is not resolving an issue
 

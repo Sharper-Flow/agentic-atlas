@@ -26,7 +26,7 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 Zhang et al. tested Claude Code with Opus 4.6 on 58 Python SWE-bench Verified tasks. Removing the prohibition on unrelated refactoring cut pass rates by 20 points (p = 0.016). It was the only individually significant rule in their ablation and would not survive strict multiple-comparison correction. Random and curated rules both helped by 13.8 points, which the authors read as context priming rather than rule content. Charcoal checked this study's primary text.
 
-[Charcoal, lines 9–9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L9-L9); [Zhang et al.](https://arxiv.org/abs/2604.11088).
+[Charcoal, line 9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L9); [Zhang et al.](https://arxiv.org/abs/2604.11088).
 
 ### Commands should lead to observed results
 
@@ -34,7 +34,7 @@ Charcoal recommends naming actual check commands and requiring observed results 
 
 [Charcoal, lines 10–11](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L10-L11); [Codex](https://developers.openai.com/codex/agent-configuration/agents-md); [Aider](https://aider.chat/docs/llms.html).
 
-extends: [Give a runnable check](01-task-briefs.md#give-a-runnable-check) — Standing controls can require evidence even when the brief already supplies a command.
+extends: [Give a runnable check](01-task-briefs.md#give-a-runnable-check) — Charcoal, lines 10–11. Standing controls can require evidence even when the brief already supplies a command.
 
 ### Instruction counts do not define a safe budget
 
@@ -52,4 +52,4 @@ For local 7–35B coding models, Charcoal proposes fewer, higher-priority rules,
 
 Charcoal found no comparison of the same rule as prose, a hook and a path-scoped instruction, or of these rules on local 7–35B coding models. The individual-rule result comes from one frontier setup. This gap limits transfer; it is not evidence that enforcement and prompts are equally reliable.
 
-[Charcoal, lines 55–55](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L55-L55).
+[Charcoal, line 55](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L55).

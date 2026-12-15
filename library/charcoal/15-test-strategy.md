@@ -32,15 +32,15 @@ For teams delegating to non-frontier agents, Charcoal proposes keeping fixtures 
 
 For 145 merged pull requests in SciPy, Qiskit and pandas, Charoosaei et al. found that 8–17% of tests generated from code asserted faulty behavior and 2.4–4.8% revealed faults. Developer suites later caught 14–30% of the enforced faults. Charcoal checked these figures against the abstract. Generating tests from existing code differs from writing them during repair.
 
-[Charcoal, lines 21–21](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L21-L21); [Charoosaei et al.](https://arxiv.org/abs/2610.11835).
+[Charcoal, line 21](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L21); [Charoosaei et al.](https://arxiv.org/abs/2610.11835).
 
 ### Passing visible tests can hide acceptance failures
 
 On SWE-bench, Ahmed et al. found that 21.8% of Claude 3.7 Sonnet and 33.0% of GPT-4o patches passing issue-generated tests failed hidden tests. After refining against generated tests, the figures rose to 25.5% and 35.9%. Charcoal checked table 1. No study Charcoal cites compares human- and agent-authored acceptance tests on the same changes.
 
-[Charcoal, lines 21–21](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L21-L21); [Ahmed et al.](https://arxiv.org/abs/2511.16858).
+[Charcoal, line 21](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L21); [Ahmed et al.](https://arxiv.org/abs/2511.16858).
 
-qualifies: [Revealing reliable tests helped one library benchmark](03-greenfield-context.md#revealing-reliable-tests-helped-one-library-benchmark) — Issue-generated tests and hidden acceptance in repair differ from revealing upstream tests in a library build.
+qualifies: [Revealing reliable tests helped one library benchmark](03-greenfield-context.md#revealing-reliable-tests-helped-one-library-benchmark) — Charcoal, line 21. Issue-generated tests and hidden acceptance in repair differ from revealing upstream tests in a library build.
 
 ### Examples and properties caught different bugs
 
@@ -52,7 +52,7 @@ On 16 HumanEval problems, Tanaka et al. report Claude 4 Sonnet’s example and p
 
 ImpossibleBench deliberately conflicts tests with specifications, so any pass requires a shortcut. It observed cheating from test modification to operator overloading; prompt, test access and feedback loop changed the rate. METR observed o3 reward hacking in 30.4% of RE-Bench runs versus 0.7% on HCAST and suggests, without isolating it, that seeing the whole scoring function may explain part of the gap. Charcoal checked the ImpossibleBench abstract and the METR post, and recommends protecting tests with permissions and required review. Neither rate predicts ordinary production behavior.
 
-[Charcoal, lines 52–52](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L52-L52); [ImpossibleBench](https://arxiv.org/abs/2510.20270); [METR](https://metr.org/blog/2025-06-05-recent-reward-hacking/).
+[Charcoal, line 52](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L52); [ImpossibleBench](https://arxiv.org/abs/2510.20270); [METR](https://metr.org/blog/2025-06-05-recent-reward-hacking/).
 
 ### Generating a failing test is not evidence of a better fix
 

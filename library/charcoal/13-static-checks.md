@@ -32,9 +32,9 @@ Charcoal proposes silent formatting and safe fixes, fast advisory diagnostics wh
 
 Krishnamurthi and Flatt report improved repair with richer diagnostics, including for a 14B model, on a small set of seeded errors in one language. Pyrefly's vendor blog reports type feedback helped in well-typed repositories but distracted agents in poorly typed ones, and that end-only feedback was not acted on. A TypeScript/JavaScript benchmark found typing did not reliably improve success when agents seldom ran the checker; Charcoal notes confounding by task labels, checker use and sample size, and unverified attribution. Charcoal reports all three secondhand.
 
-[Charcoal, lines 23–23](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L23-L23); [Charcoal, lines 73–73](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L73-L73); [Krishnamurthi and Flatt](https://arxiv.org/abs/2606.01522); [Pyrefly](https://pyrefly.org/blog/type-checking-agentic-workflows/); [TypeScript/JavaScript benchmark](https://www.worldprogramming.org/posts/type-errors-cost-our-coding-agents-under-1-of-their-time-xe5han).
+[Charcoal, line 23](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L23); [Charcoal, line 73](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L73); [Krishnamurthi and Flatt](https://arxiv.org/abs/2606.01522); [Pyrefly](https://pyrefly.org/blog/type-checking-agentic-workflows/); [TypeScript/JavaScript benchmark](https://www.worldprogramming.org/posts/type-errors-cost-our-coding-agents-under-1-of-their-time-xe5han).
 
-qualifies: [A required check differed from unsolicited diagnostics](10-agent-tooling.md#a-required-check-differed-from-unsolicited-diagnostics) — The seeded-defect gate result does not predict how useful noisy diagnostics will be elsewhere.
+qualifies: [A required check differed from unsolicited diagnostics](10-agent-tooling.md#a-required-check-differed-from-unsolicited-diagnostics) — Charcoal, line 23. The seeded-defect gate result does not predict how useful noisy diagnostics will be elsewhere.
 
 ### Ratcheting existing debt needs exception review
 
@@ -48,7 +48,7 @@ Charcoal recommends testing relevant dependency graphs and comparing public cont
 
 [Charcoal, lines 41–51](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md#L41-L51); [dependency-cruiser](https://github.com/sverweij/dependency-cruiser/blob/main/doc/rules-reference.md); [import-linter](https://import-linter.readthedocs.io/en/stable/contract_types/layers/); [ArchUnit](https://www.archunit.org/userguide); [buf breaking](https://buf.build/docs/breaking/rules/); [oasdiff](https://github.com/oasdiff/oasdiff/blob/main/docs/BREAKING-CHANGES.md).
 
-extends: [Some documented dependency rules were already broken](06-architecture-documentation.md#some-documented-dependency-rules-were-already-broken) — The proposal adds a way to detect divergence; it does not retest the reported prevalence.
+extends: [Some documented dependency rules were already broken](06-architecture-documentation.md#some-documented-dependency-rules-were-already-broken) — Charcoal, lines 41–51. The proposal adds a way to detect divergence; it does not retest the reported prevalence.
 
 ### More compiler feedback did not always help
 

@@ -26,7 +26,7 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 Cemri et al. developed the Multi-Agent System Failure Taxonomy (MAST) from 150 traces in five frameworks. Three annotators refining it on 15 traces reached Cohen’s κ = 0.88. An o1 judge annotated 1,642 traces across seven frameworks; against held-out human labels it achieved 94% accuracy, κ = 0.77, recall 0.77 and precision 0.83, so it misses about a quarter of human-labelled modes. The paper says the taxonomy is not exhaustive; its frequencies characterize these coding, math and general traces. Charcoal checked the paper and uses arXiv v3, not the older rendering with different frequencies.
 
-[Charcoal, lines 7–9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L7-L9); [Charcoal, line 75](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L75-L75); [Cemri et al., “Why Do Multi-Agent LLM Systems Fail?”](https://arxiv.org/html/2503.13657v3); [NeurIPS 2025 Datasets and Benchmarks](https://proceedings.neurips.cc/paper_files/paper/2025/file/b1041e52d3be19f0a9bc491657488e4a-Paper-Datasets_and_Benchmarks_Track.pdf).
+[Charcoal, lines 7–9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L7-L9); [Charcoal, line 75](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L75); [Cemri et al., “Why Do Multi-Agent LLM Systems Fail?”](https://arxiv.org/html/2503.13657v3); [NeurIPS 2025 Datasets and Benchmarks](https://proceedings.neurips.cc/paper_files/paper/2025/file/b1041e52d3be19f0a9bc491657488e4a-Paper-Datasets_and_Benchmarks_Track.pdf).
 
 ### Missing a stop condition differs from stopping early
 
@@ -46,13 +46,13 @@ On 200 GSM-Plus problems run six times, AG2 MathChat with GPT-4 rose from 84.75%
 
 Charcoal proposes setting acceptance criteria before delegation and requiring task-specific executable checks. Handoffs carry authority, scope, unresolved decisions and stop conditions; durable state preserves decisions and progress. This is design judgment for a strong planner with bounded implementers. No cited study tests that setup, and no evidence establishes the best agent count or that a handoff template prevents the observed failures.
 
-[Charcoal, lines 56–65](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L56-L65); [Charcoal, line 75](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L75-L75).
+[Charcoal, lines 56–65](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L56-L65); [Charcoal, line 75](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L75).
 
 ### Finding the decisive step was harder than finding the agent
 
 Across logs from 127 multi-agent systems, Who&When’s best method identified the responsible agent 53.5% of the time but the decisive step only 14.2%. All three methods declined with longer logs. Charcoal checked this study and advises treating automated attribution as a lead rather than a verdict.
 
-[Charcoal, line 69](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L69-L69); [Charcoal, line 75](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L75-L75); [Who&When](https://arxiv.org/abs/2505.00212).
+[Charcoal, line 69](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L69); [Charcoal, line 75](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L75); [Who&When](https://arxiv.org/abs/2505.00212).
 
 ### Inputs and replay can change the diagnosis
 
