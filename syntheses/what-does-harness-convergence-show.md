@@ -14,7 +14,8 @@ embeddings, most loaded skill bodies only on demand, and several large ones
 shipped no OS-level isolation
 ([Barbaste et al.](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#no-studied-harness-imports-an-agent-framework-or-retrieves-code-by-embeddings)).
 That study read code and ran nothing. The one vendor report of large
-multi-agent runs measured output size and passing CI
+multi-agent runs reported output size and passing CI, and one merged change
+with no stated acceptance criteria
 ([Cursor](../library/the-landscape/lin-2026-cursor-scaling-agents.md#cursor-reports-week-long-runs-producing-large-codebases-only-one-result-is-reported-as-merged)),
 and outside checks found the browser ran with glitches
 ([Willison](../library/the-landscape/willison-2026-fastrender-build.md#the-browser-built-and-rendered-pages-with-visible-glitches-after-build-instructions-were-added))
@@ -38,8 +39,9 @@ tests at the commit read
 ## Sources and dependencies
 
 - One source-code study, one vendor blog post, two outside checks of the
-  vendor's output and one source reading. Only the outside checks are
-  independent of the systems' makers, and both concern one artifact.
+  vendor's output and one source reading. Only Cursor's post comes from a
+  studied system's maker; both outside checks concern one artifact, and
+  SIG sells the analysis product it used.
 - The source study was itself written with Claude Code's help and read
   Claude Code from a circulated snapshot, not a release.
 - Main's [Advance harness comparison](../library/advance/harness/comparison.md)
@@ -50,8 +52,9 @@ tests at the commit read
 
 - Isolation: the source study and the Advance comparison independently
   found no OS-level sandbox in OpenCode, on different releases.
-- Output versus acceptance: Cursor reports size and CI; the outside checks
-  report that the browser ran with glitches and was hard to maintain. They
+- Output versus acceptance: Cursor reports size, CI and one merge; the
+  outside checks report that the browser ran with glitches and was hard to
+  maintain. They
   measure different things and do not contradict each other.
 - Documentation versus code: Gas Town's README, changelog and design notes
   disagree with each other and with the wiring about its merge queue.
@@ -66,8 +69,8 @@ tests at the commit read
   measured result against graph or embedding retrieval; it leaves that
   question to studies that measure retrieval outcomes.
 - Inference: claims about a tool's behavior should be checked against its
-  code at a pinned commit, since documentation drifted from wiring in one
-  of the two tools read here.
+  code at a pinned commit, since Gas Town's documentation drifted from its
+  wiring; that is one case, not a measured rate.
 - What would change this: a shared-task comparison of harness designs that
   measures accepted changes and total cost.
 

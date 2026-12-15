@@ -1,14 +1,14 @@
 +++
 id = "heijstek-2026-fastrender-maintainability"
-title = "Quality of FastRender"
-source = "Heijstek, W. (Software Improvement Group). Quality of FastRender. SIG blog, 2026-02-19. https://www.softwareimprovementgroup.com/blog/quality-of-fastrender/"
+title = "We analyzed the code of Cursor's AI-built browser FastRender"
+source = "Heijstek, W. (Software Improvement Group). We analyzed the code of Cursor's AI-built browser FastRender. SIG blog, 2026-02-19. https://www.softwareimprovementgroup.com/blog/quality-of-fastrender/"
 kind = "vendor report"
 date = "2026-02-19"
 topics = ["the-landscape"]
 related = ["lin-2026-cursor-scaling-agents"]
 +++
 
-# Quality of FastRender (Software Improvement Group)
+# FastRender's maintainability (Software Improvement Group)
 
 ## Scope and currency
 
@@ -43,8 +43,11 @@ related = ["lin-2026-cursor-scaling-agents"]
 - Applicability: the code's maintainability as SIG's model measures it, not
   whether the browser works.
 - Limitations and unknowns: the snapshot and the share of vendored or
-  generated code are unknown; the size differs from Cursor's figure of over
-  a million lines, probably a later snapshot.
+  generated code are unknown. The size differs from the blog post's figure
+  of over a million lines but matches the "3M+ lines" that Cursor's CEO
+  posted, as quoted by
+  [The Register](https://www.theregister.com/2026/01/26/cursor_opinion/);
+  SIG does not say whether it measured that count.
 - Relations: qualifies
   [Cursor reports week-long runs producing large codebases](lin-2026-cursor-scaling-agents.md#cursor-reports-week-long-runs-producing-large-codebases-only-one-result-is-reported-as-merged)
   — a measured maintainability rating of the same codebase, which the

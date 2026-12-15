@@ -13,6 +13,7 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - First-hand cases: [workflow store](../experiences/advance-workflow-store.md), [archive state disagreement](../experiences/advance-archive-state.md), [parallel migration](../experiences/concord-parallel-migration.md), [Advance to Concord](../experiences/advance-to-concord.md).
 - First-hand case: [OpenCode host tuning across a major upgrade](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lesson: [one writer per fact](../lessons/one-writer-per-fact.md).
+- Source reading: [Gas Town's merge queue](../library/the-landscape/gastown-2026-source-reading.md) is documented as batch-then-bisect, but at the pinned commit branches merge one at a time.
 
 ## Restart with a fresh context
 

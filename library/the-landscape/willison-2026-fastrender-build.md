@@ -16,8 +16,10 @@ related = ["lin-2026-cursor-scaling-agents"]
 - Last checked: 2026-12-15, through a fetch tool that returns a
   model-written summary; the quotations below were returned verbatim by
   that tool.
-- Publication status: personal blog; not peer reviewed. The author is an
-  independent developer with no stated interest in Cursor.
+- Publication status: personal link-blog post; not peer reviewed. The
+  author is an independent developer; the post states no interest in
+  Cursor. A 23 January update links his recorded interview with Cursor's
+  Wilson Lin.
 - Version and environment: the FastRender repository as of about
   2026-01-19, built on macOS with
   `cargo run --release --features browser_ui --bin browser`.
@@ -33,8 +35,9 @@ related = ["lin-2026-cursor-scaling-agents"]
   instructions in the repo"; after instructions were added, the build gave
   "a working browser window", with "very obvious rendering glitches" but
   pages that were "legible and look mostly correct".
-- Evidence and conditions: one build and a few pages viewed by one person;
-  no conformance tests.
+- Evidence and conditions: one build on macOS and screenshots of two pages
+  (google.com and the author's own site) by one person; no conformance
+  tests.
 - Source quality and rationale: limited; a single informal check, but by an
   outside party.
 - Independent reproduction: unknown.

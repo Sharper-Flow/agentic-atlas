@@ -16,6 +16,10 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 
 - [Evaluating Goal Drift](../library/arike-2025-goal-drift.md): every model drifted under adversarial messages to some degree; a reinforced system prompt reduced it.
 
+## Isolation in shipped harnesses
+
+- [Eleven harnesses read at source](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#os-level-isolation-is-a-choice-and-several-large-harnesses-ship-none): OpenCode and Pi ship no OS-level sandbox at the July 2026 pins; a source reading, not an adversarial test.
+
 ## Advance v2 (December 2026)
 
 Start the batch at [Advance v2 intake](../inbox/advance-v2.md).

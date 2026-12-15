@@ -59,17 +59,23 @@ evaluation. Cursor sells the product the experiments promote.
   +266K/-193K edits" and "still needs careful review, but was passing our CI
   and early checks"; a Rust video-rendering rewrite "25x faster", of which
   "This code was merged and will be in production soon" ("Running for
-  weeks").
+  weeks"). Three further projects are listed as "still running" with
+  commit and line counts only: a Java LSP (550K lines), a Windows 7
+  emulator (1.2M lines) and Excel (1.6M lines).
 - Evidence and conditions: output size and CI status are reported;
-  acceptance by review is reported only for the rendering change.
+  acceptance by merge is reported only for the rendering change, and no
+  acceptance criteria are stated for it.
 - Source quality and rationale: limited; size is not quality, and the
   browser's correctness is not assessed in the post.
-- Independent reproduction: an outside reader built and ran the browser
-  after build instructions were added
-  ([Willison](willison-2026-fastrender-build.md#the-browser-built-and-rendered-pages-with-visible-glitches-after-build-instructions-were-added)),
-  and a vendor's static analysis rated it among the least maintainable
+- Independent reproduction: unknown; no one is reported to have repeated
+  the multi-agent runs. The browser's source is public (available), and an
+  outside reader built and ran it after build instructions were added
+  (functional, with glitches;
+  [Willison](willison-2026-fastrender-build.md#the-browser-built-and-rendered-pages-with-visible-glitches-after-build-instructions-were-added)).
+  A vendor's static analysis rated the code among the least maintainable
   systems it sees
   ([SIG](heijstek-2026-fastrender-maintainability.md#static-analysis-rated-fastrender-13-of-5-stars-for-maintainability)).
+  Neither check reproduces the run.
 - Applicability: experiments, which Cursor presents as such.
 - Limitations and unknowns: tokens and cost are described only as
   "trillions of tokens"; human effort is not reported.

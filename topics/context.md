@@ -30,6 +30,7 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
 - [Tool server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - Source reading: [OpenCode v2.5.1 tool placement and compaction](../library/opencode-v2-5-1-source.md).
+- Source study: [eleven harnesses at July 2026 pins](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md) load skill bodies on demand, compact at a threshold and retrieve code without embeddings; it read code and measured no outcome.
 - Lesson: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md).
 
 ## What survives a handoff or compaction?

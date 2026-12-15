@@ -185,12 +185,14 @@ Copy this form into the register; replace prompts with supported details.
   [Context](../TOPICS.md#context)
 - Status: open.
 - Evidence: the [landscape synthesis](../syntheses/what-does-harness-convergence-show.md).
-  Eleven harnesses share designs such as no agent framework, no embedding
-  retrieval over code and on-demand skill loading
-  ([Barbaste et al.](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#no-studied-harness-imports-an-agent-framework-or-retrieves-code-by-embeddings)),
-  but the study ran nothing and records imitation between vendors. Vendor
-  reports of large multi-agent runs measure output size and CI, not accepted
-  changes
+  At July 2026 pins, none of eleven harnesses used an agent framework or
+  embedding retrieval over code, and 8 of the 9 with skills loaded skill
+  bodies on demand
+  ([Barbaste et al.](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#no-studied-harness-imports-an-agent-framework-or-retrieves-code-by-embeddings);
+  [skills](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#skill-bodies-load-on-demand-and-some-harnesses-activate-skills-by-path)),
+  but the study ran nothing and records imitation between vendors. The one
+  curated vendor report of large multi-agent runs gives output size and CI
+  status, and one merged change without stated acceptance criteria
   ([Cursor](../library/the-landscape/lin-2026-cursor-scaling-agents.md#cursor-reports-week-long-runs-producing-large-codebases-only-one-result-is-reported-as-merged)).
   No curated source compares the shared designs with alternatives on
   outcomes; that is missing evidence, not a negative result.

@@ -37,7 +37,7 @@
 - [Lin (Cursor), "Scaling long-running autonomous coding"](https://cursor.com/blog/scaling-agents):
   curated as [lin-2026-cursor-scaling-agents](../library/the-landscape/lin-2026-cursor-scaling-agents.md).
   A vendor self-report; graded limited.
-- [Heijstek (SIG), "Quality of FastRender"](https://www.softwareimprovementgroup.com/blog/quality-of-fastrender/):
+- [Heijstek (SIG), "We analyzed the code of Cursor's AI-built browser FastRender"](https://www.softwareimprovementgroup.com/blog/quality-of-fastrender/):
   curated as [heijstek-2026-fastrender-maintainability](../library/the-landscape/heijstek-2026-fastrender-maintainability.md).
   Counterevidence on the Cursor browser's quality; a vendor promoting its
   own analysis product.
