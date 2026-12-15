@@ -22,7 +22,7 @@ Topics: [Decision governance](../../TOPICS.md#decision-governance), [Context](..
 
 ### Choosing a transport left a second question open
 
-Charcoal’s report traces a decision to use typed MCP rather than a CLI. The research also discussed small interfaces and deferred definitions, yet the earlier build review found no explicit tool-count or context budget choice. The authors infer evidence reached one decision but not its neighbor. The engine-form decision now requires a plan adding tools to state their count and loaded size; that plan-time rule does not raise the concern during a session. The merged install now recommends OpenCode’s default Code Mode, whose context cost is unmeasured. This case does not establish that a different presentation would have changed the result.
+Charcoal’s report traces a decision to use typed MCP rather than a CLI. The research also discussed small interfaces and deferred definitions, yet the earlier build review found no explicit tool-count or context budget choice. The authors infer evidence reached one decision but not its neighbor. The engine-form decision now requires a plan adding tools to state their count and loaded size; that plan-time rule does not raise the concern during a session, and it covers only tools, not other always-loaded context such as skill text or instruction files. The merged install now recommends OpenCode’s default Code Mode, whose context cost is unmeasured. This case does not establish that a different presentation would have changed the result.
 
 [Charcoal, lines 11–35](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/concern-and-evidence-linkage.md#L11-L35); [Charcoal, lines 102–106](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/concern-and-evidence-linkage.md#L102-L106); [merged install](https://github.com/Sharper-Flow/charcoal/blob/e59dd5e5da064952d2c5b27060faa9045355a660/INSTALL.md#L51-L53).
 
@@ -42,7 +42,7 @@ Charcoal compares adding one baseline concern, assigning reading by phase, match
 
 ### Match a versioned finding before committing to a design
 
-The proposed pilot pairs baseline review with subject-specific concerns. For an agent-facing interface, compare at least two surfaces on count, exposed size and deferral. Preserve the finding reference, limits and reason separately from the user’s answer. Revalidate changed evidence rather than silently replacing decisions. A missing match does not establish no risk.
+The proposed pilot pairs baseline review with subject-specific concerns. For an agent-facing interface, compare at least two surfaces on count, exposed size and deferral, distinguishing estimates from measurements and missing evidence from inapplicability, without a universal token budget. A subject-specific concern follows the same disposition rules as a baseline concern: an open concern blocks confirmation until it has a disposition. The end-of-session review remains a backstop, not the first time a known concern is raised. Preserve the finding reference, limits and reason separately from the user’s answer. Revalidate changed evidence rather than silently replacing decisions. A missing match does not establish no risk.
 
 [Charcoal, lines 63–89](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/concern-and-evidence-linkage.md#L63-L89).
 

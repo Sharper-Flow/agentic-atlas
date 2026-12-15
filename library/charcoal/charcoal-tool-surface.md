@@ -42,12 +42,14 @@ qualifies: [Expose a small task-shaped surface](10-agent-tooling.md#expose-a-sma
 
 ### Changing transport moves costs and checks
 
-Charcoal compares typed MCP, a command line and a hybrid over the same engine. A CLI avoids loading MCP definitions but requires argument checks and shell access. A hybrid adds another surface to maintain. The author argues the engine must enforce its rules in all cases. This design analysis is not a measured comparison of acceptance rates.
+Charcoal compares typed MCP, a command line and a hybrid over the same engine. A CLI avoids loading MCP definitions but requires argument checks and shell access. A hybrid adds another surface to maintain. The author argues the engine must enforce its rules in all cases, because skills alone cannot. No route removes the risk that an agent with shell or file access reaches state outside the intended tool route; a hybrid adds a route rather than closing one. The report adds that returning JSON in text content after the `Completed.` incident does not show the model can no longer go around the host, and that Charcoal registers no hook on the agent’s other tools. This design analysis is not a measured comparison of acceptance rates or of bypass resistance.
 
-[Charcoal, lines 69–89](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/charcoal-tool-surface.md#L69-L89).
+[Charcoal, lines 60–67](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/charcoal-tool-surface.md#L60-L67); [Charcoal, lines 69–89](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/charcoal-tool-surface.md#L69-L89).
 
 ### Three effect families trade permission granularity for fewer tools
 
-The report proposes read-only subject operations, state changes through record, and a separate output flow. Grouping cleanup and abandonment with routine writes loses a dedicated permission boundary. Selection accuracy, schema size and Code Mode cost were unmeasured. This report describes a proposal, not an approval or a before-and-after experiment.
+The report proposes read-only subject operations, state changes through record, and a separate output flow. Grouping cleanup and abandonment with routine writes loses a dedicated permission boundary. Selection accuracy, schema size and Code Mode cost were unmeasured. This report describes a proposal, not an approval or a before-and-after experiment; the author calls it their decision, not an operator approval or enacted law change.
 
-[Charcoal, lines 91–132](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/charcoal-tool-surface.md#L91-L132).
+The author locates the missed check in two places: Charcoal’s law for this engine’s surface, and the general design methods that shaped the plan. The report proposes that each tool cover one effect family, that a plan adding tools state their count and loaded size, and that a host run measure both OpenCode modes before the Code Mode setting is chosen. The report itself amends no law.
+
+[Charcoal, lines 3–6](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/charcoal-tool-surface.md#L3-L6); [Charcoal, lines 21–29](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/charcoal-tool-surface.md#L21-L29); [Charcoal, lines 91–132](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/charcoal-tool-surface.md#L91-L132).

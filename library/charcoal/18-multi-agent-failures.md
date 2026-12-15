@@ -24,7 +24,7 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 ### A taxonomy describes the traces used to build it
 
-Cemri et al. developed the Multi-Agent System Failure Taxonomy (MAST) from 150 traces in five frameworks. Three annotators refining it on 15 traces reached Cohen’s κ = 0.88. An o1 judge annotated 1,642 traces across seven frameworks; against held-out human labels it achieved 94% accuracy, κ = 0.77, recall 0.77 and precision 0.83, so it misses about a quarter of human-labelled modes. The paper says the taxonomy is not exhaustive; its frequencies characterize these coding, math and general traces. Charcoal checked the paper and uses arXiv v3, not the older rendering with different frequencies.
+Cemri et al. developed the Multi-Agent System Failure Taxonomy (MAST) from 150 traces in five frameworks. Three annotators refining it on 15 traces reached Cohen’s κ = 0.88. An o1 judge annotated 1,642 traces across seven frameworks; against held-out human labels it achieved 94% accuracy, κ = 0.77, recall 0.77 and precision 0.83, so it misses about a quarter of human-labelled modes. The traces used GPT-4-series, Claude, Qwen and CodeLlama models. The paper says the taxonomy is not exhaustive; its frequencies characterize these coding, math and general traces. Charcoal checked the paper and uses arXiv v3 (26 October 2025). An older ar5iv rendering reports different frequencies, such as 11.65% rather than 6.8% for failing to ask for clarification, so the versions should not be combined.
 
 [Charcoal, lines 7–9](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L7-L9); [Charcoal, line 75](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L75); [Cemri et al., “Why Do Multi-Agent LLM Systems Fail?”](https://arxiv.org/html/2503.13657v3); [NeurIPS 2025 Datasets and Benchmarks](https://proceedings.neurips.cc/paper_files/paper/2025/file/b1041e52d3be19f0a9bc491657488e4a-Paper-Datasets_and_Benchmarks_Track.pdf).
 
@@ -38,9 +38,15 @@ extends: [Agent termination failures do not measure missing rollout plans](07-pl
 
 ### Prompts and review cycles had mixed effects
 
-On 200 GSM-Plus problems run six times, AG2 MathChat with GPT-4 rose from 84.75% to 89.75% accuracy with a prompt adding a verification section. A topology change reached 85.50%, not significant (p = 0.4); both interventions were significant for GPT-4o (p = 0.03). In ChatDev, role prompts took a custom 32-task programming result from 25.0% to 34.4%; a cyclic topology with a review-completion gate reached 40.6%. HumanEval moved from 89.6% to 90.3% and 91.5%. The authors call these effects modest and variable, and the topology bundled changes.
+On 200 GSM-Plus problems run six times, AG2 MathChat with GPT-4 rose from 84.75% to 89.75% accuracy with a prompt adding a verification section. A topology change reached 85.50%, not significant (p = 0.4); both interventions were significant for GPT-4o (p = 0.03). In ChatDev, role prompts took a custom 32-task programming result from 25.0% to 34.4%; a cyclic topology with a review-completion gate reached 40.6%. HumanEval moved from 89.6% to 90.3% and 91.5%. The authors call these effects modest and variable, and the topology bundled changes. They name stronger verification, explicit communication protocols, uncertainty handling and memory or state management as structural needs.
 
 [Charcoal, lines 39–41](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L39-L41); [Appendix H](https://arxiv.org/html/2503.13657v3).
+
+### Compiling and passing review did not verify behavior
+
+Charcoal cites a MAST example in which a ChatDev chess program compiled and passed review but had runtime bugs, because nothing checked it against the game’s rules. Charcoal concludes that compiling is not an oracle and that a clear prompt or an extra verifier role is not enough: a system must carry decisions between agents and check the actual outcome. It also judges that more agents, a verifier role or an elaborate topology do not fix a specification problem. The example is a single illustrative trace, not a measured rate.
+
+[Charcoal, line 3](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L3); [Charcoal, line 54](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L54); [Charcoal, line 64](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L64); [MAST](https://arxiv.org/html/2503.13657v3).
 
 ### Define acceptance before delegation
 
@@ -50,7 +56,7 @@ Charcoal proposes setting acceptance criteria before delegation and requiring ta
 
 ### Finding the decisive step was harder than finding the agent
 
-Across logs from 127 multi-agent systems, Who&When’s best method identified the responsible agent 53.5% of the time but the decisive step only 14.2%. All three methods declined with longer logs. Charcoal checked this study and advises treating automated attribution as a lead rather than a verdict.
+Across logs from 127 multi-agent systems, Who&When’s best method identified the responsible agent 53.5% of the time (51–55% across settings) but the decisive step only 14.2%. All three methods declined with longer logs. Charcoal checked this study and advises treating automated attribution as a lead rather than a verdict.
 
 [Charcoal, line 69](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L69); [Charcoal, line 75](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md#L75); [Who&When](https://arxiv.org/abs/2505.00212).
 

@@ -12,9 +12,10 @@ literature search. Charcoal does not supply a systematic search protocol.
 ## Knowledge changes
 
 The batch adds evidence on what survives compression and what a passing test
-means. [Compaction summaries dropped process constraints](../library/charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements)
+means. In one model-judged study of 44 Claude Code sessions,
+[compaction summaries dropped process constraints](../library/charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements)
 more often than feature requirements. [Test provenance mattered](../library/charcoal/03-greenfield-context.md#revealing-reliable-tests-helped-one-library-benchmark)
-in the reported repair experiment.
+in one reviewer-reported repair experiment.
 [Feedback and acceptance](../syntheses/feedback-and-acceptance.md) separates
 repair from proof and adds evidence to the [open verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated).
 The existing glossary distinguishes the harness, independent verification and

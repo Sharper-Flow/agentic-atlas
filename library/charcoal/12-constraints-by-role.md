@@ -36,9 +36,9 @@ Onagh and Nayebi report fewer hidden-test failures and invariant violations with
 
 ### A summary can lose the force of a constraint
 
-Sun et al. report that a summary can retain the topic of a blocker but omit its status, authority, fallback or owner. DevIntent reports hidden violations among solutions passing stated tests. These reviewer reports motivate carrying failure semantics, retry limits, compatibility and permitted changes into local checks. They do not quantify protection from a given handoff format.
+Sun et al. report that a summary can retain the topic of a blocker but omit its status, authority, fallback or owner. DevIntent reports substantial hidden-constraint violations among solutions passing stated tests, and Irion et al. report that tools lack awareness of infrastructure and organizational constraints. These reviewer reports motivate carrying failure semantics, retry limits, compatibility and permitted changes into local checks. Charcoal judges that functional tests alone do not prove intent adherence and would keep a separate architecture or compliance check. The reports do not quantify protection from a given handoff format.
 
-[Charcoal, lines 29–35](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/12-constraints-by-role.md#L29-L35); [Sun et al.](https://arxiv.org/abs/2608.24569); [DevIntent](https://arxiv.org/abs/2608.07614).
+[Charcoal, lines 29–35](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/12-constraints-by-role.md#L29-L35); [Sun et al.](https://arxiv.org/abs/2608.24569); [DevIntent](https://arxiv.org/abs/2608.07614); [Irion et al.](https://arxiv.org/abs/2605.04973).
 
 ### Translate the chosen design into a bounded assignment
 

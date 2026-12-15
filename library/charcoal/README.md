@@ -27,7 +27,7 @@ Topics: [Context](../../TOPICS.md#context), [Intent](../../TOPICS.md#intent), [T
 - **Carry work across boundaries:** [compaction](16-session-compaction.md), [multi-agent failures](18-multi-agent-failures.md).
 - **Inspect the separate technical reports:** [tool surface](charcoal-tool-surface.md), [getting evidence to decisions](concern-and-evidence-linkage.md), [OpenCode hook experiment](opencode-v2-tool-hook.md).
 
-Use the [source register](sources.md) to distinguish what Charcoal read from what reviewers reported.
+Use the [source register](sources.md) to distinguish what Charcoal read from what reviewers reported. For an Atlas comparison of feedback, passing checks and accepted results across these reports, see [feedback and acceptance](../../syntheses/feedback-and-acceptance.md).
 
 ## Evidence
 
@@ -35,7 +35,7 @@ Use the [source register](sources.md) to distinguish what Charcoal read from wha
 
 Charcoal recommends giving agents an observable outcome, binding constraints and fast executable feedback. Keep a short map in always-loaded context and fetch detail on demand. Include what the repository cannot supply: intent, invariants, consumers, failed attempts and risk boundaries. Settle a constraint before the first choice it could invalidate. These are recommendations, not a controlled comparison of prompt lengths.
 
-[Charcoal, lines 47–57](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/README.md#L47-L57).
+[Charcoal, line 3](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/README.md#L3); [lines 47–57](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/README.md#L47-L57).
 
 extends: [Put mandatory constraints in mechanisms and a map at the root](05-repository-structure.md#put-mandatory-constraints-in-mechanisms-and-a-map-at-the-root) — The index applies the same division to assignments and decisions, not only repository files.
 

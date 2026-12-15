@@ -76,6 +76,8 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 ## Verification
 
 `verification` — How are results independently checked and escalated?
+See the [feedback and acceptance synthesis](syntheses/feedback-and-acceptance.md)
+and the [open question](questions/questions.md#how-are-results-independently-checked-and-escalated).
 
 - [Task briefs: name the outcome and its proof](library/charcoal/01-task-briefs.md)
 - [Architecture documentation: explain where to change and what must remain true](library/charcoal/06-architecture-documentation.md)
@@ -120,6 +122,7 @@ See [ParallelPilot](library/human-supervision/long-parallelpilot.md),
 ## Cost and models
 
 `cost-and-models` — How do budgets, model choice and system design interact?
+See [accepted outcomes versus passing checks](syntheses/feedback-and-acceptance.md#count-accepted-outcomes-not-just-passing-checks).
 
 - [Task briefs: name the outcome and its proof](library/charcoal/01-task-briefs.md)
 - [Greenfield context: what to specify before the first slice](library/charcoal/03-greenfield-context.md)

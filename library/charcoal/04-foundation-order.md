@@ -24,15 +24,15 @@ See [Charcoal’s verification tiers](sources.md). Shared evidence is not indepe
 
 ### Order decisions by dependency
 
-Charcoal proposes starting with product intent and hard limits, refining domain meaning with acceptance examples, and establishing writers and consumers before others depend on shared contracts. Record consequential decisions when made and plan detection, rollout and recovery before release. This is a proposed sequence of dependencies, not an experimentally established order of documents.
+Charcoal proposes starting with product intent and hard limits, refining domain meaning with acceptance examples, and establishing writers and consumers before others depend on shared contracts. Build a walking skeleton with exact setup and check commands early enough for the check loop to guide development. Record consequential decisions when made and plan detection, rollout and recovery before release. This is a proposed sequence of dependencies, not an experimentally established order of documents.
 
 [Charcoal, lines 3–13](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/04-foundation-order.md#L3-L13).
 
 ### Some constraints can shape the first slice
 
-Charcoal names counterexamples to a rigid “build first, decide later” rule. With persistent customer data, retention, deletion and undelete choices can constrain schemas before any feature ships. Shared data needs a writer and owner; live migrations may require old and new clients to coexist. Tenant isolation, authorization and external service limits can also determine the first viable slice. Charcoal limits two cases: a project without persistent customer data need not design undeletion before its first slice, and a repository without users need not adopt a multi-release migration routine. Storage, tenancy, authorization and public APIs can be hard to reverse in a particular project, not universally. Charcoal draws on operational examples, not measured agent rework costs.
+Charcoal names counterexamples to a rigid “build first, decide later” rule. With persistent customer data, retention, deletion and undelete choices can constrain schemas before any feature ships; Google SRE, reviewer-reported, describes soft deletion with an undeletion interface and reports that most account-hijack deletion incidents surface within 60 days. Shared data needs a writer and owner; live migrations may require old and new clients to coexist. Tenant isolation, authorization and external service limits can also determine the first viable slice. Charcoal limits two cases: a project without persistent customer data need not design undeletion before its first slice, and a repository without users need not adopt a multi-release migration routine. Storage, tenancy, authorization and public APIs can be hard to reverse in a particular project, not universally. Charcoal draws on operational examples, not measured agent rework costs.
 
-[Charcoal, lines 17–25](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/04-foundation-order.md#L17-L25).
+[Charcoal, lines 17–25](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/04-foundation-order.md#L17-L25); [Google SRE data integrity](https://sre.google/sre-book/data-integrity/).
 
 qualifies: [Defer speculative detail, not binding constraints](03-greenfield-context.md#defer-speculative-detail-not-binding-constraints) — Charcoal lines 17–25; if storage or access decisions foreclose recovery, treating them as reversible implementation details is unsafe.
 
