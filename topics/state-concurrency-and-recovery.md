@@ -2,7 +2,7 @@
 
 [Subject map](../TOPICS.md#state-concurrency-and-recovery) — How does work persist, run in parallel and resume?
 
-For an uncertain write, compare the [MCP error contract](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors) with the [recovery proposal](../patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry). The proposal is not an observed retry guarantee.
+For an uncertain write, compare the [MCP error contract](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors) with the [recovery proposal](../patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry). The contract separates two error channels but does not establish whether a failed write took effect; the proposal, not an observed result, says to reconcile state before any retry.
 
 ## Preserve and coordinate state
 

@@ -6,7 +6,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 
 ## Delegation and operator effort
 
-- First-hand case: [delegation cutoff and coordination cost](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope). This case is distinct from the evidence gap in the supervision comparison.
+- First-hand case: [delegation cutoff and coordination cost](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope). One workflow replaced a line-count rule with a scope test. The report does not say how much time, if any, that saved.
 - Lesson: [count operator work](../lessons/count-operator-work.md).
 - First-hand case: [registry cost](../experiences/concord-registry-cost.md).
 - Research: [cross-model review cost and regressions](../library/code-review/xiang-2026-cross-model-code-review.md).

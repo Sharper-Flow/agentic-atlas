@@ -12,17 +12,20 @@ Start with the [comparison of repository context files](../syntheses/do-reposito
 - [Select rules for standing attention](../library/charcoal/09-agent-rules.md)
 - [Separate plans from durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [Charcoal's guide to coding context](../library/charcoal/README.md)
+- [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
 
-## How does context quality change with loading and length?
+## Where does longer context stop helping?
+
+- [Lost in the Middle](../library/liu-2024-lost-in-the-middle.md) reports lower performance when relevant information sits in the middle of a long input.
+- [Context Rot](../library/hong-2025-context-rot.md) reports uneven degradation as input length grows, but no notable needle-position effect on one task.
+- [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md) proposes context failure modes and hypothesizes context inertia in long-running agents.
+
+## How should context be judged and loaded?
 
 - [CAFE(S) context quality](../library/houck-2026-cafes-context-quality.md) and [Charcoal's discussion](../library/charcoal/17-context-quality-cafes.md)
-- [Lost in the Middle](../library/liu-2024-lost-in-the-middle.md)
-- [Context Rot](../library/hong-2025-context-rot.md)
 - [Meta's precomputed context files](../library/ganeriwal-2026-meta-precomputed-context-files.md)
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
-- [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
 - [Tool server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
-- [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
 
 ## What survives a handoff or compaction?
 
