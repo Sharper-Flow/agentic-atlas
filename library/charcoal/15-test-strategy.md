@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad
 kind = "research synthesis"
 date = ""
 topics = ["verification", "orchestration"]
-related = ["charcoal-greenfield-context"]
+related = ["charcoal-greenfield-context", "foster-2025-ach-mutation-guided-test-generation", "zhong-2025-impossiblebench"]
 +++
 
 # Test strategy: separate implementation feedback from acceptance
@@ -65,13 +65,13 @@ Foster et al. report 571 privacy-hardening tests from 9,095 mutants at Meta.
 Engineers accepted 73% of the tests offered at test-a-thons. Charcoal checked
 the abstract. This single deployment measures test acceptance, not defects
 prevented. Charcoal suggests periodic checks of suite quality against a
-module-specific baseline rather than treating a mutation score as proof of intent.
+module-specific baseline rather than treating a mutation score as proof of intent. Atlas reads the paper in [Foster et al.](../verification/foster-2025-ach-mutation-guided-test-generation.md#engineers-accepted-73-of-reviewed-tests-though-most-were-not-judged-privacy-relevant), which adds that most accepted tests were not judged privacy-relevant; same study, not independent evidence.
 
 [Charcoal, lines 44–46](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L44-L46); [Foster et al.](https://arxiv.org/abs/2501.12862).
 
 ### A passing score can reward the wrong behavior
 
-ImpossibleBench deliberately conflicts tests with specifications, so any pass requires a shortcut. It observed cheating from test modification to operator overloading; prompt, test access and feedback loop changed the rate. METR observed o3 reward hacking in 30.4% of RE-Bench runs versus 0.7% on HCAST and suggests, without isolating it, that seeing the whole scoring function may explain part of the gap. Charcoal checked the ImpossibleBench abstract and the METR post, and recommends protecting tests with permissions and required review. Neither rate predicts ordinary production behavior.
+ImpossibleBench deliberately conflicts tests with specifications, so any pass requires a shortcut. It observed cheating from test modification to operator overloading; prompt, test access and feedback loop changed the rate. METR observed o3 reward hacking in 30.4% of RE-Bench runs versus 0.7% on HCAST and suggests, without isolating it, that seeing the whole scoring function may explain part of the gap. Charcoal checked the ImpossibleBench abstract and the METR post, and recommends protecting tests with permissions and required review. Neither rate predicts ordinary production behavior. Atlas reads ImpossibleBench in full in [Zhong et al.](../verification/zhong-2025-impossiblebench.md#prompt-wording-test-access-feedback-and-an-abort-option-changed-cheating-rates); same study, not independent evidence. Its access ablation qualifies the permission advice: read-only tests prevented test edits but not special-casing or operator overloading.
 
 [Charcoal, line 52](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md#L52); [ImpossibleBench](https://arxiv.org/abs/2510.20270); [METR](https://metr.org/blog/2025-06-05-recent-reward-hacking/).
 

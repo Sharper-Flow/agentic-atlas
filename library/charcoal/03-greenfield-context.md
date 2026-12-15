@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad
 kind = "research synthesis"
 date = ""
 topics = ["adoption", "intent", "cost-and-models"]
-related = ["charcoal-architecture-documentation", "gloaguen-2026-evaluating-agents-md", "hong-2025-context-rot", "chen-2026-reqclarifybench", "ding-2026-nl2repo-bench", "tao-2026-execcritic", "sacouto-2026-spec-driven-coding", "jain-2026-harness-cost"]
+related = ["charcoal-architecture-documentation", "gloaguen-2026-evaluating-agents-md", "hong-2025-context-rot", "chen-2026-reqclarifybench", "ding-2026-nl2repo-bench", "tao-2026-execcritic", "sacouto-2026-spec-driven-coding", "jain-2026-harness-cost", "laban-2025-lost-in-multi-turn-conversation"]
 +++
 
 # Greenfield context: what to specify before the first slice
@@ -33,7 +33,7 @@ Charcoal’s unmeasured judgment ranks brief details by the cost of guessing wro
 
 ### Defer speculative detail, not binding constraints
 
-Charcoal’s judgment, worst first, is to defer premature architecture prescriptions, future-phase specifications and speculative scale, market background, exhaustive style rules, framework comparisons and generated layouts. A strict nonfunctional constraint can justify design first; Charcoal asks for its reason beside the prescription. Reviewer reports on persistent early assumptions, irrelevant material in GSM-IC and length effects across 18 models offer indirect support, not a greenfield coding trial. The length effect is Chroma’s [Context Rot result](../hong-2025-context-rot.md#performance-degrades-unevenly-as-input-length-grows-even-on-simple-tasks), which Atlas records from the primary report: retrieval and recall tasks, not multi-step coding, from a vendor with an interest in the result. Unreviewed practitioner posts warn that rigid minimalism can leave out wanted structure.
+Charcoal’s judgment, worst first, is to defer premature architecture prescriptions, future-phase specifications and speculative scale, market background, exhaustive style rules, framework comparisons and generated layouts. A strict nonfunctional constraint can justify design first; Charcoal asks for its reason beside the prescription. Reviewer reports on persistent early assumptions, irrelevant material in GSM-IC and length effects across 18 models offer indirect support, not a greenfield coding trial. The length effect is Chroma’s [Context Rot result](../hong-2025-context-rot.md#performance-degrades-unevenly-as-input-length-grows-even-on-simple-tasks), which Atlas records from the primary report: retrieval and recall tasks, not multi-step coding, from a vendor with an interest in the result. Unreviewed practitioner posts warn that rigid minimalism can leave out wanted structure. The persistent-assumption report is Laban et al., which Atlas reads in full in [a separate record](../intent/laban-2025-lost-in-multi-turn-conversation.md#revealing-a-task-over-several-turns-cut-performance-by-39-on-average-mostly-through-unreliability): a simulated user revealing a task over several turns, not a greenfield brief, so it remains indirect support.
 
 [Charcoal, lines 18–26](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/03-greenfield-context.md#L18-L26); [Laban et al.](https://arxiv.org/abs/2505.06120); [Shi et al.](https://proceedings.mlr.press/v202/shi23a/shi23a.pdf); [Chroma](https://www.trychroma.com/research/context-rot).
 
