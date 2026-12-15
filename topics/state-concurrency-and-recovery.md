@@ -44,7 +44,7 @@ and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
 
 Read with [Restart with a fresh context](#restart-with-a-fresh-context), which covers when to reset and what is kept.
 
-- [Agents Cannot Hand Over What They Have Not Yet Understood](../library/liu-2026-agents-cannot-hand-over.md): in synthetic worlds, most of the hand-over loss came from writing each note from the previous note; a writer given the full record regained most of that loss.
+- [Agents Cannot Hand Over What They Have Not Yet Understood](../library/liu-2026-agents-cannot-hand-over.md): in synthetic worlds, for two of three models most of the hand-over loss came from writing each note from the previous note; a writer given the full record regained most of that loss.
 - [Effective harnesses for long-running agents](../library/young-2025-anthropic-long-running-agent-harnesses.md): one lab's practice of resuming from git history, a progress file and a feature list, without measurements.
 
 ## Advance v2 (December 2026)

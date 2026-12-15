@@ -38,7 +38,7 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 
 - [Session compaction](../library/charcoal/16-session-compaction.md)
 - Original studies: [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) separates score stability from missed constraints; [Governance Decay](../library/chen-2026-governance-decay.md) measures rule survival and behavior in synthetic cases.
-- [Agents Cannot Hand Over What They Have Not Yet Understood](../library/liu-2026-agents-cannot-hand-over.md): in synthetic worlds, most of the loss through a chain of 300-character notes came from writing each note from the previous note; a note written from the full record regained most of that loss.
+- [Agents Cannot Hand Over What They Have Not Yet Understood](../library/liu-2026-agents-cannot-hand-over.md): in synthetic worlds, for two of three models most of the loss through a chain of 300-character notes came from writing each note from the previous note; a note written from the full record regained most of that loss.
 - First-hand cases: [instruction budget](../experiences/goost-instruction-budget.md), [truncated report](../experiences/advance-report-truncation.md), [resume context](../experiences/concord-resume-context.md), and [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [preserve executable instructions](../lessons/preserve-executable-instructions.md) and [restore working state](../lessons/restore-working-state.md).
 - Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).

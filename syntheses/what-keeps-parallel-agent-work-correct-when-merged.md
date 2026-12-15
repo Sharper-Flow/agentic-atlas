@@ -26,8 +26,8 @@ How often interference happens among parallel agents before review is
 unknown.
 For hand-over between sessions, one controlled study in synthetic worlds
 found that a chain of short notes lost 19% to 48% of what one agent learned
-from its own history, that most of this loss came from writing each note
-from the previous note, and that giving the note's writer the full record
+from its own history, that for two of three models most of this loss came
+from writing each note from the previous note, and that giving the note's writer the full record
 regained most of it
 ([Liu](../library/liu-2026-agents-cannot-hand-over.md#writing-each-note-from-the-previous-note-caused-most-of-the-loss-changing-the-agent-caused-none));
 no study tests this on software work.
@@ -95,7 +95,7 @@ no study tests this on software work.
   transcript. Liu's controlled study in synthetic worlds does compare
   hand-over forms: a fresh agent given the full record lost nothing, while
   writing each note from the previous note caused most of the hand-over
-  loss, and a note written from the record regained 70% to 82% of the loss
+  loss for two of three models (40% for the third), and a note written from the record regained 70% to 82% of the loss
   for two models on their ten highest-loss worlds
   ([Liu](../library/liu-2026-agents-cannot-hand-over.md#writing-each-note-from-the-previous-note-caused-most-of-the-loss-changing-the-agent-caused-none)).
   That qualifies a progress file rewritten each session from itself, but
