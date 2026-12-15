@@ -55,6 +55,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [Where do boundaries against untrusted content hold?](where-do-boundaries-against-untrusted-content-hold.md) —
   [security and trust](../TOPICS.md#security-and-trust) and [verification](../TOPICS.md#verification);
   plan-first designs are untested against adaptive attacks.
+- [What drives the cost of an agent run, and which levers lower it?](what-drives-agent-run-cost-and-which-levers-lower-it.md) —
+  [cost and models](../TOPICS.md#cost-and-models); token counts did not
+  track billed cost, and no study reports cost per accepted change.
 
 ## Compact template
 

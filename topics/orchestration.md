@@ -21,6 +21,7 @@ Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harn
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
+- [Budget Tracker and BATS](../library/liu-2025-budget-aware-tool-use.md) shows search agents their remaining tool budget and adds budget-aware planning and self-verification; one coding check reports no repeats.
 - [Beads](../library/beads.md) documents dependency-aware ready work and agent claims; it is product documentation, not an evaluation.
 - Asking questions: a [survey experiment](../library/advance/intent/advance-intent-question-research.md#one-at-a-time-presentation-trades-speed-for-response-quality) traded speed for response quality by asking one question at a time. Whether that applies to [design decisions](../experiences/advance-intent-question-flow.md) remains open.
 - Choosing a plan differs from [executing it reliably](../library/advance/execution/dynamic-orchestration.md#executing-and-choosing-a-plan-are-different-problems). In a study summarized by Advance, models picked a planning mode no better than a task-blind default. Most tasks were outside software development.
@@ -77,6 +78,7 @@ An Advance report summarizes one study in which a [decision controller raised co
 
 - Worked proposal: [compare delegation with direct work](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs).
 - Vendor rationale: [why OpenCode made delegation asynchronous](../library/opencode-2-0-announcement.md#let-the-primary-agent-keep-working-during-delegation). The announcement reports no cost or outcome measurement.
+- Model escalation: a [simulated small-model-first cascade](../library/zhou-2026-timeout-cascades.md) and a [learned router after a few cheap turns](../library/son-2026-swe-router.md); see the [cost synthesis](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md).
 
 
 ## Adjacent guides
