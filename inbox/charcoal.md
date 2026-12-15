@@ -1,0 +1,56 @@
+# Charcoal research intake
+
+Supplied [public repository](https://github.com/Sharper-Flow/charcoal), checked
+2026-12-14 at [this revision](https://github.com/Sharper-Flow/charcoal/commit/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905).
+The batch covers every document in its published research directory: 18 chapters,
+the reading guide and source register, and three standalone reports. The
+[Atlas guide](../library/charcoal/README.md) groups the records by question.
+The intake uses the published versions rather than superseded drafts, product
+rules or implementation notes. This was a supplied collection, not a new
+literature search. Charcoal does not supply a systematic search protocol.
+
+## Knowledge changes
+
+The batch adds evidence on what survives compression and what a passing test
+means. In one model-judged study of 44 Claude Code sessions,
+[compaction summaries dropped process constraints](../library/charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements)
+more often than feature requirements. [Test provenance mattered](../library/charcoal/03-greenfield-context.md#revealing-reliable-tests-helped-one-library-benchmark)
+in one reviewer-reported repair experiment.
+[Feedback and acceptance](../syntheses/feedback-and-acceptance.md) separates
+repair from proof and adds evidence to the [open verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated).
+The existing glossary distinguishes the harness, independent verification and
+an accepted result; no new definition is needed.
+
+The [197 register entries](../library/charcoal/sources.md#reference-leads-from-charcoal)
+are retained as cited leads. The [Agent Skills specification](../library/agent-skills-specification.md#skill-metadata-precedes-body-instructions)
+already has an Atlas record; the register citation is not a second review.
+New primary-source reviews are deferred:
+the supplied material groups some publications and often reports other
+reviewers’ accounts. This intake did not independently evaluate those originals
+or reproduce the studies. Repeated reports of a result are not replications.
+
+## Dispositions
+
+- [Charcoal’s guide to agentic coding context](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/README.md) — curated: [Choose what the agent must know before a decision](../library/charcoal/README.md#choose-what-the-agent-must-know-before-a-decision)
+- [Task briefs: name the outcome and its proof](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/01-task-briefs.md) — curated: [Binding interfaces helped on SWE-bench Pro](../library/charcoal/01-task-briefs.md#binding-interfaces-helped-on-swe-bench-pro)
+- [Communicating with agents: outcomes, proof and what agents may not ask](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md) — curated: [Request evidence of the full behavior](../library/charcoal/02-communicating-with-agents.md#request-evidence-of-the-full-behavior)
+- [Greenfield context: what to specify before the first slice](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/03-greenfield-context.md) — curated: [Start with users and proof of completion](../library/charcoal/03-greenfield-context.md#start-with-users-and-proof-of-completion)
+- [Foundation order: settle constraints before they invalidate work](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/04-foundation-order.md) — curated: [Order decisions by dependency](../library/charcoal/04-foundation-order.md#order-decisions-by-dependency)
+- [Repository structure: make the root a map, not a manual](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/05-repository-structure.md) — curated: [Put mandatory constraints in mechanisms and a map at the root](../library/charcoal/05-repository-structure.md#put-mandatory-constraints-in-mechanisms-and-a-map-at-the-root)
+- [Architecture documentation: explain where to change and what must remain true](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/06-architecture-documentation.md) — curated: [Connect architecture invariants to owners and checks](../library/charcoal/06-architecture-documentation.md#connect-architecture-invariants-to-owners-and-checks)
+- [Planning decisions: who owns the unanswered questions](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/07-planning-decisions.md) — curated: [Investigate facts but ask about preferences](../library/charcoal/07-planning-decisions.md#investigate-facts-but-ask-about-preferences)
+- [Research and elicitation: carry answers into the specification](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/08-research-and-elicitation-loops.md) — curated: [Investigate facts and ask about consequential unknowns](../library/charcoal/08-research-and-elicitation-loops.md#investigate-facts-and-ask-about-consequential-unknowns)
+- [Agent rules: what deserves standing attention](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md) — curated: [One negative constraint stood out in one configuration](../library/charcoal/09-agent-rules.md#one-negative-constraint-stood-out-in-one-configuration)
+- [Agent tooling: selection, feedback and the cost of exposure](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/10-agent-tooling.md) — curated: [The same model can perform differently across harnesses](../library/charcoal/10-agent-tooling.md#the-same-model-can-perform-differently-across-harnesses)
+- [Elicitation methods: turn an interview into checkable obligations](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/11-elicitation-methods.md) — curated: [Separate interviewing from specification writing](../library/charcoal/11-elicitation-methods.md#separate-interviewing-from-specification-writing)
+- [Constraints by role: design choices and local obligations](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/12-constraints-by-role.md) — curated: [Planners need measurable scenarios and ownership boundaries](../library/charcoal/12-constraints-by-role.md#planners-need-measurable-scenarios-and-ownership-boundaries)
+- [Static checks: when diagnostic feedback helps](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/13-static-checks.md) — curated: [Separate edit feedback from completion checks](../library/charcoal/13-static-checks.md#separate-edit-feedback-from-completion-checks)
+- [Plans versus durable docs: keep knowledge with a continuing use](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/14-plans-versus-durable-docs.md) — curated: [Promote lasting knowledge, not execution mechanics](../library/charcoal/14-plans-versus-durable-docs.md#promote-lasting-knowledge-not-execution-mechanics)
+- [Test strategy: separate implementation feedback from acceptance](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/15-test-strategy.md) — curated: [Separate ownership of acceptance from implementation](../library/charcoal/15-test-strategy.md#separate-ownership-of-acceptance-from-implementation)
+- [Session compaction: preserve decisions that cannot be recovered](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/16-session-compaction.md) — curated: [Summaries lost process constraints more often than feature requirements](../library/charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements)
+- [Context quality: judge what an agent receives](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/17-context-quality-cafes.md) — curated: [Five properties are review prompts, not a score](../library/charcoal/17-context-quality-cafes.md#five-properties-are-review-prompts-not-a-score)
+- [Multi-agent failures: distinguish handoff loss, stopping and bad verification](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/18-multi-agent-failures.md) — curated: [A taxonomy describes the traces used to build it](../library/charcoal/18-multi-agent-failures.md#a-taxonomy-describes-the-traces-used-to-build-it)
+- [Charcoal’s source register and verification limits](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/sources.md) — curated: [Reading a source is not reproducing a result](../library/charcoal/sources.md#reading-a-source-is-not-reproducing-a-result)
+- [Charcoal’s tool surface: server payload versus loaded context](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/charcoal-tool-surface.md) — curated: [The engine did not require a tool per operation](../library/charcoal/charcoal-tool-surface.md#the-engine-did-not-require-a-tool-per-operation)
+- [How a cited finding can miss the decision it should inform](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/concern-and-evidence-linkage.md) — curated: [Choosing a transport left a second question open](../library/charcoal/concern-and-evidence-linkage.md#choosing-a-transport-left-a-second-question-open)
+- [OpenCode 2.4.1: what a before-tool hook actually stopped](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/opencode-v2-tool-hook.md) — curated: [A veto stopped the action but not the turn](../library/charcoal/opencode-v2-tool-hook.md#a-veto-stopped-the-action-but-not-the-turn)
