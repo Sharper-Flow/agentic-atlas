@@ -20,9 +20,10 @@ well enough. Anthropic's [2024 guidance](../library/anthropic-building-effective
 recommends the simplest sufficient solution; its page warns that much of the
 tooling landscape has changed since publication.
 
-Compression moves decisions to the model by accident. A shortened instruction
-that drops a loop, branch or handoff leaves the model to infer it; Atlas records
-that mechanism as an interpretation of two cases, not an established cause
+Compression can move decisions to the model without anyone choosing to. A
+shortened instruction that drops a loop, branch or handoff leaves the model to
+infer it; Atlas records that mechanism as an interpretation of two cases, not an
+established cause
 ([compressing away control flow](../anti-patterns/compressing-away-control-flow.md#temptation-and-mechanism)).
 
 ### When none of them is the right shape
@@ -81,9 +82,10 @@ Behavior can live in more than one place; the entries name its primary home.
   alone cannot.
 - **Shape:** Name the job and activation conditions in the description, then
   put the method and limits in the body. Keep the loops, branches, handoffs
-  and failure responses the method needs explicit: Advance's project-reported
-  accounts lost task continuation and research delegation when instructions
-  were consolidated ([preserve executable instructions](../lessons/preserve-executable-instructions.md#observations-and-explanation)).
+  and failure responses the method needs explicit: Advance's project-authored
+  accounts report early stops in task continuation and failed research
+  delegation after instructions were consolidated or compressed
+  ([preserve executable instructions](../lessons/preserve-executable-instructions.md#observations-and-explanation)).
   Do not treat experimental
   [`allowed-tools`](../library/agent-skills-specification.md#skill-allowed-tools-support-is-experimental)
   as a universal permission boundary.
@@ -94,7 +96,8 @@ Behavior can live in more than one place; the entries name its primary home.
   ([applying the lesson](../lessons/preserve-executable-instructions.md#applying-the-lesson)).
 - **Way it goes wrong:** Guidance is never loaded, or compression removes the
   steps that made it executable; use the
-  [discovery probe](agent-pitfalls.md#skill-the-relevant-instruction-is-never-loaded).
+  [discovery probe](agent-pitfalls.md#skill-the-relevant-instruction-is-never-loaded)
+  for loading, and a before-and-after comparison for compression.
 
 ### CLI tool
 
@@ -137,9 +140,10 @@ Behavior can live in more than one place; the entries name its primary home.
 - **Shape:** Describe input, output, effects and boundaries clearly, and choose
   arguments that are hard to misuse; Anthropic recommends this for
   [agent tool interfaces](../library/anthropic-building-effective-agents.md#anthropic-recommends-understandable-tool-interfaces).
-  Keep the exposed surface small: reviewer-reported studies cite
-  [worse tool selection as the number of functions grows](../library/charcoal/10-agent-tooling.md#tool-selection-and-valid-output-are-different-failure-points),
-  without establishing a tool-count ceiling. Charcoal
+  Keep the exposed surface small: reviewer-reported studies
+  [report worse tool selection as the number of functions grew](../library/charcoal/10-agent-tooling.md#tool-selection-and-valid-output-are-different-failure-points),
+  especially for smaller models, without establishing a tool-count ceiling.
+  Charcoal
   [proposes](../library/charcoal/10-agent-tooling.md#expose-a-small-task-shaped-surface)
   deferring rarely used definitions, separating reads from writes and treating
   MCP annotations as untrusted hints. How many definitions reach the model
@@ -184,13 +188,14 @@ is practitioner advice. The skill, MCP, SDK and GNU grep records linked above
 describe particular contracts, not observed universal behavior. The
 [instruction-compression lesson](../lessons/preserve-executable-instructions.md#evidence-and-confidence)
 rests on project-authored snapshots and reports, not independent replication.
-The closest
-comparison of shapes is Charcoal's
+Among linked
+sources, the closest comparison of shapes is Charcoal's
 [design analysis](../library/charcoal/charcoal-tool-surface.md#changing-transport-moves-costs-and-checks)
 of typed MCP, a command line and a hybrid over one engine. It is not a
-measured comparison of acceptance rates and does not weigh skills against
-tools. The reach-for-it criteria for skills are this proposal's reasoning;
-those for CLI and MCP combine that analysis with this proposal's reasoning.
+measured comparison of acceptance rates and mentions skills only as unable to
+enforce rules alone. The reach-for-it criteria for all three, and the CLI
+choose-another-shape criteria, are this proposal's reasoning; the skill and MCP
+choose-another-shape criteria add Charcoal's analysis to that reasoning.
 Comparative counterevidence and independent reproduction for this proposal
 are unknown.
 
