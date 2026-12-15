@@ -98,4 +98,4 @@ wrong. These signals prompt investigation, not a capacity threshold.
 
 Matched coding-agent experiments measuring all human time, independently
 accepted outcomes and quality; changed agent autonomy, task risk or
-interruption handling; and evidence on expert judgment.
+interruption handling; and direct evidence on expert judgment of agent output.
