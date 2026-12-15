@@ -36,6 +36,17 @@ First-hand: [stale permission mirror](experiences/advance-foundation.md#example-
 [foundational questions](experiences/advance-questions.md#foundational-questions-crosswalk).
 See the glossary's [context](concepts/glossary.md#context) and [peak request context](concepts/glossary.md#peak-request-context).
 
+- [Communicating with agents: outcomes, proof and what agents may not ask](library/charcoal/02-communicating-with-agents.md)
+- [Repository structure: make the root a map, not a manual](library/charcoal/05-repository-structure.md)
+- [Architecture documentation: explain where to change and what must remain true](library/charcoal/06-architecture-documentation.md)
+- [Agent rules: what deserves standing attention](library/charcoal/09-agent-rules.md)
+- [Plans versus durable docs: keep knowledge with a continuing use](library/charcoal/14-plans-versus-durable-docs.md)
+- [Session compaction: preserve decisions that cannot be recovered](library/charcoal/16-session-compaction.md)
+- [Context quality: judge what an agent receives](library/charcoal/17-context-quality-cafes.md)
+- [Charcoal’s guide to agentic coding context](library/charcoal/README.md)
+- [Charcoal’s tool surface: server payload versus loaded context](library/charcoal/charcoal-tool-surface.md)
+- [How a cited finding can miss the decision it should inform](library/charcoal/concern-and-evidence-linkage.md)
+
 ## Intent
 
 `intent` — How do goals and constraints survive discovery and handoffs?
@@ -54,6 +65,15 @@ First-hand: [contract elicitation](experiences/advance-intent-contract-elicitati
 [foundational questions](experiences/advance-questions.md#foundational-questions-crosswalk);
 [architecture as a map](experiences/advance-architecture-design.md#reading-the-architecture-as-a-map-not-a-decision).
 
+- [Task briefs: name the outcome and its proof](library/charcoal/01-task-briefs.md)
+- [Communicating with agents: outcomes, proof and what agents may not ask](library/charcoal/02-communicating-with-agents.md)
+- [Greenfield context: what to specify before the first slice](library/charcoal/03-greenfield-context.md)
+- [Planning decisions: who owns the unanswered questions](library/charcoal/07-planning-decisions.md)
+- [Research and elicitation: carry answers into the specification](library/charcoal/08-research-and-elicitation-loops.md)
+- [Elicitation methods: turn an interview into checkable obligations](library/charcoal/11-elicitation-methods.md)
+- [Constraints by role: design choices and local obligations](library/charcoal/12-constraints-by-role.md)
+- [Charcoal’s guide to agentic coding context](library/charcoal/README.md)
+
 ## Decision governance
 
 `decision-governance` — Who decides, and how do rules and knowledge change?
@@ -69,6 +89,12 @@ First-hand: [authority and schema inconsistency](experiences/advance-governance-
 [decision questions and status](experiences/advance-questions.md);
 [foundation and stale mirror](experiences/advance-foundation.md);
 [architecture contradictions and stale views](experiences/advance-architecture-design.md#contradictions-and-stale-views).
+
+- [Foundation order: settle constraints before they invalidate work](library/charcoal/04-foundation-order.md)
+- [Planning decisions: who owns the unanswered questions](library/charcoal/07-planning-decisions.md)
+- [Constraints by role: design choices and local obligations](library/charcoal/12-constraints-by-role.md)
+- [Plans versus durable docs: keep knowledge with a continuing use](library/charcoal/14-plans-versus-durable-docs.md)
+- [How a cited finding can miss the decision it should inform](library/charcoal/concern-and-evidence-linkage.md)
 
 ## Orchestration
 
@@ -97,6 +123,12 @@ First-hand: [execution design](experiences/advance-execution-design.md);
 [architecture enforcement and integration](experiences/advance-architecture-design.md#enforcement-and-parallel-integration).
 The [delegation and verification synthesis](syntheses/advance-delegation-and-verification.md) separates findings from open questions.
 
+
+- [Foundation order: settle constraints before they invalidate work](library/charcoal/04-foundation-order.md)
+- [Research and elicitation: carry answers into the specification](library/charcoal/08-research-and-elicitation-loops.md)
+- [Constraints by role: design choices and local obligations](library/charcoal/12-constraints-by-role.md)
+- [Test strategy: separate implementation feedback from acceptance](library/charcoal/15-test-strategy.md)
+- [Multi-agent failures: distinguish handoff loss, stopping and bad verification](library/charcoal/18-multi-agent-failures.md)
 - [Python SDK parallel input checks](library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - [Agent pitfall and recovery proposal](patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call)
@@ -144,6 +176,18 @@ First-hand: [design walks and trust boundary](experiences/advance-checks-design-
 [architecture joins exposed by composition](experiences/advance-architecture-design.md#joins-exposed-by-composition).
 See the [open verification question](questions/questions.md#how-are-results-independently-checked-and-escalated), [independent verification](concepts/glossary.md#independent-verification), the [delegation synthesis](syntheses/advance-delegation-and-verification.md), and the [scope-change lesson](lessons/advance-scope-changes.md).
 
+
+- [Task briefs: name the outcome and its proof](library/charcoal/01-task-briefs.md)
+- [Architecture documentation: explain where to change and what must remain true](library/charcoal/06-architecture-documentation.md)
+- [Research and elicitation: carry answers into the specification](library/charcoal/08-research-and-elicitation-loops.md)
+- [Agent rules: what deserves standing attention](library/charcoal/09-agent-rules.md)
+- [Agent tooling: selection, feedback and the cost of exposure](library/charcoal/10-agent-tooling.md)
+- [Elicitation methods: turn an interview into checkable obligations](library/charcoal/11-elicitation-methods.md)
+- [Static checks: when diagnostic feedback helps](library/charcoal/13-static-checks.md)
+- [Test strategy: separate implementation feedback from acceptance](library/charcoal/15-test-strategy.md)
+- [Multi-agent failures: distinguish handoff loss, stopping and bad verification](library/charcoal/18-multi-agent-failures.md)
+- [OpenCode 2.4.1: what a before-tool hook actually stopped](library/charcoal/opencode-v2-tool-hook.md)
+- [Charcoal’s source register and verification limits](library/charcoal/sources.md)
 - [GNU grep exit status](library/gnu-grep-exit-status.md#gnu-grep-distinguishes-no-match-from-error-with-a-quiet-mode-exception)
 - [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
 - [CLI pitfall proposal](patterns/agent-pitfalls.md#cli-a-nonzero-exit-is-treated-as-a-failed-operation)
@@ -170,6 +214,13 @@ First-hand: [code-map selection and unrun pilot](experiences/advance-retrieval-o
 [governance schema inconsistency](experiences/advance-governance-design.md#example-a-schema-developed-an-internal-inconsistency);
 [architecture components and stores](experiences/advance-architecture-design.md#components-stores-and-boundaries).
 
+
+- [Repository structure: make the root a map, not a manual](library/charcoal/05-repository-structure.md)
+- [Architecture documentation: explain where to change and what must remain true](library/charcoal/06-architecture-documentation.md)
+- [Plans versus durable docs: keep knowledge with a continuing use](library/charcoal/14-plans-versus-durable-docs.md)
+- [Context quality: judge what an agent receives](library/charcoal/17-context-quality-cafes.md)
+- [How a cited finding can miss the decision it should inform](library/charcoal/concern-and-evidence-linkage.md)
+- [Charcoal’s source register and verification limits](library/charcoal/sources.md)
 - [Skill metadata](library/agent-skills-specification.md#skill-metadata-precedes-body-instructions)
 - [Skill discovery pitfall proposal](patterns/agent-pitfalls.md#skill-the-relevant-instruction-is-never-loaded)
 
@@ -192,6 +243,9 @@ First-hand: [recovery and uncertain effects](experiences/advance-execution-desig
 [architecture enforcement and parallel integration](experiences/advance-architecture-design.md#enforcement-and-parallel-integration).
 The [scope-change lesson](lessons/advance-scope-changes.md) connects the cases without treating proposals as proven systems.
 
+
+- [Session compaction: preserve decisions that cannot be recovered](library/charcoal/16-session-compaction.md)
+- [Multi-agent failures: distinguish handoff loss, stopping and bad verification](library/charcoal/18-multi-agent-failures.md)
 - [MCP error channels](library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors)
 - [MCP recovery proposal](patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry)
 
@@ -220,6 +274,11 @@ First-hand: [omp tool-set baseline](experiences/advance-harness-baseline.md);
 [architecture context budget](experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness).
 See the [cost question](questions/questions.md#when-does-delegation-or-reduced-peak-context-reduce-cost-per-accepted-change), [accepted result](concepts/glossary.md#accepted-result), [delegation synthesis](syntheses/advance-delegation-and-verification.md), and [scope-change lesson](lessons/advance-scope-changes.md).
 
+- [Task briefs: name the outcome and its proof](library/charcoal/01-task-briefs.md)
+- [Greenfield context: what to specify before the first slice](library/charcoal/03-greenfield-context.md)
+- [Agent tooling: selection, feedback and the cost of exposure](library/charcoal/10-agent-tooling.md)
+- [Charcoal’s tool surface: server payload versus loaded context](library/charcoal/charcoal-tool-surface.md)
+
 ## Security and trust
 
 `security-and-trust` — How do boundaries hold when outside content is untrusted?
@@ -237,6 +296,11 @@ First-hand: [local gate trust boundary](experiences/advance-checks-design-walks.
 [hypotheses and disconfirmers](experiences/advance-hypotheses.md#hypotheses-and-disconfirmers);
 [architecture contradictions and stale views](experiences/advance-architecture-design.md#contradictions-and-stale-views).
 
+
+- [Agent rules: what deserves standing attention](library/charcoal/09-agent-rules.md)
+- [Session compaction: preserve decisions that cannot be recovered](library/charcoal/16-session-compaction.md)
+- [Context quality: judge what an agent receives](library/charcoal/17-context-quality-cafes.md)
+- [OpenCode 2.4.1: what a before-tool hook actually stopped](library/charcoal/opencode-v2-tool-hook.md)
 - [Python SDK per-tool checks](library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 
 ## Adoption
@@ -246,6 +310,10 @@ First-hand: [local gate trust boundary](experiences/advance-checks-design-walks.
 Research: [brownfield adoption and existing checks](library/advance/intent/advance-intent-brownfield-research.md).
 First-hand: [brownfield start](experiences/advance-intent-brownfield-start.md);
 [architecture design as a map, not a decision](experiences/advance-architecture-design.md).
+
+- [Greenfield context: what to specify before the first slice](library/charcoal/03-greenfield-context.md)
+- [Foundation order: settle constraints before they invalidate work](library/charcoal/04-foundation-order.md)
+- [Static checks: when diagnostic feedback helps](library/charcoal/13-static-checks.md)
 
 ## The landscape
 
@@ -259,3 +327,9 @@ Research: [OpenCode and omp comparison](library/advance/harness/comparison.md);
 [first-request captures across harnesses](library/advance/harness/first-requests.md).
 First-hand: [baseline measurement](experiences/advance-harness-baseline.md).
 See the glossary's [agent](concepts/glossary.md#agent), [harness](concepts/glossary.md#harness), and [evidence](concepts/glossary.md#evidence).
+
+- [Agent tooling: selection, feedback and the cost of exposure](library/charcoal/10-agent-tooling.md)
+- [Charcoal’s guide to agentic coding context](library/charcoal/README.md)
+- [Charcoal’s tool surface: server payload versus loaded context](library/charcoal/charcoal-tool-surface.md)
+- [OpenCode 2.4.1: what a before-tool hook actually stopped](library/charcoal/opencode-v2-tool-hook.md)
+- [Charcoal’s source register and verification limits](library/charcoal/sources.md)

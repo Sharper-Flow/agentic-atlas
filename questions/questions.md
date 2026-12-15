@@ -46,9 +46,14 @@ Copy this form into the register; replace prompts with supported details.
 - Evidence: [Advance synthesis](../syntheses/advance-delegation-and-verification.md#best-supported-answer)
   compares a narrow seeded-fault study, judge errors and an untested escalation
   design. Fresh context is not proof that requirements or evidence are correct.
+  [Feedback and acceptance](../syntheses/feedback-and-acceptance.md)
+  compares checks that helped repair with checks that missed defects.
+  [Protected acceptance tests](../library/charcoal/15-test-strategy.md#separate-ownership-of-acceptance-from-implementation)
+  are a proposal, not a tested assignment of decision rights.
 - Evidence needed: matched checker evaluations with known faults, ambiguous
   requirements, false acceptances and rejections, version changes and unavailable
-  owners; include actual escalation outcomes and independent adjudication.
+  owners; include source claims, actual escalation outcomes and independent
+  adjudication, with their scope and limitations.
 - Reopen if: new evidence or changed conditions materially challenge a
   scoped answer.
 
