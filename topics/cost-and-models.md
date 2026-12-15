@@ -40,7 +40,7 @@ Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per a
 - [Context Rot](../library/hong-2025-context-rot.md)
 - Synthesis: [length, position and surrounding material](../syntheses/long-input-position-and-length.md) proposes comparing interventions through accepted outcomes and total cost.
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
-- [AX scenario](../library/fu-2026-agent-experience-context-health.md#one-run-per-scenario-condition-used-more-processed-tokens-than-the-clean-run): eleven intended defect runs processed more tokens than one clean run, but processed tokens include cache reads and are not bills or time.
+- [AX scenario](../library/fu-2026-agent-experience-context-health.md#every-intended-defect-run-processed-more-tokens-than-the-single-clean-run): on one data-analysis task with one run per condition, eleven intended defect runs processed more tokens than the clean run, but processed tokens include cache reads and are not bills or time.
 - [Decision Context](../library/decision-governance/vahdat-2026-decision-context.md#the-compiled-rules-used-about-a-tenth-of-the-injected-tokens): compiled rules used about a tenth of the injected tokens of naive retrieval, and capture cost was repaid after about four queries, on the authors' non-coding benchmark.
 - Vendor guidance: [Anthropic on feedback, agent cost and stopping](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents).
 - Proposal: [capability design costs per accepted result](../patterns/capability-design.md#trade-offs-and-cost-per-accepted-result).

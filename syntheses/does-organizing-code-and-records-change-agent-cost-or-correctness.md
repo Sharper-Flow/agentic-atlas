@@ -52,7 +52,7 @@ No study here measures cost per accepted change.
 - The [Gloaguen et al. evaluation](../library/gloaguen-2026-evaluating-agents-md.md#evaluation-setup)
   and its [synthesis](do-repository-context-files-help-coding-agents.md)
   cover always-loaded context files, a related organization aid.
-- [Fu et al.'s scenario](../library/fu-2026-agent-experience-context-health.md#one-run-per-scenario-condition-used-more-processed-tokens-than-the-clean-run) changes the content supplied rather than only its organization. Its 12 single executions are adjacent evidence, not a sixth fixed-content comparison.
+- [Fu et al.'s scenario](../library/fu-2026-agent-experience-context-health.md#every-intended-defect-run-processed-more-tokens-than-the-single-clean-run) changes the content supplied rather than only its organization. Its 12 single executions are adjacent evidence, not a sixth fixed-content comparison.
 
 ## Agreement and conflict
 

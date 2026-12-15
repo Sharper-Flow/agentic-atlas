@@ -20,7 +20,7 @@ Topics: [context](../TOPICS.md#context), [information organization](../TOPICS.md
 
 ### AX rates observed session friction in four dimensions but does not assess security
 
-[Sections 1 and 3.1](https://arxiv.org/html/2611.33480v1#S3.SS1) describe a retrospective language-model judge using a rubric for clarity, actionability, fidelity and efficiency. Each dimension receives a 1–5 friction rating and explanation; 3 is bounded recovery and 5 direct progress. The rubric asks for evidence as context arrives, so later recovery does not erase earlier friction. Security is excluded; a high score establishes neither security nor the correctness of human intent.
+[Sections 1 and 3.1](https://arxiv.org/html/2611.33480v1#S3.SS1) describe a retrospective language-model judge using a rubric for clarity, actionability, fidelity and efficiency. Each dimension receives a 1–5 friction rating and explanation; 3 is bounded recovery and 5 direct progress. The rubric asks for evidence as context arrives, so later recovery does not erase earlier friction. Security is excluded; the authors state that a favorable rating provides no security assurance and does not establish that the underlying human intent was appropriate or complete ([section 5.2](https://arxiv.org/html/2611.33480v1#S5.SS2)).
 
 This is the authors' instrument, not proof that its scores measure distinct constructs. The paper **extends** [Houck et al.'s conceptual definition](houck-2026-cafes-context-quality.md#cafes-defines-context-quality-and-is-not-a-measurement-system) with a proposed measurement procedure; shared authorship and framework do not provide independent validation. Its target is friction visible in a session, not accepted engineering outcomes.
 
@@ -38,9 +38,9 @@ Question perspective, scale, anchors, item count and evaluator configuration aff
 
 Exports omitted separate system instructions and structured tool calls and results; external material was visible only if reproduced in messages. A missing export is not evidence that the executing agent lacked the material. The commercial pilot, partial evidence and lack of independent reference judgments limit validity and transfer. Independent replication is unknown.
 
-### One run per scenario condition used more processed tokens than the clean run
+### Every intended defect run processed more tokens than the single clean run
 
-In [sections 3.4 and 4.3](https://arxiv.org/html/2611.33480v1#S4.SS3), one researcher guided one execution of each of 12 intended conditions: a clean baseline and 11 single or combined context perturbations. The clean run processed 473,829 input and output tokens; every other run processed more, ranging from 39.7% to 196.3% above it, with a mean of 905,534, or 91.1% above baseline. These totals include repeated cached input, not bills or elapsed time.
+In [sections 3.4 and 4.3](https://arxiv.org/html/2611.33480v1#S4.SS3), one researcher guided one execution of each of 12 intended conditions: a clean baseline and 11 single or combined context perturbations. That researcher, an author involved in developing CAFE(S), designed the perturbations and supplied the human turns while knowing the expected analysis and evaluation criteria ([section 5.1](https://arxiv.org/html/2611.33480v1#S5.SS1)). The clean run processed 473,829 input and output tokens; every other run processed more, ranging from 39.7% to 196.3% above it, with a mean of 905,534, or 91.1% above baseline. These totals are dominated by input, including repeated cache reads, and are not bills or elapsed time. Output alone gives a different picture: condition E produced 4,002 output tokens against the clean run's 5,078.
 
 All 12 passed the numerical activity-estimate check. The clean run scored 9/11 on an automated checklist, the others averaged 5.64/11, and one defect condition scored 10/11. The unadjudicated checklist could reject equivalent ratio orientations, denominators or significance procedures. Its gap is checklist agreement, not established task accuracy. Human acceptance, full human effort, monetary cost and cost per accepted result are unknown.
 
@@ -54,4 +54,4 @@ Non-targeted flags are not necessarily false positives: the delivered AE conditi
 
 ## Findings
 
-The preprint introduces an operational diagnostic and describes its sensitivity, not a validated general-purpose score. The survey, pilot and scenario answer different questions and should not be pooled as replications. Fixed evaluation configurations and independent blinded reference judgments would be needed to test score reliability and diagnostic validity.
+The preprint introduces an operational diagnostic and describes how its ratings vary with configuration and intended defects; it is not a validated general-purpose score. The survey, pilot and scenario answer different questions and should not be pooled as replications. Fixed evaluation configurations and independent blinded reference judgments would be needed to test score reliability and diagnostic validity.
