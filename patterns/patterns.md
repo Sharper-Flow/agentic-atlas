@@ -14,6 +14,8 @@ or patterns.
   CLI and MCP tools.
 - [Supervising concurrent agents](supervising-concurrent-agents.md): queue
   indicators and proposed ways to protect human judgment.
+- [Check the combined change](check-the-combined-change.md): proposal to check
+  interactions on the prospective landing state.
 
 ## Worked guides
 

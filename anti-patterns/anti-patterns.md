@@ -26,6 +26,11 @@ not an owner-approved decision.
 ### Verification
 
 - [Treating a check label as sufficient proof](treating-a-check-label-as-sufficient-proof.md)
+- [Overclaiming an acknowledgement](overclaiming-an-acknowledgement.md)
+
+### State, concurrency and recovery
+
+- [Overclaiming an acknowledgement](overclaiming-an-acknowledgement.md)
 
 ## Template
 
