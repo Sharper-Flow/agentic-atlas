@@ -1,75 +1,116 @@
-# Agentic Atlas
+# Research on agentic software engineering
 
-A local research hub for organizing and searching evidence about agentic
-software development. Records are Markdown files you prepare yourself; Atlas
-does not fetch or ingest research.
+## What this is
 
-## Quickstart
+Research on how AI agents can do professional software engineering well, and on the harnesses and workflows that direct, inform, coordinate and check them. It spans the theory of agentic development, how agentic work is organized in practice, and how the systems that run agents should be designed. It treats engineering as continuous discovery of both the problem and the solution, and tries to avoid converting uncertainty into false certainty.
 
-Install [uv](https://docs.astral.sh/uv/) and use Python 3.11 or later. From
-the repository root:
+## Purposes
 
-```sh
-uv sync --locked
-uv run --locked python -m atlas init
-uv run --locked python -m atlas check
-uv run --locked python -m atlas index
-uv run --locked python -m atlas list
-uv run --locked python -m atlas search "your query"
-```
+- Learn before building. Find what research, practice and existing tools already show, so nothing is reinvented without reason.
+- Grade the evidence. Separate what is well supported from what is only claimed, and say how strong each source is. Much of this field is new and not yet independently reproduced.
+- Keep evidence and decisions apart. Findings, hypotheses, proposals and agreed decisions stay distinct. A finding becomes a decision only when it is approved.
+- Test ideas before committing to them. Walk whole scenarios through a design to find weak joins and remove machinery that does not earn its place.
+- Make agentic work trustworthy, affordable and repeatable. Judge cost and quality by the accepted result, not by the attempt.
+- Serve people and agents alike. Written for human judgment, and organized by meaning so an agent can find the right thing quickly.
 
-The empty library returns JSON arrays with no results. `init` creates `inbox/`,
-`library/`, and `.atlas/` without replacing existing files.
+## Topics
 
-## Workflow
+- [Context](TOPICS.md#context): what an agent should know, when, and how much, and what makes context correct rather than merely small.
+- [Intent](TOPICS.md#intent): drawing out what a person wants early, finding the gaps, and keeping goals and constraints intact as work changes hands.
+- [Decision governance](TOPICS.md#decision-governance): who decides what, how rules carry strength and are enforced, and how knowledge is promoted, revised or rolled back.
+- [Orchestration](TOPICS.md#orchestration): how work is split, delegated, coordinated and adapted, including coordination written as code rather than fixed sequences.
+- [Verification](TOPICS.md#verification): how results are checked independently of the agent that produced them, and when to escalate.
+- [Information organization](TOPICS.md#information-organization): naming, grouping and hierarchy that make code and records easy for agents to navigate.
+- [State, concurrency and recovery](TOPICS.md#state-concurrency-and-recovery): memory that outlasts a run, parallel agents and merging, and resuming after failure.
+- [Cost and models](TOPICS.md#cost-and-models): budgets, stopping, model choice, and how the model and the system around it interact.
+- [Security and trust](TOPICS.md#security-and-trust): boundaries that hold whether or not a model complies, and outside content treated as data rather than instructions.
+- [Adoption](TOPICS.md#adoption): working on a fresh project versus an existing codebase with its own conventions.
+- [The landscape](TOPICS.md#the-landscape): existing harnesses, methods and tools, studied as sources of ideas and evidence.
 
-Place material for manual triage in `inbox/`. Prepare records in `library/`
-using the intake structure, metadata and linking rules in [Organizing records](docs/organization.md).
-Run `check` to validate the whole collection, then `index` after changes. Indexing
-validates before writing; search reads the last built index, not live files.
-`list` reads the library directly, newest dated records first, then undated,
-with IDs breaking ties. List and search return JSON; both accept `--topic`
-for a case-insensitive exact topic and `--limit` for a positive result count.
-Search defaults to 10 results; list has no default limit. Paths are relative
-to `library/`.
+## North stars
 
-Agents organizing research should also follow [AGENTS.md](AGENTS.md).
+- The agent works on the problem; the harness manages what the agent needs to know.
+- Deliver the work "with an absolute minimum context load needed." This means what a model must see at once, not the total tokens used.
+- Agents experiment within constraints and escalate material changes.
+- Organize structure and output "semantically so they are optimally organized for fast agentic retrieval." "Naming schemas, grouping, and hierarchy is EVERYTHING."
+- "Whether I decide or the agent decides something depends on who has ownership of that domain."
+- Independent verification, not agent self-attestation.
+- "Simple and fast is best."
+- "Challenge your assumptions and preferences."
 
-Search ranks the best matching body chunk per record using a combination of
-embedding similarity and exact case-insensitive word overlap with the title
-and chunk. It returns ranked results even when there is no exact word match;
-it is not an exhaustive keyword search. Chunks are 120 words with 20-word
-overlap, and the result snippet is the selected chunk. The embedding model is
-downloaded on first use for a nonempty index or search and cached locally;
-subsequent use needs the model in that cache. A missing or incompatible index
-must be rebuilt.
+## Recurring themes in the evidence
 
-`inbox/`, `library/`, `.atlas/`, and `graphify-out/` are Git-ignored, not
-encrypted or backed up. Keep private originals elsewhere, back up records
-separately, and check citations and publication rights before sharing. The
-index is a rebuildable local cache containing record metadata and snippets;
-protect it as you would the records.
+These are observations from the research, not stated principles.
 
-## Optional Graphify CLI
+- The system owns control and permissions, and the model proposes.
+- Structured records hold up better than free-text summaries.
+- Delegation, extra agents and extra context have to earn their cost.
+- Rules that matter are enforced by the environment, not by prompts.
 
-[Graphify](https://github.com/Graphify-Labs/graphify) is separate from Atlas
-and is not required for indexing or search:
+## What you will not find
+
+A finished framework, a product recommendation or settled answers. The research is evidence for decisions, not the decisions themselves.
+
+## Browse and contribute
+
+This collection does not yet substantiate the recurring themes above; check
+them against incoming evidence. The index is linked Markdown, and reading it
+needs no Python. Each topic above links to its entry in the
+[subject map](TOPICS.md).
+
+Incoming public links and notes belong in `inbox/`; curated records belong in
+`library/`. These directories may be empty until material arrives. Follow
+[Organizing records](docs/organization.md) to add research: cite the source
+evidence, grade its strength, state whether it has been reproduced, and name
+the owner who approves any decision. Do not put secrets or private material in
+this public repository, or publish third-party full texts without the
+necessary rights.
+
+## Navigate with Graphify
+
+[Graphify](https://github.com/Graphify-Labs/graphify) is the first tool to try
+for navigating the collection's links. It is optional; Markdown remains the
+source of truth. Version 0.9.130 can build a local graph from repository
+documents:
 
 ```sh
 uv tool install 'graphifyy==0.9.130'
 graphify --version
+GRAPHIFY_BACKEND=none graphify update . --no-cluster
+graphify explain 'README.md'
+graphify path 'README.md' 'organization.md'
 ```
 
-`graphify extract` on documents can send their content to a configured remote
-backend. Review that configuration and your privacy obligations before use.
-Atlas does not run Graphify extraction or install hooks.
+Run these from the repository root. The update writes the Git-ignored
+`graphify-out/graph.json`; the graph contains document heading nodes and
+Markdown reference edges, not inferred semantic links. `explain` describes one
+node's links and `path` traces a route between two nodes. Return to the source
+notes to assess evidence. Rerun the update whenever notes change so the graph
+matches them.
 
-## Tests
+Do not enable automatic external or paid extraction. Before sending content to
+any service, identify and pin the backend and obtain operator approval.
+Embeddings may be useful as rebuildable aids through existing tooling when
+appropriate; this collection does not depend on them or assume Graphify
+provides them.
+
+## Optional helpers
+
+The standard-library helpers need Python 3.11 or later. From the repository root:
 
 ```sh
-uv run --locked python -m unittest discover -s tests
+python3 -m atlas init
+python3 -m atlas check
+python3 -m atlas list
+python3 -m unittest discover -s tests
 ```
+
+`init` creates `inbox/` and `library/` without replacing files. `check`
+validates the library. `list` emits metadata as JSON, newest dated records
+first, then undated records, with IDs breaking ties. Use `--topic` for a
+case-insensitive exact topic and `--limit` for a positive result count.
+Agents should also follow [AGENTS.md](AGENTS.md).
 
 ## License
 
-[MIT](LICENSE).
+[MIT](LICENSE). Check third-party source rights separately.
