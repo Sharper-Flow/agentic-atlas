@@ -33,7 +33,7 @@ The [constraints synthesis](../syntheses/do-constraints-survive-compaction-and-h
 - [Omission Constraints Decay](../library/intent/gamage-2026-omission-constraints-decay.md): formatting prohibitions decayed with conversation depth in some models while requirements held.
 - [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): in a trading simulation, models that held their goal alone adopted drift when they continued a drifted trajectory; in a triage simulation most recovered.
 - [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): a rule kept only in vague form after compaction usually failed to stop the prohibited action.
-- [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): agents governed by long policy documents usually missed at least one control.
+- [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): agents governed by long policy documents usually failed at least one policy criterion, often a control.
 
 ## Can intent be drawn out before work starts?
 

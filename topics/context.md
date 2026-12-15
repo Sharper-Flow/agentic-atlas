@@ -36,6 +36,7 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 
 - [Session compaction](../library/charcoal/16-session-compaction.md)
 - Original studies: [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) separates score stability from missed constraints; [Governance Decay](../library/chen-2026-governance-decay.md) measures rule survival and behavior in synthetic cases.
+- [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): models that held their goal alone adopted another model's drift when they continued its trajectory.
 - First-hand cases: [instruction budget](../experiences/goost-instruction-budget.md), [truncated report](../experiences/advance-report-truncation.md), [resume context](../experiences/concord-resume-context.md), and [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [preserve executable instructions](../lessons/preserve-executable-instructions.md) and [restore working state](../lessons/restore-working-state.md).
 
@@ -43,6 +44,9 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 
 - [Constraints synthesis](../syntheses/do-constraints-survive-compaction-and-handoff.md): summaries keep deliverables and lose behavioural rules.
 - [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md) and [Governance Decay](../library/chen-2026-governance-decay.md) measure rule loss in compaction; [Omission Constraints Decay](../library/intent/gamage-2026-omission-constraints-decay.md) measures it as a conversation grows without compaction.
+- [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md): handoff summaries kept facts but dropped boundary markers.
+- [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): a rule kept only as a vague residue often failed to stop the prohibited action.
+- [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): without compaction, agents under long policy documents usually failed at least one policy criterion.
 - [LLMs Get Lost In Multi-Turn Conversation](../library/intent/laban-2025-lost-in-multi-turn-conversation.md): requirements spread over turns degraded results more than the same text in one turn.
 
 ## Does clearing context help a long-running agent?

@@ -16,6 +16,7 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 
 - [Governance Decay](../library/chen-2026-governance-decay.md): an in-context "operator" notice defeated pinned rules in some runs, and an optimized injection aimed at the summarizer raised violation to 65% in one model.
 - [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md) and [When "Must" Becomes "Maybe"](../library/intent/sun-2026-must-becomes-maybe.md): handoffs leak or act once boundaries and blockers lose their force.
+- [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): after one compaction, rules kept only in category-level form usually failed to stop the prohibited action on replay.
 - [Omission Constraints Decay](../library/intent/gamage-2026-omission-constraints-decay.md): prohibitions decayed while requirements held, so monitoring required outputs alone could miss the failure.
 - [HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md): agents obeyed in-environment requests that the governing policy forbade.
 

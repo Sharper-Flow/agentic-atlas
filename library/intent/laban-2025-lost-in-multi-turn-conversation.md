@@ -4,7 +4,7 @@ title = "LLMs Get Lost In Multi-Turn Conversation"
 source = "Laban, P., Hayashi, H., Zhou, Y., Neville, J. LLMs Get Lost In Multi-Turn Conversation. arXiv:2505.06120, 2025. https://arxiv.org/abs/2505.06120"
 kind = "preprint"
 date = "2025-05-09"
-topics = ["intent", "context", "verification"]
+topics = ["intent", "context"]
 related = []
 +++
 
@@ -17,8 +17,7 @@ related = []
   Any later venue version was not checked.
 - Stale triggers: newer models; tests with real users rather than a simulator;
   agent harnesses that consolidate requirements before acting.
-- Topics: [Intent](../../TOPICS.md#intent), [Context](../../TOPICS.md#context),
-  [Verification](../../TOPICS.md#verification).
+- Topics: [Intent](../../TOPICS.md#intent), [Context](../../TOPICS.md#context).
 
 ## Evaluation setup
 
@@ -39,18 +38,21 @@ Shared by every claim below; each claim links here rather than restating it.
   than 200,000 conversations, temperature 1 (section 5).
 - Measures: average performance; aptitude (best-case) and unreliability (the
   spread between best and worst runs) (section 6.2).
-- Run budget: simulations per cell; cost not reported.
-- Total effort: unknown.
+- Run budget: simulations per cell.
+- Total effort: the authors estimate the simulations cost about $5,000
+  (section 5); authoring effort was 1–4 hours of manual inspection per task
+  (section 4.1).
 - Source quality: limited. A large, controlled simulation with public
   methods. The authors are at Microsoft Research and Salesforce Research.
   Inference: both employers build conversational AI products; the paper
   states no interest. Limits they name: simulated users, conversations that always end
   with enough information, and no derailing, which they argue make the
   measured drops underestimates (section 9). No peer review stated on arXiv.
-- Artifacts and reproduction: code at
-  [Microsoft/lost_in_conversation](https://github.com/Microsoft/lost_in_conversation)
-  and data on Hugging Face (Microsoft/lost_in_conversation); functional
-  status and independent reproduction unknown.
+- Artifacts and reproduction: code and the 600 sharded instructions at
+  [microsoft/lost_in_conversation](https://github.com/microsoft/lost_in_conversation)
+  (MIT), and data on Hugging Face (Microsoft/lost_in_conversation);
+  integrations for non-OpenAI models are available only on request.
+  Functional status and independent reproduction unknown.
 
 ## Evidence
 

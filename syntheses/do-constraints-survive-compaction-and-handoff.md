@@ -17,8 +17,8 @@ handoff summaries kept facts and dropped boundary markers
 ([Wang et al.](../library/intent/wang-2026-facts-without-rules.md#handoff-summaries-kept-facts-but-dropped-boundary-markers-and-the-two-were-uncorrelated));
 handoffs turned correctly identified blockers into caveats
 ([Sun et al.](../library/intent/sun-2026-must-becomes-maybe.md#handoffs-weakened-correctly-identified-blockers-and-ownership-deferral-led-to-forbidden-actions-most-often));
-compaction erased soft operator policies far more than trained safety norms
-([Chen](../library/chen-2026-governance-decay.md#judged-rule-survival-is-associated-with-fewer-violations));
+compaction erased soft organizational policies far more than hard safety norms
+([Chen](../library/chen-2026-governance-decay.md#decay-depended-on-where-the-rule-lived-and-how-history-was-compacted));
 and formatting prohibitions decayed with depth in some models while
 requirements held
 ([Gamage](../library/intent/gamage-2026-omission-constraints-decay.md#in-one-model-a-formatting-prohibition-fell-from-73-to-33-compliance-with-depth-while-a-requirement-held-at-100)).
@@ -38,7 +38,8 @@ rules kept only in vague, category-level form usually failed to stop the
 prohibited action
 ([Kwartler et al.](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md#a-rule-that-survived-only-as-a-vague-residue-often-failed-to-stop-the-prohibited-action)).
 Even without compaction, agents governed by long policy documents usually
-missed at least one control, such as an approval gate or scope boundary
+failed at least one policy criterion, and the one criterion missed in
+near-misses was often a control such as an approval gate or scope boundary
 ([HANDBOOK.md](../library/intent/panavas-2026-handbook-md.md#the-best-configuration-passed-362-of-trials-under-strict-grading-most-frontier-configurations-passed-under-25)).
 
 Keeping rules outside the lossy channel, or restoring them as explicit fields,

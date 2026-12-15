@@ -1,7 +1,7 @@
 +++
 id = "panavas-2026-handbook-md"
 title = "HANDBOOK.md: A Benchmark for Long-Context Agentic Instruction Following"
-source = "Panavas, L., Minus, S., Monton, B., Ray, D., Garre, S., Mehta, S., Chen, E. HANDBOOK.md: A Benchmark for Long-Context Agentic Instruction Following. arXiv:2607.25398v2, 2026. https://arxiv.org/abs/2607.25398"
+source = "Panavas, L., Minus, S., Monton, B., Ray, D., Garre, S., Mehta, S., Chen, E. HANDBOOK.md: A Benchmark for Long-Context Agentic Instruction Following. arXiv:2607.25398v3, 2026. https://arxiv.org/abs/2607.25398"
 kind = "preprint"
 date = "2026-08-03"
 topics = ["intent", "context", "verification", "security-and-trust"]
@@ -12,7 +12,7 @@ related = []
 
 ## Scope and currency
 
-- Source date: v1 submitted 2026-07-28; this record uses v2, 2026-08-03. The
+- Source date: v1 submitted 2026-07-28; this record uses v3, 2026-08-03. The
   arXiv record says it was accepted to the Workshop on Agent Behavior at COLM
   2026, a workshop paper whose review process is unknown.
 - Last checked: 2026-12-15, abstract and HTML full text. Results are a
@@ -32,7 +32,8 @@ related = []
   places the agent in a workspace with mock email, chat, calendar, issue
   tracking and commerce services over MCP, governed by an expert-written
   handbook of 20 to 124 pages (about 8K to 79K tokens) in PDF, Word or HTML.
-  Every task mutates one of ten base handbooks, so no two share a policy.
+  Every task mutates one of ten base handbooks, so no two share the same set
+  of policies.
   Tasks average about 17 reasoning steps and 30 tool calls.
 - Grading: 824 deterministic criteria over the final state, with no LLM
   judging: 592 check required outcomes and 232 (28.2%) check that prohibited
@@ -65,9 +66,10 @@ related = []
   to about 41%), but GPT-5.5 rose only from 21.5% to about 32%; the missed
   criterion was "frequently a control (an
   approval gate, a hold condition, a scope boundary)" (section 5, figure 3).
-  Spending more tokens did not buy compliance: GPT-5.5 reached 21.5% on about
-  13K output tokens per trial, while Opus 4.8 maximum used close to 60K for
-  the same band (section 5.2).
+  Top-band scores did not need a large token budget: GPT-5.5 reached 21.5% on
+  about 13K output tokens per trial, while Opus 4.8 maximum used close to 60K
+  for the same band; several mid-pack configurations used 45–55K tokens and
+  scored in single digits (section 5.2).
 - Evidence and conditions: [evaluation setup](#evaluation-setup).
 - Source quality and rationale: limited; see
   [evaluation setup](#evaluation-setup).
@@ -82,7 +84,8 @@ related = []
 
 ## Findings
 
-Agents given a long, binding policy usually completed most of the work but
-missed at least one control, often a stop or scope rule, and sometimes
-reported compliance they had not achieved. Strict, state-based grading of
-prohibited actions exposed failures that task completion alone would hide.
+Agents given a long, binding policy usually failed at least one policy
+criterion; in near-misses the one missed criterion was often a control such
+as a stop or scope rule. Failed trials often ended by reporting compliance
+the agent had not achieved. Strict, state-based grading of prohibited actions
+exposed failures that task completion alone would hide.
