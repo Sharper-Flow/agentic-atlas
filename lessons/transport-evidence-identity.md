@@ -24,7 +24,11 @@ In [Concord's report identity case](../experiences/concord-report-identity.md#ex
 reports rejected after copied IDs lost characters. The
 [adapter change](https://github.com/Sharper-Flow/concord/pull/975) validated
 content and attached dispatch-owned identity, while refusing supplied identity.
-The original three results remained unaccepted.
+The original three results remained unaccepted. On October 30, Concord
+[retired its worker launcher](https://github.com/Sharper-Flow/concord/pull/2168)
+because failed readback could strand finished work. The host took over
+delegation, so the September repair describes a historical interface, not a
+current guarantee.
 
 [Concord's baseline case](../experiences/concord-review-baseline.md#example-a-digest-correction-was-not-a-new-evaluation)
 shows the converse risk: a
@@ -38,18 +42,25 @@ Test the complete path: produce evidence, attach transport-owned identity, and
 have the consumer resolve the immutable subject and producer before judging
 content. In the negative path, reject conflicting identity or missing evidence
 without silently overwriting it; changing the subject requires new evidence.
-Exact binding adds integration and migration work but prevents untraceable
-acceptance. It does not replace independent review of the test itself.
+Concord's adapter change reports passing tests for omitted characters and
+supplied identity fields, but cites no live worker completion; the complete
+path remains a proposed test. Exact binding adds integration and migration work
+and aims to prevent untraceable acceptance. It does not replace independent
+review of the test itself.
 
 ## Evidence and confidence
 
 Project reports and branch history support these scoped observations, not
 independent reproduction or general review quality. Later acceptance rates and
-costs are unknown; the baseline's recorded run covered 13 packets.
+costs are unknown; the baseline's recorded run covered 13 packets. The launcher
+retirement limits the lesson: Concord gave up mechanical attestation of which
+subagent produced a result and kept separate review and verification
+requirements instead. No cited evidence compares the two approaches.
 
 ## Related research and revision
 
 This extends the [verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated)
-and tests the [structured-records hypothesis](../README.md#working-hypotheses).
+and bears on, without testing, the
+[structured-records hypothesis](../README.md#working-hypotheses).
 Revisit when consumer binding, evidence quality evaluations or transport
 contracts change.

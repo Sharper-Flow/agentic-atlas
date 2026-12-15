@@ -1,11 +1,19 @@
 # Why we replaced our harnesses
 
-The history from Goost to Advance to Concord is not a succession of proven
-solutions. Each attempted to make agent-assisted engineering more dependable;
-each also exposed work the harness could not reliably finish or made harder.
-The strongest recurring concern is the gap between a tool's reported state and
-what a person can actually use to continue, verify or clean up work. These are
-selected first-hand cases, not a comparison of products or a complete history.
+The practical point: judge a harness by whether its reported state is what a
+person can actually use to continue, verify or clean up work. Across Goost,
+Advance and Concord, the recurring reported failures were gaps of that kind:
+success replies that other views contradicted, recorded evidence that its
+consumer could not resolve, and refusals or recovery paths that left the next
+ordinary operation stuck. Three lessons state the transferable checks:
+[give each fact one writer but track durability and effect separately](../lessons/one-writer-per-fact.md),
+[make recovery leave the next ordinary operation usable](../lessons/recover-after-refusal.md),
+and [let the transport, not the model, carry evidence identity](../lessons/transport-evidence-identity.md).
+
+The history is not a succession of proven solutions. Each harness attempted to
+make agent-assisted engineering more dependable; each also exposed work it
+could not reliably finish or made harder. These are selected first-hand cases,
+not a comparison of products or a complete history.
 
 ## From instructions to structured work
 
@@ -37,12 +45,14 @@ That does not mean no requirements were enforced.
 
 Advance adopted Temporal workflows after [reported readiness checks](../experiences/advance-workflow-store.md#context)
 covering replay and migration. Those checks made the choice plausible; they
-did not cover every later operational condition. A worker became stale despite
-an operator keeping a session open, and a recovery path hung while querying the
-workflow it needed to recover. Advance moved reads to disk and removed remaining
-Temporal read paths; the project later removed Temporal in Advance itself. The
-record does not establish that every incident had the same cause or that those
-particular sessions recovered.
+did not cover every later operational condition. A worker became stale even
+though an operator kept the target session open. A
+[July 28 summary](../experiences/advance-workflow-store.md#action) reports that
+routine reads had moved to disk projections, while recovery could still query
+workflows. On August 1, a recovery path hung while querying the workflow it
+needed to recover, and its fix read disk first; August 6 changes removed the
+remaining Temporal read paths. The record does not establish that every
+incident had the same cause or that those particular sessions recovered.
 
 The [archive episode](../experiences/advance-archive-state.md#example-archive-success-conflicted-with-show-and-list)
 made the cost concrete: archive reported success, but show and list disagreed.
@@ -57,18 +67,22 @@ not established. A [cleanup decision](../experiences/advance-manual-cleanup.md#e
 found that a tidy view depended on repeated human work; it chose to park
 inactive work, without proving implementation or savings.
 
-Concord's design began July 25, 2026, before the July 31 archive report; that
-report cannot explain the initial start. Later, the [bootstrap postmortem](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/advance-postmortem.md#L14-L50)
+[Concord's design began July 25, 2026](../experiences/advance-to-concord.md#context),
+with a public bootstrap on August 7. The July 31 archive report postdates that
+start, so it cannot explain it. Later, the [bootstrap postmortem](https://github.com/Sharper-Flow/concord/blob/4a4f7cf2a19637e298492e655795946d03ddbfd9/docs/advance-postmortem.md#L14-L50)
 interpreted archive and acknowledgement incidents as a reason for one durable
 authority and disposable views. It also interpreted [unresolvable test IDs](../experiences/advance-evidence-handoff.md#example-a-recorded-test-id-could-not-be-resolved-by-the-report)
 as a reason to bind proof to its subject and producer. Those are structural
 remedies proposed from the incidents, not independent confirmation or proof
 that a successor fixed them. The postmortem and experience records describe
-the same underlying reports, not separate replications.
+the same underlying reports, not separate replications. On October 8, an
+[Advance commit recommended Concord as its successor](../experiences/advance-to-concord.md#outcome-and-cost);
+that is a referral, not a record of blanket migration or of a definitive
+transition trigger.
 
 ## Concord also needed repair and subtraction
 
-Concord repeated the identity problem in another form: [three substantive
+Concord met a related identity problem: [three substantive
 worker reports were rejected](../experiences/concord-report-identity.md#example-copied-identity-rejected-substantive-results)
 because models copied opaque identifiers incorrectly. The adapter change took
 identity from the dispatch packet instead. Tests passed, but the original three
@@ -81,8 +95,8 @@ environment. On October 30, Concord [removed its worker launcher](../experiences
 after failed readback could strand finished work. The host took over delegation;
 native Task output is not verification, and Concord retained separate review and
 verification requirements while giving up mechanical producer attestation.
-The earlier dispatch and refusal mechanisms were historical, not current claims.
-Even durable acknowledgement needed repair: a
+The dispatch-identity and refusal repairs therefore describe retired
+interfaces, not current guarantees. Even durable acknowledgement needed repair: a
 [checkpoint could fail after commit](../experiences/concord-durable-acknowledgement.md#example-a-reader-blocked-a-post-commit-checkpoint),
 and a remaining possible-effect gap was reported.
 
@@ -94,16 +108,21 @@ changes and small comparison establish neither a regression nor safety.
 
 ## What would change the conclusion?
 
-Repair is justified when a bounded mechanism can be corrected and its recovery,
-verification and side effects tested; Concord's report-identity and replay
-repairs are examples of attempts, not blanket success. Replacement becomes a
-candidate when the cost of maintaining trustworthy state and recovery crosses
-many boundaries, but these reports do not establish that replacement was cheaper
-than a complete Advance repair. Compare accepted results, human repair and
-cleanup time, failed attempts, total cost, and ability to recover under the same
-tasks and constraints. The [open verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated)
-and [working hypotheses](../README.md#working-hypotheses) remain tests to run,
-not conclusions.
+Our inference, not a tested finding: repair suits a bounded mechanism whose
+recovery, verification and side effects can be tested, as Concord's
+report-identity and replay repairs attempted without proving blanket success.
+Replacement becomes a candidate when keeping state and recovery trustworthy
+crosses many boundaries, but these reports do not establish that replacement was
+cheaper than a complete Advance repair.
+
+The tests actually reported are narrow: project test suites, regression tests
+reported to fail before their fixes, one synthetic-provider probe and one small
+instruction pilot. No comparison between the harnesses was run. A fair one
+would compare accepted results, human repair and cleanup time, failed attempts,
+total cost and ability to recover under the same tasks and constraints. The
+[open verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated)
+and [working hypotheses](../README.md#working-hypotheses) remain predictions to
+test, not conclusions.
 
 Scope: selected cases through [Goost](https://github.com/JRedeker/goost/commit/ee02a5dde9420b233e2298a8cbcfb8eb0668ee05),
 [Advance](https://github.com/Sharper-Flow/Advance/commit/c10573e6d3ad771159ea1872f5b477f3c06934a2)

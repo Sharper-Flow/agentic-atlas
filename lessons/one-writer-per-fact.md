@@ -19,30 +19,39 @@ success while subsequent show and list views disagreed and cleanup refused.
 The original items' eventual convergence is unknown. A later purge terminated
 49 of 49 archived changes with live workflows, while 10 archived, open changes
 without workflows remained outside the two repair tools' reach. A separate
-[issue 354](https://github.com/Sharper-Flow/Advance/issues/354) reported a
-partial write, not an established absence of a write. A later
-[read change](../experiences/advance-workflow-store.md#action) reports disk
-projections for routine reads and verified disk commits for writes; its
-applicability to that archive build is unestablished.
+[issue 354](https://github.com/Sharper-Flow/Advance/issues/354) reported a task
+update that returned `success: true` while later reads returned old values; a
+follow-up found a partial write. A
+[July 28 summary of a read change](../experiences/advance-workflow-store.md#action),
+which predates the July 31 archive report, reports disk projections for routine
+reads and verified disk commits for writes. Whether the archive build included
+that change is unestablished.
 
 In [Concord's durability case](../experiences/concord-durable-acknowledgement.md#example-a-reader-blocked-a-post-commit-checkpoint),
 the [repair report](https://github.com/Sharper-Flow/concord/pull/1558) describes
-a write committed before a checkpoint failed. Conflicting views and an
-uncertain committed effect are different problems. Neither case establishes
-that a particular storage technology is inherently at fault.
+a write committed before a checkpoint failed. Its new test, with a reader
+holding a snapshot, reportedly failed on the base commit and passed after the
+repair; the report still names an `fsync` failure path not reported as a
+possible effect. Conflicting views and an uncertain committed effect are
+different problems. Neither case establishes that a particular storage
+technology is inherently at fault.
 
 ## Applying the lesson
 
 Identify the writer, durability boundary and caller-visible effect status for
 each fact. During [parallel migration](../experiences/concord-parallel-migration.md#example-replay-and-ownership-conflict),
 [the importer](https://github.com/Sharper-Flow/concord/pull/700) treated an
-unchanged replay as a no-op and refused conflicting edits before writing.
-Refusal protects ownership but requires reconciliation; a freeze offers simpler
-ownership at the cost of interrupting predecessor writes.
+unchanged replay as a no-op and refused conflicting edits before writing. The
+importer's evidence is tests, not deployment, and it was retired on October 31.
+We infer that refusal protects ownership but requires reconciliation, while a
+freeze offers simpler ownership at the cost of interrupting predecessor writes.
 
-Test a committed write whose acknowledgement fails: the next caller must
-reconcile a possible effect before retrying. Separately test a stale projection:
-rebuild it from the authority and check the terminal proof, not just the reply.
+Two checks follow. Test a committed write whose acknowledgement fails: the next
+caller must reconcile a possible effect before retrying. Concord's durability
+repair reports such a test. Separately test a stale projection: rebuild it from
+the authority and check the terminal proof, not just the reply. Advance's
+August 6 change required a matching archive bundle as terminal proof, but no
+cited report shows this rebuild test being run.
 
 ## Evidence and confidence
 
@@ -54,6 +63,7 @@ original outcomes remain unknown.
 ## Related research and revision
 
 This extends the [verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated)
-and tests the [system-owned control hypothesis](../README.md#working-hypotheses).
+and bears on, without testing, the
+[system-owned control hypothesis](../README.md#working-hypotheses).
 Revisit with reproducible failure injection, cutover outcomes or changed write
 and acknowledgement semantics.
