@@ -110,10 +110,10 @@ research finding nor an owner-approved decision.
 - [Refusals blocked recovery](concord-refusal-replay.md)
 - [Checkpoint failed after commit](concord-durable-acknowledgement.md)
 - [OpenCode host tuning across a major upgrade](opencode-host-tuning-across-a-major-upgrade.md)
-- [Recovery and uncertain effects](advance-execution-design.md#recovery-and-effect-uncertainty)
+- [Proposed recovery and uncertain effects](advance-execution-design.md#recovery-and-effect-uncertainty)
 - [Crash and resume walkthrough](advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment)
 - [Recovery and amendment conflicts in design walks](advance-checks-design-walks.md#example-combining-proposals-exposes-conflicts)
-- [Serialized merging of verified increments](advance-agreements.md#example-bounded-authority-and-promotion)
+- [Provisionally accepted serialized merging](advance-agreements.md#example-bounded-authority-and-promotion)
 - [Recovery and merge decisions](advance-questions.md#decision-id-retrieval-crosswalk)
 - [Architecture enforcement and parallel integration](advance-architecture-design.md#enforcement-and-parallel-integration)
 
