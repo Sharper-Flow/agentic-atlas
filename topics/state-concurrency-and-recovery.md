@@ -16,6 +16,8 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
 - Anti-pattern: [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md).
 - Vendor rationale: [why OpenCode made the shared service the default](../library/opencode-2-0-announcement.md#make-the-shared-service-the-default) and [why the host replays plugin changes](../library/opencode-reloaded.md#rebuild-registries-by-replaying-registered-changes).
+- [Beads](../library/beads.md) documents Dolt storage and distinct local and distributed concurrency boundaries.
+- [Oh My Pi](../library/oh-my-pi.md) documents model-curated project memory; its effect is untested.
 
 ## Restart with a fresh context
 
@@ -29,6 +31,7 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - [Interruption timing](../library/human-supervision/bailey-iqbal-interruption-timing.md) reports shorter resumption lag at previously identified low-workload boundaries in prescribed tasks.
 - First-hand cases: [overlapping recovery tools](../experiences/advance-recovery-tools.md), [refusals that blocked recovery](../experiences/concord-refusal-replay.md), [post-commit checkpoint](../experiences/concord-durable-acknowledgement.md).
 - Lesson: [recover after refusal](../lessons/recover-after-refusal.md).
+- SQLite documents [reader-blocked WAL checkpoints](../library/sqlite-wal.md#a-reader-can-prevent-wal-checkpoint-completion-and-reset), the mechanism behind the post-commit checkpoint case.
 
 ## Advance v2 (December 2026)
 
@@ -41,6 +44,17 @@ decisions. The walkthroughs are paper simulations, not observed failures.
 - Paper simulations: [first-pass joins between intent and enforcement](../library/advance/checks/advance-checks-first-walks.md); [second-pass combined-proposal contradictions](../library/advance/checks/advance-checks-second-walks.md).
 - First-hand design history: [recovery and uncertain effects](../experiences/advance-execution-design.md#recovery-and-effect-uncertainty); [crash and resume walkthrough](../experiences/advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment); [recovery and amendment conflicts](../experiences/advance-checks-design-walks.md#example-combining-proposals-exposes-conflicts); [serialized merging of verified increments](../experiences/advance-agreements.md#example-bounded-authority-and-promotion); [recovery and merge decisions](../experiences/advance-questions.md#decision-id-retrieval-crosswalk); [architecture enforcement and parallel integration](../experiences/advance-architecture-design.md#enforcement-and-parallel-integration).
 - The [scope-change lesson](../lessons/advance-scope-changes.md) draws a design-review caution from paper walkthroughs, not a measured failure rate.
+
+
+## Concord research reports (August–November 2026)
+
+Start the batch at [Concord research intake](../inbox/concord-research.md).
+
+These public reports record research Concord used for its own decisions. Acceptance into Concord law is Concord's decision, not evidence that a mechanism works.
+
+- [Mechanism hardening](../library/concord/mechanism-hardening.md) compares authority, storage concurrency and checkpoint boundaries across durable-execution and agent-state systems.
+- [Impact propagation](../library/concord/impact-propagation.md) separates keyed notices from acknowledgment and freshness checks.
+- [Workflow composition](../library/concord/workflow-composition.md) compares independent recovery with parent/child execution.
 
 ## Adjacent guides
 

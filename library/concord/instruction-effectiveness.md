@@ -3,7 +3,7 @@ id = "concord-instruction-effectiveness"
 title = "Concord: instruction effectiveness review"
 source = "https://github.com/Sharper-Flow/concord/blob/e18e7b6be0693652dbc08c572fcf4161bd92e61c/.concord/docs/research/instruction-effectiveness.md"
 kind = "research report"
-date = ""
+date = "2026-11-10"
 topics = ["context", "information-organization", "verification"]
 related = ["gloaguen-2026-evaluating-agents-md", "zhang-2026-agent-rules", "charcoal-agent-rules", "su-2026-skill-retrieval-augmentation"]
 +++
@@ -12,7 +12,7 @@ related = ["gloaguen-2026-evaluating-agents-md", "zhang-2026-agent-rules", "char
 
 ## Scope and currency
 
-Report date unknown; its external evidence was checked on 2026-11-10. Last checked: 2026-12-15. The [report](https://github.com/Sharper-Flow/concord/blob/e18e7b6be0693652dbc08c572fcf4161bd92e61c/.concord/docs/research/instruction-effectiveness.md#L1-L17) says no rewrite was adopted and its candidate benefits are hypotheses. Publication is not acceptance or evidence of effect. Recheck after changed models, serialized prompt or independently evaluated variants. Topics: [Context](../../TOPICS.md#context), [Information organization](../../TOPICS.md#information-organization), [Verification](../../TOPICS.md#verification).
+The report states no date; Concord committed it on 2026-11-10 ([commit](https://github.com/Sharper-Flow/concord/commit/2835d126de49a0091c5caef9d3178a97eb35b57e)), the date its external evidence was checked. Last checked: 2026-12-15. The [report](https://github.com/Sharper-Flow/concord/blob/e18e7b6be0693652dbc08c572fcf4161bd92e61c/.concord/docs/research/instruction-effectiveness.md#L1-L17) says no rewrite was adopted and its candidate benefits are hypotheses. Publication is not acceptance or evidence of effect. Recheck after changed models, serialized prompt or independently evaluated variants. Topics: [Context](../../TOPICS.md#context), [Information organization](../../TOPICS.md#information-organization), [Verification](../../TOPICS.md#verification).
 
 ## Evidence
 

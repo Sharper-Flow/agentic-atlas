@@ -30,6 +30,17 @@ First-hand design history: [authority and schema inconsistency](../experiences/a
 [stale permission in the instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror);
 [architecture contradictions and stale views](../experiences/advance-architecture-design.md#contradictions-and-stale-views).
 
+
+## Concord research reports (August–November 2026)
+
+Start the batch at [Concord research intake](../inbox/concord-research.md).
+
+These public reports record research Concord used for its own decisions. Acceptance into Concord law is Concord's decision, not evidence that a mechanism works.
+
+- [Obligation bands](../library/concord/obligation-bands.md) separates an accepted rigor policy from evidence that it works.
+- [Binding goals to outcomes](../library/concord/goal-to-outcome-binding.md) records outcome-proxy and revision risks.
+- [Architecture reference and architectural plans](../library/concord/architecture-docs-model.md) proposes where architectural decisions become lasting reference.
+
 ## Adjacent guides
 
 [Intent](intent.md) · [Information organization](information-organization.md) · [Verification](verification.md) · [Security and trust](security-and-trust.md)

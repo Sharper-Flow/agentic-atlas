@@ -33,6 +33,7 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - Source reading: [OpenCode v2.5.1 tool placement and compaction](../library/opencode-v2-5-1-source.md).
 - Lesson: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md).
 - Vendor rationale: [why OpenCode lets models script tool calls](../library/opencode-2-0-announcement.md#let-models-compose-tools-without-loading-every-schema) and [why the compaction buffer can scale with the model window](../library/opencode-v1-migration-guide.md#a-compaction-buffer-set-as-a-share-of-the-model-window-fits-models-with-different-window-sizes).
+- [Skill Retrieval Augmentation](../library/su-2026-skill-retrieval-augmentation.md) separates retrieving, incorporating and applying skills; its abstract reports distractor and execution failures.
 
 ## What survives a handoff or compaction?
 
@@ -41,6 +42,7 @@ Also start with the [Advance delegation and verification synthesis](../syntheses
 - First-hand cases: [instruction budget](../experiences/goost-instruction-budget.md), [truncated report](../experiences/advance-report-truncation.md), [resume context](../experiences/concord-resume-context.md), and [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [preserve executable instructions](../lessons/preserve-executable-instructions.md) and [restore working state](../lessons/restore-working-state.md).
 - Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).
+- [Oh My Pi](../library/oh-my-pi.md) documents project memory and subagent prompt construction; effectiveness is untested.
 
 ## Does clearing context help a long-running agent?
 
@@ -79,6 +81,16 @@ First-hand design history: [stale permission in the instruction mirror](../exper
 [architecture context budget](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness);
 [context-selection hypotheses (H06, H07)](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers);
 [foundational questions](../experiences/advance-questions.md#foundational-questions-crosswalk).
+
+
+## Concord research reports (August–November 2026)
+
+Start the batch at [Concord research intake](../inbox/concord-research.md).
+
+These public reports record research Concord used for its own decisions. Acceptance into Concord law is Concord's decision, not evidence that a mechanism works.
+
+- [Instruction effectiveness review](../library/concord/instruction-effectiveness.md) separates external evidence from untested local instruction hypotheses.
+- [Code Mode discovery benchmark](../library/concord/code-mode-benchmark.md) compares scripted request bytes, not model reliability or billing.
 
 ## Adjacent guides
 

@@ -60,6 +60,16 @@ Advance v2 decisions and proposals are first-hand design history, not Atlas deci
 
 - Utility and token cost of plan-first isolation: [CaMeL](../library/security-and-trust/debenedetti-2025-camel.md) and [computer-use agents](../library/security-and-trust/foerster-2026-camel-computer-use.md).
 
+
+## Concord research reports (August–November 2026)
+
+Start the batch at [Concord research intake](../inbox/concord-research.md).
+
+These public reports record research Concord used for its own decisions. Acceptance into Concord law is Concord's decision, not evidence that a mechanism works.
+
+- [Typed workers and model evidence](../library/concord/typed-workers-and-model-routing.md) distinguishes an accepted worker decision from its model-pinning proposal.
+- [Code Mode discovery benchmark](../library/concord/code-mode-benchmark.md) compares scripted request bytes, not model reliability or billing.
+
 ## Adjacent guides
 
 [Human supervision](human-supervision.md) · [Context](context.md) · [Orchestration](orchestration.md) · [Verification](verification.md)

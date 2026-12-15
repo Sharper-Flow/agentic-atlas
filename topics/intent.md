@@ -45,6 +45,15 @@ First-hand design history: [Intent Contract elicitation](../experiences/advance-
 [foundational questions](../experiences/advance-questions.md#foundational-questions-crosswalk);
 [intent through proposed act points](../experiences/advance-architecture-design.md#example-one-work-item-through-proposed-act-points).
 
+
+## Concord research reports (August–November 2026)
+
+Start the batch at [Concord research intake](../inbox/concord-research.md).
+
+These public reports record research Concord used for its own decisions. Acceptance into Concord law is Concord's decision, not evidence that a mechanism works.
+
+- [Binding goals to outcomes](../library/concord/goal-to-outcome-binding.md) separates an objective, its checks and revisable candidates.
+
 ## Adjacent guides
 
 [Context](context.md) · [Decision governance](decision-governance.md) · [Verification](verification.md) · [Orchestration](orchestration.md)

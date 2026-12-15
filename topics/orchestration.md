@@ -21,6 +21,7 @@ Also start with the [delegation and verification synthesis](../syntheses/advance
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
 - [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
+- [Beads](../library/beads.md) documents dependency-aware ready work and agent claims; it is product documentation, not an evaluation.
 
 ## Where should review sit, and who should review?
 
@@ -59,6 +60,18 @@ Advance v2 decisions and proposals are first-hand design history, not Atlas deci
 - Research: [hooks and stop coverage](../library/advance/harness/hooks.md); [model slots and compliance](../library/advance/execution/model-slots.md); [fresh verification context](../library/advance/execution/verification.md); [parallel integration](../library/advance/execution/parallel-merging.md); [plan execution versus plan choice](../library/advance/execution/dynamic-orchestration.md); [retry safety and fencing](../library/advance/execution/recovery.md).
 - Research: [controller cost](../library/advance/briefs/controller-cost.md); [partial-result synthesis](../library/advance/briefs/result-synthesis.md); [equal-budget agent comparisons](../library/advance/briefs/budgets-and-stopping.md); [trace replay and process criteria](../library/advance/briefs/observability-and-evaluation.md); [missing writer-strategy comparison](../library/advance/briefs/source-verification.md); [bounded parallelism evidence](../library/advance/governance/transfer-screen.md); [question presentation](../library/advance/intent/advance-intent-question-research.md).
 - First-hand: [dynamic route and protected fence](../experiences/advance-execution-design.md#dynamic-route-and-protected-fence); [question flow](../experiences/advance-intent-question-flow.md); [coordination hypotheses (H01, H03, H15)](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers); [orchestration working proposals](../experiences/advance-agreements.md#later-answers-and-working-proposals); [dynamic orchestration options](../experiences/advance-questions.md#options-and-changing-design); [architecture enforcement and parallel integration](../experiences/advance-architecture-design.md#enforcement-and-parallel-integration).
+
+
+## Concord research reports (August–November 2026)
+
+Start the batch at [Concord research intake](../inbox/concord-research.md).
+
+These public reports record research Concord used for its own decisions. Acceptance into Concord law is Concord's decision, not evidence that a mechanism works.
+
+- [Workflow composition](../library/concord/workflow-composition.md) compares successor workflows with nesting and distinguishes vendor handoffs from durable authority.
+- [Impact propagation](../library/concord/impact-propagation.md) proposes declared dependencies, breaking verdicts and boundary checks.
+- [Typed workers and model evidence](../library/concord/typed-workers-and-model-routing.md) separates delegated labor from workflow authority.
+- [Urgency and provenance for parallel work](../library/concord/expedited-parallel-work.md) distinguishes immediate treatment from impact and blocking.
 
 ## Adjacent guides
 

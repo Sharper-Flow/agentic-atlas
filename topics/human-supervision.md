@@ -33,6 +33,7 @@ Start with the [human-supervision comparison](../syntheses/human-supervision.md)
 - [Intuitive expertise](../library/human-supervision/kahneman-klein-intuitive-expertise.md) argues that valid cues and learning opportunities matter; confidence alone is unreliable.
 - [Jagged frontier](../library/human-supervision/dellacqua-jagged-frontier.md) reports improved assisted performance on one preselected task and lower correctness despite more persuasive output on another.
 - [Who Verifies the Builder?](../library/verification/sion-2026-who-verifies-the-builder.md#proposals) proposes per-requirement assurance reports with release left to a human; its small study measures verifier separation, not human review.
+- [Oh My Pi](../library/oh-my-pi.md) documents model-curated memory; the cited pipeline describes no human approval step.
 
 ## What does delegation cost?
 

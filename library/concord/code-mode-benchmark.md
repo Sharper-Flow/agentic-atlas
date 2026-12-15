@@ -3,7 +3,7 @@ id = "concord-code-mode-benchmark"
 title = "Concord: OpenCode Code Mode discovery benchmark"
 source = "https://github.com/Sharper-Flow/concord/blob/e18e7b6be0693652dbc08c572fcf4161bd92e61c/.concord/docs/research/opencode-code-mode-benchmark.md"
 kind = "benchmark report"
-date = ""
+date = "2026-11-29"
 topics = ["the-landscape", "context", "cost-and-models"]
 related = ["opencode-v2-5-1-source", "charcoal-tool-surface"]
 +++
@@ -12,7 +12,7 @@ related = ["opencode-v2-5-1-source", "charcoal-tool-surface"]
 
 ## Scope and currency
 
-Report date unknown; last checked 2026-12-15. The report recommends retaining direct registration ([source](https://github.com/Sharper-Flow/concord/blob/e18e7b6be0693652dbc08c572fcf4161bd92e61c/.concord/docs/research/opencode-code-mode-benchmark.md#L3-L9)); it does not establish an operator acceptance decision. A recommendation or acceptance would not prove effect. Recheck for other OpenCode versions, workloads, models and billing. Topics: [The landscape](../../TOPICS.md#the-landscape), [Context](../../TOPICS.md#context), [Cost and models](../../TOPICS.md#cost-and-models).
+The report states no date; Concord committed it on 2026-11-29 ([commit](https://github.com/Sharper-Flow/concord/commit/d1fa8958edd823299458271fcc7b5dd50bf0335f)). Last checked 2026-12-15. The report recommends retaining direct registration ([source](https://github.com/Sharper-Flow/concord/blob/e18e7b6be0693652dbc08c572fcf4161bd92e61c/.concord/docs/research/opencode-code-mode-benchmark.md#L3-L9)); it does not establish an operator acceptance decision. A recommendation or acceptance would not prove effect. Recheck for other OpenCode versions, workloads, models and billing. Topics: [The landscape](../../TOPICS.md#the-landscape), [Context](../../TOPICS.md#context), [Cost and models](../../TOPICS.md#cost-and-models).
 
 ## Evidence
 

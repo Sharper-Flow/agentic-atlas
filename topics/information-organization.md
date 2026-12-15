@@ -20,6 +20,7 @@ Start with [repository structure](../library/charcoal/05-repository-structure.md
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
 - [Charcoal's source register and verification limits](../library/charcoal/sources.md)
 - First-hand case: [manual cleanup](../experiences/advance-manual-cleanup.md).
+- [Skill Retrieval Augmentation](../library/su-2026-skill-retrieval-augmentation.md) evaluates skill retrieval separately from application.
 
 ## Does organizing code and records change agent cost or correctness?
 
@@ -40,6 +41,16 @@ Advance v2 decisions and proposals are first-hand design history, not Atlas deci
 - Research: [missed gold files](../library/advance/briefs/retrieval-errors.md); [similar text versus independent evidence](../library/advance/briefs/result-synthesis.md); [graph search cost and edit outcomes](../library/advance/briefs/decision-ready-evidence.md); [provenance-link precedents](../library/advance/governance/schema-precedents.md); [one-repository code-map limits](../library/advance/retrieval/code-map-measurement.md); [folder predicates and authority](../library/advance/retrieval/folder-responsibility.md).
 - Research: [context fitness beyond brevity](../library/advance/retrieval/cafes-review.md); [names and navigation aids](../library/advance/retrieval/naming.md); [static index paths](../library/advance/retrieval/static-organization.md); [sufficient and faithful context](../library/advance/retrieval/context-quality.md); [retrieval failure modes](../library/advance/retrieval/graph-retrieval.md).
 - First-hand: [code-map selection and unrun pilot](../experiences/advance-retrieval-organization-and-code-map.md); [separating agreements from proposals](../experiences/advance-foundation.md#context); [naming, graph and static-measure hypotheses (H08, H12–H14)](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers); [governance schema inconsistency](../experiences/advance-governance-design.md#example-a-schema-developed-an-internal-inconsistency); [architecture components and stores](../experiences/advance-architecture-design.md#components-stores-and-boundaries).
+
+
+## Concord research reports (August–November 2026)
+
+Start the batch at [Concord research intake](../inbox/concord-research.md).
+
+These public reports record research Concord used for its own decisions. Acceptance into Concord law is Concord's decision, not evidence that a mechanism works.
+
+- [Architecture reference and architectural plans](../library/concord/architecture-docs-model.md) proposes routing lasting outputs without making plans permanent reference.
+- [Impact propagation](../library/concord/impact-propagation.md) distinguishes declared reverse dependencies from complete knowledge of impact.
 
 ## Adjacent guides
 

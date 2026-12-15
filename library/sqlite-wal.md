@@ -3,7 +3,7 @@ id = "sqlite-wal"
 title = "SQLite write-ahead logging and checkpoints"
 source = "https://sqlite.org/wal.html"
 kind = "product documentation"
-date = ""
+date = "2026-08-25"
 topics = ["state-concurrency-and-recovery"]
 related = []
 +++
