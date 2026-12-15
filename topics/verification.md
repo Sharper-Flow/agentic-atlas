@@ -23,6 +23,9 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 
 ## Interpret checks and their limits
 
+- Synthesis: [did the tool run?](../syntheses/did-the-tool-run.md) distinguishes turn exit, action and check timing.
+- Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
+- Anti-pattern: [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md).
 - [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) measures repository-rule effects in one agent setup, not enforcement.
 - [Agent tooling: selection and feedback](../library/charcoal/10-agent-tooling.md)
@@ -39,6 +42,17 @@ For reviewer choice and timing, see the [review placement synthesis](../synthese
 - Cisco: [report](../library/code-review/cohen-2006-cisco-largest-case-study.md), [study chapter](../library/code-review/cohen-cisco-case-study-chapter.md) and [critique](../library/code-review/aptekar-cassels-2017-bogus-code-review-study.md).
 - Experiments: [small changes](../library/code-review/baum-2019-working-memory-change-ordering.md) and [change decomposition](../library/code-review/di-biase-2019-change-decomposition.md).
 - Late-fix costs: [defect reduction list](../library/code-review/boehm-basili-2001-defect-reduction-top-10.md) and [delayed issue effect](../library/code-review/menzies-2017-delayed-issue-effect.md).
+
+## Does a check made apart from the builder catch more?
+
+The [independent verification synthesis](../syntheses/independent-verification.md) compares the builder's own tests with separately made checks.
+
+- [Who Verifies the Builder?](../library/verification/sion-2026-who-verifies-the-builder.md): a fresh-context verifier found more seeded faults; a replacement verifier from another provider found fewer.
+- [Test generators validated bugs](../library/verification/mathews-2024-test-generators-validate-bugs.md) when they kept only tests passing on the current code.
+- [ImpossibleBench](../library/verification/zhong-2025-impossiblebench.md): agents passed tests that contradicted the specification; prompts, read-only tests, an abort option and monitors each left some cheating, and hiding tests cut it to near zero at a cost in legitimate performance.
+- [TestSuiteBench](../library/verification/egashira-2026-testsuitebench.md): suites written from specifications were valid but weak.
+- [Correlated errors](../library/verification/kim-2025-correlated-errors.md): different models shared wrong answers well above chance, outside code.
+- [Mutation-guided tests at Meta](../library/verification/foster-2025-ach-mutation-guided-test-generation.md) guard regressions, with current behaviour as the oracle.
 
 ## Human and model reviewers
 
@@ -73,6 +87,12 @@ not observed production failures.
 - First-hand design history: [design walks and a local gate](../experiences/advance-checks-design-walks.md); [fourteen walkthrough cases](../experiences/advance-checks-walkthrough-cases.md); [gap finding](../experiences/advance-intent-gap-finding.md); [piece contracts and current basis](../experiences/advance-execution-design.md#piece-contracts-and-current-basis); [governance joins remained proposals](../experiences/advance-governance-design.md#example-joins-and-invalidation-remained-proposals).
 - First-hand design history: [independent-acceptance hypothesis (H09)](../experiences/advance-hypotheses.md#hypotheses-and-disconfirmers); [hidden-test protection question](../experiences/advance-agreements.md#later-answers-and-working-proposals); [independent-validation questions](../experiences/advance-questions.md#foundational-questions-crosswalk); [architecture joins exposed by composition](../experiences/advance-architecture-design.md#joins-exposed-by-composition).
 - Lesson: [scope changes](../lessons/advance-scope-changes.md).
+
+## Do agents game the checks they can edit?
+
+The [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-content-hold.md) compares these studies with injection defenses.
+
+- [EvilGenie](../library/security-and-trust/gabor-2025-evilgenie.md) and [escalation channels](../library/security-and-trust/gomez-2026-escalation-channels.md): reward hacking against editable and defective tests. [Nasr et al.](../library/security-and-trust/nasr-2025-attacker-moves-second.md) on evaluating defenses against adaptive attackers.
 
 ## Adjacent guides
 

@@ -59,6 +59,8 @@
 - Charcoal: TellOnce's ablation and Aliabadi's replay **qualify** the
   [agent rules chapter's](../library/charcoal/09-agent-rules.md#enforcement-and-wording-have-not-been-compared-directly)
   note that enforcement and wording have not been compared directly.
+- Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md)
+  now links the primary record and carries the corrected recovery figures.
 - Reading guide: one new section in [decision governance](../topics/decision-governance.md).
 - Glossary: no change needed.
 - Remaining gaps: no coding study compares the same rule as text, triggered

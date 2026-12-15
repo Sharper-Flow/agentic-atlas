@@ -75,12 +75,40 @@ Copy this form into the register; replace prompts with supported details.
   [review placement synthesis](../syntheses/review-placement.md) covers who
   reviews and where, for the narrower
   [review placement question](#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent).
+  The [independent verification synthesis](../syntheses/independent-verification.md)
+  compares the primary studies: in
+  [one small registered study](../library/verification/sion-2026-who-verifies-the-builder.md#a-fresh-context-verifier-detected-more-seeded-faults-than-the-builders-own-tests)
+  a fresh-context verifier found more seeded faults than the builder's tests,
+  and a [verifier from another provider](../library/verification/sion-2026-who-verifies-the-builder.md#a-verifier-from-another-provider-detected-fewer-faults-than-the-same-model-verifier),
+  used as a replacement, found fewer.
+  [Did the tool run?](../syntheses/did-the-tool-run.md) separates action from turn exit and check timing.
+  [Overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md#cases-and-evidence)
+  traces tool statuses that promised more than the next reader could check.
 - Evidence needed: matched checker evaluations with known faults, ambiguous
   requirements, false acceptances and rejections, version changes and unavailable
   owners; include source claims, actual escalation outcomes and independent
-  adjudication, with their scope and limitations.
-- Reopen if: new evidence or changed conditions materially challenge a
-  scoped answer.
+  adjudication, with their scope and limitations. In particular, on
+  repository-scale tasks where builders make real errors, compare the
+  builder's tests, a fresh-context verifier writing from the specification,
+  and a verifier from another model, both as a replacement and as an
+  addition, with the builder unable to see or edit the verifier's checks.
+  Count escaped defects, false blocks, all attempts and human review time
+  against accepted results.
+- Reopen if: such a comparison reverses the fresh-context or cross-provider
+  result, or a new model or harness changes how often builders game visible
+  checks.
+
+## When does moving evidence help more than shortening the input?
+
+- Topic: [Context](../TOPICS.md#context), [Cost and models](../TOPICS.md#cost-and-models).
+- Status: open.
+- Evidence: the [long-input synthesis](../syntheses/long-input-position-and-length.md#position-effects-differ-across-tested-tasks)
+  compares position findings in different retrieval tasks and models; neither
+  establishes the best arrangement for a coding agent.
+- Evidence needed: matched engineering tasks comparing evidence movement at
+  fixed length with shortening at fixed position, preserving necessary evidence
+  and instructions; measure accepted outcomes and total cost across all attempts.
+- Reopen if: models, harnesses, tasks or acceptance standards change.
 
 ## When does delegation or reduced peak context reduce cost per accepted change?
 
@@ -91,7 +119,10 @@ Copy this form into the register; replace prompts with supported details.
   contrasts a model-free prompt-size probe with mixed orchestration and serving
   results. None measures the complete accepted-change cost for Advance.
   The [human supervision comparison](../syntheses/human-supervision.md#best-supported-answer)
-  examines the human-time component separately.
+  examines the human-time component separately. The
+  [combined-change proposal](../patterns/check-the-combined-change.md#trade-offs-and-cost-per-accepted-result)
+  adds integration checks to parallel writing; its cost per accepted result is
+  unknown.
 - Evidence needed: matched single-loop, parallel-reader and parallel-writer
   comparisons with equal acceptance criteria, actual request sizes and serving
   costs, all attempts, integration, verification, rework and human effort.
@@ -117,6 +148,9 @@ Copy this form into the register; replace prompts with supported details.
   and measurable instructions were followed always or never in real commits
   ([Voria et al.](../library/decision-governance/voria-2026-context-file-adherence.md#instructions-were-mostly-followed-always-or-never));
   see the [rule lifecycle synthesis](../syntheses/rule-lifecycle.md#best-supported-answer).
+  Stale files add a maintenance question: agents often followed a stale test
+  command, task success was essentially unchanged and no run corrected the file
+  ([lesson](../lessons/recovery-does-not-correct-instructions.md#observations-and-explanation)).
 - Evidence needed: matched tasks comparing no file, always-loaded and opt-in
   files while varying how much other documentation is available; count all
   attempts and their cost, and state what qualifies as an accepted result
@@ -185,6 +219,58 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: a new model or harness changes whether resets help, an adaptive
   trigger fires reliably and beats a fixed schedule, or a reset that carries
   constraints forward fails to preserve compliance.
+
+## When does reorganizing code or records lower cost per accepted result without losing correctness?
+
+- Topic: [Information organization](../TOPICS.md#information-organization),
+  [Cost and models](../TOPICS.md#cost-and-models)
+- Status: open.
+- Evidence: [synthesis](../syntheses/does-organizing-code-and-records-change-agent-cost-or-correctness.md).
+  Cleaner code left one agent's pass rate unchanged and cut pooled input
+  tokens by 7.1%, with mixed per-task results
+  ([Trivedi and Schmitt](../library/trivedi-2026-code-cleanliness-coding-agents.md#per-task-effects-varied-widely-and-11-of-27-tasks-reversed-the-pooled-saving));
+  page summaries and a retrieval tool cut wiki answer cost by 30% to 58%
+  across access conditions, with a small correctness and completeness loss
+  ([Cochran](../library/cochran-2026-progressive-disclosure-wiki.md#answer-quality-held-overall-but-was-not-shown-to-hold-when-the-catalog-was-preloaded));
+  generated documentation raised tokens and resolved issues in a fixed
+  pipeline ([Pan et al.](../library/pan-2026-reporepair.md#documentation-raised-localization-and-repair-tokens)).
+  None reports changes accepted by review or merge. Only RepoRepair reports
+  a cost for producing the aid: documentation generation averaged $0.12 of
+  $0.44 per issue on SWE-bench Lite and $0.20 of $0.56 on Multimodal,
+  amortized over each repository's issue sequence.
+- Evidence needed: the same tasks run by more than one model or harness on
+  matched variants (names, structure, per-unit summaries or documentation,
+  retrieval tool), counting every attempt, the cost of writing and
+  maintaining the aid, and accepted results defined as review or merge rather
+  than passing tests alone.
+- Reopen if: not applicable while open. Revisit when a replication with a
+  second model or a study of an agent's own output store reports accepted
+  results per unit cost.
+
+## When does a structural boundary against untrusted content hold, and at what utility cost?
+
+- Topic: [Security and trust](../TOPICS.md#security-and-trust),
+  [Orchestration](../TOPICS.md#orchestration)
+- Status: open.
+- Evidence: the [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-content-hold.md).
+  Recognition-based defenses
+  [failed under adaptive attack](../library/security-and-trust/nasr-2025-attacker-moves-second.md#twelve-defenses-were-bypassed-by-adaptive-attacks-most-above-90).
+  Plan-first designs stopped fixed attacks
+  ([CaMeL](../library/security-and-trust/debenedetti-2025-camel.md#camel-stopped-agentdojos-injection-attacks-within-its-threat-model),
+  [multi-CaMeL](../library/security-and-trust/peters-gill-2026-multi-camel.md#multi-camel-had-no-successful-attacks-on-multiagentdojo))
+  but were not attacked adaptively, and leave
+  [branch steering](../library/security-and-trust/foerster-2026-camel-computer-use.md#untrusted-data-steered-execution-among-planned-branches).
+  For agents gaming their own checks, an
+  [escalation tool with a policy](../library/security-and-trust/gomez-2026-escalation-channels.md#an-escalation-tool-plus-a-policy-cut-hacking-from-236-to-53)
+  reduced hacking on defective contest problems.
+- Evidence needed: an adaptive red-team of a plan-first design within its
+  threat model; a coding-agent evaluation on real repositories that injects
+  instructions through issues, dependencies or files, reporting attack
+  success, task success and cost per accepted change; branch-steering rates
+  for coding tasks; escalation uptake and misuse with several agents.
+- Reopen if: a scoped answer is recorded and an adaptive attack, a
+  non-tree topology or a new model family changes the attack-success or
+  utility trade-off.
 
 ## Once a correction becomes a standing rule, how is it kept followed, current and retired?
 
