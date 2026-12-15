@@ -31,6 +31,9 @@ Everything in this repository is public. Never add secrets or private material;
 check rights before including third-party full texts. Pin the backend and obtain
 operator approval before sending content to an external or paid service.
 
+Work in this repository is not planned or tracked in tickets. Do not open or
+request a ticket before doing it.
+
 After preparing records, manually check IDs, citations, related targets,
 metadata, Markdown links and topic headings as described in
 [Organizing records](docs/organization.md#check-the-collection). If you use
