@@ -14,11 +14,14 @@ into a score.
   and suited to the claim; limited when key methods or data are missing, or
   the source has a material conflict of interest. An author assertion without
   supporting method is a claim, not independent verification.
-- **Independent reproduction:** Reproduced when a separately conducted attempt
-  reports matching results with enough detail to assess independence and scope.
-  Report failed or mixed attempts as such; use unknown when no adequate search
-  or evidence establishes whether a reproduction exists. Repetition by the
-  original authors alone is not independent.
+- **Independent reproduction:** Distinguish artifacts being available from
+  artifacts being functional. Neither establishes an independently reproduced
+  result. Identify independent attempts using original artifacts separately
+  from replications without them; state the result and conditions. Report
+  failed or mixed attempts as such; use unknown when evidence is insufficient.
+  Repetition by the original authors alone is not independent. See
+  [ACM artifact review and badging v1.1](https://www.acm.org/publications/policies/artifact-review-and-badging-current)
+  for distinctions between artifact and result evaluation.
 - **Applicability:** State the population, task and conditions supported by the
   evidence and the intended setting. Direct evidence matches the setting;
   partial applicability has material differences; otherwise applicability is
@@ -26,6 +29,35 @@ into a score.
 - **Limitations:** Name sample, method, access and other material constraints,
   including conflicts of interest and uncertainty. Say unknown rather than
   assuming no limitations.
+
+Identify the underlying study or run separately from each publication. Link
+reports of the same evidence, retain their differences and do not count them as
+independent studies or reproductions. See
+[Cochrane Handbook §4.6](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04)
+on identifying multiple reports of a study.
+
+Record negative results and failures with their scope, trade-offs and conditions
+that would warrant reconsideration. Distinguish a known cause from conjecture.
+Missing evidence is not evidence of a negative result. For a hypothesis, seek
+counterevidence and state what would change the conclusion.
+
+## Evaluations
+
+When an evaluation is material, distinguish the model, harness and combined
+system, human-assisted productivity, and actual engineering outcomes. Record
+the baseline, task, version and budget, retries, and whether the result measures
+an outcome or reports a perception. Include human effort and total cost per
+accepted result, including failed attempts, when known; otherwise mark unknown.
+Distinguish passing tests, human acceptance and merge; none alone establishes
+the others. Do not attribute an effect to one component without a controlled
+comparison.
+
+Question whether the test or benchmark measures the intended outcome: consider
+specification clarity, weak or unfair tests, leakage, environment and
+applicability. Flag selection bias or self-reporting when relevant. For
+methods examples, not evidence of a current result, see
+[METR's early developer productivity study](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)
+and [SWE-bench Verified](https://openai.com/index/introducing-swe-bench-verified/).
 
 ## Claim relations
 
@@ -38,7 +70,10 @@ direction is the current claim **to** the linked claim:
 - **contradicts:** provides evidence inconsistent with the target in an
   overlapping scope; retain both accounts.
 - **extends:** adds scope or consequences beyond the target.
-- **reproduces:** independently repeats the target's result under stated conditions.
+- **reproduces:** independently repeats the target's result under stated
+  conditions. Say whether the attempt used original artifacts or was a
+  replication without them; artifact availability or functionality alone is
+  not a reproduction.
 - **supersedes:** replaces the target for a stated scope and reason, without
   deleting its evidence.
 - **qualifies:** narrows or conditions the target.

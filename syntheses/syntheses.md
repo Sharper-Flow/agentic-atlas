@@ -6,6 +6,9 @@ scope differences and dependencies between sources; repeated accounts of one
 study are not independent reproductions. Consult the
 [evidence guide](../docs/evidence.md) and link relevant
 [topics](../TOPICS.md) and [open questions](../questions/questions.md).
+Identify shared studies or runs across reports without double counting, while
+preserving differences between reports. Distinguish missing evidence from
+negative evidence and retain failures, mixed results and their scope.
 
 ## Index
 
@@ -30,7 +33,10 @@ Links to claims and locators; note shared data or other dependence.
 What agrees or conflicts, under which conditions, and why.
 
 ## Interpretation and limits
-Distinguish inference from source claims; note applicability and unknowns.
+Distinguish inference from source claims; note applicability and unknowns. For
+hypotheses, seek counterevidence and say what would change the conclusion. Where
+relevant, explain trade-offs, known causes versus conjecture and conditions
+for reconsideration.
 
 ## Open questions
 Link the question register and evidence needed.

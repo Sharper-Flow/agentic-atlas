@@ -24,6 +24,7 @@ related = []
 - Version, model, harness, task and environment: as applicable, or unknown.
 - Stale triggers and supersession links: as applicable, or unknown.
 - Topics: link relevant headings in [the subject map](../TOPICS.md).
+- Shared study or run: link other reports and note material differences, if any.
 
 ## Evidence
 
@@ -36,12 +37,22 @@ Give each material claim its own heading so other notes can link to it.
 - Independent reproduction:
 - Applicability:
 - Limitations and unknowns:
+- If relevant: artifact availability and functionality; independent attempts
+  with original artifacts or replications without them, including mixed or failed
+  results and conditions.
+- If relevant: failure or negative result, scope, known cause or conjecture,
+  trade-offs and conditions for reconsideration.
+- If an evaluation: baseline, task, version, budget, retries, measured outcomes
+  versus perceptions, human effort, total cost per accepted result including
+  failures, and validity and attribution limits; mark unknowns.
 - Relations: directed [claim relations](../docs/evidence.md#claim-relations)
   with links and reasons, or none.
 
 ## Findings
 
 ## Hypotheses
+
+Seek counterevidence and say what would change the conclusion.
 
 ## Proposals
 
