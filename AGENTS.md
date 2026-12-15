@@ -22,6 +22,10 @@
 
 ## Contribute or develop
 
+- **Before writing, including to inbox:** Keep research, data and transferable
+  observations here; put live product notes, specifications and progress in
+  the product's repository. Split mixed input and follow
+  [Organizing records](docs/organization.md) for examples and review.
 - **Before research intake:** Read [Organizing records](docs/organization.md)
   and the [subject map](TOPICS.md).
 - **Public research:** Follow [intake guidance](inbox/intake.md), including
