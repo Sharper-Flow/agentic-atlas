@@ -22,6 +22,13 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 
 ## Integrate parallel work
 
+Start with the [synthesis on keeping parallel agent work correct when merged](../syntheses/what-keeps-parallel-agent-work-correct-when-merged.md)
+and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
+
+- [Passes Alone, Fails Together](../library/xia-2026-passes-alone-fails-together.md): constructed interface changes failed together after clean merges in 105 of 108 runs; reviewed history showed almost none.
+- [MergeGym lineage](../library/subramanian-2026-mergegym-lineage.md): nearly half of sampled textual conflicts came from pull requests with disjoint authored files.
+- [NP-Bench](../library/muku-2026-np-bench-coordination-planner.md): exact contract changes given up front recovered a breaking change; disjoint scopes removed conflicts in simulation.
+- [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md): separate worktrees beat a shared workspace, at higher cost than one agent.
 - An Advance [parallel-merging survey](../library/advance/execution/parallel-merging.md) describes clean merges that break builds or tests; its reported share has an unclear denominator and is not an agent failure rate.
 - Advance's [agreement history](../experiences/advance-agreements.md#example-bounded-authority-and-promotion) records a serialized, test-gated merge direction, not evidence of an implemented queue.
 - The [architecture design history](../experiences/advance-architecture-design.md#enforcement-and-parallel-integration) separates workspace isolation, integration and enforcement; it reports no measured comparison of the parallel-work model.
@@ -42,16 +49,6 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - Advance's [recovery research](../library/advance/execution/recovery.md) summarizes receiver deduplication and fencing; applying these mechanisms to an agent harness was an untested inference.
 - The [recovery design history](../experiences/advance-execution-design.md#recovery-and-effect-uncertainty) distinguishes uncertain external effects from confirmed failures. Its recovery drills were proposed, not run.
 - A [crash-and-resume walkthrough](../experiences/advance-checks-walkthrough-cases.md#13-crash-and-resume-during-an-increment) explores liveness during a store outage; its token cost is an estimate in a paper scenario.
-
-## What keeps parallel agent work correct when it is merged?
-
-Start with the [synthesis](../syntheses/what-keeps-parallel-agent-work-correct-when-merged.md)
-and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
-
-- [Passes Alone, Fails Together](../library/xia-2026-passes-alone-fails-together.md): constructed interface changes failed together after clean merges in 105 of 108 runs; reviewed history showed almost none.
-- [MergeGym lineage](../library/subramanian-2026-mergegym-lineage.md): nearly half of sampled textual conflicts came from pull requests with disjoint authored files.
-- [NP-Bench](../library/muku-2026-np-bench-coordination-planner.md): exact contract changes given up front recovered a breaking change; disjoint scopes removed conflicts in simulation.
-- [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md): separate worktrees beat a shared workspace, at higher cost than one agent.
 
 ## How should work pass from one session to the next?
 

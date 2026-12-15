@@ -62,7 +62,7 @@ The first-hand [coordination scope case](../experiences/concord-coordination-sco
 An Advance report summarizes one study in which a [decision controller raised cost per attempt without raising the pass rate](../library/advance/briefs/controller-cost.md#a-decision-controller-increased-cost-without-increasing-pass-rate-in-one-test); benchmark pass is not an accepted engineering outcome.
 
 - Vendor rationale: [why OpenCode made delegation asynchronous](../library/opencode-2-0-announcement.md#let-the-primary-agent-keep-working-during-delegation). The announcement reports no cost or outcome measurement.
-- [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md) measures one manager-and-engineers design against a single agent: higher scores at higher cost, without budgets matched; see [parallel merging](state-concurrency-and-recovery.md#what-keeps-parallel-agent-work-correct-when-it-is-merged).
+- [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md) measures one manager-and-engineers design against a single agent: higher scores at higher cost, without budgets matched; see [parallel merging](state-concurrency-and-recovery.md#integrate-parallel-work).
 
 ## Adjacent guides
 
