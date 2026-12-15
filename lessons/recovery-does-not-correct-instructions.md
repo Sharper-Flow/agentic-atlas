@@ -16,10 +16,12 @@ This is a practical caution, not a universal authority or approval policy.
 An [Advance research note](../library/advance/governance/promotion-and-staleness.md#stale-instruction-use-did-not-necessarily-change-task-success)
 summarizes a preprint through a tool summary. In the reported stale conditions,
 agents used the stale test command in 78 of 80 runs and the stale procedure in
-55 of 80, but used the stale code location in 0 of 84. Agents recovered by
-searching in 130 of 133 encounters with a stale instruction; 21 of 133 final
-reports mentioned the mismatch. None of 732 runs edited the instruction file
-or proposed a fix.
+55 of 80, but used the stale code location in 0 of 84. The
+[primary record](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#agents-worked-around-stale-lines-but-none-repaired-the-file)
+corrects the recovery figures: 130 of 133 encounters reached the current
+target, 98 of them after a repository search; 21 of 133 final reports
+identified the mismatch; none of the 133 suggested correcting the
+instruction, and no instruction file was edited in any of the 732 runs.
 Task success was essentially unchanged across stale, corrected and removed
 conditions (p = 1.0); that result does not establish equivalence.
 
@@ -54,7 +56,9 @@ without treating that choice as permission to ignore a safety boundary.
 ## Evidence and confidence
 
 The [staleness result](../library/advance/governance/promotion-and-staleness.md#stale-instruction-use-did-not-necessarily-change-task-success)
-is secondhand: Advance read the study as a tool summary. The study covered 22
+was first recorded secondhand from Advance's tool summary; the Atlas now
+has a [primary record](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md)
+of the study. The study covered 22
 tasks, three stale cases and two same-vendor models; its authors noted
 confounding and small seeded bugs. The Atlas note lists semantic staleness
 as untested without defining the term. Artifact functionality and independent

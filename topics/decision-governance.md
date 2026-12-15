@@ -14,6 +14,7 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 - Lesson: [retire duplicate controls](../lessons/retire-duplicate-controls.md).
 - [Who Verifies the Builder?](../library/verification/sion-2026-who-verifies-the-builder.md#proposals) proposes a human-approved verification contract fixed before implementation, with release left to a human; its study tests neither.
 - Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).
+- Keeping standing rules current: the [rule lifecycle synthesis](../syntheses/rule-lifecycle.md) compares how corrections are kept followed, current and retired. [Stale instruction files](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md) cost agent behaviour without changing test outcomes, and agents never repaired them; [lessons outliving failures](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md) followed one personal harness's rule growth, drift and replay against a newer model.
 - Vendor rationale: the [OpenCode V1 migration guide](../library/opencode-v1-migration-guide.md#administered-restrictions-belong-in-policies-because-settings-cannot-stop-users-adding-things) puts administered restrictions in a separate policy layer, because ordinary settings cannot stop users adding providers, servers, agents or plugins.
 - [Schema precedents](../library/advance/governance/schema-precedents.md) compare rule-loading, provenance and verification formats, read as summaries. No source combines the proposed fields, and transfer to a new record store is unvalidated.
 - A [promotion and staleness review](../library/advance/governance/promotion-and-staleness.md) distinguishes revoking authority from invalidating dependent work; its proposed mechanisms remain untested.
@@ -28,12 +29,14 @@ Start with [planning decisions](../library/charcoal/07-planning-decisions.md) fo
 - A [design history of bounded authority and promotion](../experiences/advance-agreements.md#example-bounded-authority-and-promotion) records owner-approved directions and provisional mechanisms, not an operational result.
 - [Who decides when a contract leaves a choice open?](../experiences/advance-intent-ownership-and-silence.md) Advance proposed letting agents decide in areas they owned. The records show no approval for that change and leave disputed ownership unresolved.
 - The [governance design case](../experiences/advance-governance-design.md) examines authority, schema inconsistencies and untested joins. Its examples are design artifacts, not implementation evidence.
+- [MemoSync](../library/decision-governance/zhang-2026-memosync.md) let developers review and scope what a coding agent remembered; reviewed memory did better than automatic memory in one short study.
 - [Decision rounds and status](../experiences/advance-questions.md#decision-rounds-and-status) distinguish approved working proposals from validation and a later proposed reclassification.
 
 ## How can guidance and review be checked?
 
 - A [source-based review of Concord](../library/advance/harness/concord-review.md) distinguishes review records from independent review; the assessment was not a runtime test and may not describe current Concord.
 - [Constraint-delivery research](../library/advance/governance/constraint-delivery.md) separates delivery, correct scope and obedience. Its checks are proposals, not implemented guarantees; most adjacent evidence came from summaries.
+- In real commits, measurable context-file instructions were mostly followed always or never ([context-file adherence](../library/decision-governance/voria-2026-context-file-adherence.md)). Learned rules checked at run time ([TellOnce](../library/decision-governance/zhou-2026-tellonce.md)) or injected when their trigger fired ([Decision Context](../library/decision-governance/vahdat-2026-decision-context.md)) were followed more than rules or corrections given as text, in simulated-user and non-coding benchmarks.
 - First-hand case: Concord made [plan review insertable before implementation](../experiences/concord-planning-store-choice.md#example-retain-the-authority-and-repair-the-planning-path), without making it mandatory for every item.
 
 ## Adjacent guides

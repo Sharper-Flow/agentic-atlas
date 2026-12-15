@@ -19,6 +19,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
   checker limits and a hypothetical escalation example.
 - [When does feedback help, and when does a pass mislead?](feedback-and-acceptance.md) —
   [verification](../TOPICS.md#verification) and [cost per accepted result](../TOPICS.md#cost-and-models).
+- [When does enforcing a rule prevent more violations than stating it?](rule-text-and-enforcement.md) —
+  [context](../TOPICS.md#context), [verification](../TOPICS.md#verification) and
+  [security and trust](../TOPICS.md#security-and-trust); guidance, voluntary escalation and direct tool-call prevention.
 - [Human supervision and concurrent coding agents](human-supervision.md) —
   throughput, self-reported burden and the missing accepted-change cost.
 - [Human judgment with agents](human-judgment-with-agents.md) — collaboration,
@@ -32,6 +35,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
   turn exit, action and check timing.
 - [Why we replaced our harnesses](why-we-replaced-our-harnesses.md) — selected
   cases from Goost through Concord, including repairs and their limits.
+- [Once a correction becomes a standing rule, how is it kept followed, current and retired?](rule-lifecycle.md) —
+  [decision governance](../TOPICS.md#decision-governance) and [context](../TOPICS.md#context);
+  rules delivered or checked where they apply were followed more, and retirement is untested.
 - [Should the structure of agent work be held in code, written by the model for each task, or evolved over time?](orchestration-structure.md) —
   [orchestration](../TOPICS.md#orchestration) and [cost and models](../TOPICS.md#cost-and-models);
   held structure helps, model-chosen and evolved structure are not yet shown to transfer.

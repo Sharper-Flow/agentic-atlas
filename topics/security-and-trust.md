@@ -7,6 +7,7 @@ Start with [what an OpenCode before-tool hook stopped](../library/charcoal/openc
 ## Instructions and context
 
 - Synthesis: [did the tool run?](../syntheses/did-the-tool-run.md) distinguishes action from turn exit and check timing.
+- Synthesis: [rule text and enforcement](../syntheses/rule-text-and-enforcement.md) compares voluntary escalation with prevention at direct tool calls; the [relative effect remains open](../questions/questions.md#when-does-enforcing-a-rule-prevent-more-violations-than-stating-it).
 - [Agent rules: standing attention](../library/charcoal/09-agent-rules.md)
 - [Session compaction: preserve decisions that cannot be recovered](../library/charcoal/16-session-compaction.md)
 - [Governance Decay](../library/chen-2026-governance-decay.md) evaluates synthetic policy retention and behavior, not production enforcement.
