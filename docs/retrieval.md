@@ -26,9 +26,11 @@ manual method, not software or an automation requirement.
    misses, false positives, and time or effort with Markdown. Report a lack of
    relevant evidence separately from a retrieval miss.
 
-For a navigation baseline, the [verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated)
-links directly to [Verification](../TOPICS.md#verification) in Markdown. With
-Graphify 0.9.130 and backend `none`, the path from
-`How are results independently checked and escalated?` to `Verification` ran
-through files in five edges. Do not assume heading-to-heading edges or infer
-claim labels from a graph path; inspect the linked notes.
+The [verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated)
+links directly to [Verification](../TOPICS.md#verification) in Markdown.
+Graphify 0.9.130 with backend `none` traced six edges between those headings
+through their files and parent headings. For a subject-specific route,
+`graphify path 'verification.md' 'feedback-and-acceptance.md'` followed one
+link from the [reading guide](../topics/verification.md) to the
+[synthesis](../syntheses/feedback-and-acceptance.md). A file link does not
+identify the relevant claim or establish what the evidence supports.
