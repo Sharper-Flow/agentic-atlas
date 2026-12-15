@@ -28,6 +28,32 @@ Copy this form into the register; replace prompts with supported details.
 - Earlier answers: retain prior answers and evidence when reopening.
 ```
 
+## When should a coding agent clarify incomplete requirements?
+
+- Topic: [Intent](../TOPICS.md#intent), [Verification](../TOPICS.md#verification).
+- Status: open.
+- Evidence: [clarification synthesis](../syntheses/when-to-clarify.md#sources-agreement-and-differences)
+  compares drafts before answers, clarification before versus during coding,
+  and missed versus unnecessary interaction in simulated benchmarks.
+- Evidence needed: matched real-client tasks varying draft, timing and
+  reconciliation of later answers; count missed and unnecessary questions,
+  accepted outcomes, all attempts, client effort and total cost.
+- Reopen if: models, task mix, client access or reconciliation protocols change.
+
+## Which repository agent rules improve accepted work?
+
+- Topic: [Context](../TOPICS.md#context), [Verification](../TOPICS.md#verification).
+- Status: open.
+- Evidence: [rule synthesis](../syntheses/which-agent-rules-help.md#rule-ablations-and-whole-files)
+  compares screened rule ablations and whole-file results; its
+  [compliance discussion](../syntheses/which-agent-rules-help.md#availability-is-not-compliance)
+  covers synthetic prompting and chat, not accepted repository work.
+- Evidence needed: matched rule-level, whole-file and task-routed comparisons
+  on varied repositories and agents, with actual loading, discovery of routed
+  documents and compliance observed;
+  independently assess accepted work, failures and all-attempt cost.
+- Reopen if: models, client loading policy, rule content or task mix change.
+
 ## When does another concurrent coding agent stop saving human time per independently accepted change at equal quality?
 
 - Topic: [Human supervision](../TOPICS.md#human-supervision)
@@ -131,6 +157,9 @@ Copy this form into the register; replace prompts with supported details.
   ([GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#the-scaffold-roughly-tripled-cost-but-some-scaffolded-cheaper-models-matched-a-frontier-single-call-at-lower-cost));
   neither counts accepted changes. See the
   [orchestration structure synthesis](../syntheses/orchestration-structure.md#agreement-and-conflict).
+  In billed Claude Code runs, compressing tool output by 38% raised cost by
+  6.8%, because cache traffic dominated the bill and trajectories changed
+  ([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-most-aggressive-compression-cut-tool-output-38-and-raised-billed-cost-68)).
 - Evidence needed: matched single-loop, parallel-reader and parallel-writer
   comparisons with equal acceptance criteria, actual request sizes and serving
   costs, all attempts, integration, verification, rework and human effort.
@@ -188,6 +217,33 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: new evidence or changed conditions materially challenge a
   scoped answer.
 
+## How should a harness keep prohibitions and boundaries intact across compaction, handoff and long sessions?
+
+- Topic: [Intent](../TOPICS.md#intent), [Context](../TOPICS.md#context),
+  [Security and trust](../TOPICS.md#security-and-trust)
+- Status: investigating.
+- Evidence: [synthesis](../syntheses/do-constraints-survive-compaction-and-handoff.md).
+  Summaries lose behavioural rules more than facts or deliverables in real
+  sessions, handoffs and synthetic benchmarks
+  ([Salle et al.](../library/salle-2026-compaction.md#swe-chat-summaries-omit-process-and-scope-constraints-more-often);
+  [Wang et al.](../library/intent/wang-2026-facts-without-rules.md#handoff-summaries-kept-facts-but-dropped-boundary-markers-and-the-two-were-uncorrelated)),
+  although against prominence-matched facts rules survived more often
+  ([Kwartler et al.](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md#rules-survived-summarization-more-often-than-prominence-matched-facts-but-most-were-still-dropped)).
+  Pinning rules outside compaction prevented violations on a synthetic
+  benchmark but not an operator impersonation
+  ([Chen](../library/chen-2026-governance-decay.md#an-operator-impersonation-and-an-optimized-injection-defeated-the-defenses)).
+  In realistic tasks, the link from a dropped rule to a violation pointed the
+  same way but was not significant
+  ([Salle et al.](../library/salle-2026-compaction.md#dropped-rules-were-broken-about-twice-as-often-but-violations-were-rare-and-not-significant)).
+- Evidence needed: a realistic coding study with user-given process
+  instructions and scope exclusions that compares rules left in history,
+  pinned after compaction, and held in a preserved channel; measure
+  violations among rules that become relevant again, task outcome, refusals
+  and added tokens; include an in-context attempt to rescind a rule.
+- Reopen if: a harness changes how it preserves system or developer messages;
+  a trusted operator channel is tested; or a larger realistic sample finds a
+  significant effect, or none.
+
 ## When should an agent clear its context, and what must carry over?
 
 - Topic: [Context](../TOPICS.md#context),
@@ -212,6 +268,11 @@ Copy this form into the register; replace prompts with supported details.
   and scope constraints more often than feature requirements
   ([primary analysis](../library/salle-2026-compaction.md#swe-chat-summaries-omit-process-and-scope-constraints-more-often));
   omission is not itself a violation, and this measures retention, not resets.
+  In synthetic worlds, writing each note from the previous note caused most
+  of the hand-over loss for two of three models, while a note written from the full record regained
+  most of that loss
+  ([Liu](../library/liu-2026-agents-cannot-hand-over.md#writing-each-note-from-the-previous-note-caused-most-of-the-loss-changing-the-agent-caused-none)),
+  which bears on what a carried-over note is written from.
   No source covers human-accepted
   engineering work.
 - Evidence needed: matched-budget comparisons on software engineering tasks
@@ -223,6 +284,29 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: a new model or harness changes whether resets help, an adaptive
   trigger fires reliably and beats a fixed schedule, or a reset that carries
   constraints forward fails to preserve compliance.
+
+## Does convergence among production harnesses indicate which designs work?
+
+- Topic: [The landscape](../TOPICS.md#the-landscape),
+  [Context](../TOPICS.md#context)
+- Status: open.
+- Evidence: the [landscape synthesis](../syntheses/what-does-harness-convergence-show.md).
+  At July 2026 pins, none of eleven harnesses used an agent framework or
+  embedding retrieval over code, and 8 of the 9 with skills loaded skill
+  bodies on demand
+  ([Barbaste et al.](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#no-studied-harness-imports-an-agent-framework-or-retrieves-code-by-embeddings);
+  [skills](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#skill-bodies-load-on-demand-and-some-harnesses-activate-skills-by-path)),
+  but the study ran nothing and records imitation between vendors. The one
+  curated vendor report of large multi-agent runs gives output size and CI
+  status, and one merged change without stated acceptance criteria
+  ([Cursor](../library/the-landscape/lin-2026-cursor-scaling-agents.md#cursor-reports-week-long-runs-producing-large-codebases-only-one-result-is-reported-as-merged)).
+  No curated source compares the shared designs with alternatives on
+  outcomes; that is missing evidence, not a negative result.
+- Evidence needed: head-to-head runs of harness designs on a shared task
+  set, varying one subsystem at a time (retrieval, skill loading, isolation,
+  merge strategy), with accepted changes, total cost and attempts counted.
+- Reopen if: a scoped answer is recorded and a later source study or
+  outcome comparison changes which designs are shared or which perform.
 
 ## Should agent adoption on an existing project start with an inventory or per change?
 
@@ -321,3 +405,56 @@ Copy this form into the register; replace prompts with supported details.
   harness promotes from one task type harm others.
 - Reopen if: a model-written or evolved workflow beats a fixed one on
   held-out professional tasks at equal or lower cost per accepted change.
+
+## How often do parallel coding agents produce changes that pass alone but fail together before review, and what information prevents it?
+
+- Topic: [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery),
+  [Verification](../TOPICS.md#verification)
+- Status: open.
+- Evidence: [synthesis](../syntheses/what-keeps-parallel-agent-work-correct-when-merged.md).
+  Constructed interface changes on real Django helpers failed together in 105
+  of 108 runs, against 1 of 834 runs mined from reviewed pull-request pairs
+  ([Xia et al.](../library/xia-2026-passes-alone-fails-together.md#constructed-interface-changes-on-real-django-helpers-caused-interference-in-97-of-runs));
+  a message describing the completed change recovered 82% of the constructed
+  runs ([Xia et al.](../library/xia-2026-passes-alone-fails-together.md#a-message-describing-the-completed-change-recovered-82-of-constructed-runs)),
+  and exact contract changes given up front recovered a breaking change that
+  a vague warning did not
+  ([Muku](../library/muku-2026-np-bench-coordination-planner.md#given-exact-contract-changes-up-front-live-agents-integrated-a-breaking-change-that-both-baselines-missed)).
+  Disjoint authored files did not prevent 47.3% of sampled textual conflicts
+  ([Subramanian et al.](../library/subramanian-2026-mergegym-lineage.md#nearly-half-of-textual-conflicts-occurred-between-pull-requests-with-disjoint-authored-files)).
+  No source measures the rate in parallel agent work before review.
+- Evidence needed: execution records of parallel agents captured before
+  review, with the combined result built and tested; messages written by the
+  agents during work rather than supplied after it; and the cost of all
+  attempts and checks per accepted change.
+- Reopen if: not applicable while open. Revisit when a study reports the
+  pass-alone, fail-together rate on unreviewed parallel agent work with the
+  combined result built and tested, or compares agent-written messages with
+  supplied ones on the same tasks.
+
+## When does trying a cheaper model first, or showing the agent its budget, lower cost per accepted change?
+
+- Topic: [Cost and models](../TOPICS.md#cost-and-models),
+  [Orchestration](../TOPICS.md#orchestration)
+- Status: open.
+- Evidence: [synthesis](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md).
+  A simulated small-model-first cascade cut GPU-hours by 16.4% at the large
+  model's resolve rate, escalating on what appear to be the grading tests
+  ([Zhou et al.](../library/zhou-2026-timeout-cascades.md#a-small-model-first-cascade-cut-gpu-hours-by-164-at-the-large-models-resolve-rate));
+  a router reading a cheap model's first turns beat issue-only routers on
+  held-out SWE-bench Verified but not on unseen repositories for one pair
+  ([Son et al.](../library/son-2026-swe-router.md#on-repository-disjoint-swe-smith-tests-the-gain-did-not-hold-for-one-pair));
+  a budget signal in context raised resolved tasks at similar cost in one
+  coding check without reported repeats
+  ([Liu et al.](../library/liu-2025-budget-aware-tool-use.md#in-one-coding-check-the-budget-signal-raised-resolved-tasks-at-similar-cost)).
+  In billed runs, tool-output reduction weakly predicted cost change, which
+  the authors attribute to changed trajectories
+  ([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-most-aggressive-compression-cut-tool-output-38-and-raised-billed-cost-68)).
+- Evidence needed: live (not simulated) cascades or routers with an
+  escalation signal available before acceptance, repeated runs, billed cost
+  in the unit that binds, all attempts counted, and accepted changes
+  defined by review or merge rather than benchmark tests.
+- Reopen if: not applicable while open. Revisit when a live cascade or
+  router reports billed cost per accepted change with repeated runs, or
+  when a budget signal is tested on coding tasks with repeated runs and
+  review.

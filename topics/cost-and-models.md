@@ -8,6 +8,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 
 - First-hand case: [delegation cutoff and coordination cost](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope). One workflow replaced a line-count rule with a scope test. The report does not say how much time, if any, that saved.
 - Lesson: [count operator work](../lessons/count-operator-work.md).
+- Worked proposals: [delegate or work directly](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs) and [compare cost per accepted result](../patterns/cost-per-accepted-result.md#worked-decision-compare-two-repair-workflows).
 - First-hand case: [registry cost](../experiences/concord-registry-cost.md).
 - Research: [cross-model review cost and regressions](../library/code-review/xiang-2026-cross-model-code-review.md).
 - Synthesis: [delegation and verification](../syntheses/advance-delegation-and-verification.md) separates findings from open questions.
@@ -16,6 +17,8 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - Research: an Advance source check found [no matched comparison of single-writer and multi-writer strategies](../library/advance/briefs/source-verification.md#a-matched-writer-strategy-comparison-remains-missing).
 - Proposal: Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts) counts failed attempts, rework and escalation in cost per accepted result.
 - Model choice for checks: [Correlated errors](../library/verification/kim-2025-correlated-errors.md) found that different models often chose the same wrong answer on multiple-choice questions; [TestSuiteBench](../library/verification/egashira-2026-testsuitebench.md#higher-reasoning-effort-raised-mutation-score-at-higher-cost) reports one model's mutation score rising with reasoning effort, from $0.45 to $2.40 per instance.
+- Research: [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md) reports higher scores, higher model spend and longer runtime for a manager with parallel engineers than for one agent, under iteration caps rather than matched spend.
+- Concord report: [Typed workers and model evidence](../library/concord/typed-workers-and-model-routing.md) distinguishes an accepted worker decision from its model-pinning proposal.
 
 ## Context, tools and task setup
 
@@ -30,6 +33,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
 - Vendor guidance: [Anthropic on feedback, agent cost and stopping](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents).
 - Proposal: [capability design costs per accepted result](../patterns/capability-design.md#trade-offs-and-cost-per-accepted-result).
+- Worked proposal: [does a tool or skill earn its complexity?](../patterns/capability-design.md#worked-decision-does-a-tool-or-skill-earn-its-complexity)
 - For context-file cost, see the [scoped research question](../questions/questions.md#when-do-repository-context-files-improve-accepted-results-per-unit-cost) and its [synthesis](../syntheses/do-repository-context-files-help-coding-agents.md).
 - Research: Advance's context-file recheck summarizes a paired study in which [a root `AGENTS.md` cut runtime but not total tokens](../library/advance/briefs/context-files.md#lower-runtime-did-not-mean-lower-total-tokens-or-proven-correctness); correctness was not measured.
 - Measurements: the Advance authors report that [restricting omp's tools cut constructed first-request characters](../library/advance/harness/baseline.md#restricting-tools-reduced-constructed-first-request-characters) ([case](../experiences/advance-harness-baseline.md)), and compared four harnesses with [single stub captures](../library/advance/harness/first-requests.md#four-single-stub-captures-measured-main-request-characters). These are character counts, not token cost, model use or task quality.
@@ -37,6 +41,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - Estimated context peaks: Advance's [first](../library/advance/checks/advance-checks-first-walks.md#simulations-expose-joins-between-intent-and-enforcement) and [second](../library/advance/checks/advance-checks-second-walks.md#combined-proposals-introduce-new-contradictions) paper walkthroughs, which share scenarios, and the [design-walk case](../experiences/advance-checks-design-walks.md#outcome-and-cost) estimate context without running a system. Lesson drawn from them: [narrow dependency checks save work but can miss changes in scope](../lessons/advance-scope-changes.md).
 - First-hand proposal: Advance's [context budget](../experiences/advance-architecture-design.md#context-budget-and-the-cost-of-correctness) defined request measures with illustrative caps, not accepted thresholds.
 - Organization and cost: [code cleanliness](../library/trivedi-2026-code-cleanliness-coding-agents.md), [progressive disclosure](../library/cochran-2026-progressive-disclosure-wiki.md) and [RepoRepair](../library/pan-2026-reporepair.md), compared in the [organization synthesis](../syntheses/does-organizing-code-and-records-change-agent-cost-or-correctness.md).
+- Concord report: [Code Mode discovery benchmark](../library/concord/code-mode-benchmark.md) compares scripted request bytes, not model reliability or billing.
 
 ## Resets and spend
 
@@ -64,9 +69,20 @@ See the [orchestration structure synthesis](../syntheses/orchestration-structure
 - Lessons: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md) and [recheck harness tuning after a major upgrade](../lessons/recheck-harness-tuning-after-a-major-upgrade.md).
 - Vendor rationale: [OpenCode Reloaded](../library/opencode-reloaded.md#the-author-names-hot-reload-without-cache-busting-as-the-goal) names avoiding cache invalidation as a goal of hot reload. The post reports no measurement.
 
+## What drives the cost of an agent run, and which levers lower it?
+
+Start with the [synthesis](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md) and the [batch intake](../inbox/2026-12-cost-and-models-batch-1.md).
+
+- [Token Reduction Is Not Cost Reduction](../library/weinberger-2026-token-reduction-not-cost-reduction.md): in billed Claude Code runs, cache traffic was about 80% of cost and 38% less tool output cost 6.8% more.
+- [SWE-Effi](../library/fan-2025-swe-effi.md): a scaffold's efficiency changed severalfold with the model; failures usually, not always, cost more.
+- [Timeout cascades](../library/zhou-2026-timeout-cascades.md): small model first cut GPU-hours 16.4% in simulation, at about double the time.
+- [SWE-Router](../library/son-2026-swe-router.md): escalating after a few cheap turns beat issue-only routing, but not on unseen repositories for one pair.
+- [Budget Tracker and BATS](../library/liu-2025-budget-aware-tool-use.md): showing remaining budget fixed early stopping in search agents; one coding check.
+
 ## What does plan-first isolation cost?
 
 - Utility and token cost of plan-first isolation: [CaMeL](../library/security-and-trust/debenedetti-2025-camel.md) and [computer-use agents](../library/security-and-trust/foerster-2026-camel-computer-use.md).
+
 
 ## Adjacent guides
 

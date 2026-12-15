@@ -128,8 +128,8 @@ Shared by all claims below.
 - Source quality and rationale: limited; one campaign, one model.
 - Independent reproduction: unknown.
 - Applicability: direct to whether a self-modifying harness can be trusted to
-  judge its own edits: its regression forecasts were barely better than
-  chance.
+  judge its own edits: its regression forecasts were about twice the random
+  baseline but still missed nearly nine in ten regressions.
 - Limitations and unknowns: the authors list incomplete guardrails and
   long-horizon harness cleanup as open (Limitations).
 - Relations: none.
