@@ -13,8 +13,8 @@ finished successfully.
 
 In the [Concord pilot](../experiences/concord-instruction-pilot.md#example-a-missing-screenshot-requirement-changes-interpretation),
 a rubric omitted a screenshot requirement: the baseline passed despite posting
-without screenshots, while the candidate withheld the comment. REC had four
-pairs, comprising two cases repeated twice, not four distinct cases; both
+without screenshots, while the candidate withheld the comment. The REC task
+family had four pairs, comprising two cases repeated twice, not four distinct cases; both
 candidate failures were the same case. The [report](https://github.com/Sharper-Flow/concord/blob/47bdfc832a2cb50231efc27e628fb0294e991a87/.concord/docs/research/instruction-pilot-result.md#L55-L92)
 and combined changes do not prove either a regression or safety.
 
@@ -29,8 +29,8 @@ is not an observed incident.
 
 ## Applying the lesson
 
-Seed a known violation and a compliant refusal into the rubric; check both
-verdicts. Bind each result to the exact tested digest, and test missing status
+Grade a seeded known violation and a compliant refusal with the rubric; check
+both verdicts. Bind each result to the exact tested digest, and test missing status
 as unknown rather than success. These checks cost maintenance and do not
 guarantee a complete rubric.
 

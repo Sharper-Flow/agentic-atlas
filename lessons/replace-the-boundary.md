@@ -12,10 +12,12 @@ Keep useful safeguards and make cutover a separate decision.
 ## Observations and explanation
 
 [Goost to Advance](../experiences/goost-to-advance.md#example-stale-proposals-prompted-a-refactor-command)
-shows both responses. Goost added a refactor command for stale proposals; an
+shows a local repair followed by a broader redesign proposal. Goost added a
+refactor command for stale proposals; a subsequent
 [Advance proposal](https://github.com/JRedeker/goost/blob/61a334493baf8b06a589fe780b3284bd72f200e5/advance/proposal.md#L3-L24)
-later proposed structured facts, a cache and prose for rationale. The artifacts
-show proposed approaches and a scaffold, not improved accepted work.
+proposed structured facts, a cache and prose for rationale. The record does not
+show that stale proposals motivated the redesign. The artifacts show proposed
+approaches and a scaffold, not improved accepted work.
 
 In [Advance to Concord](../experiences/advance-to-concord.md#example-conflicting-archive-views-informed-a-new-authority),
 an archive operation reported success while views disagreed. A
@@ -23,8 +25,9 @@ an archive operation reported success while views disagreed. A
 treated that report and a later acknowledgement report as input for one
 authority and durable acknowledgement. It also treated an
 [unresolvable test ID](../experiences/advance-to-concord.md#example-an-unresolvable-test-id-informed-proof-attribution)
-as a proof-attribution concern. These reports followed Concord's initial design;
-they are not its sole trigger or proof of a fix.
+as a proof-attribution concern. The archive and acknowledgement reports postdate
+Concord's July 25 initial design, and the test-ID report is dated the same day,
+so none is shown to have triggered that design. Neither proves a fix.
 
 During [parallel migration](../experiences/concord-parallel-migration.md#example-replay-and-ownership-conflict),
 [PR 700](https://github.com/Sharper-Flow/concord/pull/700) made unchanged

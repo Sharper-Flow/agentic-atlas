@@ -11,7 +11,7 @@ failure responses an agent must execute; compare behavior at those boundaries.
 ## Observations and explanation
 
 [Goost's instruction reduction](../experiences/goost-instruction-budget.md#example-a-shorter-instruction-file-had-a-disputed-baseline-count)
-removed repeated content and reported preserved behavior. Its
+removed repeated content and asserted that critical behaviors were preserved. Its
 [snapshots](https://github.com/JRedeker/goost/commit/8bae653669533be3d5383bfc397bb45fc7c97e5b)
 show a much shorter file, but no cited behavioral comparison; even the
 reported baseline line count differs from the snapshot.

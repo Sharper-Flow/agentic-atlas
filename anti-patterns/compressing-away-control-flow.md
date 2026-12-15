@@ -16,7 +16,9 @@ Advance's [task continuation](../experiences/advance-task-loop.md#example-soften
 was softened to “continue with next ready task”; the
 [change report](https://github.com/Sharper-Flow/Advance/commit/3a5f473a3200e0c49dc8c93c1eeb33707c58d9bc)
 describes agents stopping after one or two tasks and restores explicit repeat,
-exit and branch instructions. Ready work could remain unfinished.
+exit and branch instructions. Ready work could remain unfinished. The source
+does not say why continuation was softened, so whether a length reduction
+removed the loop is unknown.
 
 In a distinct [research delegation case](../experiences/advance-research-templates.md#example-research-delegation-failed-after-template-compression),
 templates were treated as verbose prose. The
@@ -25,10 +27,10 @@ says the command failed to spawn subagents and restores templates, full
 context and failure handling. These are project-authored accounts, not
 independent replications or measured post-restoration success rates.
 
-As a counterexample to treating every cut as harmful,
-[Goost removed duplicates and moved documented setup material](../experiences/goost-instruction-budget.md#example-a-shorter-instruction-file-had-a-disputed-baseline-count);
-the evidence does not establish equivalent behavior, but does not identify a
-corresponding failure either.
+[Goost's instruction reduction](../experiences/goost-instruction-budget.md#example-a-shorter-instruction-file-had-a-disputed-baseline-count)
+removed duplicates and moved setup material documented elsewhere. No failure is
+recorded for it, but no behavioral comparison is cited either, so it is neither
+a counterexample nor a further case.
 
 ## Warning signs and costs
 

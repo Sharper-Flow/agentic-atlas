@@ -19,7 +19,8 @@ Concord's [step-oriented resume](../experiences/concord-resume-context.md#exampl
 deliberately retired several agent reads. Later, an
 [on-demand documents view](../experiences/concord-resume-context.md#example-authorized-readers-request-stored-documents-on-demand)
 returned stored plan, clarification and diagnosis documents while preserving
-the default step view; earlier diagnoses could genuinely be absent. Separately,
+the default step view; earlier diagnoses kept only an exit marker and read as
+absent. Separately,
 an [over-limit context path](../experiences/concord-resume-context.md#example-an-over-limit-resume-refuses-a-dispatch-packet)
 marked context unavailable and refused dispatch rather than silently treating
 it as absent. The [documents PR](https://github.com/Sharper-Flow/concord/pull/2498)
@@ -31,8 +32,9 @@ Test a real handoff: interrupt a worker after a decision and a finding in the
 middle of its report; resume another agent with the next step and require it to
 retrieve and use both facts before acting. Test an absent document separately
 from an unavailable or truncated document: neither an unavailable read nor a
-truncated result should be reported as a complete absence. On-demand retrieval saves default context but adds latency and
-requires authorization, discoverability and explicit failure handling.
+truncated result should be reported as a complete absence. On-demand retrieval
+saves default context but adds latency and requires authorization,
+discoverability and explicit failure handling.
 
 ## Evidence and confidence
 

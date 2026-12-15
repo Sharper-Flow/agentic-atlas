@@ -21,20 +21,22 @@ reserved destructive or ambiguous actions for operators; deployment and reduced
 operator effort were not established.
 
 [Concord's host routing](../experiences/concord-coordination-scope.md#example-host-routing-replaces-named-providers)
-illustrates the cost of handback: [PR 348](https://github.com/Sharper-Flow/concord/pull/348)
+shows a removal dropping a protection: [PR 348](https://github.com/Sharper-Flow/concord/pull/348)
 addressed dispatch on single-model installations but lost silent substitution
-detection, while readback retained reviewer/implementer distinctness. A separate
-[simplification](../experiences/concord-coordination-scope.md#example-simplifying-coordination-without-removing-every-check)
-left a dependency scan needing restoration; the record does not attribute that
-gap to a particular removal. Concord also replaced a line-count cutoff with a
+detection, while readback retained reviewer/implementer distinctness. During a
+separate [simplification period](../experiences/concord-coordination-scope.md#example-simplifying-coordination-without-removing-every-check),
+[PR 2191](https://github.com/Sharper-Flow/concord/pull/2191) restored a required
+Go dependency scan that had existed only in a disabled nightly; the record does
+not show that a simplification caused that gap. Concord also replaced a
+line-count cutoff with a
 [scope-and-risk test](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope-and-risk),
 retaining independent review.
 
 ## Applying the lesson
 
 Map each control to the failure it detects, its owner, evidence of use and a
-surviving check. Exercise a counterexample before removing it: would a silent
-model swap, missing scan or unsafe repair still surface? Prefer one clear
+surviving check. Exercise each failure before removing its control: would a
+silent model swap, missing scan or unsafe repair still surface? Prefer one clear
 recovery path where capabilities overlap, but retain escalation for ambiguous
 or destructive actions. A rarely used control may be essential for a rare,
 high-impact event; keeping it has maintenance and cognitive costs.

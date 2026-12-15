@@ -11,12 +11,14 @@ Both may be reasonable choices; neither eliminates the work by itself.
 
 ## Observations and explanation
 
-In [Advance's cleanup case](../experiences/advance-manual-cleanup.md#example-a-tidy-view-depended-on-repeated-human-cleanup), the
-team initially rejected hibernation. The [summary](https://github.com/Sharper-Flow/Advance/blob/c10573e6d3ad771159ea1872f5b477f3c06934a2/.adv/archive/2026-08-05-decideWorkflowHibernation/executive-summary.md#L3-L41)
+In [Advance's cleanup case](../experiences/advance-manual-cleanup.md#example-a-tidy-view-depended-on-repeated-human-cleanup),
+the [summary](https://github.com/Sharper-Flow/Advance/blob/c10573e6d3ad771159ea1872f5b477f3c06934a2/.adv/archive/2026-08-05-decideWorkflowHibernation/executive-summary.md#L3-L41)
 reports that repeated human cleanup had kept ordinary work tidy; 40 Epics still
-lacked a closure path. After measuring growth shortly after cleanup, the team
-reversed the decision and chose to park inactive work. No pre-cleanup snapshot
-or normal growth rate was available, and implementation is not established.
+lacked a closure path. The team first decided not to build hibernation because
+measured growth looked small, but those measurements followed a manual cleanup
+pass. Recognizing that confound, not new data, led the team to reverse the
+decision and choose to park inactive work. No pre-cleanup snapshot or normal
+growth rate was available, and implementation is not established.
 
 The [Concord registry case](../experiences/concord-registry-cost.md#example-deferred-registries-reduce-initialization-but-not-every-workflow)
 qualifies a different apparent saving: [PR 1618](https://github.com/Sharper-Flow/concord/pull/1618)
