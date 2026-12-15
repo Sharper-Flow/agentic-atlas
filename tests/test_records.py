@@ -24,8 +24,24 @@ class RecordsTests(unittest.TestCase):
 
     def test_empty_and_missing_roots(self):
         self.assertEqual(load_records(self.root), [])
-        with self.assertRaisesRegex(ValueError, "missing"):
+        with self.assertRaisesRegex(ValueError, "collection root must be an existing non-symlink directory"):
             load_records(self.root / "missing")
+
+    def test_markdown_extensions_are_case_insensitive(self):
+        write(self.root, "a.MD", "a", "s1")
+        write(self.root, "sub/b.Md", "b", "s2")
+        self.assertEqual([r.path for r in load_records(self.root)], ["a.MD", "sub/b.Md"])
+        (self.root / "sub/b.Md").write_text("invalid", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, r"b\.Md.*frontmatter"):
+            load_records(self.root)
+
+    def test_utf8_bom_before_frontmatter(self):
+        path = write(self.root, "a.md")
+        path.write_bytes(b"\xef\xbb\xbf" + path.read_bytes())
+        self.assertEqual(load_records(self.root)[0].body, "body\n")
+        path.write_text("\ufeffinvalid", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "opening .*frontmatter delimiter"):
+            load_records(self.root)
 
     def test_order_fields_and_relative_paths(self):
         write(self.root, "sub/b.md", "b", "s2", "2024-01-01", '["x", "y"]', '["a"]')
@@ -61,10 +77,16 @@ class RecordsTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "a.md.*frontmatter"):
             load_records(self.root)
 
+    def test_blank_required_field_is_invalid(self):
+        write(self.root, "a.md", ident="")
+        with self.assertRaisesRegex(ValueError, "id must be a nonempty string"):
+            load_records(self.root)
+
     def test_ignores_unrelated_files_and_symlinks(self):
         write(self.root, "a.md")
         (self.root / "other.txt").write_text("not a record", encoding="utf-8")
         (self.root / "linked.md").symlink_to(self.root / "a.md")
+        (self.root / "linked.MD").symlink_to(self.root / "a.md")
         with tempfile.TemporaryDirectory() as outside:
             write(Path(outside), "b.md", "b", "s2")
             (self.root / "linked-dir").symlink_to(outside, target_is_directory=True)
