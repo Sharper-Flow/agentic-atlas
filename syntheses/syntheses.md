@@ -37,6 +37,10 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [Where should review sit in an agentic workflow, and what makes it independent?](review-placement.md) —
   [verification](../TOPICS.md#verification) and [orchestration](../TOPICS.md#orchestration);
   placement remains unresolved.
+- [Do constraints survive compaction and handoff?](do-constraints-survive-compaction-and-handoff.md) —
+  [intent](../TOPICS.md#intent), [context](../TOPICS.md#context) and
+  [security and trust](../TOPICS.md#security-and-trust); rule loss is
+  consistent, harm in realistic tasks is not established.
 - [Does a check made apart from the builder catch what the builder's own checks miss?](independent-verification.md) —
   [verification](../TOPICS.md#verification); one small study favours context
   separation over model separation, with provider confounded by capability.

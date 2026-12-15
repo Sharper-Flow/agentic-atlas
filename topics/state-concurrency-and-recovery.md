@@ -28,6 +28,10 @@ For an uncertain write, compare the [MCP error contract](../library/mcp-tools-20
 - The [architecture design history](../experiences/advance-architecture-design.md#enforcement-and-parallel-integration) separates workspace isolation, integration and enforcement; it reports no measured comparison of the parallel-work model.
 - The [recovery and merge questions](../experiences/advance-questions.md#decision-id-retrieval-crosswalk) preserve a design-time crosswalk, not current operational results.
 
+## What a summary keeps
+
+- [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md): work kept on disk survives compaction; rules stated only in conversation erode with each compaction.
+
 ## Restart with a fresh context
 
 - [Context resets synthesis](../syntheses/do-context-resets-help-long-running-agents.md): what a reset keeps (workspace, notes, best result) and what the evidence does not yet show.

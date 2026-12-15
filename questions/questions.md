@@ -206,6 +206,33 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: new evidence or changed conditions materially challenge a
   scoped answer.
 
+## How should a harness keep prohibitions and boundaries intact across compaction, handoff and long sessions?
+
+- Topic: [Intent](../TOPICS.md#intent), [Context](../TOPICS.md#context),
+  [Security and trust](../TOPICS.md#security-and-trust)
+- Status: investigating.
+- Evidence: [synthesis](../syntheses/do-constraints-survive-compaction-and-handoff.md).
+  Summaries lose behavioural rules more than facts or deliverables in real
+  sessions, handoffs and synthetic benchmarks
+  ([Salle et al.](../library/salle-2026-compaction.md#swe-chat-summaries-omit-process-and-scope-constraints-more-often);
+  [Wang et al.](../library/intent/wang-2026-facts-without-rules.md#handoff-summaries-kept-facts-but-dropped-boundary-markers-and-the-two-were-uncorrelated)),
+  although against prominence-matched facts rules survived more often
+  ([Kwartler et al.](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md#rules-survived-summarization-more-often-than-prominence-matched-facts-but-most-were-still-dropped)).
+  Pinning rules outside compaction prevented violations on a synthetic
+  benchmark but not an operator impersonation
+  ([Chen](../library/chen-2026-governance-decay.md#an-operator-impersonation-and-an-optimized-injection-defeated-the-defenses)).
+  In realistic tasks, the link from a dropped rule to a violation pointed the
+  same way but was not significant
+  ([Salle et al.](../library/salle-2026-compaction.md#dropped-rules-were-broken-about-twice-as-often-but-violations-were-rare-and-not-significant)).
+- Evidence needed: a realistic coding study with user-given process
+  instructions and scope exclusions that compares rules left in history,
+  pinned after compaction, and held in a preserved channel; measure
+  violations among rules that become relevant again, task outcome, refusals
+  and added tokens; include an in-context attempt to rescind a rule.
+- Reopen if: a harness changes how it preserves system or developer messages;
+  a trusted operator channel is tested; or a larger realistic sample finds a
+  significant effect, or none.
+
 ## When should an agent clear its context, and what must carry over?
 
 - Topic: [Context](../TOPICS.md#context),
