@@ -72,10 +72,11 @@ related = ["tan-2026-scaling-discovery-requires-forgetting", "cai-2026-fork-and-
   section).
 - Evidence and conditions: the talk cites the papers rather than presenting
   data. Both are now curated:
-  [Tan et al.](tan-2026-scaling-discovery-requires-forgetting.md#edits-and-reasoning-shrink-as-an-agents-history-grows-and-recover-after-a-reset)
-  measure shrinking edits and a gain from forgetting, and
-  [Cai et al.](cai-2026-fork-and-flush.md#runs-settle-into-idea-basins-that-a-flush-can-escape)
-  measure runs settling into idea basins. The slide's AHC014 team score
+  [Tan et al.](tan-2026-scaling-discovery-requires-forgetting.md#edits-and-reasoning-shrank-as-a-single-agents-history-grew-and-were-larger-after-forgetting)
+  measure shrinking edits in a single agent and larger edits after forgetting,
+  and
+  [Cai et al.](cai-2026-fork-and-flush.md#after-a-flush-the-winning-branch-jumped-to-a-different-idea-basin-on-one-task)
+  measure one run leaving an idea basin after a flush. The slide's AHC014 team score
   (1,144,695) matches Tan et al.'s best replicate (1,145 × 10³, table 1),
   not the mean (1,103 × 10³).
 - Source quality and rationale: limited; a practitioner's summary. The

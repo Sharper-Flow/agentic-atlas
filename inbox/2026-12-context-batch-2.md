@@ -26,8 +26,12 @@
 - [Rajasekaran et al., Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents):
   curated briefly as [rajasekaran-2025-effective-context-engineering](../library/rajasekaran-2025-effective-context-engineering.md).
   A vendor recommendation with no measurements.
-- Anthropic's Memento harness, as described in Breunig's talk: still deferred;
-  no public primary source located.
+- [Zhou and Freeman, "AI models may be capable of self-replicating without access to a datacenter", Anthropic, 2026-10-12](https://www.anthropic.com/research/self-replicating-ai):
+  deferred as a record. It is the primary source for Memento, linked from
+  Breunig's transcript, and describes what survives a restart (the workspace
+  and a short set of notes). It is cited in the synthesis and question for
+  carry-over, but its description of a harness is not a controlled
+  comparison of reset policies.
 
 ## Knowledge changes
 
@@ -39,5 +43,12 @@
 - New question:
   [When should an agent clear its context, and what must carry over?](../questions/questions.md#when-should-an-agent-clear-its-context-and-what-must-carry-over)
 - Glossary: no change needed.
-- Remaining gaps: Cai et al.'s appendix D and code status, the end of Camassa
-  and Shiller's discussion, and the end of Arike et al. could not be read.
+- Revised after review on 2026-12-15: the full texts, including Cai et al.'s
+  appendices A, B, D and E, were read once arxiv.org was reachable. Changes:
+  Tan et al.'s headline corrected (the team with forgetting led on all four
+  tasks); reset-only tests separated from combined strategies; Cai et al.'s
+  schedule evidence, LWE-rec exception and flush-only per-task losses added;
+  Arike et al.'s prompt condition and two drift measures described;
+  Camassa and Shiller's condition families and workshop-poster status stated.
+- Remaining gaps: no code release confirmed for Tan et al., Cai et al. or
+  Camassa and Shiller; which reset timing rule generalizes is untested.

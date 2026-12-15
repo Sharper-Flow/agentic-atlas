@@ -114,14 +114,30 @@ Copy this form into the register; replace prompts with supported details.
   [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery)
 - Status: investigating.
 - Evidence: [synthesis](../syntheses/do-context-resets-help-long-running-agents.md).
-  Fixed-schedule resets that keep the best candidate or the workspace beat
-  continuation at a matched budget on graded optimization tasks
-  ([Tan et al.](../library/tan-2026-scaling-discovery-requires-forgetting.md#forgetting-teams-beat-parallel-agents-on-three-of-four-tasks-at-a-matched-budget);
-  [Cai et al.](../library/cai-2026-fork-and-flush.md#fork-and-flush-beat-single-runs-and-best-of-4-at-a-matched-budget)).
-  Neither tests when to reset, and neither covers human-accepted engineering work.
-- Evidence needed: equal-budget comparisons on software engineering tasks
+  Combined strategies that reset context beat single or parallel runs on most
+  graded optimization tasks, but neither headline comparison isolates the
+  reset. Reset-focused tests are narrower: clearing context alone raised Cai
+  et al.'s 11-task average at a matched credit budget but lost on five tasks
+  ([flush only](../library/cai-2026-fork-and-flush.md#clearing-context-alone-beat-single-runs-on-average-but-not-on-every-task)),
+  and forgetting from the same plateaued AHC014 state gained more than
+  continuing over the same number of proposals
+  ([Tan et al.](../library/tan-2026-scaling-discovery-requires-forgetting.md#from-the-same-plateaued-state-forgetting-gained-more-per-proposal-than-continuing-at-lower-spend)).
+  On timing, small development runs found that a plateau trigger often never
+  fired and that two fixed schedules both beat single runs
+  ([schedules](../library/cai-2026-fork-and-flush.md#fixed-schedules-beat-single-runs-in-development-runs-a-plateau-trigger-often-never-fired));
+  which timing rule generalizes is unknown. On carry-over, the studies keep
+  the workspace or the best candidate, and Memento keeps the workspace and a
+  short note; secondary evidence that summaries drop process instructions more
+  often than feature requirements
+  ([session compaction](../library/charcoal/16-session-compaction.md#summaries-lost-process-constraints-more-often-than-feature-requirements))
+  bears on retention, not on resets. No source covers human-accepted
+  engineering work.
+- Evidence needed: matched-budget comparisons on software engineering tasks
   that vary reset timing and what is carried over (workspace, notes, best
-  result), count all attempts and their cost, and define acceptance
-  (passing tests, review or merge).
-- Reopen if: a new model or harness changes whether resets help, or an
-  adaptive trigger beats a fixed schedule.
+  result, and the user's constraints and exclusions); measure both the
+  outcome and whether the agent still obeys the original constraints after
+  the reset; count all attempts and their cost; define acceptance (passing
+  tests, review or merge).
+- Reopen if: a new model or harness changes whether resets help, an adaptive
+  trigger fires reliably and beats a fixed schedule, or a reset that carries
+  constraints forward fails to preserve compliance.
