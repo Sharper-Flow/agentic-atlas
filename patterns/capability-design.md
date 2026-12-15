@@ -20,6 +20,11 @@ well enough. Anthropic's [2024 guidance](../library/anthropic-building-effective
 recommends the simplest sufficient solution; its page warns that much of the
 tooling landscape has changed since publication.
 
+Compression moves decisions to the model by accident. A shortened instruction
+that drops a loop, branch or handoff leaves the model to infer it; Atlas records
+that mechanism as an interpretation of two cases, not an established cause
+([compressing away control flow](../anti-patterns/compressing-away-control-flow.md#temptation-and-mechanism)).
+
 ### When none of them is the right shape
 
 A single model call, a fixed program or plain documentation can often suffice.
@@ -75,12 +80,20 @@ Behavior can live in more than one place; the entries name its primary home.
   argues that the engine must enforce its rules in every route, because skills
   alone cannot.
 - **Shape:** Name the job and activation conditions in the description, then
-  put the method and limits in the body. Do not treat experimental
+  put the method and limits in the body. Keep the loops, branches, handoffs
+  and failure responses the method needs explicit: Advance's project-reported
+  accounts lost task continuation and research delegation when instructions
+  were consolidated ([preserve executable instructions](../lessons/preserve-executable-instructions.md#observations-and-explanation)).
+  Do not treat experimental
   [`allowed-tools`](../library/agent-skills-specification.md#skill-allowed-tools-support-is-experimental)
   as a universal permission boundary.
 - **Working:** In the target client, try relevant and near-miss requests, observe
   loading and the resulting work, and check actual permissions separately.
-- **Way it goes wrong:** Guidance is never loaded; use the
+  When refining a skill, run comparable tasks before and after the change and
+  check the resulting actions, not just the presence of words
+  ([applying the lesson](../lessons/preserve-executable-instructions.md#applying-the-lesson)).
+- **Way it goes wrong:** Guidance is never loaded, or compression removes the
+  steps that made it executable; use the
   [discovery probe](agent-pitfalls.md#skill-the-relevant-instruction-is-never-loaded).
 
 ### CLI tool
@@ -168,7 +181,10 @@ are vendor recommendations first published in 2024, not controlled
 comparisons. The
 [CLI guidance](../library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams)
 is practitioner advice. The skill, MCP, SDK and GNU grep records linked above
-describe particular contracts, not observed universal behavior. The closest
+describe particular contracts, not observed universal behavior. The
+[instruction-compression lesson](../lessons/preserve-executable-instructions.md#evidence-and-confidence)
+rests on project-authored snapshots and reports, not independent replication.
+The closest
 comparison of shapes is Charcoal's
 [design analysis](../library/charcoal/charcoal-tool-surface.md#changing-transport-moves-costs-and-checks)
 of typed MCP, a command line and a hybrid over one engine. It is not a
