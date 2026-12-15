@@ -48,7 +48,24 @@ One concrete check of the checker: Awesome Loop's [offline fixture](https://gith
 expects a retry after a transient server error but not after a permanent 404.
 That tests error classification, not whether a cited page supports the claim.
 
-Other peer dispositions: defer [VoltAgent/awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers) (1,946/221, Dec 13; overlaps PurCL), [tmgthb/Autonomous-Agents](https://github.com/tmgthb/Autonomous-Agents) (1,397/103, Jun 24 despite a daily badge), [EmpathYang/Proactive-AI-for-Superintelligent-Agents](https://github.com/EmpathYang/Proactive-AI-for-Superintelligent-Agents) (34/1, Oct 30; adjacent papers), [wquguru/harness-books](https://github.com/wquguru/harness-books) (3,296/396, Apr 19), and [DeepSoftwareAnalytics/Awesome-Issue-Resolution](https://github.com/DeepSoftwareAnalytics/Awesome-Issue-Resolution) (89/4, Nov 24; narrower topic). Reject [walkinglabs/awesome-harness-engineering](https://github.com/walkinglabs/awesome-harness-engineering) as overlapping and [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) as a plugin catalog, despite its 60,052 stars.
+### Which other indexes add coverage?
+
+| Source and snapshot | What to use and where to stop |
+| --- | --- |
+| [VoltAgent/awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers/blob/dabcd1079b571a376f4120405484a9ed91a6d395/README.md), 1,946/221, Dec 13 | Deferred: use the categories to find recent preprints, then match identifiers before reading summaries. The topical overlap with PurCL does not establish duplicate papers. |
+| [tmgthb/Autonomous-Agents](https://github.com/tmgthb/Autonomous-Agents/blob/ab1074adabe136eb252563388f4f288ddbb0aee1/README.md), 1,397/103, Jun 24 | Deferred: use the dated [archive](https://github.com/tmgthb/Autonomous-Agents/tree/ab1074adabe136eb252563388f4f288ddbb0aee1/resources) to backfill older papers. Check the last dated entry, June 23, rather than relying on the daily update claim. |
+| [EmpathYang's proactive AI survey](https://github.com/EmpathYang/Proactive-AI-for-Superintelligent-Agents/tree/92b51a667f251adc3dee79b88011fef159e4dd60), 34/1, Oct 30 | Deferred: try its six capacities as navigation labels, distinguishing anticipation from arbitration and action. A survey taxonomy does not establish when an agent should act. |
+| [wquguru/harness-books](https://github.com/wquguru/harness-books/tree/fbf2b43e352443eea00eb9e4a32709a9f2c11a76), 3,296/396, Apr 19 | Deferred: the books pair design arguments with source maps. Ask for a verifiable version and path for each mechanism; not all cited paths could be traced to public upstream code. |
+| [Awesome Issue Resolution](https://github.com/DeepSoftwareAnalytics/Awesome-Issue-Resolution/tree/29da4162e9898e9ba073bd126cca24ed5dd69563), 89/4, Nov 24 | Deferred: use topic files to narrow an issue-resolution search, then assess the [survey](https://arxiv.org/abs/2601.11655) and individual studies. A generated list is not independent confirmation. |
+| [walkinglabs/awesome-harness-engineering](https://github.com/walkinglabs/awesome-harness-engineering/tree/ae9024f0bffff9fd394f6a385f05811a1e973ab1), 4,898/577, Nov 9 | Deferred: use as a companion to the course. It shares links to OpenAI and Anthropic writing with ai-boost, but some common links do not make the collections duplicates. |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code/tree/8656ff0eefe84c23ffe304ccde5efa4aad6d37b8), 60,052 stars in the initial snapshot | Rejected as practice evidence: a broad ecosystem catalog, not just plugins. Its [resource table](https://github.com/hesreallyhim/awesome-claude-code/blob/8656ff0eefe84c23ffe304ccde5efa4aad6d37b8/THE_RESOURCES_TABLE_NEW.csv) separates last check from active or stale status. Keep that distinction; do not rank evidence by stars. |
+
+**Overlap check.** Atlas extracted distinct numeric IDs from arXiv `abs/`
+and `pdf/` links, ignoring version suffixes. The pinned VoltAgent README
+had 417 IDs. The tmgthb README plus `Autonomous_Agents_Research_Papers_2026_1.md`
+through `_4.md` in the linked archive had 8,920. They shared 212, including
+`2606.05697`. This measures shared identifiers, not studies: a later conference
+paper can describe the same work under a different citation.
 
 ### Bounded index sample
 
@@ -93,13 +110,22 @@ controls. Stars/forks and default-branch dates are snapshots.
 | [GSD Core](https://github.com/open-gsd/gsd-core), 12,255/891, Dec 13 on `next` | Deferred: [gate verdict handling](https://github.com/open-gsd/gsd-core/blob/f39554d356b04823d6f754248f26ed5648cab21d/src/gate-verdict.cts) separates unreadable, empty and pass; blocking is separate, so trace the caller. The [active workstream store](https://github.com/open-gsd/gsd-core/blob/f39554d356b04823d6f754248f26ed5648cab21d/src/active-workstream-store.cts) scopes a pointer by session; test two sessions. |
 | [Spec Kitty](https://github.com/spec-kitty/spec-kitty), 1,778/205, Dec 15, 4.x prerelease | Deferred: without a merge record the [acceptance preflight](https://github.com/spec-kitty/spec-kitty/blob/0f655dced447903f4da8d185f3d8c19da06df95c/src/specify_cli/consolidation/preflight_acceptance.py) refuses unreadable metadata but leaves an absent file to a separate checkout check. Test corrupt, missing, and resumed states separately. A recorded acceptance date does not show that it covers later changes. |
 
-Reject [archived GSD predecessor](https://github.com/gsd-build/get-shit-done)
-as a current example despite 64,039 stars; reject archived
-[Spec Kit translation](https://github.com/Linfee/spec-kit-cn),
-[Superpowers predecessor](https://github.com/obra/superpowers-skills), and
-name collisions [Superpowers Core](https://github.com/superpowers/superpowers-core)
-and [Superpowers Game](https://github.com/superpowers/superpowers-game), both
-archived and unrelated to the agent workflow.
+### Which repositories should not count as current workflows?
+
+- Reject [the archived GSD repository](https://github.com/gsd-build/get-shit-done/tree/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815)
+  for current behavior despite 64,039 stars. Its README redirects to GSD Core;
+  keep the old tree for historical comparisons only.
+- Reject [spec-kit-cn](https://github.com/Linfee/spec-kit-cn/tree/a118e621ae8f11a4672c840037fd5ab9f30a7f9b)
+  as a proxy for upstream. The archived fork targets v0.5.0 and ships its own
+  CLI and extensions. Translation alone does not explain the differences.
+- Reject [superpowers-skills](https://github.com/obra/superpowers-skills/tree/cdcd624ad3fd8026deb692e565351854569798dd)
+  as a second evaluation. It is an archived split of the plugin's skills,
+  not an independent implementation of today's workflow.
+- Reject two archived name matches: [Superpowers Core](https://github.com/superpowers/superpowers-core/tree/cf03790c3f75371b96991512201e81522deb5f3c)
+  is a collaborative development environment and [Superpowers Game](https://github.com/superpowers/superpowers-game/tree/26d1f79e4a58a55de942f9d309f09ed0a1ceb8dc)
+  is its game engine. Neither is the agent skill project.
+
+### What did practitioners keep or abandon?
 
 | Public experience | Disposition and limit |
 | --- | --- |
