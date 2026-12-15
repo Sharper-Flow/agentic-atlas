@@ -1,3 +1,5 @@
+![Agentic Atlas](assets/agentic-atlas-banner.svg)
+
 # Research on agentic software engineering
 
 ## What this is
