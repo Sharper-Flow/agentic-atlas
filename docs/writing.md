@@ -25,7 +25,11 @@ relations, and [Organizing records](organization.md) for record requirements.
 In a synthesis, lead with the best scoped answer to the question, even when
 the answer is unresolved. Explain agreement, conflicting evidence and scope
 differences before drawing an inference; distinguish the inference from the
-source claims. State what remains unknown and what evidence could change the
+source claims. Call results conflicting only when they measure the same outcome
+in an overlapping scope, as for a
+[contradicts relation](evidence.md#claim-relations). When tasks, conditions or
+measures differ or are unknown, say the results differ and cannot yet be
+compared. State what remains unknown and what evidence could change the
 answer. Do not imply independent confirmation when reports share a study or run.
 
 Use plain, active technical prose. Name the actor and the thing acted on; define
@@ -43,10 +47,10 @@ not describe real studies or records; they show wording, not citations.
 
 Before: “The tool doubled productivity and proves agents save time.”
 
-After: “The authors report that, in their fictional evaluation, participants
-completed 8 of 10 tasks with the tool and 4 of 10 without it. Completion is not
-elapsed time; the passage gives no time measurement or basis for a causal
-claim.” In a real record, link the claim to the source and its locator.
+After: “The authors report that participants completed 8 of 10 tasks with the
+tool and 4 of 10 without it. Completion is not elapsed time; the passage reports
+no time measurement and no study design that would support a causal claim.”
+In a real record, link the claim to the source and its locator.
 
 ### Synthesis
 
@@ -55,8 +59,10 @@ Before: “The evidence agrees that the tool improves productivity.”
 After: “Whether the tool improves completion remains unresolved. In these
 fictional examples, one evaluation reports 8 of 10 tasks completed with the
 tool versus 4 of 10 without it; another reports 3 of 10 with it versus 5 of 10
-without it. The results conflict, and their task conditions and independence
-are unknown. Comparable independent evaluations could clarify the difference.”
+without it. The results point in opposite directions, but their tasks,
+conditions and independence are unknown, so they cannot yet be compared or
+treated as a contradiction. Independent evaluations of the same outcome under
+stated, comparable conditions could resolve the question.”
 In a real synthesis, link each source claim and locator; do not treat these
 invented numbers as evidence.
 
@@ -65,9 +71,11 @@ invented numbers as evidence.
 Read each changed section on its own, then follow its links:
 
 - Can a reader identify the claim, actor, conditions and important limits
-  without assuming context from another section?
+  without assuming context from another section? Are unfamiliar terms defined
+  or linked, and used with one meaning?
 - Does the wording distinguish source reports, observations and interpretation?
-  Are comparison quantities and unknowns clear?
+  Are comparison quantities and unknowns clear, and is a conflict claimed only
+  for comparable evidence?
 - Does each link reach the intended claim or form? After a heading or file move,
   have incoming links been repaired?
 - Does the section preserve contrary evidence and avoid unsupported certainty
