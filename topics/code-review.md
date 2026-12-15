@@ -4,6 +4,8 @@
 
 Start with the [review placement synthesis](../syntheses/review-placement.md) and its [open question](../questions/questions.md#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent). No curated source directly compares review inside the development loop with pull-request review under matched conditions.
 
+Terms: [Review placement](../concepts/glossary.md#review-placement) · [Review coverage](../concepts/glossary.md#review-coverage) · [Independent verification](../concepts/glossary.md#independent-verification) · [Self-correction](../concepts/glossary.md#self-correction) · [Self-preference](../concepts/glossary.md#self-preference)
+
 ## Who reviews, and what does review do?
 
 - Human review has several purposes. [Microsoft](../library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google](../library/code-review/sadowski-2018-code-review-at-google.md) and [convergent practices](../library/code-review/rigby-bird-2013-convergent-review-practices.md) describe review practices and expectations; reviewer counts do not establish an optimal count.
