@@ -1,7 +1,7 @@
 # Glossary
 
 These are working terms for this collection, grounded in its
-[charter](../README.md#what-this-is). Preserve an author's own term and meaning
+[charter](../README.md). Preserve an author's own term and meaning
 at its source; explain a difference rather than silently translating it into a
 local definition. Add aliases only when their meaning is supported.
 
