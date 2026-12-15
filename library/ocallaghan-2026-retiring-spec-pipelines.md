@@ -28,7 +28,7 @@ In [Specflow](https://donalocallaghan.com/work/spec-driven/), O Callaghan says t
 
 The August observation preceded later model changes. O Callaghan interprets the later models as reducing the need for durable plans on well-described features. He explicitly describes an observation and decision, not a controlled experiment: the counts do not establish that model improvements caused the decline or that removing stages improved outcomes. Applicability to other teams or risk levels is unknown.
 
-This **qualifies** [the staged exercise comparison](sacouto-2026-spec-driven-coding.md#staged-specifications-improved-average-exercise-scores-at-substantial-resource-cost): a team may stop using a full pipeline even where a different staged approach improved benchmark scores; the tasks, measures and baselines differ.
+This **extends** [the staged exercise comparison](sacouto-2026-spec-driven-coding.md#staged-specifications-improved-average-exercise-scores-at-substantial-resource-cost) with one team's reported use of different workflow lanes on production work. The adoption counts do not test the benchmark's score or cost results.
 
 ### Retiring the pipeline retained intent and evidence
 

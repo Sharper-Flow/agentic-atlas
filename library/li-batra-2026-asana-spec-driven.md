@@ -34,7 +34,7 @@ In [What the early numbers showed](https://asana.com/inside-asana/spec-driven-de
 
 These are engineering-output proxies, not a controlled tool comparison. Project mix and evolving tooling confound attribution, and added code may reflect unnecessary complexity. The authors relied on normal reviewers to flag oversized or complex implementations and report that the changes passed review; they did not independently measure quality. Merge and explicit reverts are not independent measures of accepted quality. Attempts, human effort, total cost and cost per accepted result are unknown; reviewer acceptance criteria and who applied them beyond normal review are not specified. The small sample limits transfer.
 
-This **qualifies** [Sacouto and colleagues' staged-exercise comparison](sacouto-2026-spec-driven-coding.md#staged-specifications-improved-average-exercise-scores-at-substantial-resource-cost): the Asana account adds production PR observations but cannot isolate specification staging or compare costs as the matched exercise study did.
+This **extends** [Sacouto and colleagues' staged-exercise comparison](sacouto-2026-spec-driven-coding.md#staged-specifications-improved-average-exercise-scores-at-substantial-resource-cost) with observations from production PRs. The Asana account does not isolate specification staging or measure the token and time trade-offs reported in the matched exercises.
 
 ### Review and retention impose costs
 
