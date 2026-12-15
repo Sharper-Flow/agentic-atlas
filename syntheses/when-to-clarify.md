@@ -2,11 +2,16 @@
 
 ## Best-supported answer
 
-Clarification can improve benchmark outcomes when requirements are incomplete,
+Clarification can improve benchmark outcomes when requirements are incomplete
+([Li et al.](../library/li-2026-swe-clar.md#simulated-clarification-improved-pass-rates-but-left-a-gap-to-complete-requirements)),
 but neither asking immediately nor interleaving questions with coding is a
-universal rule. A draft can improve results before any answers, and a tested
-interleaving protocol performed worse than clarification first. Agents can also
-miss necessary interaction or ask unnecessarily.
+universal rule. A draft can improve results before any answers
+([Chen et al.](../library/chen-2026-reqclarifybench.md#a-draft-helped-before-the-first-answer)),
+and a tested interleaving protocol performed worse than clarification first
+([Li et al., appendix D](../library/li-2026-swe-clar.md#interleaving-questions-with-coding-did-worse-in-the-tested-protocol)).
+Agents can also miss necessary interaction or ask unnecessarily
+([Vijayvargiya et al.](../library/vijayvargiya-2026-ambig-swe.md#strong-prompting-reduced-missed-clarification-for-some-models-and-worsened-it-for-others)).
+These results come from simulated clients or user proxies, not live delivery.
 
 ## Scope and currency
 
@@ -20,34 +25,39 @@ miss necessary interaction or ask unnecessarily.
 
 ## Sources, agreement and differences
 
-Chen et al. [table 5](../library/chen-2026-reqclarifybench.md#a-draft-helped-before-the-first-answer)
-reports that a draft without answers improved scores over brief intent on all
+Chen et al. [report in table 5](../library/chen-2026-reqclarifybench.md#a-draft-helped-before-the-first-answer)
+that a draft without answers improved scores over brief intent on all
 three greenfield benchmarks: 0.012 to 0.273 on GameCraft, 0.451 to 0.543 on
 MiniApp, and 0.271 to 0.384 on WebGen. The 341 tasks comprise 140, 100 and
-101 respectively. Fully clarified documents scored higher again. Each row
-uses its own metric; this is one code-generation model–harness pairing, not
-proof that document length or any particular question caused the gains.
+101 respectively. Documents after clarification scored higher again. Each benchmark
+uses its own metric; Codex with GPT-5.6-Sol generated all the code, so this is
+one model–harness pairing, not proof that document length or any particular
+question caused the gains.
 
-Li et al. [section 3.3 and appendix C.2](../library/li-2026-swe-clar.md#simulated-clarification-improved-pass-rates-but-left-a-gap-to-complete-requirements)
-report passes on 100 reconstructed greenfield tasks: no interaction, standard
-clarification and complete requirements yielded 6, 49 and 75 for Luna, and
-5, 39 and 71 for Flash. Their [appendix D, table 10](../library/li-2026-swe-clar.md#interleaving-questions-with-coding-did-worse-in-the-tested-protocol)
+Li et al. [report passes on 100 reconstructed greenfield tasks](../library/li-2026-swe-clar.md#simulated-clarification-improved-pass-rates-but-left-a-gap-to-complete-requirements)
+(section 3.3 and appendix C.2): no interaction, standard
+clarification and complete requirements yielded 6, 49 and 75 for GPT-5.6 Luna,
+and 5, 39 and 71 for GLM-5.3 Flash; a model played the client. Their
+[appendix D, table 10](../library/li-2026-swe-clar.md#interleaving-questions-with-coding-did-worse-in-the-tested-protocol)
 compares completing clarification first against continuing during coding:
 49% versus 26% for Luna and 39% versus 13% for Flash. The proposed explanation
 of confusion between current and superseded assumptions was not isolated.
 This qualifies a general interleaving recommendation, not the need to handle
 ambiguity discovered later.
 
-Vijayvargiya et al. [table 2](../library/vijayvargiya-2026-ambig-swe.md#strong-prompting-reduced-missed-clarification-for-some-models-and-worsened-it-for-others)
-measure missed necessary interaction in the first three turns of synthetic
-underspecified software issues. Strong prompts reduced misses for some models,
-but Deepseek-v2 rose from 31% to 94%. For Llama 3.1 70B, misses fell from
-57% to 6% while unnecessary interactions rose from 46% to 93%. The
+Vijayvargiya et al. [measure missed necessary interaction](../library/vijayvargiya-2026-ambig-swe.md#strong-prompting-reduced-missed-clarification-for-some-models-and-worsened-it-for-others)
+in the first three turns (table 2) of synthetic
+underspecified software issues. Strong prompts reduced misses for Claude
+Sonnet 4 (44% to 18%) and Claude Haiku 3.5 (97% to 66%), but Deepseek-v2 rose
+from 31% to 94%. For Llama 3.1 70B, misses fell from 57% to 6% while
+unnecessary interactions rose from 46% to 93%. The
 denominators for those percentages are not specified in the Atlas record.
 Detection is not code correctness. In a separate task comparison,
 [section 3](../library/vijayvargiya-2026-ambig-swe.md#interaction-recovered-some-task-performance-without-saving-steps)
-reports interaction recovered some test performance but increased Sonnet 4's
-steps from about 65 to 75 on the hidden condition.
+reports that OpenHands with Claude Sonnet 4 reached 89% of its full-information
+performance when interaction was required. That is a ratio, not a point gain.
+On 100 issues with hidden information it took about 75 steps with interaction
+versus 65 without.
 
 The three papers describe distinct evaluations; the linked Charcoal accounts
 of Chen, Li and Vijayvargiya reuse their respective studies and are not

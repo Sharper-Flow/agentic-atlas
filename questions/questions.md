@@ -48,8 +48,9 @@ Copy this form into the register; replace prompts with supported details.
   compares screened rule ablations and whole-file results; its
   [compliance discussion](../syntheses/which-agent-rules-help.md#availability-is-not-compliance)
   covers synthetic prompting and chat, not accepted repository work.
-- Evidence needed: matched rule-level and whole-file comparisons on varied
-  repositories and agents, with actual loading and compliance observed;
+- Evidence needed: matched rule-level, whole-file and task-routed comparisons
+  on varied repositories and agents, with actual loading, discovery of routed
+  documents and compliance observed;
   independently assess accepted work, failures and all-attempt cost.
 - Reopen if: models, client loading policy, rule content or task mix change.
 
