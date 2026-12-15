@@ -41,9 +41,10 @@ the collection. Give `source` a canonical citation or provenance sufficient to
 locate the original. The H1 is the human-readable title.
 
 Choose `topics` from the canonical [subject map](../TOPICS.md). Link each note
-to the appropriate map heading using a relative Markdown link; add links from
-the map to real records as they arrive. Use `related` for existing record IDs
-with supported source-to-source relationships. In the body use directed
+to the appropriate map heading using a relative Markdown link; add links to
+new records from the relevant subject reading guides, not the root map. Use
+`related` for existing record IDs with supported source-to-source relationships.
+In the body use directed
 [claim relations](evidence.md#claim-relations) with links and reasons; IDs
 alone do not provide navigable context.
 

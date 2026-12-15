@@ -20,18 +20,20 @@ Start with [pitfalls and proposed checks](patterns/agent-pitfalls.md).
 
 ## Topics
 
-- [Context](TOPICS.md#context): what an agent should know, when, and how much, and what makes context correct rather than merely small.
-- [Intent](TOPICS.md#intent): drawing out what a person wants early, finding the gaps, and keeping goals and constraints intact as work changes hands.
-- [Decision governance](TOPICS.md#decision-governance): who decides what, how rules carry strength and are enforced, and how knowledge is promoted, revised or rolled back.
-- [Orchestration](TOPICS.md#orchestration): how work is split, delegated, coordinated and adapted, including coordination written as code rather than fixed sequences.
-- [Human supervision](TOPICS.md#human-supervision): supervisory capacity, attention, interruptions, trust calibration, decision fatigue and situational awareness.
-- [Verification](TOPICS.md#verification): how results are checked independently of the agent that produced them, and when to escalate.
-- [Information organization](TOPICS.md#information-organization): naming, grouping and hierarchy that make code and records easy for agents to navigate.
-- [State, concurrency and recovery](TOPICS.md#state-concurrency-and-recovery): memory that outlasts a run, parallel agents and merging, and resuming after failure.
-- [Cost and models](TOPICS.md#cost-and-models): budgets, stopping, model choice, and how the model and the system around it interact.
-- [Security and trust](TOPICS.md#security-and-trust): boundaries that hold whether or not a model complies, and outside content treated as data rather than instructions.
-- [Adoption](TOPICS.md#adoption): working on a fresh project versus an existing codebase with its own conventions.
-- [The landscape](TOPICS.md#the-landscape): existing harnesses, methods and tools, studied as sources of ideas and evidence.
+Browse the [subject map](TOPICS.md) for related topics and fast paths.
+
+- [Context](topics/context.md): what an agent should know, when, and how much, and what makes context correct rather than merely small.
+- [Intent](topics/intent.md): drawing out what a person wants early, finding the gaps, and keeping goals and constraints intact as work changes hands.
+- [Decision governance](topics/decision-governance.md): who decides what, how rules carry strength and are enforced, and how knowledge is promoted, revised or rolled back.
+- [Orchestration](topics/orchestration.md): how work is split, delegated, coordinated and adapted, including coordination written as code rather than fixed sequences.
+- [Human supervision](topics/human-supervision.md): supervisory capacity, attention, interruptions, trust calibration, decision fatigue and situational awareness.
+- [Verification](topics/verification.md): how results are checked independently of the agent that produced them, and when to escalate.
+- [Information organization](topics/information-organization.md): naming, grouping and hierarchy that make code and records easy for agents to navigate.
+- [State, concurrency and recovery](topics/state-concurrency-and-recovery.md): memory that outlasts a run, parallel agents and merging, and resuming after failure.
+- [Cost and models](topics/cost-and-models.md): budgets, stopping, model choice, and how the model and the system around it interact.
+- [Security and trust](topics/security-and-trust.md): boundaries that hold whether or not a model complies, and outside content treated as data rather than instructions.
+- [Adoption](topics/adoption.md): working on a fresh project versus an existing codebase with its own conventions.
+- [The landscape](topics/the-landscape.md): existing harnesses, methods and tools, studied as sources of ideas and evidence.
 
 ## North stars
 
@@ -78,8 +80,15 @@ A finished framework, a product recommendation or settled answers. The research 
 traces what went wrong in Goost, Advance and Concord, what we tried to fix
 in place and what we redesigned.
 
-The index is linked Markdown. Each topic above links to its entry in the
-[subject map](TOPICS.md).
+The index is linked Markdown. Each topic above links to a reading guide; the
+[subject map](TOPICS.md) retains the canonical subject headings and slugs.
+
+The `library/` holds curated notes per upstream source. Atlas
+[syntheses](syntheses/syntheses.md) compare evidence across sources;
+[experiences](experiences/experiences.md) describe first-hand cases,
+[lessons](lessons/lessons.md) derive insights, and
+[patterns](patterns/patterns.md) offer proposals. The
+[inbox](inbox/intake.md) holds incoming material, not curated records.
 
 Start with [intake](inbox/intake.md) for public links, then use the
 [source record template](library/record-template.md) for curated research.
