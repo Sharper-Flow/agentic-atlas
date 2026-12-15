@@ -17,7 +17,8 @@ separate checker is not automatically correct or independent of the same
 requirements and evidence. The
 [seeded-fault study summary](../library/advance/execution/verification.md#fresh-verification-context-is-not-the-same-as-a-different-provider)
 reports more faults found with fresh-context verification than builder-authored
-tests in one service; a different provider added no detection in that study.
+tests. The gains concentrated in a few faults and one service; switching
+providers added no detection in that study.
 An escalation path must distinguish a repairable failure from an ambiguous
 requirement or protected owner decision. The path below is a proposal, not a
 demonstrated Advance process.
@@ -118,8 +119,9 @@ input and output, model and serving cost, investigator and checker calls,
 coordination, integration, retries, rejected attempts, elapsed time and human
 effort. Apply the same independent acceptance criteria, including constraint
 and protected-test checks, and count accepted changes and all attempts. Divide
-total cost by accepted changes only when at least one is accepted; otherwise
-report total cost and zero accepted. A lower peak can coexist with higher total
+total cost by accepted changes only when at least one is accepted. Report
+total cost and zero accepted if all attempts failed acceptance. If nobody
+assessed the changes, acceptance is unknown. A lower peak can coexist with higher total
 cost or more omissions; faster parallel work can cost more or require rework.
 No numeric outcome is inferred for this illustration.
 
