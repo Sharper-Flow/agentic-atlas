@@ -53,6 +53,7 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 - [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) compares a single agent, parallel agents and a communicating team with resets at a matched dollar budget; the team led on all four tasks, but no full-budget matched team without resets was run.
 - [Fork-and-Flush](../library/cai-2026-fork-and-flush.md) forks fresh-context branches and continues the best; forking alone helped slightly more than clearing context alone.
 - Vendor guidance: [Anthropic on sub-agents with clean contexts](../library/rajasekaran-2025-effective-context-engineering.md).
+- [NP-Bench](../library/muku-2026-np-bench-coordination-planner.md) assigns disjoint scopes, exact contract changes and a merge order before parallel agents start; the scopes were written by hand, live samples are small, and the author built the system tested.
 - Vendor report: [Cursor's planners, workers and judge](../library/the-landscape/lin-2026-cursor-scaling-agents.md) ran hundreds of agents for weeks and still needed periodic fresh starts; no comparison was measured.
 - Equal budgets: on two multi-hop reasoning benchmarks, [single agents matched or beat teams given the same thinking-token budget](../library/advance/briefs/budgets-and-stopping.md#equal-budget-comparisons-did-not-favor-adding-agents).
 - Parallel writes: Advance found [no matched comparison of single-writer and mediated multi-writer designs](../library/advance/briefs/source-verification.md#a-matched-writer-strategy-comparison-remains-missing). In related studies, [reported parallel gains varied by model](../library/advance/governance/transfer-screen.md#protected-tests-and-parallelism-have-bounded-evidence).
@@ -78,8 +79,8 @@ An Advance report summarizes one study in which a [decision controller raised co
 
 - Worked proposal: [compare delegation with direct work](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs).
 - Vendor rationale: [why OpenCode made delegation asynchronous](../library/opencode-2-0-announcement.md#let-the-primary-agent-keep-working-during-delegation). The announcement reports no cost or outcome measurement.
+- [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md) measures one manager-and-engineers design against a single agent: higher scores at higher cost, without budgets matched; see [parallel merging](state-concurrency-and-recovery.md#integrate-parallel-work).
 - Model escalation: a [simulated small-model-first cascade](../library/zhou-2026-timeout-cascades.md) and a [learned router after a few cheap turns](../library/son-2026-swe-router.md); see the [cost synthesis](../syntheses/what-drives-agent-run-cost-and-which-levers-lower-it.md).
-
 
 ## Adjacent guides
 

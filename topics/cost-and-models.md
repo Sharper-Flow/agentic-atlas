@@ -17,6 +17,7 @@ Start with [accepted outcomes versus passing checks](../syntheses/feedback-and-a
 - Research: an Advance source check found [no matched comparison of single-writer and multi-writer strategies](../library/advance/briefs/source-verification.md#a-matched-writer-strategy-comparison-remains-missing).
 - Proposal: Advance's [unrun evaluation design](../library/advance/briefs/seeded-constraint-evaluation.md#cost-per-accepted-result-must-include-failed-attempts) counts failed attempts, rework and escalation in cost per accepted result.
 - Model choice for checks: [Correlated errors](../library/verification/kim-2025-correlated-errors.md) found that different models often chose the same wrong answer on multiple-choice questions; [TestSuiteBench](../library/verification/egashira-2026-testsuitebench.md#higher-reasoning-effort-raised-mutation-score-at-higher-cost) reports one model's mutation score rising with reasoning effort, from $0.45 to $2.40 per instance.
+- Research: [CAID](../library/geng-2026-caid-asynchronous-swe-agents.md) reports higher scores, higher model spend and longer runtime for a manager with parallel engineers than for one agent, under iteration caps rather than matched spend.
 - Concord report: [Typed workers and model evidence](../library/concord/typed-workers-and-model-routing.md) distinguishes an accepted worker decision from its model-pinning proposal.
 
 ## Context, tools and task setup
