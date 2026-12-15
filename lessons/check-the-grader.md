@@ -70,3 +70,4 @@ costs are unknown.
 These examples extend the open [independent verification question](../questions/questions.md#how-are-results-independently-checked-and-escalated).
 Controlled reruns with corrected rubrics and unchanged subjects could revise
 the pilot interpretation.
+The [check-label anti-pattern](../anti-patterns/treating-a-check-label-as-sufficient-proof.md) compares these risks with rejection of real evidence.
