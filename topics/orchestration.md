@@ -1,0 +1,43 @@
+# Orchestration
+
+[Subject map](../TOPICS.md#orchestration) — How is work split, coordinated and adapted?
+
+Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md), a synthesis of selected first-hand cases, and [multi-agent failures](../library/charcoal/18-multi-agent-failures.md) for handoff loss, stopping and verification.
+
+## When does work need an agent?
+
+- Anthropic's vendor guidance distinguishes [fixed workflows from model-directed agents](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents) and cautions that [framework abstraction can hide prompts and invite complexity](../library/anthropic-building-effective-agents.md#anthropic-cautions-that-framework-abstraction-can-hide-prompts-and-invite-complexity).
+- Proposal: [choosing an agent](../patterns/capability-design.md#agent).
+
+## How should work and checks be ordered?
+
+- [Foundation order](../library/charcoal/04-foundation-order.md)
+- [Research and elicitation loops](../library/charcoal/08-research-and-elicitation-loops.md)
+- [Constraints by role](../library/charcoal/12-constraints-by-role.md)
+- [Implementation feedback and acceptance](../library/charcoal/15-test-strategy.md)
+- [The State of Context Engineering](../library/breunig-2026-state-of-context-engineering.md)
+- Fixed-schedule reset studies: [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) and [Fork-and-Flush](../library/cai-2026-fork-and-flush.md).
+- Vendor guidance: [Effective context engineering for AI agents](../library/rajasekaran-2025-effective-context-engineering.md) describes sub-agents and compaction without a reported evaluation.
+
+## Where should review sit, and who should review?
+
+The [review placement and independence synthesis](../syntheses/review-placement.md) compares human and model review; the [research question](../questions/questions.md#where-should-review-sit-in-an-agentic-development-workflow-and-what-makes-it-independent) remains open.
+
+- Human review roles and reviewer selection: [Microsoft review](../library/code-review/bacchelli-bird-2013-modern-code-review.md), [Google review](../library/code-review/sadowski-2018-code-review-at-google.md), [convergent practices](../library/code-review/rigby-bird-2013-convergent-review-practices.md), and [review expertise](../library/code-review/mcintosh-2016-review-practices-software-quality.md).
+- Model review: [MapCoder](../library/code-review/islam-2024-mapcoder.md), [cross-model review](../library/code-review/xiang-2026-cross-model-code-review.md), and [Claude Code reviewer subagent](../library/code-review/claude-code-best-practices-review.md).
+
+## What happens when guards and control flow interact?
+
+- [Python SDK parallel input checks](../library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
+- [Python SDK per-tool checks](../library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
+- Proposal: [a rejected request still caused a tool call](../patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call).
+- Anti-pattern: [compressing away control flow](../anti-patterns/compressing-away-control-flow.md).
+- First-hand cases: [repetition guard and strict loop instructions](../experiences/goost-loop-guard.md), [task loop](../experiences/advance-task-loop.md), [research templates](../experiences/advance-research-templates.md), and [worker report identity](../experiences/concord-report-identity.md).
+
+## What does delegation cost?
+
+The first-hand [coordination scope case](../experiences/concord-coordination-scope.md) includes a [delegation cutoff](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope). The case does not measure universal time savings or cost per accepted result. The [human-supervision comparison](../syntheses/human-supervision.md) likewise leaves the accepted-change cost threshold unknown; its [open question](../questions/questions.md#when-does-another-concurrent-coding-agent-stop-saving-human-time-per-independently-accepted-change-at-equal-quality) describes the missing measurement.
+
+## Adjacent guides
+
+[Human supervision](human-supervision.md) · [Cost and models](cost-and-models.md) · [Intent](intent.md) · [State, concurrency and recovery](state-concurrency-and-recovery.md) · [Verification](verification.md)
