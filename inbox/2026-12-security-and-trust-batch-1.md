@@ -45,9 +45,13 @@
   fall 2026: deferred; no stable public locator was recorded in the earlier
   notes.
 - [Zhong, Raghunathan and Carlini, ImpossibleBench, arXiv 2510.20270](https://arxiv.org/abs/2510.20270):
-  deferred; covered secondhand in
-  [Charcoal's test-strategy chapter](../library/charcoal/15-test-strategy.md#a-passing-score-can-reward-the-wrong-behavior);
-  a primary record would add its flag-for-human results.
+  duplicate avoided; a primary record is being curated in the parallel
+  Verification batch, and is covered secondhand on main in
+  [Charcoal's test-strategy chapter](../library/charcoal/15-test-strategy.md#a-passing-score-can-reward-the-wrong-behavior).
+- [CAPMAS, arXiv 2609.06500](https://arxiv.org/abs/2609.06500) and
+  [AGENTCAP, arXiv 2611.00729](https://arxiv.org/abs/2611.00729), both on
+  capability-based authorization for agents: deferred from the Verification
+  batch to a later security batch; not yet read.
 - [Meta, "Agents Rule of Two"](https://ai.meta.com/blog/practical-ai-agent-security/):
   deferred; vendor guidance without a measured outcome.
 - [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/), published 2025-12-09:
