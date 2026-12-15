@@ -65,6 +65,7 @@ research finding nor an owner-approved decision.
 - [Decision rounds and status](advance-questions.md#decision-rounds-and-status)
 - [Stale permission in the instruction mirror](advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror)
 - [Architecture contradictions and stale views](advance-architecture-design.md#contradictions-and-stale-views)
+- [Kept the planning authority and made plan review insertable](concord-planning-store-choice.md#example-retain-the-authority-and-repair-the-planning-path)
 
 ### Orchestration
 

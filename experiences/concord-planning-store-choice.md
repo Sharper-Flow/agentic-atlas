@@ -7,17 +7,20 @@ Topics: [Information organization](../TOPICS.md#information-organization), [Deci
 In November 2026, Concord's operator wanted more fully architected plans: work
 was still exposing design decisions after planning. The operator asked whether
 the requirements and task stores were adequate and whether to consider Beads.
-Linear was the existing planning authority, so adding another authority needed
-an operator decision. The request and research conclusion are in Concord's
-private planning record.
+The request noted one observed limit: each prose plan field was capped at
+4,096 bytes and each decision at 1,024 characters. Linear was the existing
+planning authority, so adding another authority needed an operator decision.
+The request and research conclusion are in Concord's private planning record.
 
 ## Choices and rationale
 
 On November 27 the operator chose to improve Concord's own planning records
 and keep Linear; Beads was not adopted. The research conclusion identified
 plan readback, plan structure and review before coding as the gaps, rather
-than storage size. The private record reports this assessment; it does not
-establish a controlled comparison of the alternatives.
+than storage size. It found that any conflict with Concord's planning-authority
+law depended on which records Beads would own. The private record reports
+this assessment; it does not establish a controlled comparison of the
+alternatives.
 
 [Beads' documented dependency graph](../library/beads.md#beads-represents-agent-work-as-a-dependency-graph)
 made it a relevant alternative for structured agent work, but its documented
@@ -30,11 +33,12 @@ comparative trial.
 ### Situation
 
 The private planning record reports that the stored plan and clarification
-answers were not available through item-scoped agent reads. Diagnosis text
-was not retained as a current document. A plan also lacked typed per-outcome
-checks, dependencies and affected readers, and no independent plan review could
-be sequenced before implementation. These were distinct gaps: a larger store
-alone would not make a plan readable, structured or reviewed.
+answers were not available to implementers and reviewers. A plan also lacked
+typed fields for per-outcome checks, dependencies and affected callers, and no
+plan review was required before implementation. The documents pull request
+adds that diagnosis text was kept only as an exit marker. These were distinct
+gaps: a larger store alone would not make a plan readable, structured or
+reviewed.
 
 ### Action
 

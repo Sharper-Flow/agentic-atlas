@@ -15,6 +15,7 @@ Start with [repository structure](../library/charcoal/05-repository-structure.md
 - Separating agreements from proposals, hypotheses and open questions was a record-keeping choice in [Advance's foundation design](../experiences/advance-foundation.md#context); the labels document design history, not implementation or effectiveness.
 - Logical stores can be named before their physical arrangement is chosen: a proposed [architecture](../experiences/advance-architecture-design.md#components-stores-and-boundaries) distinguishes seven stores and boundaries but leaves their layout open.
 - Concord report: [Architecture reference and architectural plans](../library/concord/architecture-docs-model.md) proposes routing lasting outputs without making plans permanent reference.
+- First-hand case: Concord kept Linear and repaired plan readback, structure and review sequencing in its [planning store choice](../experiences/concord-planning-store-choice.md).
 
 ## How does a reader find and assess the right material?
 
@@ -31,7 +32,6 @@ Start with [repository structure](../library/charcoal/05-repository-structure.md
 - Provenance and verification links have precedents but no integrated, validated schema, according to a [schema precedents review](../library/advance/governance/schema-precedents.md). A [schema design case](../experiences/advance-governance-design.md#example-a-schema-developed-an-internal-inconsistency) documents inconsistent schema counts and illustrative token estimates.
 - Similar text did not reliably identify shared evidence ancestry in a synthetic study, as summarized secondhand by a [result-synthesis review](../library/advance/briefs/result-synthesis.md).
 - Concord report: [Impact propagation](../library/concord/impact-propagation.md) distinguishes declared reverse dependencies from complete knowledge of impact.
-- First-hand case: Concord kept Linear and repaired plan readback, structure and review sequencing in its [planning store choice](../experiences/concord-planning-store-choice.md).
 
 ## Does organizing code and records change agent cost or correctness?
 

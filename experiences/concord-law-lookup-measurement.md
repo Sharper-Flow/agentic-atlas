@@ -53,8 +53,9 @@ The private report gives ripgrep median latency ranges of 8–27 ms, versus
 330–912 ms for the structured store, over the recorded calls. The store
 returned no results for a Domain filter with 46 expected laws, omitted
 supersession information on some resolutions, and missed some body-text
-matches. The coordinator reproduced the Domain-filter failure. Whole-repository
-search could also return fixture or archive hits for absent laws.
+matches. The coordinator reproduced the Domain-filter failure. lgrep searched
+the whole repository and returned test-fixture or archive hits for absent
+laws, falsely suggesting that they existed.
 
 The scratch JSON test showed no retrieval gain in that sample. Text-search
 output was 35 KB versus 491 bytes for the Markdown originals, and semantic
@@ -112,9 +113,11 @@ three runs per question. The initial lane sessions reported about 0.89 million
 input, 0.03 million output, 0.08 million reasoning and 9.75 million cache-read
 tokens. The approximately 3 million token cap was exceeded if cache reads
 counted; concurrent sessions and an unbound lane contributed to the recorded
-attempts. The follow-up separately budgeted input-plus-output and cache reads
-and reported $0 billed on its plan. This does not establish the plan's
-underlying accounting or economic cost. Human effort and total cost across all
+attempts. The follow-up budgeted input-plus-output tokens (about 1.5 million)
+and cache reads (about 15 million) separately and stayed within both, at
+557,141 and 3,005,696 tokens. Both reports recorded $0 billed on the model
+plan; this does not establish the plan's underlying accounting or economic
+cost. Human effort and total cost across all
 attempts are unknown.
 
 ## Uncertainty and follow-up
