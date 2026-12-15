@@ -62,7 +62,9 @@ Shared by all claims below.
 - Author's claim, source and locator: after 80 iterations, performance rose
   from 20.0% to 50.0% on SWE-bench and from 14.0% to 38.0% on the Polyglot
   subset; on the full Polyglot benchmark, from 14.2% to 30.7% (§4.4). DGM
-  beat both ablations on both benchmarks (fig. 2).
+  scored above both ablations on both benchmarks (fig. 2); the abstract
+  calls this "significantly", but no statistical test was found in the
+  text read.
 - Evidence and conditions: discovered changes included finer-grained file
   viewing and string-replacement editing, multiple attempts with another
   model choosing the best, and use of earlier attempts. On SWE-bench, the

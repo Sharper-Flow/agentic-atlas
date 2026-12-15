@@ -47,12 +47,15 @@ Shared by all claims below.
   failures counted as failures; the value of k for each table was not found
   in the text read.
 - Source quality: limited. Evolution and the headline result use the same 89
-  tasks; transfer tests are held out; ablations by component. Authors are at
-  Fudan University, the Shanghai Innovation Institute and Nex-AGI; the
-  harness substrate is the authors' NexAU framework, so product interest is
-  possible.
-- Artifacts and reproduction: no repository link was found in the text
-  read. Zhao et al. reimplemented AHE to study evolution across task
+  tasks; transfer tests are held out; ablations by component. The title page
+  lists Fudan University, the Shanghai Innovation Institute, Peking
+  University and Shanghai Qiji Zhifeng Co., Ltd, a company: one of the two
+  corresponding authors is there, and the three first authors did the work
+  as interns there. The harness substrate is NexAU, published by
+  Nex-AGI (github.com/nex-agi/NexAU), so product interest is possible.
+- Artifacts and reproduction: the authors' repository is
+  github.com/china-qijizhifeng/agentic-harness-engineering (appendix B
+  reproduces its prompts); whether it runs was not checked. Zhao et al. reimplemented AHE to study evolution across task
   types, a different question from the results below.
 
 ## Evidence
@@ -100,7 +103,7 @@ Shared by all claims below.
   (system prompt) against 69.7% for the seed; the three positive gains sum to
   11.1 points against the full system's 7.3, so components "interact
   non-additively" (§4.4.1, table 3).
-- Evidence and conditions: memory alone beat full AHE on hard tasks (63.3%
+- Evidence and conditions: memory alone scored above full AHE on hard tasks (63.3%
   against 53.3%); the authors attribute the shortfall to memory, middleware
   and prompt all adding similar completion checks that spend turns on
   redundant re-checks.
@@ -134,7 +137,8 @@ Shared by all claims below.
 ## Findings
 
 - On one benchmark with one model, a harness evolved by editing tools,
-  middleware and memory beat human-designed and prompt-only baselines, and
+  middleware and memory scored above human-designed and prompt-only
+  baselines in one campaign, with no significance test reported, and
   transferred to SWE-bench Verified without losing success while using fewer
   tokens. The evolving agent anticipated fixes but not regressions.
 

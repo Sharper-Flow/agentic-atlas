@@ -69,10 +69,10 @@ Shared by all claims below.
   key ingredient" (§4.1, table 3). On text classification, a proposer given
   scores only reached a median of 34.6 and best of 41.3 accuracy; scores plus
   model-written summaries 34.9 and 38.7; full access including traces 50.0
-  and 56.7. Even the full condition's median candidate beat the best
+  and 56.7. Even the full condition's median candidate scored above the best
   candidate of either ablation.
-- Evidence and conditions: search-set accuracies; 26, 23 and 39 runs beat
-  zero-shot in the three conditions. Against other optimizers given the same
+- Evidence and conditions: search-set accuracies; 26, 23 and 39 runs scored
+  above zero-shot in the three conditions. Against other optimizers given the same
   proposer and number of evaluations, the full interface reached the best
   prior optimizers' accuracy in a tenth of the evaluations and finished more
   than 10 points higher (§4.1, table 4).

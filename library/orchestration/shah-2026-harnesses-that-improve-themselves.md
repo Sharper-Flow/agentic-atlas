@@ -54,8 +54,9 @@ Shared by the claims below.
   reflection and the full rewrite against 100 for gated evolution (table IV).
   Runs per condition are not stated.
 - Source quality: limited. Held-out sets of 20 tasks each, one run per
-  condition as far as stated, unequal search budgets. Affiliations, funding
-  and product interest are not stated in the text read.
+  condition as far as stated, unequal search budgets. Both authors list
+  Google on the title page, and the experiments use Google's Gemini models,
+  so product interest is possible; funding is not stated.
 - Artifacts and reproduction: no repository for the experiment was found in
   the text read; independent reproduction is unknown.
 

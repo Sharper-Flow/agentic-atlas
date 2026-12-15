@@ -55,7 +55,14 @@
   trusted with a visible evaluator.
 - [Structure question](../questions/questions.md#should-the-structure-of-agent-work-be-held-in-code-written-by-the-model-or-evolved):
   evidence updated.
-- Reading guide: one line added in [orchestration](../topics/orchestration.md).
+- Reading guides: each record is listed in the guide of every topic it
+  carries: a harness-search line in [orchestration](../topics/orchestration.md),
+  run and search cost in [cost and models](../topics/cost-and-models.md#orchestration-structure-and-cost),
+  regression forecasts and prompt rules against code checks in
+  [verification](../topics/verification.md#interpret-checks-and-their-limits),
+  DGM's removal of checked markers in
+  [security and trust](../topics/security-and-trust.md#does-an-agent-game-the-checks-it-can-edit),
+  and traces for the proposer in [context](../topics/context.md#what-should-reach-an-agent).
 - Glossary: no change needed.
 - Remaining gaps: no harness-search study reports on held-out repository
   tasks with repeated runs, human review or accepted changes; none tests an
