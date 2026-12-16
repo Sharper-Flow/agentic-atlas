@@ -46,8 +46,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 - [What OpenCode learned while redesigning its harness](opencode-team-lessons.md) —
   the team's reasons for V2, with limits on what transfers.
 - [Where should review sit in an agentic workflow, and what makes it independent?](review-placement.md) —
-  [verification](../TOPICS.md#verification) and [orchestration](../TOPICS.md#orchestration);
-  placement remains unresolved.
+  [code review](../TOPICS.md#code-review), [verification](../TOPICS.md#verification)
+  and [orchestration](../TOPICS.md#orchestration); reviewer context and bug
+  discovery time do not settle when authors should receive feedback.
 - [Do constraints survive compaction and handoff?](do-constraints-survive-compaction-and-handoff.md) —
   [intent](../TOPICS.md#intent), [context](../TOPICS.md#context) and
   [security and trust](../TOPICS.md#security-and-trust); rule loss is

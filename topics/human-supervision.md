@@ -32,6 +32,7 @@ Terms: [Human supervision](../concepts/glossary.md#human-supervision) · [Concur
 
 ## What does human judgment add or lose?
 
+- [Tufano et al.](../library/code-review/tufano-2024-assisted-review.md) compared professional developers reviewing from scratch or starting from automated comments. They found no significant time saving on small programs.
 - [Lesse](../library/verification/lesse-2026-how-anthropic-builds-software.md) reports inspection in a shadowed migration; [Hashimoto](../library/verification/hashimoto-2026-great-engineer-ai-era.md) varies review with available checks and criticality; [Wu and Shihipar](../library/verification/wu-shihipar-2026-claude-code-fireside.md) describe code-owner approval for critical areas. These accounts do not compare review outcomes.
 - [Horthy](../library/intent/horthy-2026-context-engineering.md) recounts an unattended factory experiment whose operators struggled to diagnose a production failure; the retrospective has no controlled baseline.
 - [Ronacher](../library/orchestration/ronacher-2026-astra-software-factory.md) reports one unattended CPython run that produced no result he valued; the account does not isolate the effect of supervision.

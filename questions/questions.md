@@ -242,19 +242,16 @@ Copy this form into the register; replace prompts with supported details.
   human-authored and agent-authored changes, and reviews by humans, the same
   model or a different agent. Narrows
   [How are results independently checked and escalated?](#how-are-results-independently-checked-and-escalated)
-- Evidence: the [review placement synthesis](../syntheses/review-placement.md)
-  links 19 source records from a
-  [2026-12-14 search batch](../inbox/review-placement.md). No curated source
-  compares placements directly. That is [missing evidence](../concepts/glossary.md#missing-evidence), not a negative
-  result. Model evidence favours reviewers with external feedback, such as
-  executed tests, over a model judging its own output, though one code-review
-  preprint found that same-model review raised one model's pass rate. Two
-  common arguments for small, early human reviews, a fixed line limit and
-  100-fold late-fix cost, rest on contested evidence.
-- Evidence needed: a matched comparison of the same reviewer inside the loop
-  and at the pull request, measuring missed defects and total cost. Studies on
-  real repository changes that vary the reviewer's model, context and tool
-  access.
+- Evidence: the [review placement synthesis](../syntheses/review-placement.md#best-supported-answer)
+  distinguishes when people discovered bugs from when agents reviewed the
+  change. [Reviewer context](../syntheses/review-placement.md#what-information-helps-a-reviewer)
+  can improve precision while reducing recall. No curated study compares
+  feedback timing under matched conditions. That is missing evidence, not
+  evidence that timing makes no difference.
+- Evidence needed: [paired runs](../examples/verification/README.md#how-could-we-test-review-placement)
+  with the same reviewer, budget and repair opportunity. Judge the final
+  results independently, separating misses at review from later regressions,
+  and count all attempts and human effort per accepted change.
 - Reopen if: new evidence or changed conditions materially challenge a
   scoped answer.
 

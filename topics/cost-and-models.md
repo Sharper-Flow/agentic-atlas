@@ -17,6 +17,7 @@ Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per a
 - Worked proposals: [delegate or work directly](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs) and [compare cost per accepted result](../patterns/cost-per-accepted-result.md#worked-decision-compare-two-repair-workflows).
 - First-hand case: [registry cost](../experiences/concord-registry-cost.md).
 - Research: [cross-model review cost and regressions](../library/code-review/xiang-2026-cross-model-code-review.md).
+- [CRBugBench](../library/code-review/yang-2026-crbugbench.md) reports cost per bug-detection task; [trajectory-informed review](../library/code-review/luo-2026-trajectory-informed-review.md) estimates API cost per review. Neither measures cost per accepted repair.
 - [Terminal agent review](../library/code-review/charoenwet-2026-terminal-agent-review.md#estimated-token-costs-and-phase-allocations-differed-by-reviewer): estimated per-phase token costs differed across reviewers on selected historical tasks; trajectories for CodeRabbit were unavailable, and full cost per accepted change is unknown.
 - Synthesis: [delegation and verification](../syntheses/advance-delegation-and-verification.md) separates findings from open questions.
 - Research: an Advance report summarizes a study in which a [decision controller raised cost per attempt by 19% without raising the pass rate](../library/advance/briefs/controller-cost.md#a-decision-controller-increased-cost-without-increasing-pass-rate-in-one-test) on 21 Terminal-Bench tasks.

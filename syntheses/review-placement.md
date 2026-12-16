@@ -11,7 +11,7 @@ inside the loop with pull-request review using the same reviewer, changes and
 outcome measure. What the evidence does support is narrower. Each bold lead
 line below is [Atlas inference](../concepts/glossary.md#atlas-inference) from the linked claims beneath it.
 
-- **A reviewer helps when it adds information the author lacks.**
+- **Independent feedback can help, but more information alone does not guarantee a better review.**
   - Prompted models that corrected their own reasoning without external
     feedback ended less accurate ([Huang et al.](../library/code-review/huang-2024-llms-cannot-self-correct.md#intrinsic-correction-lowered-final-accuracy-in-the-tested-reasoning-tasks)).
   - A survey abstract says correction works with reliable external feedback
@@ -32,6 +32,9 @@ line below is [Atlas inference](../concepts/glossary.md#atlas-inference) from th
     That verifier had both a separate context and executable checks, so it
     does not separate the two; see the
     [independent verification synthesis](independent-verification.md).
+  - Richer prompts lowered one benchmark's composite score, while a map of
+    implementation history raised another's reference recall; see
+    [what information helps a reviewer](#what-information-helps-a-reviewer).
 - **Model judges of their own output were not neutral in the tested settings,
   and swapping models did not reliably help.** In summarization, evaluators
   favoured their own generations
@@ -90,26 +93,63 @@ line below is [Atlas inference](../concepts/glossary.md#atlas-inference) from th
   incident-derived evaluations. These firsthand accounts suggest bounded
   outcome checks can inform inspection intensity, but do not compare missed
   defects or establish equivalence to line-by-line review.
-- **AI review at the pull request has no measured defect advantage in these
-  sources.**
+- **When someone discovered a bug is not when the agent reviewed the code.**
+  - [CRBugBench](../library/code-review/yang-2026-crbugbench.md#the-agent-recovered-fewer-bugs-first-found-after-merge)
+    ran the agent on the introducing change in both groups. In its first
+    five findings, Claude Opus 5 recovered 79.6% of targets found by people
+    before merge and 64.2% of those traced back from later fixes. The
+    difference describes two samples of bugs, not two placements of review.
+  - Giving human reviewers ChatGPT comments before inspection produced
+    [the same median detection of injected issues](../library/code-review/tufano-2024-assisted-review.md#median-detection-was-50-with-or-without-upfront-chatgpt-comments)
+    as starting from scratch (50%). This tests assistance during review,
+    not whether authors should receive comments while coding.
+- **Faster pull requests and changed lines do not establish better defect detection.**
   - A randomized Google rollout of a best-practice commenter found no
     significant change in review time or iterations
     ([Vijayvergiya et al.](../library/code-review/vijayvergiya-2024-autocommenter.md#the-randomized-rollout-detected-no-significant-change-in-review-time-or-iterations)).
   - Developers rejected 56.3% of the CodeRabbit comments they replied to
     ([Lin et al.](../library/code-review/lin-2026-coderabbit-reviews-in-the-wild.md#among-replied-to-comments-developers-rejected-more-than-half)).
-  - Neither study measures defects caught or missed against a baseline.
+  - At Atlassian, pull requests with RovoDev comments had a
+    [shorter median cycle time](../library/code-review/tantithamthavorn-2026-rovodev.md#pull-requests-with-automated-comments-had-shorter-median-cycle-times).
+    The groups were not randomized. A [change to a commented line](../library/code-review/tantithamthavorn-2026-rovodev.md#a-line-changed-after-3870-of-automated-comments)
+    need not be a fix. None of these three comparisons measures defects
+    caught or missed against a baseline.
+
+## What information helps a reviewer?
+
+The answer depends on what the reviewer receives and what counts as success.
+
+- [Charoenwet et al.](../library/code-review/charoenwet-2026-terminal-agent-review.md#two-terminal-reviewers-had-higher-benchmark-comment-match-rates-not-universal-precision)
+  compared different systems on 362 historical changes. Two terminal
+  reviewers exceeded the static reviewers' range for matching human
+  comments, one fell within it and one below. Models, prompts and access
+  varied together. This does not isolate the benefit of tools.
+- [AACR-Bench](../library/code-review/zhang-2026-aacr-bench.md#agent-review-traded-recall-for-precision-with-claude-sonnet-45)
+  shows why both denominators matter. With Sonnet 4.5, agent mode raised
+  the share of comments matching the reference from 8.70% to 39.90% but
+  reduced the share of reference issues covered from 42.86% to 10.10%.
+- [SWE-PRBench](../library/code-review/kumar-2026-swe-prbench.md#the-richer-prompts-scored-lower-on-the-100-request-sample)
+  reports lower composite scores with richer prompts. In contrast,
+  [Luo et al.](../library/code-review/luo-2026-trajectory-informed-review.md#a-map-of-implementation-evidence-raised-mean-reference-recall-at-higher-cost)
+  raised mean recall from 23.03% to 30.35% by mapping implementation
+  evidence for the final reviewer, at higher estimated API cost. Giving
+  access to raw history helped in only four of six configurations.
+
+These are not opposing estimates of one effect. A composite against human
+feedback, recall against synthetic comments and recovery of known bugs
+answer different questions. None measures how authors act on earlier feedback.
 
 ## Scope and currency
 
-- Last checked: 2026-12-14.
+- Last checked: 2026-12-15.
 - Version and scope:
-  - Human studies, published from 2001 to 2019, cover Cisco, Microsoft,
-    Google and open-source projects.
+  - Human studies cover industry and open-source projects and a controlled
+    experiment with professional developers reviewing small programs.
   - Model studies cover GPT-3.5 to GPT-4-era reasoning and summarization
     benchmarks and competitive-programming problems.
   - The cross-model preprint uses 2026 frontier models.
-  - The pull-request studies cover one Google tool and one commercial
-    service.
+  - Pull-request evidence includes Google, CodeRabbit, Atlassian and
+    benchmark replays of repository changes.
   - Practitioner accounts describe review in real repositories without
     controlled comparisons or measured missed-defect rates.
 - Revisit triggers: a controlled comparison of [review placements](../concepts/glossary.md#review-placement); a study that
@@ -119,8 +159,12 @@ line below is [Atlas inference](../concepts/glossary.md#atlas-inference) from th
 
 ## Sources and dependencies
 
-[The intake batch](../inbox/review-placement.md) lists curated, deferred and
-rejected sources and the exact queries. Two Cisco records report [one study](../concepts/glossary.md#shared-study-or-run);
+The [original search](../inbox/review-placement.md) and
+[placement follow-up](../inbox/2026-12-review-placement.md) document
+queries and dispositions. Charoenwet and the RovoDev authors share
+contributors and a product, but the benchmark and deployment measure
+different outcomes. Overlap in individual changes is unknown.
+Two Cisco records report [one study](../concepts/glossary.md#shared-study-or-run);
 count it once. The Aptekar-Cassels post reanalyses that study's published
 figure and is not an independent study. The McIntosh record extends an
 MSR 2014 paper by the same authors. Kamoi et al. is a survey, so its
@@ -175,8 +219,11 @@ This section is Atlas inference, not a source claim.
   a decomposition experiment qualifies, and associations between discussion,
   expertise and defects.
 - Human working-memory and fatigue findings may not transfer to model
-  reviewers. The long-context degradation that model reviewers may suffer is
-  not measured in the curated sources.
+  reviewers. The [context comparisons](#what-information-helps-a-reviewer)
+  do not isolate length from content or how reviewers retrieve it.
+- A [synthetic replay](../examples/verification/README.md#what-if-the-code-changes-after-review)
+  shows how an earlier verdict can become stale. An early review followed
+  by a fresh check is not the same as reusing the original approval.
 - What would change this answer: a matched comparison of the same reviewer
   inside the loop and at the pull request, with missed defects measured; or
   evidence that a different reviewer model reliably beats the same model on
@@ -193,3 +240,5 @@ remains open. It sits under the broader question
 - 2026-12-14: created from the [review placement batch](../inbox/review-placement.md).
 - 2026-12-15: added the fresh-context and other-provider verifier results from
   [verification batch 1](../inbox/2026-12-verification-batch-1.md).
+- 2026-12-15: distinguished feedback timing, reviewer information and bug
+  discovery in the [placement follow-up](../inbox/2026-12-review-placement.md).
