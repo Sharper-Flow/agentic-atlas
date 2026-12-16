@@ -20,9 +20,10 @@ change on comparable tasks. None of the linked studies measures that outcome.
 [Request size and benchmark passes](#size-cost-and-outcomes) are proxies;
 the design sources describe capabilities.
 
-Checked 2026-12-16 UTC. Atlas tested OpenCode 2.5.1 and omp
-19.4.11; other claims cover omp 19.5.1, 19.6.1 and an earlier documentation
-commit whose release is unknown, as specified below. Revisit
+Checked 2026-12-16 UTC. Atlas tested OpenCode 2.5.1 and omp 19.4.11.
+Charcoal tested hooks in OpenCode 2.4.1. Other sources cover omp 19.5.1,
+19.6.1 and an earlier documentation commit whose release is unknown.
+Composio did not report harness versions in the text reviewed. Revisit
 after a harness release changes tool placement, editing, compaction, delegation
 or enforcement; also revisit after a model, provider pricing or matched outcome
 study changes the trade-offs. Topics: [the landscape](../TOPICS.md#the-landscape)
@@ -131,8 +132,9 @@ and compact tool JSON, excluding user messages and other request fields:
 | Tool definitions, proxy tokens | 2,821 | 5,401 |
 | System + tools, proxy tokens | 4,328 | 8,815 |
 
-Of the 4,487 proxy tokens separating the requests, tool definitions account for 2,580 and system text
-1,907. The `tiktoken` 0.14.0 `o200k_base` counts are a common proxy, not
+The gap in system text plus tool definitions was 4,487 proxy tokens:
+2,580 from tool definitions and 1,907 from system text.
+The `tiktoken` 0.14.0 `o200k_base` counts are a common proxy, not
 provider usage or billing. The stub requested no tool calls; two matching
 captures do not establish results across projects, models or configurations.
 Independent reproduction is unknown.
