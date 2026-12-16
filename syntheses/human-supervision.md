@@ -20,6 +20,10 @@ simulated robots, not coding agents. Revisit after comparable accepted
 outcomes, a revised source, or material model or harness changes. Topic:
 [Human supervision](../TOPICS.md#human-supervision).
 
+- Outcome measure: human time per independently accepted change at equal
+  quality. No linked source measures it; ticket throughput, study points and
+  reported tracking effort are proxies with different units.
+
 ## Sources and comparison
 
 [Long et al. §§6–7, 9](../library/human-supervision/long-parallelpilot.md#bundled-supervision-support-increased-measured-ticket-throughput-in-short-tasks)
@@ -43,8 +47,8 @@ In [UNAGI](../library/human-supervision/savelieva-unagi.md#self-reported-trackin
 lost-track rose from 1.29 at one session to 5.38 at ten, on study-specific
 self-report items; different tasks and unbalanced order prevent causal
 attribution. [Total points and per-available-task points](../library/human-supervision/savelieva-unagi.md#score-maximizing-session-counts-depended-on-the-scoring-objective)
-favored different counts, and executable milestones were not independently
-accepted quality.
+favored different counts, and milestones credited by executable tests were not
+independently accepted quality.
 
 [Chou et al.](../library/human-supervision/chou-developers-as-managers.md#response-checking-alone-followed-40-of-retained-prompts-on-average)
 observed response checking as the only recorded subsequent check for an average
@@ -55,8 +59,9 @@ randomized and concurrent agents were not measured.
 
 [Crandall and Cummings](../library/human-supervision/crandall-cummings-fan-out.md#fan-out-formulas-did-not-consistently-predict-observed-effectiveness)
 found that [fan-out](../concepts/glossary.md#fan-out) formulas did not consistently predict effectiveness in a
-small simulated robot task, where effectiveness peaked between four and six
-robots. Their [conference report](../library/human-supervision/crandall-cummings-hri-2007.md#robot-waiting-grew-as-team-size-increased)
+small simulated robot task, where effectiveness based on objects collected and
+robots lost peaked between four and six robots, depending on their relative
+value. Their [conference report](../library/human-supervision/crandall-cummings-hri-2007.md#robot-waiting-grew-as-team-size-increased)
 of the same experiment, not a replication, reports average robot waiting
 rising from 8.71 to 67.58 seconds per cycle from two to eight robots while
 estimated interaction time fell from 18.19 to 15.74 seconds. The papers contain unexplained statistical
@@ -88,6 +93,7 @@ total human time and zero acceptances rather than dividing by zero.
 
 ## Revisions
 
+- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: Added coding observations and simulated supervisory-control
   models to qualify throughput and tracking evidence; retained the unanswered
   accepted-change question and identified robot-to-agent transfer as inference.

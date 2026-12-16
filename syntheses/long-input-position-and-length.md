@@ -25,8 +25,9 @@ and results for current agent harnesses remain unknown.
 
 [Hong et al.](../library/hong-2025-context-rot.md#needle-position-showed-no-notable-effect-on-one-needle-task)
 report no notable performance variation across 11 positions of the hidden
-statement (the needle) in their needle-question similarity experiment with 18
-models. Position was not analysed in their other experiments. This qualifies
+statement (the needle) in their needle-question similarity experiment. The
+report evaluates 18 models overall but does not say how many were in that
+experiment. Position was not analysed in their other experiments. This qualifies
 any extension of Liu's result to newer models and this kind of task. Because
 both the tasks and the models differ, Hong's experiment neither replicates nor
 refutes Liu's finding.
@@ -42,7 +43,8 @@ length from task difficulty or establish a causal mechanism.
 In a separate [haystack structure experiment](../library/hong-2025-context-rot.md#shuffled-haystacks-outperformed-coherent-ones),
 Hong et al. placed the same needles in original, coherent surrounding text and
 in shuffled surrounding text; they report that the shuffled versions gave
-better results across the 18 tested models. The report offers no
+better results across the models in that experiment, whose number the report
+does not give. The report offers no
 mechanism. This does not establish that shuffling code or specifications helps
 an agent, or that coherence is generally harmful.
 
@@ -88,6 +90,10 @@ requires a matched comparison of these interventions.
 
 ## Scope and dependencies
 
+- Outcome measure: independently accepted results and total cost for a coding
+  agent. Liu and Hong measure question answering, retrieval and recall
+  instead; neither measures accepted agent results.
+
 Last checked: 2026-12-15 against the three linked library notes, not their
 original full texts. Liu's source record uses the abstract; Hong's uses the
 report; Breunig's uses the transcript without viewing slide images. Breunig's
@@ -99,3 +105,7 @@ the arrangement of one input. Clearing or replacing history during a
 long-running task is compared in
 [Do context resets help long-running agents?](do-context-resets-help-long-running-agents.md#best-supported-answer).
 New matched agent evaluations or newer model results could change the inference.
+
+## Revisions
+
+- 2026-12-15: named the outcome measure and qualified proxy results.

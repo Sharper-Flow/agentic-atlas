@@ -8,6 +8,12 @@ The sources explain those choices, not whether they paid off.
 
 Topics: [The landscape](../TOPICS.md#the-landscape).
 
+## Scope and currency
+
+- Outcome measure: accepted results and operator effort after the redesign.
+  The linked vendor accounts describe design choices and mechanisms, not
+  comparative outcomes.
+
 ## Put the architecture on the path people already use
 
 - **Make the useful path the default.** V1 already had a client/server
@@ -82,3 +88,7 @@ shipped behavior. The [Atlas host case](../experiences/opencode-host-tuning-acro
 addresses a different question: whether one operator's tuning still applied.
 Neither source reveals more of the OpenCode team's reasoning. Revisit if the
 team publishes additional design history or comparative results.
+
+## Revisions
+
+- 2026-12-15: named the outcome measure and qualified proxy results.

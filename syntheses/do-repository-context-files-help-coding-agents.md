@@ -7,12 +7,12 @@ repository-level context, judged by task success and cost.
 
 Repository [context files](../concepts/glossary.md#context-file) may help when they supply information that would
 otherwise be missing. In the main Python benchmark comparisons, neither
-generated nor developer-written files significantly improved success over no
-file, and inference cost per instance rose
+generated nor developer-written files significantly improved benchmark test
+success over no file, and inference cost per instance rose
 ([Gloaguen et al., success](../library/gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison);
 [cost](../library/gloaguen-2026-evaluating-agents-md.md#context-files-raised-inference-cost-per-instance)).
 When the researchers removed other documentation after generating the files,
-the generated files improved average task success for three agents on
+the generated files improved average benchmark test success for three agents on
 CTXbench, with Claude Code excluded and no significance test reported
 ([appendix B](../library/gloaguen-2026-evaluating-agents-md.md#generated-files-improved-success-when-other-documentation-was-removed)).
 Meta reports fewer tool calls and tokens on six tasks with targeted context,
@@ -23,6 +23,9 @@ Whether these approaches improve [accepted results](../concepts/glossary.md#acce
 ## Scope and currency
 
 - Last checked: 2026-12-15.
+- Outcome measure: accepted results per unit cost. Gloaguen et al. measure
+  benchmark test passes and inference dollars per instance; Meta reports
+  tokens and tool calls. Neither measures cost per accepted result.
 - Version and scope: Claude Code with Sonnet-4.5, Codex with GPT-5.2 and
   GPT-5.1 mini, and Qwen Code with Qwen3-30b-coder, on SWE-bench Lite and
   CTXbench (see the [evaluation setup](../library/gloaguen-2026-evaluating-agents-md.md#evaluation-setup));
@@ -57,8 +60,8 @@ Whether these approaches improve [accepted results](../concepts/glossary.md#acce
   lower spending. The files also differ: Meta's are about 1,000 tokens, opt-in
   and maintained; the benchmark files are always present. Neither establishes
   total [cost per accepted result](../concepts/glossary.md#cost-per-accepted-result), and the two are not a contradiction.
-- On success, only Gloaguen et al. report a measure. In the main experiment
-  developer files beat generated files (p = 0.038), but neither beat no file
+- On benchmark test success, only Gloaguen et al. report a measure. In the main
+  experiment developer files beat generated files (p = 0.038), but neither beat no file
   significantly. With other documentation removed, generated files improved
   success by 2.7% on average for three agents on CTXbench, with no
   significance test reported. The unit is not stated; figure 12 suggests a
@@ -99,3 +102,4 @@ cost, would test this.
 - 2026-12-15: revised after the second review to record the cutoff-split
   contamination check, the conditions and apparent unit of the 2.7% result,
   and links to the two runs.
+- 2026-12-15: named the outcome measure and qualified proxy results.

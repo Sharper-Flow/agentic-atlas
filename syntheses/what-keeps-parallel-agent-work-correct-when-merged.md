@@ -8,15 +8,17 @@ work left by an earlier one.
 
 A clean textual merge does not establish that combined work is correct, and
 disjoint file sets do not establish that it will merge cleanly. In
-constructed tasks on real Django helpers, patches that each passed failed
-together in 105 of 108 runs after merging without textual conflict
+constructed tasks on real Django helpers, patches that each passed their own
+tests failed hidden tests together in 105 of 108 runs after merging without
+textual conflict
 ([Xia et al.](../library/xia-2026-passes-alone-fails-together.md#constructed-interface-changes-on-real-django-helpers-caused-interference-in-97-of-runs)).
 Among agent pull requests, 47.3% of textual conflicts in a stratified sample
 came from pairs with no authored file in common
 ([Subramanian et al.](../library/subramanian-2026-mergegym-lineage.md#nearly-half-of-textual-conflicts-occurred-between-pull-requests-with-disjoint-authored-files)).
 What helped in the studies that tested it: separate worktrees with
-test-gated merges, which beat a shared workspace under the same manager for
-one model, without reported uncertainty
+test-gated merges, which scored higher than a shared workspace under the same
+manager for one model on unit tests and a model-judged benchmark, without
+reported uncertainty
 ([Geng and Neubig](../library/geng-2026-caid-asynchronous-swe-agents.md#separate-worktrees-beat-a-shared-workspace-with-the-same-manager)),
 and exact information about the concurrent change, given after it was
 finished or before work began
@@ -25,16 +27,20 @@ finished or before work began
 How often interference happens among parallel agents before review is
 unknown.
 For hand-over between sessions, one controlled study in synthetic worlds
-found that a chain of short notes lost 19% to 48% of what one agent learned
-from its own history, that for two of three models most of this loss came
+found that a chain of short notes lost 19% to 48% of the gain one agent
+with its own history had over an agent with no hand-over, that for two of three
+models most of this loss came
 from writing each note from the previous note, and that giving the note's writer the full record
 regained most of it
 ([Liu](../library/liu-2026-agents-cannot-hand-over.md#writing-each-note-from-the-previous-note-caused-most-of-the-loss-changing-the-agent-caused-none));
-no study tests this on software work.
+the study does not test this on software work.
 
 ## Scope and currency
 
 - Last checked: 2026-12-15.
+- Outcome measure: correctly integrated, accepted changes after parallel work.
+  No linked study measures accepted changes; merge conflicts, test and
+  model-judged scores, and synthetic hand-over retention are proxies.
 - Version and scope: a GPT-5-class model with mini-swe-agent and OpenHands,
   and GPT-5.5, on Django; Claude Opus 4.8, Claude Haiku 4.5 and GPT-5-Codex in
   the NP-Bench harness; Claude Sonnet 4.5, GLM 4.7 and MiniMax 2.5 on the
@@ -75,13 +81,15 @@ no study tests this on software work.
   ([qualification](../library/subramanian-2026-mergegym-lineage.md#nearly-half-of-textual-conflicts-occurred-between-pull-requests-with-disjoint-authored-files)).
   Both can hold: the guarantee needs a common base as well as disjoint files.
 - **Information about the other change.** A complete message after the
-  change recovered 82% of constructed runs (Xia et al.); an exact contract
-  change given up front took clean integration from 0 to 15 of 15, 5 of 5
+  change brought 82% of constructed runs to a passing merged test result
+  (Xia et al.); an exact contract change given up front took clean-tree success
+  (conflict-free merge and passing acceptance check) from 0 to 15 of 15, 5 of 5
   and 3 of 5 for three models, while a vague warning did nothing (Muku).
   These are independent runs that agree in direction; both supply complete,
   accurate information, and neither tests messages agents write mid-work.
-- **Isolation and cost.** CAID's worktrees beat a shared workspace on both
-  benchmarks for one model (59.1 against 56.1, 63.3 against 55.5; the
+- **Isolation and cost.** CAID's worktrees scored higher than a shared workspace
+  on unit tests and a model-judged benchmark for one model
+  (59.1 against 56.1, 63.3 against 55.5; the
   shared workspace used more iterations, and costs were not reported for this
   comparison), and CAID's
   gains over a single agent were significant in five of six comparisons, at
@@ -93,7 +101,8 @@ no study tests this on software work.
   reports a recorded decision stopped a later session repeating a mistake
   (five seeds per model). Neither compares this with resuming from a
   transcript. Liu's controlled study in synthetic worlds does compare
-  hand-over forms: a fresh agent given the full record lost nothing, while
+  hand-over forms: a fresh agent given the full record did about as well as
+  the agent that lived the history, while
   writing each note from the previous note caused most of the hand-over
   loss for two of three models (40% for the third), and a note written from the record regained 70% to 82% of the loss
   for two models on their ten highest-loss worlds
@@ -120,3 +129,4 @@ second and third checks.
 ## Revisions
 
 - 2026-12-15: created from the first State, concurrency and recovery batch.
+- 2026-12-15: named the outcome measure and qualified proxy results.

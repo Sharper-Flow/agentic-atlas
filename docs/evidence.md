@@ -65,6 +65,11 @@ model, the harness, the combined system, human-assisted productivity, or actual
 engineering outcomes. Record the baseline, task, version and budget, retries,
 and whether the result measures an outcome or reports a perception.
 
+A proxy such as size, tokens, prompt count, test passes or a shipped mechanism
+is not the outcome it stands for. Name the outcome and say whether the
+evidence measures it or a proxy. Report a proxy result in its own unit, not as
+an improvement in the outcome.
+
 State the acceptance criteria the source used, such as passing named tests,
 human review or merge, and who applied them; mark them unknown if not stated.
 Distinguish passing tests, human acceptance and merge; none alone establishes

@@ -93,6 +93,8 @@ claims and locators that support the answer. Say when evidence cannot answer it.
 
 ## Scope and currency
 - Last checked: date or unknown.
+- Outcome measure: the result the question is judged by, and which linked
+  evidence measures it rather than a proxy.
 - Version and scope: models, harnesses, tasks and environments covered, or unknown.
 - Revisit triggers: new evidence or changes that would require review.
 

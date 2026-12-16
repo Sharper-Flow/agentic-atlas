@@ -12,9 +12,9 @@ is open. Within narrower scopes:
   scored higher
   ([Oota et al.](../library/orchestration/oota-2026-planning-as-routing.md#generic-agents-often-did-not-keep-the-structure-of-a-plan-they-had-written)).
   A fixed manager and worker loop run by code, with notes on disk and test
-  feedback, raised all five models run in both arms on pinned backends on
-  hard single coding problems, though some models served through a gateway
-  on an earlier version did not improve
+  feedback, raised hidden-test pass rates for all five models run in both
+  arms on pinned backends on hard single coding problems, though some models
+  served through a gateway on an earlier version did not improve
   ([GVS5H](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#a-file-based-manager-and-worker-scaffold-raised-pass-rates-for-all-five-models-tested-in-both-arms)).
 - **Letting the model choose or write the structure is not yet shown to
   help.** The same mid-size models chose planning modes no better than a
@@ -63,6 +63,9 @@ without measurements.
 ## Scope and currency
 
 - Last checked: 2026-12-15.
+- Outcome measure: accepted engineering changes and their total cost. The
+  linked studies report benchmark scores, test passes, tokens or estimated
+  spend, not cost per accepted engineering change.
 - Version and scope: mid-size open models on household, web and SWE-bench
   tasks (Oota et al.); 2026 open and closed models on 100 hard
   LiveCodeBench problems (GVS5H); GPT-5-family models on mixed short queries
@@ -122,8 +125,8 @@ pattern chosen after seeing results, not the model's own routing (0.721).
 
 ## Agreement and conflict
 
-- **Held structure.** Oota et al. and GVS5H agree that moving structure out
-  of the prompt and into code helped, under different conditions:
+- **Held structure.** Oota et al. and GVS5H report higher task scores or
+  hidden-test pass rates with structure in code, under different conditions:
   pattern-specific executors against plan-as-context, and a code-run loop
   with file-based notes against a single call. Neither isolates the
   mechanism: Search and Hierarchical executors used more calls, and GVS5H's
@@ -184,7 +187,7 @@ pattern chosen after seeing results, not the model's own routing (0.721).
   single call at 90.4, a difference that was not significant (p = 0.56),
   at under a tenth of the price
   ([cost](../library/orchestration/gao-2026-gvs5h-self-orchestration.md#the-scaffold-roughly-tripled-cost-but-some-scaffolded-cheaper-models-matched-a-frontier-single-call-at-lower-cost)).
-  Harness search can also cut running cost: AHE's frozen harness used 12%
+  Harness search can also reduce token use: AHE's frozen harness used 12%
   fewer tokens on SWE-bench Verified, and Shah and Kathrotia's gated harness
   about a tenth of the tokens of an unconstrained rewrite
   ([token gate](../library/orchestration/shah-2026-harnesses-that-improve-themselves.md#gated-module-by-module-evolution-matched-an-unconstrained-rewrite-at-about-a-tenth-of-the-tokens)).
@@ -220,3 +223,4 @@ and [When does delegation or reduced peak context reduce cost per accepted chang
 - 2026-12-15: created from the first orchestration batch.
 - 2026-12-15: second batch adds four harness-search studies to the evolved
   structure and cost comparisons.
+- 2026-12-15: named the outcome measure and qualified proxy results.

@@ -9,27 +9,31 @@ showing the agent its budget.
 
 Token counts did not predict billed cost well. In paired, billed Claude
 Code runs, prompt-cache writes and reads were about 80% of the bill, and the
-most aggressive tool-output compression removed 38% of tool output while
-raising cost by 6.8%
+most aggressive tool-output compression removed an estimated 38% of delivered
+tool-output tokens while raising billed cost by 6.8%
 ([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-most-aggressive-compression-cut-tool-output-38-and-raised-billed-cost-68)).
-Failed runs often cost more than successful ones, so costs per run hide
-costs per success
+Unresolved attempts often used more resources than resolved ones, so costs per
+run hide costs per benchmark resolution
 ([Fan et al.](../library/fan-2025-swe-effi.md#unresolved-attempts-usually-cost-more-than-resolved-ones-with-exceptions)).
 Trying a cheaper model first and escalating on failure cut GPU-hours by
 16.4% at the large model's resolve rate in a simulation, at about double
 the time per task
 ([Zhou et al.](../library/zhou-2026-timeout-cascades.md#a-small-model-first-cascade-cut-gpu-hours-by-164-at-the-large-models-resolve-rate));
-deciding after a few cheap turns beat deciding from the issue text, but
-not on unseen repositories for one pair
+deciding after a few cheap turns scored higher on Route-AUC, a cost versus
+resolution curve, than deciding from the issue text, but not on unseen
+repositories for one pair
 ([Son et al.](../library/son-2026-swe-router.md#on-repository-disjoint-swe-smith-tests-the-gain-did-not-hold-for-one-pair)).
 Showing the agent its remaining tool budget changed how it spent calls and
-fixed early stopping in search tasks
+raised judged accuracy on search benchmarks at equal budgets
 ([Liu et al.](../library/liu-2025-budget-aware-tool-use.md#showing-the-remaining-budget-matched-a-tenfold-larger-budget-at-31-lower-cost)).
 No study measures cost per accepted change in the collection's sense.
 
 ## Scope and currency
 
 - Last checked: 2026-12-15.
+- Outcome measure: billed cost per accepted change, including failed attempts.
+  No linked study measures that outcome; tokens, GPU-hours and benchmark
+  resolution are proxies, while billed dollars measure run cost only.
 - Version and scope: Claude Code 2.1.201 with Claude Haiku 4.5, Sonnet 5
   and Opus 4.8 on 103 authored tasks; five 2025 scaffolds with
   GPT-4o-mini, Llama-3.3-70B and Qwen3-32B on 50 SWE-bench Verified issues;
@@ -71,8 +75,8 @@ No study measures cost per accepted change in the collection's sense.
   length of steps rather than the size of any one step.
 - **Cheap-then-strong.** Zhou et al. and Son et al. both find that a weak
   model can absorb part of the work and that the combination sometimes
-  solves tasks the strong model missed; both rest on single runs, and Zhou
-  et al. say the excess may be variance
+  passes benchmark tests on tasks the strong model missed; both rest on
+  single runs, and Zhou et al. say the excess may be variance
   ([support](../library/zhou-2026-timeout-cascades.md#the-combined-resolve-rate-slightly-exceeded-the-large-models-possibly-by-chance)).
   They differ in signal: a timeout or failure after a full attempt (Zhou)
   against a learned judgement after two or three turns (Son). Zhou's
@@ -106,3 +110,4 @@ Related: [When does delegation or reduced peak context reduce cost per accepted 
 ## Revisions
 
 - 2026-12-15: created from the first Cost and models batch.
+- 2026-12-15: named the outcome measure and qualified proxy results.

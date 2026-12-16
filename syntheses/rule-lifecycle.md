@@ -34,8 +34,9 @@ work, so the question is open. Within narrower scopes:
   ([Aliabadi](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md#in-replay-three-of-four-finished-past-failures-did-not-recur-with-or-without-their-fixes)).
 - **A person reviewing what becomes durable helped in one controlled
   study.** Developers who reviewed and scoped the agent's proposed memories
-  got higher task scores than with automatic memory or a shared file, with
-  more oversight actions and no detected rise in workload
+  got higher LLM-scored benchmark task scores than with automatic memory or
+  a shared file, with more oversight actions and no detected rise in
+  self-reported workload
   ([MemoSync](../library/decision-governance/zhang-2026-memosync.md#reviewed-scoped-memory-scored-higher-than-automatic-memory-or-a-shared-file)).
 - **Rules go stale, and outcome-only evaluation does not see it.** Stale
   paths in instruction files were followed whenever the task led through
@@ -56,6 +57,9 @@ work, so the question is open. Within narrower scopes:
 ## Scope and currency
 
 - Last checked: 2026-12-15.
+- Outcome measure: violations prevented, stale rules corrected and rules
+  retired safely. Linked studies measure compliance and some replayed
+  failures; none tests safe rule retirement.
 - Version and scope: Claude Haiku and Sonnet 5.5 in Claude Code on three real
   stale lines (Mehtiyev et al.); one personal Markdown repository with Claude
   and Gemini models (Aliabadi); GPT-5.6 and Claude Haiku 4.5 with simulated
@@ -115,8 +119,9 @@ and are retired.
 - **Rationale.** Decision Context reports that attaching a reason to each
   rule did not help and sometimes hurt compliance, without numbers. No
   source tests whether reasons matter to the people who keep the rules.
-- **Human approval.** MemoSync found reviewed memory helped in two-hour
-  sessions; its own deployment participants asked for fewer confirmations,
+- **Human approval.** MemoSync found higher LLM-scored benchmark task scores
+  with reviewed memory in two-hour sessions; its deployment participants asked
+  for fewer confirmations,
   and Aliabadi's harness required approval for every rule change yet still
   grew rule text steadily. Approval is not the same as curation.
 - **Staleness.** Mehtiyev et al. show stale lines cost behaviour, not
@@ -155,3 +160,4 @@ and [When do repository context files improve accepted results per unit cost?](.
 - 2026-12-15: created from the first decision governance batch.
 - 2026-12-15: linked the agent rules synthesis, which main added while this
   batch was open.
+- 2026-12-15: named the outcome measure and qualified proxy results.

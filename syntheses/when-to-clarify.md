@@ -2,12 +2,14 @@
 
 ## Best-supported answer
 
-Clarification can improve benchmark outcomes when requirements are incomplete
+Clarification can improve benchmark test pass rates when requirements are
+incomplete
 ([Li et al.](../library/li-2026-swe-clar.md#simulated-clarification-improved-pass-rates-but-left-a-gap-to-complete-requirements)),
 but neither asking immediately nor interleaving questions with coding is a
-universal rule. A draft can improve results before any answers
+universal rule. A draft can improve code-generation benchmark scores before
+any answers
 ([Chen et al.](../library/chen-2026-reqclarifybench.md#a-draft-helped-before-the-first-answer)),
-and a tested interleaving protocol performed worse than clarification first
+and a tested interleaving protocol had lower task pass rates than clarification first
 ([Li et al., appendix D](../library/li-2026-swe-clar.md#interleaving-questions-with-coding-did-worse-in-the-tested-protocol)).
 Agents can also miss necessary interaction or ask unnecessarily
 ([Vijayvargiya et al.](../library/vijayvargiya-2026-ambig-swe.md#strong-prompting-reduced-missed-clarification-for-some-models-and-worsened-it-for-others)).
@@ -16,6 +18,9 @@ These results come from simulated clients or user proxies, not live delivery.
 ## Scope and currency
 
 - Last checked: 2026-12-15, against the linked Atlas records.
+- Outcome measure: client-accepted software meeting the clarified requirements.
+  No linked study measures client acceptance; benchmark scores, test passes
+  and interaction counts are proxies.
 - Scope: greenfield benchmarks with simulated clients and existing-repository
   benchmark issues with a user proxy; not live-client delivery.
 - Revisit for real clients, other models and harnesses, or protocols that
@@ -39,7 +44,8 @@ Li et al. [report passes on 100 reconstructed greenfield tasks](../library/li-20
 clarification and complete requirements yielded 6, 49 and 75 for GPT-5.6 Luna,
 and 5, 39 and 71 for GLM-5.3 Flash; a model played the client. Their
 [appendix D, table 10](../library/li-2026-swe-clar.md#interleaving-questions-with-coding-did-worse-in-the-tested-protocol)
-compares completing clarification first against continuing during coding:
+compares task pass rates for completing clarification first against continuing
+during coding:
 49% versus 26% for Luna and 39% versus 13% for Flash. The proposed explanation
 of confusion between current and superseded assumptions was not isolated.
 This qualifies a general interleaving recommendation, not the need to handle
@@ -76,3 +82,7 @@ human effort and cost per accepted result are unknown.
 ## Open question
 
 [When should a coding agent clarify?](../questions/questions.md#when-should-a-coding-agent-clarify-incomplete-requirements)
+
+## Revisions
+
+- 2026-12-15: named the outcome measure and qualified proxy results.

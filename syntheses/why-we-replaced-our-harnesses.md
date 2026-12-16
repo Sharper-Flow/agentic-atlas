@@ -13,6 +13,12 @@ system, reconsider how the system divides responsibility. They don't show
 that either successor was the only way forward. A companion synthesis reads
 the same history for [what the evolution selected for](what-the-harness-evolution-selected-for.md).
 
+## Scope and currency
+
+- Outcome measure: accepted results and operator repair and cleanup effort
+  after harness replacement. No linked case compares those outcomes across
+  replacements; shipped mechanisms and test passes are proxies.
+
 ## From instructions to structured work
 
 The owner recalls dissatisfaction with stock [OpenCode](../concepts/glossary.md#opencode), the Claude Code CLI and
@@ -21,8 +27,9 @@ externally built harness. This is [the owner's motivation](../experiences/goost-
 not an assessment of third-party tools. A later proposal drew inspiration from
 OpenSpec, a different tool from GitHub Spec Kit.
 
-Goost made success criteria immutable so an agent couldn't finish early by
-rewriting its own to-do list. But its apply command treated invocation as
+Goost made success criteria immutable to prevent an agent finishing early by
+rewriting its own to-do list; the record does not measure whether this worked.
+But its apply command treated invocation as
 approval of the generated criteria, and a later anti-loop rule required a tool
 call immediately after displaying them. The authors wrote that users
 [lost their last chance to verify the criteria](../experiences/goost-loop-guard.md#example-strict-apply-instructions-lost-human-confirmation)
@@ -47,7 +54,7 @@ didn't keep its [worker](../concepts/glossary.md#worker) available. A
 [July 28 summary](../experiences/advance-workflow-store.md#action) reports that
 routine reads had moved to disk projections, while recovery could still query
 workflows. On August 1, a recovery path hung while querying the workflow it
-needed to recover. Advance fixed that path and eventually
+needed to recover. Advance changed that path to read disk first and eventually
 [removed Temporal itself](../experiences/advance-workflow-store.md#outcome-and-cost).
 That eliminated the need for a live worker, not the need to verify that
 changes reached the right project.
@@ -135,3 +142,7 @@ Revisit with original outcomes, comparable independent evaluations or changed
 revisions. Related topics: [orchestration](../TOPICS.md#orchestration),
 [verification](../TOPICS.md#verification), and [state, concurrency and
 recovery](../TOPICS.md#state-concurrency-and-recovery).
+
+## Revisions
+
+- 2026-12-15: named the outcome measure and qualified proxy results.

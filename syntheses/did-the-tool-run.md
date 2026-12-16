@@ -94,5 +94,13 @@ tested OpenCode version or adapter, SDK guardrail behavior, MCP specification
 or relevant effect-boundary evidence. The sources describe different systems,
 and none reports a run shared with another.
 
+- Outcome measure: whether the denied invocation produced the intended effect.
+  Charcoal checks fixture bytes and process traces; exit status is a proxy and
+  the SDK and MCP sources document contracts rather than observed effects.
+
 Topics: [Verification](../TOPICS.md#verification) and
 [Security and trust](../TOPICS.md#security-and-trust).
+
+## Revisions
+
+- 2026-12-15: named the outcome measure and qualified proxy results.
