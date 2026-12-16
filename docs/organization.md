@@ -97,6 +97,15 @@ counts only tracked files, then run `python3 scripts/collection_stats.py`; use
 graphics are current. CI runs the same `--check` on pull requests and on pushes
 to `main`.
 
+The script rewrites `assets/collection-map.svg`, `assets/topic-breadth.svg`
+and the blocks between the `BEGIN GENERATED` and `END GENERATED` markers in
+`README.md`, so two branches that each change the counts conflict there even
+when their records do not. Resolve such a conflict by taking `main`'s copy of
+each chart and of each conflicted generated block, keeping both sides' other
+`README.md` changes, then rerunning the stats script and committing its output;
+do not edit the counts by hand. Committing no generated output, or generating it
+only after merge, would remove the conflict; that change has not been made.
+
 Install `Markdown==3.10.2` and run `python3 -B scripts/collection_integrity.py`
 to check duplicate IDs and exact source citations, related IDs, and topic slugs.
 The script also reports missing direct links from assigned topic guides as
