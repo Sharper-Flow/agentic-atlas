@@ -46,6 +46,7 @@ Start with the [landscape synthesis](../syntheses/what-does-harness-convergence-
 
 - Eleven harnesses read at source: [Barbaste et al.](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md) (no frameworks or code embeddings, on-demand skills, memory write paths, isolation).
 - Many agents on one repository: [Cursor's scaling report](../library/the-landscape/lin-2026-cursor-scaling-agents.md), with outside checks of its browser by [Willison](../library/the-landscape/willison-2026-fastrender-build.md) and [SIG](../library/the-landscape/heijstek-2026-fastrender-maintainability.md).
+- What shipped harnesses removed, and whether they said why: [Claude Code's changelog](../library/the-landscape/anthropic-2026-claude-code-changelog-removals.md), [Codex CLI's release notes](../library/the-landscape/openai-2026-codex-release-notes-removals.md) and [OpenCode's release notes](../library/the-landscape/opencode-2026-release-notes-removals.md).
 - Documentation against wiring: [Gas Town's merge queue](../library/the-landscape/gastown-2026-source-reading.md).
 - A fork against a minimal design: [Oh My Pi's history](../library/oh-my-pi.md#omp-began-as-a-fork-that-added-the-features-pi-declined) shows a fork adding MCP and subagents within three days of leaving Pi, which omits them by design, then diverging from upstream. It records builders' choices and stated reasons, not outcomes.
 

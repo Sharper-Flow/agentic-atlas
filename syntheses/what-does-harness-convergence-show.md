@@ -46,6 +46,10 @@ tests at the commit read
   Cursor's output and one source reading. Both outside checks concern one
   artifact, and SIG sells the analysis product it used. The Freehand benchmark
   is a separate comparison by the tested system's authors.
+- Three vendor release histories record what shipped harnesses removed:
+  [Claude Code's changelog](../library/the-landscape/anthropic-2026-claude-code-changelog-removals.md),
+  [Codex CLI's release notes](../library/the-landscape/openai-2026-codex-release-notes-removals.md)
+  and [OpenCode's release notes](../library/the-landscape/opencode-2026-release-notes-removals.md).
 - The source study was itself written with Claude Code's help and read
   Claude Code from a circulated snapshot, not a release.
 - Main's [Advance harness comparison](../library/advance/harness/comparison.md)
@@ -78,6 +82,12 @@ tests at the commit read
   code at a pinned commit, since Gas Town's documentation drifted from its
   wiring; that is one case, not a measured rate.
 - Freehand's [bundled prompt and tools ablation](../library/the-landscape/zeng-2026-freehand-paper.md#ablations-vary-multiple-controls-and-do-not-isolate-each-cause) cannot assign the result to either component. Its paper retains host permission boundaries; it does not test removing safety controls.
+- Removals do not fill the gap. The three release histories record what
+  went and often its successor or the default that replaced a flag, but
+  rarely why, and none reports usage, defects or accepted results behind a
+  removal. The clearest stated reasons are in Claude Code's reverts, where
+  [four of eleven name the harm](../library/the-landscape/anthropic-2026-claude-code-changelog-removals.md#four-of-eleven-reverts-state-the-harm-the-reverted-change-caused)
+  the reverted change caused.
 - What would change this: a shared-task comparison of harness designs that
   measures accepted changes and total cost.
 
@@ -90,3 +100,5 @@ tests at the commit read
 - 2026-12-15: created from [the landscape batch 1](../inbox/2026-12-the-landscape-batch-1.md).
 - 2026-12-15: added [Freehand](../inbox/2026-12-freehand.md), a benchmark comparison rather than a source-only audit.
 - 2026-12-15: named the outcome measure and qualified proxy results.
+- 2026-12-16: added three vendor release histories of removals from
+  [the changelog removals batch](../inbox/2026-12-harness-changelog-removals.md).
