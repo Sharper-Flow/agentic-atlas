@@ -2,22 +2,33 @@
 
 ## Best-supported answer
 
-Both harnesses offer integrated coding tools and delegation, but expose different
-trade-offs. omp emphasizes built-in coding capabilities; OpenCode V2 places
-eligible tools in a scriptable catalog. Users should check their model, enabled
-tools and trust boundary rather than choose a winner from feature counts.
-Existing evidence does not establish which produces accepted changes more
-cheaply.
+In [Atlas's local test](../examples/first-request/README.md#method-and-results),
+OpenCode advertised 12 tools to omp's 11, yet its system message and tool
+definitions took about half as many tokens with the same tokenizer: 4,328
+versus 8,815. That compares the first main request, not all startup traffic.
+It does not tell us which harness produces accepted changes more cheaply.
 
 ## Scope and currency
 
-Checked 2026-12-15 against existing Atlas records, not new runs. OpenCode source
-claims apply to v2.5.1; omp claims span 19.4.11, 19.5.1, 19.6.1 and an earlier
-documentation commit whose release is unknown, as specified below. Revisit
+Checked 2026-12-16 UTC. The probe compares system text plus compact tool
+definitions, separately encoded with `o200k_base`, as a first-request context
+proxy, not provider billing or task outcomes. It used OpenCode 2.5.1 and omp
+19.4.11; other claims cover omp 19.5.1, 19.6.1 and an earlier documentation
+commit whose release is unknown, as specified below. Revisit
 after a harness release changes tool placement, editing, compaction, delegation
 or enforcement; also revisit after a model, provider pricing or matched outcome
 study changes the trade-offs. Topics: [the landscape](../TOPICS.md#the-landscape)
 and [cost and models](../TOPICS.md#cost-and-models).
+
+## Sources and dependencies
+
+The omp README, the hashline benchmark and the Snapcompact experiment all come
+from omp's maintainer, who has a product interest in each result. The four
+Advance reports share authors; the restricted-tool baseline repeats the
+first-request report's omp default, so that figure counts once. Charcoal's hook
+run and Advance's source survey are separate works with different methods and
+OpenCode versions; neither reproduces the other. The Atlas synthetic probe
+uses a matched greeting and stub, but does not reproduce either Advance method.
 
 ## Tools and edits
 
@@ -29,10 +40,15 @@ not an evaluation. OpenCode 2.5.1's
 places tools in Code Mode according to registration and per-request selection,
 not simply whether they are MCP or built-in. Code Mode is
 [available unless permissions deny `execute`](../library/opencode-v2-5-1-source.md#code-mode-is-on-unless-permissions-deny-execute).
-Users can compose calls without loading every full schema directly, but discovery
-and scripted execution remain work; lower total cost is not established.
+The team argues that models can
+[compose calls without loading every schema](../library/opencode-2-0-announcement.md#let-models-compose-tools-without-loading-every-schema),
+but reports no measurement; discovery and scripted execution remain work, and
+lower total cost is not established.
 
-omp's earlier hashline edit format uses content-hash anchors; its
+In Atlas's [captured definitions](../examples/first-request/README.md#method-and-results),
+omp 19.4.11 advertised Hashline and OpenCode 2.5.1 advertised exact text
+replacement. The stub executed no edit, so this does not compare edit behavior.
+Hashline uses content-hash anchors; omp's later
 [19.6.1 settings instead name `sloppy` as the default](../library/oh-my-pi.md#omp-builds-its-tools-language-server-and-debugger-into-one-release),
 another anchor-based mode. Do not assume the earlier benchmark measures that
 later default. The maintainer reports
@@ -49,14 +65,18 @@ edit mode, model and formatter before relying on either workflow.
 ## Compaction and delegation
 
 OpenCode 2.5.1 [drops the legacy `prune` setting](../library/opencode-v2-5-1-source.md#compaction-has-no-prune-setting);
-its retention paths were not fully audited. omp 19.6.1 lists provider remote
-compaction first and Snapcompact, which carries text as images, second.
+its retention paths were not fully audited. omp 19.6.1
+[lists provider remote compaction first and Snapcompact, which carries text as images, second](../library/boluk-2026-snapcompact.md#scope-and-currency).
 The maintainer's [extractive question-answering experiment](../library/boluk-2026-snapcompact.md#summary-based-compaction-scored-far-below-a-text-bitmap-for-three-of-four-models-in-an-extractive-qa-test)
-reports different recall across carriers and models, including a strong remote
-compaction result. It is not a coding or constraint-compliance test; independent
-reproduction is unknown. Image input savings can be offset by
+reports answer F1 that varied by carrier and model. Remote compaction was tested
+only on GPT-5.5, where it scored near the text ceiling; model-written summaries
+scored far lower on the other three models. It is not a coding or
+constraint-compliance test; independent reproduction is unknown. Image input
+savings can be offset by
 [decoding output](../library/boluk-2026-snapcompact.md#image-carriers-cut-input-tokens-while-decoding-output-rose-for-some-models).
-Users should test what survives a long task, not treat compaction as lossless.
+Users should test what survives a long task, not treat compaction as lossless;
+[constraint loss after compaction](do-constraints-survive-compaction-and-handoff.md)
+is compared separately.
 
 OpenCode's V2 announcement describes [asynchronous subagents](../library/opencode-2-0-announcement.md#let-the-primary-agent-keep-working-during-delegation),
 letting the parent continue before results arrive. omp's
@@ -75,7 +95,12 @@ merges were not fully traced. Charcoal's separate
 observed a hook stop direct write, edit and shell calls while each CLI turn
 still exited zero. Advance's [omp 19.5.1 documentation inventory](../library/advance/harness/hooks.md#tool-call-and-stop-hooks-have-different-coverage)
 describes tool-call blocking, but excludes eval host-bridge calls and gives
-different coverage to stop hooks. It is not a runtime test.
+different coverage to stop hooks. It is not a runtime test. The
+[omp 19.6.1 README](../library/oh-my-pi.md#omp-builds-its-tools-language-server-and-debugger-into-one-release)
+says opening a repository loads its extensions, hooks, tools and MCP
+configuration by design; `--no-extensions` and `--trusted-extension` narrow
+that without changing the repository-trust model. A denied tool call is also
+not a failed turn: see [did the tool run?](did-the-tool-run.md#a-veto-stopped-tested-calls-not-the-turn).
 [Neither tool hook sees what an already launched shell does](../library/advance/harness/comparison.md#tool-hooks-do-not-establish-process-isolation):
 protecting an edit call alone does not protect against a shell redirect. Use an
 independently verified OS boundary when the threat model requires isolation;
@@ -83,13 +108,36 @@ the survey did not audit every deployment or OpenCode workspace driver.
 
 ## Size, cost and outcomes
 
+Atlas's [2026-12-16 matched probe](../examples/first-request/README.md#method-and-results)
+used two fresh sessions per harness, the same local stub and greeting, blank
+projects and default tools. OpenCode sent an additional request before the one
+carrying the greeting. We excluded it. Within each harness, both trials gave
+identical messages and tools. The table sums separately encoded system text
+and compact tool JSON, excluding user messages and other request fields:
+
+| Measure | OpenCode 2.5.1 | omp 19.4.11 |
+| --- | ---: | ---: |
+| Advertised tool definitions | 12 | 11 |
+| System text, proxy tokens | 1,507 | 3,414 |
+| Tool definitions, proxy tokens | 2,821 | 5,401 |
+| System + tools, proxy tokens | 4,328 | 8,815 |
+
+Of the 4,487-token gap, tool definitions account for 2,580 and system text
+1,907. The `tiktoken` 0.14.0 `o200k_base` counts are a common proxy, not
+provider usage or billing. The stub requested no tool calls; two matching
+captures do not establish results across projects, models or configurations.
+Independent reproduction is unknown.
+
 Advance's [OpenCode 2.5.1 stub capture](../library/advance/harness/first-requests.md#four-single-stub-captures-measured-main-request-characters)
 and [omp 19.4.11 library construction](../library/advance/harness/first-requests.md#pi-and-omp-counts-used-library-construction-instead-of-capture)
-used different methods and cannot rank live requests. Restricting omp tools
+used different methods and cannot rank live requests. Advance captured five
+OpenCode tools; Atlas captured 12. The probe does not isolate why those surfaces
+differ. Restricting omp tools
 [reduced constructed characters](../library/advance/harness/baseline.md#restricting-tools-reduced-constructed-first-request-characters),
-not measured provider tokens or accepted outcomes; its repeated default is the
-same authors' baseline, not independent reproduction. Static templates omit
-variable content, and a [local memory summary](../library/oh-my-pi.md#local-memory-is-model-curated-and-injected-per-project)
+not measured provider tokens or accepted outcomes; its default figure repeats
+the first-request report by the same authors, so it is not an independent
+reproduction. [Static template sizes](../library/advance/harness/comparison.md#static-source-reading-did-not-measure-a-live-request)
+omit tool schemas, context files and memory, and a [local memory summary](../library/oh-my-pi.md#local-memory-is-model-curated-and-injected-per-project)
 can add context when enabled.
 
 Composio reports [17 of 30 tasks for omp and 14 for OpenCode](../library/the-landscape/composio-2026-pi-vs-omp.md#the-minimal-parent-passed-more-tasks-at-lower-cost-than-the-integrated-fork)
@@ -101,6 +149,8 @@ human review and acceptance. Smaller initial context may still cost more per
 accepted change.
 
 The registered [convergence question](../questions/questions.md#does-convergence-among-production-harnesses-indicate-which-designs-work)
-remains open. Matched first requests would narrow only the initial-load
-question; accepted outcomes require separately judged tasks, all attempts,
-provider charges and human effort under comparable conditions.
+remains open; see also
+[what harness convergence does not show](what-does-harness-convergence-show.md).
+The matched probe narrows only the initial-load question; accepted outcomes
+require separately judged tasks, all attempts, provider charges and human effort
+under comparable conditions.

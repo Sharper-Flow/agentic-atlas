@@ -36,7 +36,7 @@ Terms: [Harness](../concepts/glossary.md#harness) · [Host](../concepts/glossary
 
 ## What does a harness add to a request?
 
-- [omp and OpenCode V2](../syntheses/omp-vs-opencode-v2.md#size-cost-and-outcomes): earlier request-size methods differ, and initial size does not establish cost per accepted change.
+- [omp and OpenCode V2](../syntheses/omp-vs-opencode-v2.md#size-cost-and-outcomes): a matched synthetic probe compares first-request proxy tokens; initial size does not establish cost per accepted change.
 - [First-request measurements across harnesses](../library/advance/harness/first-requests.md) combine single stub captures with separately constructed requests. The methods are not a controlled comparison; token conversions are estimates, not measured costs or task outcomes.
 - The [restricted-tool omp baseline](../library/advance/harness/baseline.md) and [first-hand case](../experiences/advance-harness-baseline.md) report fewer constructed request characters with four tools in an empty project, not provider tokens or accepted results. The repeated baseline is not an independent reproduction.
 
