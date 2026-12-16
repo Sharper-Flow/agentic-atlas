@@ -26,7 +26,10 @@ of 100 of 350 pull requests, deliberately oversampling harder categories.
 The author reports lower composite scores as the prompt grew from a diff
 with summary to additional file context and then test signatures.
 For Claude Sonnet 4.6 the scores were 0.190, 0.135 and 0.122
-([Table 8](https://arxiv.org/html/2603.26130v1#S6.T8)).
+([Table 8](https://arxiv.org/html/2603.26130v1#S6.T8)). In that table, all
+eight models scored highest with the smallest prompt, but Mistral Large 3
+and Mistral Small scored higher with test signatures than with file context,
+so the decline was not monotonic for every model.
 
 The composite is not a fraction of defects detected. The same sample
 helps compare prompt versions, but both content and length change.

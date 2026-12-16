@@ -32,6 +32,9 @@ line below is [Atlas inference](../concepts/glossary.md#atlas-inference) from th
     That verifier had both a separate context and executable checks, so it
     does not separate the two; see the
     [independent verification synthesis](independent-verification.md).
+  - Richer prompts lowered one benchmark's composite score, while a map of
+    implementation history raised another's reference recall; see
+    [what information helps a reviewer](#what-information-helps-a-reviewer).
 - **Model judges of their own output were not neutral in the tested settings,
   and swapping models did not reliably help.** In summarization, evaluators
   favoured their own generations
