@@ -55,6 +55,10 @@ configurations, and later versions may produce different requests.
 
 ## Reproduce offline
 
+To check the probe's input and isolation guards without either CLI, run
+`python3 -B -m unittest discover -s examples/first-request -p test_probe.py`
+from the repository root. The [tests](test_probe.py) use synthetic inputs.
+
 Pre-stage an absolute `INPUTS` directory outside any checkout with the probe as
 `probe.py`, executable `omp` and `opencode` binaries, `pkg/` containing
 `tiktoken==0.14.0` and its dependencies, and `encoding/` containing the cached

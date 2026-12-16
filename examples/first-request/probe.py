@@ -26,16 +26,22 @@ def compact(value):
 def require_isolation():
     cwd = Path.cwd().resolve()
     for parent in (cwd, *cwd.parents):
-        if any((parent / x).exists() for x in (".git", "AGENTS.md", "CLAUDE.md")):
-            raise SystemExit("Run from a blank directory outside a checkout and instruction-file ancestry.")
+        if any((parent / x).exists() for x in (
+            ".git", "AGENTS.md", "CLAUDE.md", ".opencode", "opencode.json",
+            "opencode.jsonc", ".omp", ".claude",
+        )):
+            raise SystemExit("Run from a blank directory outside checkout, instruction and config ancestry.")
     if {name for _, name in socket.if_nameindex()} != {"lo"}:
         raise SystemExit("Network namespace must contain exactly one interface, lo.")
     with open("/proc/net/route", encoding="ascii") as f:
         if any(line.split()[0] != "lo" for line in list(f)[1:] if line.split()):
             raise SystemExit("Network namespace has a non-loopback IPv4 route.")
-    with open("/proc/net/ipv6_route", encoding="ascii") as f:
-        if any(line.split()[-1] != "lo" for line in f if line.split()):
-            raise SystemExit("Network namespace has a non-loopback IPv6 route.")
+    try:
+        with open("/proc/net/ipv6_route", encoding="ascii") as f:
+            if any(line.split()[-1] != "lo" for line in f if line.split()):
+                raise SystemExit("Network namespace has a non-loopback IPv6 route.")
+    except FileNotFoundError:
+        raise SystemExit("Cannot verify network isolation: IPv6 route table is unavailable.")
     with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as probe:
         probe.bind(("127.0.0.1", 0))
 
@@ -186,8 +192,10 @@ def run_one(binary, kind, encoder, inspect):
                        and isinstance(t["function"].get("name"), str)
                        and t["function"]["name"] for t in tools):
                 fail("invalid tool definitions")
-            system = "\n".join(str(m.get("content", "")) for m in messages
-                               if m.get("role") in ("system", "developer"))
+            system_messages = [m for m in messages if m.get("role") in ("system", "developer")]
+            if not system_messages or any(not isinstance(m.get("content"), str) for m in system_messages):
+                fail("missing or non-string system/developer content")
+            system = "\n".join(m["content"] for m in system_messages)
             if inspect:
                 print(f"\n--- {kind} messages and tools; inspect privately ---\n"
                       f"{json.dumps({'messages': messages, 'tools': tools}, ensure_ascii=False, indent=2)}"
