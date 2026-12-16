@@ -34,7 +34,9 @@
   v2.2.0 to v2.5.1: curated —
   [OpenCode release-note removals](../library/the-landscape/opencode-2026-release-notes-removals.md).
   Introduces flags removed as their behaviour became the default.
-- Aider and Cline release histories: deferred — not investigated.
+- [Aider release history](https://github.com/Aider-AI/aider/blob/main/HISTORY.md)
+  and [Cline releases](https://github.com/cline/cline/releases): deferred —
+  not investigated, for lack of time.
 
 ## Knowledge changes
 

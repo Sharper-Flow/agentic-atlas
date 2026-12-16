@@ -26,8 +26,9 @@ related = ["cherny-2026-building-claude-code"]
 ## Evidence
 
 All claims are the vendor's own one-line release entries. They say what
-changed and sometimes why; none reports usage, defects or cost behind a
-decision. The outcome measure for each removal is therefore unknown.
+changed and sometimes why, such as a harm a revert names; none gives usage
+data, defect counts or measured cost behind a decision. The outcome measure
+for each removal is therefore unknown.
 
 ### A retry added in 2.1.326 was removed in 2.1.329 and restored in 2.1.330
 
@@ -126,7 +127,7 @@ decision. The outcome measure for each removal is therefore unknown.
 - Limitations and unknowns: whether users noticed or cared is not reported.
 - Relations: none.
 
-### Removed features and limits rarely state why; a successor is more common
+### Removed features and limits rarely state why; some name a successor
 
 - Author's claim, source and locator: entries that name a successor include
   removing the `/agents` wizard ("ask Claude to create or manage subagents, or

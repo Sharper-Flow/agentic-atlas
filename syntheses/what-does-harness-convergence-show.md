@@ -84,8 +84,8 @@ tests at the commit read
 - Freehand's [bundled prompt and tools ablation](../library/the-landscape/zeng-2026-freehand-paper.md#ablations-vary-multiple-controls-and-do-not-isolate-each-cause) cannot assign the result to either component. Its paper retains host permission boundaries; it does not test removing safety controls.
 - Removals do not fill the gap. The three release histories record what
   went and often its successor or the default that replaced a flag, but
-  rarely why, and none reports usage, defects or accepted results behind a
-  removal. The clearest stated reasons are in Claude Code's reverts, where
+  rarely why, and none gives usage data, defect counts or accepted results
+  behind a removal. The clearest stated reasons are in Claude Code's reverts, where
   [four of eleven name the harm](../library/the-landscape/anthropic-2026-claude-code-changelog-removals.md#four-of-eleven-reverts-state-the-harm-the-reverted-change-caused)
   the reverted change caused.
 - What would change this: a shared-task comparison of harness designs that

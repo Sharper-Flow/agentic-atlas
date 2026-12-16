@@ -27,8 +27,9 @@ related = ["opencode-v2-5-1-source"]
 
 ## Evidence
 
-All claims are vendor release text. None reports the usage, defects or cost
-behind a removal, so the outcome measure for each is unknown. The linked pull
+All claims are vendor release text. None gives usage data, defect counts or a
+measured cost behind a removal; one gives an approximate token saving. The
+outcome measure for each removal is unknown. The linked pull
 requests, which may give reasons, were not read.
 
 ### Experimental flags were removed when their behaviour became the default
@@ -68,7 +69,7 @@ requests, which may give reasons, were not read.
 
 - Author's claim, source and locator: v2.4.1 (2026-11-23) added, "With
   `experimental.model_speeds` enabled", `/speed` and `/fast` commands that
-  "list the current model's service tiers and relative prices" and a speed
+  "list the current model’s service tiers and relative prices" and a speed
   dropdown ([release notes](https://github.com/anomalyco/opencode/releases/tag/v2.4.1)).
   v2.4.6 (2026-12-08): "Remove the experimental `model_speeds` flag, `/speed`
   and `/fast` commands, and speed selector."

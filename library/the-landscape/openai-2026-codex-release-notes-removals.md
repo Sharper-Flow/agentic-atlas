@@ -30,8 +30,8 @@ related = []
 
 ## Evidence
 
-All claims are vendor release text. None reports the usage, defects or cost
-behind a removal, so the outcome measure for each is unknown. Pull-request
+All claims are vendor release text. None gives usage data, defect counts or a
+measured cost behind a removal, so the outcome measure for each is unknown. Pull-request
 descriptions, which may give reasons, were not read.
 
 ### Summary entries name a successor but not a reason
@@ -100,7 +100,7 @@ descriptions, which may give reasons, were not read.
 - Limitations and unknowns: why the features were retired.
 - Relations: none.
 
-### Experiments and warnings were removed without stated results
+### Experiments, features and warnings were removed without stated results
 
 - Author's claim, source and locator: rust-v0.174.0 (2026-12-04) lists
   "#63993 Remove the shadow skill ranking experiment"
