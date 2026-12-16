@@ -76,7 +76,7 @@
   carries, under existing question headings: durable guidance, authority and
   checking in [decision governance](../topics/decision-governance.md); what
   reaches an agent and how context is loaded in [context](../topics/context.md);
-  [verification](../topics/verification.md#interpret-checks-and-their-limits);
+  [verification](../topics/verification.md#what-does-a-check-result-actually-prove);
   corrections over later tasks in [intent](../topics/intent.md#how-do-goals-hold-over-a-long-task);
   rule tokens in [cost and models](../topics/cost-and-models.md#context-tools-and-task-setup);
   and memory oversight in [human supervision](../topics/human-supervision.md#what-does-human-judgment-add-or-lose).

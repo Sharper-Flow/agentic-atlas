@@ -60,7 +60,7 @@
   carries: a harness-search line in [orchestration](../topics/orchestration.md),
   run and search cost in [cost and models](../topics/cost-and-models.md#orchestration-structure-and-cost),
   regression forecasts and prompt rules against code checks in
-  [verification](../topics/verification.md#interpret-checks-and-their-limits),
+  [verification](../topics/verification.md#when-can-harness-metrics-mislead),
   DGM's removal of checked markers in
   [security and trust](../topics/security-and-trust.md#does-an-agent-game-the-checks-it-can-edit),
   and traces for the proposer in [context](../topics/context.md#what-should-reach-an-agent).
