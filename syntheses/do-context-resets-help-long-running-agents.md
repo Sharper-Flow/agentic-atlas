@@ -123,7 +123,6 @@ alongside the workspace, notes and best result.
 
 ## Revisions
 
-- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: created from Context batch 2.
 - 2026-12-15: revised after review. Separated combined strategies from
   reset-only tests; corrected Tan et al.'s comparison (the team with
@@ -131,3 +130,4 @@ alongside the workspace, notes and best result.
   single); added Cai et al.'s flush-only per-task losses, the LWE-rec
   exception and the schedule evidence; separated Anthropic's earlier guidance
   from citation dependencies; linked the Memento report.
+- 2026-12-15: named the outcome measure and qualified proxy results.

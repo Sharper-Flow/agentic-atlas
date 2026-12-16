@@ -10,9 +10,9 @@ Topics: [The landscape](../TOPICS.md#the-landscape).
 
 ## Scope and currency
 
-- Outcome measure: Accepted results and operator effort judge whether the
-  redesign paid off. The linked vendor accounts describe design choices and
-  mechanisms, not comparative outcomes.
+- Outcome measure: accepted results and operator effort after the redesign.
+  The linked vendor accounts describe design choices and mechanisms, not
+  comparative outcomes.
 
 ## Put the architecture on the path people already use
 

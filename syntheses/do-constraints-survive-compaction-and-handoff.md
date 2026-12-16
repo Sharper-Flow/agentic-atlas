@@ -59,10 +59,11 @@ damaged, so a clean outcome does not show that the rule survived
 ## Scope and currency
 
 - Last checked: 2026-12-15.
-- Outcome measure: retention of constraints and violations when they become
-  relevant. Salle, Chen, Sun, Wang and Kwartler measure action or leakage in
-  their respective tasks; summary retention alone is a proxy for protection
-  against violations, and Gamage measures formatting compliance.
+- Outcome measure: whether a constraint is kept through compaction or handoff
+  and then obeyed when it becomes relevant. Salle, Chen, Sun, Wang and
+  Kwartler measure violations, forbidden actions or leakage in their own
+  tasks; summary retention alone is a proxy for protection against
+  violations, and Gamage measures formatting compliance.
 - Version and scope: Chen tests seven model families on nine synthetic tasks;
   Gamage 12 models on one synthetic DevOps conversation with formatting rules;
   Wang et al. three models on 36 hand-authored handoff scenarios; Sun et al.
@@ -189,7 +190,6 @@ authority.
 
 ## Revisions
 
-- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: created from the Intent batch.
 - 2026-12-15: self-review. Separated manipulated tests from associations;
   added Chen's counterfactual-summary ablation, Gamage's deepest-depth
@@ -198,3 +198,4 @@ authority.
 - 2026-12-15: review. Added Kwartler et al.'s rule-versus-fact result as
   counterevidence and narrowed the rules-versus-content agreement to the
   three studies that make that comparison.
+- 2026-12-15: named the outcome measure and qualified proxy results.

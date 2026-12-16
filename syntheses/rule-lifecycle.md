@@ -57,9 +57,9 @@ work, so the question is open. Within narrower scopes:
 ## Scope and currency
 
 - Last checked: 2026-12-15.
-- Outcome measure: Violations prevented, stale rules corrected and safe
-  retirements judge rule lifecycle practices. Linked studies measure
-  compliance and some replayed failures; none tests safe rule retirement.
+- Outcome measure: violations prevented, stale rules corrected and rules
+  retired safely. Linked studies measure compliance and some replayed
+  failures; none tests safe rule retirement.
 - Version and scope: Claude Haiku and Sonnet 5.5 in Claude Code on three real
   stale lines (Mehtiyev et al.); one personal Markdown repository with Claude
   and Gemini models (Aliabadi); GPT-5.6 and Claude Haiku 4.5 with simulated
@@ -157,7 +157,7 @@ and [When do repository context files improve accepted results per unit cost?](.
 
 ## Revisions
 
-- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: created from the first decision governance batch.
 - 2026-12-15: linked the agent rules synthesis, which main added while this
   batch was open.
+- 2026-12-15: named the outcome measure and qualified proxy results.

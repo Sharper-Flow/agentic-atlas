@@ -63,9 +63,9 @@ without measurements.
 ## Scope and currency
 
 - Last checked: 2026-12-15.
-- Outcome measure: Accepted engineering changes and their total cost judge
-  orchestration. The linked studies report benchmark scores, test passes,
-  tokens or estimated spend, not cost per accepted engineering change.
+- Outcome measure: accepted engineering changes and their total cost. The
+  linked studies report benchmark scores, test passes, tokens or estimated
+  spend, not cost per accepted engineering change.
 - Version and scope: mid-size open models on household, web and SWE-bench
   tasks (Oota et al.); 2026 open and closed models on 100 hard
   LiveCodeBench problems (GVS5H); GPT-5-family models on mixed short queries
@@ -220,7 +220,7 @@ and [When does delegation or reduced peak context reduce cost per accepted chang
 
 ## Revisions
 
-- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: created from the first orchestration batch.
 - 2026-12-15: second batch adds four harness-search studies to the evolved
   structure and cost comparisons.
+- 2026-12-15: named the outcome measure and qualified proxy results.

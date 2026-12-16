@@ -96,10 +96,10 @@ cost, would test this.
 
 ## Revisions
 
-- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: created from the first Context curation batch.
 - 2026-12-15: revised after review to add the documentation-removal result,
   keep cost units, and separate citation dependencies from independent runs.
 - 2026-12-15: revised after the second review to record the cutoff-split
   contamination check, the conditions and apparent unit of the 2.7% result,
   and links to the two runs.
+- 2026-12-15: named the outcome measure and qualified proxy results.

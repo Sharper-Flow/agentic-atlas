@@ -14,12 +14,6 @@ coding agent.
 Topics: [Context](../TOPICS.md#context) and
 [Cost and models](../TOPICS.md#cost-and-models).
 
-## Scope and currency
-
-- Outcome measure: Independently accepted agent results and total cost judge
-  input arrangement for coding agents. Liu and Hong measure question answering,
-  retrieval and recall instead; neither measures accepted agent results.
-
 ## Position effects differ across tested tasks
 
 [Liu et al.](../library/liu-2024-lost-in-the-middle.md#performance-falls-when-relevant-information-sits-in-the-middle-of-a-long-input)
@@ -95,6 +89,10 @@ The related [open question](../questions/questions.md#when-does-moving-evidence-
 requires a matched comparison of these interventions.
 
 ## Scope and dependencies
+
+- Outcome measure: independently accepted results and total cost for a coding
+  agent. Liu and Hong measure question answering, retrieval and recall
+  instead; neither measures accepted agent results.
 
 Last checked: 2026-12-15 against the three linked library notes, not their
 original full texts. Liu's source record uses the abstract; Hong's uses the

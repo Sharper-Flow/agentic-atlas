@@ -123,10 +123,10 @@ review and retry costs across all attempts.
 
 ## Scope and currency
 
-- Outcome measure: Prevented violations and independently accepted changes
-  judge enforcement against text. TellOnce measures simulated-user preference
-  violations; ImpossibleBench and Gomez measure benchmark test exploitation,
-  not independently accepted repository changes.
+- Outcome measure: violations prevented and changes independently accepted.
+  TellOnce measures simulated-user preference violations; ImpossibleBench and
+  Gomez measure benchmark test exploitation, not independently accepted
+  repository changes.
 
 Checked 2026-12-15 against Atlas records. Charcoal's account of Zhang and
 [Advance's summary of Gomez](../library/advance/checks/advance-checks-threat-evidence.md#read-only-checks-do-not-establish-semantic-correctness)

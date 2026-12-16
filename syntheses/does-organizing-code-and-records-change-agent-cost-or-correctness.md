@@ -122,9 +122,9 @@ Related: [repository context files](../questions/questions.md#when-do-repository
 
 ## Revisions
 
-- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: created from the first Information organization batch.
 - 2026-12-15: added Fu et al. as adjacent changed-content evidence, not a fixed-content comparison.
 - 2026-12-15: self-review corrected RepoRepair's documentation cost, which
   the paper does report per issue, and narrowed the misleading-names
   summary to match Le et al.'s qualification.
+- 2026-12-15: named the outcome measure and qualified proxy results.

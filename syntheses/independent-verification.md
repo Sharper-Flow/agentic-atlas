@@ -20,9 +20,9 @@ work with human acceptance, or its cost per accepted result.
 ## Scope and currency
 
 - Last checked: 2026-12-15.
-- Outcome measure: Defects caught before human acceptance and cost per accepted
-  result judge independent verification. The linked studies measure seeded
-  faults, mutants and benchmark violations, not those engineering outcomes.
+- Outcome measure: defects caught before human acceptance, and cost per
+  accepted result. The linked studies measure seeded faults, mutants and
+  benchmark violations, not those engineering outcomes.
 - Version and scope: small Python services and function-level benchmarks
   (Claude Sonnet 5.5 and GPT-5.5); student Python programs with GPT-4o-based
   tools; SWE-bench and LiveCodeBench variants with 2025 frontier models;
@@ -142,5 +142,5 @@ and, for review, the narrower
 
 ## Revisions
 
-- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: created from the first verification batch.
+- 2026-12-15: named the outcome measure and qualified proxy results.

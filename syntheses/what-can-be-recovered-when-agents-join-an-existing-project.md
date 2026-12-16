@@ -33,8 +33,8 @@ for agents.
 ## Scope and currency
 
 - Last checked: 2026-12-15.
-- Outcome measure: Accurate, complete recovery and accepted changes per owner
-  effort judge adoption. UCRBench measures use-case matches against a reference;
+- Outcome measure: accurate, complete recovery, and accepted changes per unit
+  of owner effort. UCRBench measures use-case matches against a reference;
   extracted rule counts and owner-file presence are proxies, and no source
   compares accepted changes or owner effort across adoption orders.
 - Version and scope: public GitHub repositories (two samples, Feb 2026 and
@@ -92,5 +92,5 @@ for agents.
 
 ## Revisions
 
-- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: created from [adoption batch 1](../inbox/2026-12-adoption-batch-1.md).
+- 2026-12-15: named the outcome measure and qualified proxy results.

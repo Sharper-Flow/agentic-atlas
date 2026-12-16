@@ -9,12 +9,6 @@ Those are three different claims. The studies below use different tasks,
 models and definitions of a pass. They show that each failure can occur,
 not how often it occurs in other projects.
 
-## Scope and currency
-
-- Outcome measure: defects repaired and requirements independently met.
-  The linked studies measure test and diagnostic results under differing
-  criteria; passing a check is a proxy for meeting the full requirement.
-
 ## What changed with feedback
 
 - **Delivery:** In one [practitioner experiment](../library/barber-2026-language-server-feedback.md#a-submission-gate-caught-defects-that-edit-triggered-feedback-missed),
@@ -79,6 +73,10 @@ different tasks, models (GPT-6 Astra versus Opus 5.5) and workflows do not
 isolate a cause of their different outcomes.
 
 ## Scope and open question
+
+- Outcome measure: defects repaired and requirements independently met.
+  The linked studies measure test and diagnostic results under differing
+  criteria; passing a check is a proxy for meeting the full requirement.
 
 Topics: [Verification](../TOPICS.md#verification), [Cost and models](../TOPICS.md#cost-and-models).
 

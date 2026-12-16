@@ -142,10 +142,10 @@ answer different questions. None measures how authors act on earlier feedback.
 ## Scope and currency
 
 - Last checked: 2026-12-15.
-- Outcome measure: Defects caught before merge, missed defects and review
-  effort judge review placement. Linked studies measure detection in scoped
-  experiments and benchmark reference matches; none compares placements on
-  the same changes and reviewer.
+- Outcome measure: defects caught before merge, missed defects and review
+  effort. Linked studies measure detection in scoped experiments and
+  benchmark reference matches; none compares placements on the same changes
+  and reviewer.
 - Version and scope:
   - Human studies cover industry and open-source projects and a controlled
     experiment with professional developers reviewing small programs.
@@ -241,9 +241,9 @@ remains open. It sits under the broader question
 
 ## Revisions
 
-- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-14: created from the [review placement batch](../inbox/review-placement.md).
 - 2026-12-15: added the fresh-context and other-provider verifier results from
   [verification batch 1](../inbox/2026-12-verification-batch-1.md).
 - 2026-12-15: distinguished feedback timing, reviewer information and bug
   discovery in the [placement follow-up](../inbox/2026-12-review-placement.md).
+- 2026-12-15: named the outcome measure and qualified proxy results.

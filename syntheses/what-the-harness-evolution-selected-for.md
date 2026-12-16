@@ -242,9 +242,9 @@ the time.
 
 ## Revisions
 
-- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: First version, from the second retrospective pass and six new
   research records.
 - 2026-12-15: review. Compared the pressures with the constraints, cost and
   convergence syntheses, added Liu's hand-over study and separated automated
   harness evolution.
+- 2026-12-15: named the outcome measure and qualified proxy results.
