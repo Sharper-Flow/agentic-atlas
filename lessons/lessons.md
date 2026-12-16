@@ -24,6 +24,8 @@ harmful mechanisms. A lesson is not an owner-approved decision.
 - [Resume restores status but not working context](restore-working-state.md)
 - [Task recovery does not correct stale instructions](recovery-does-not-correct-instructions.md)
 - [Judge prompt-cache savings by the meter that limits you](judge-prompt-cache-savings-by-the-binding-meter.md)
+- [Write each handoff from the record, not from the last handoff](write-handoffs-from-the-record.md)
+- [Controls accumulate unless removal is as easy to justify as addition](controls-accumulate.md)
 
 ### Intent
 
@@ -32,6 +34,7 @@ harmful mechanisms. A lesson is not an owner-approved decision.
 ### Decision governance
 
 - [Check what a control protects before retiring it](retire-duplicate-controls.md)
+- [Controls accumulate unless removal is as easy to justify as addition](controls-accumulate.md)
 - [Task recovery does not correct stale instructions](recovery-does-not-correct-instructions.md)
 - [Approval fails both with no checkpoint and with too many](keep-autonomy-between-checkpoints.md)
 
@@ -48,6 +51,7 @@ harmful mechanisms. A lesson is not an owner-approved decision.
 
 - [One writer does not guarantee durable success](one-writer-per-fact.md)
 - [A necessary refusal leaves work stuck](recover-after-refusal.md)
+- [Write each handoff from the record, not from the last handoff](write-handoffs-from-the-record.md)
 
 ### Cost and models
 
