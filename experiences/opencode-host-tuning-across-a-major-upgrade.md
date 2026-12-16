@@ -153,5 +153,5 @@ volume, not plan consumption.
 
 The [evolution
 synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
-cites the cache-write multiplication as a cost that parallel sessions moved onto
-the token meter.
+lists the pruning that multiplied cache writes as a reversed change under
+parallel sessions moving cost onto shared resources.

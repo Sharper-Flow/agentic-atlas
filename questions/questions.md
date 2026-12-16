@@ -222,10 +222,10 @@ Copy this form into the register; replace prompts with supported details.
   Concord cut its implement helper's measured load from 28,726 to 19,068
   tokens, but measured no task outcome, and review restored five weakened
   obligations ([helper load](../experiences/concord-standing-load.md#example-helper-loads-shrink-and-profile-growth-is-bounded)).
-  The [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
-  extends this question to per-role instructions.
   Advance reported byte and line reductions and removed a line guard at the
   owner's request ([instruction budget](../experiences/advance-instruction-budget.md#example-repeated-compression-and-a-removed-line-guard)).
+  The [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#open-questions)
+  extends this question to per-role standing instructions.
 - Evidence needed: matched tasks comparing no file, always-loaded and opt-in
   files while varying how much other documentation is available; count all
   attempts and their cost, and state what qualifies as an accepted result
@@ -552,8 +552,9 @@ Copy this form into the register; replace prompts with supported details.
   Experience did not remove observed complacency
   ([Parasuraman and Manzey](../library/human-supervision/parasuraman-manzey-2010-complacency-and-bias.md#experience-and-ordinary-practice-did-not-eliminate-observed-complacency)).
   None of these studies tests coding-agent approval classes. The
-  [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#where-research-challenges-it)
-  raises this question from the approval-class history.
+  [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#open-questions)
+  leaves this question open, noting that six reserved classes do not guarantee
+  careful review of each prompt.
 - Evidence needed: observed coding-agent decisions under per-action approval,
   policy rules and reserved classes, counting missed and unnecessary
   approvals, review depth and operator time.

@@ -80,6 +80,6 @@ They bound different approval failures but do not measure their trade-off.
 
 The [evolution
 synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
-places these boundaries under the pressure away from approving everything
+places these boundaries under the pressure away from approving everything,
 without losing the checkpoint: the reserved classes were kept, and per-item
 coordinator approval was reversed.

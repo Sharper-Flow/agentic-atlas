@@ -71,7 +71,6 @@ September repair describes a historical interface, not a current guarantee.
 
 The rejected copied IDs support [transporting dispatch-owned evidence identity without model transcription](../lessons/transport-evidence-identity.md#observations-and-explanation). The three original results remained unaccepted, and later acceptance rates are unknown.
 
-The [evolution
-synthesis](../syntheses/what-the-harness-evolution-selected-for.md#best-supported-answer)
-cites the launcher's removal as the one change that gave up mechanical
-attestation rather than strengthening proof.
+The [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#best-supported-answer)
+cites the launcher's removal as a removal that ran the other way: it gave up
+mechanical attestation of which subagent produced a result.

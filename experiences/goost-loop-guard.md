@@ -107,6 +107,6 @@ The confirmation episode, with the later Concord and host approval cases, suppor
 
 The [evolution
 synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
-places the repetition guard under the pressure away from runaway or
-early-stopping loops, and the lost confirmation under the pressure to keep a
-checkpoint.
+places the repetition guard under the pressure away from loops that run away
+or stop early, and the lost confirmation under the pressure away from approving
+everything, without losing the checkpoint.

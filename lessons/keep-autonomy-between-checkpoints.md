@@ -80,5 +80,5 @@ unnecessary approvals, would revise this lesson.
 
 The [evolution
 synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
-cites this note under the pressure away from approving everything without losing
-the checkpoint.
+cites this note under the pressure away from approving everything, without
+losing the checkpoint.
