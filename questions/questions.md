@@ -553,8 +553,9 @@ Copy this form into the register; replace prompts with supported details.
   ([Parasuraman and Manzey](../library/human-supervision/parasuraman-manzey-2010-complacency-and-bias.md#experience-and-ordinary-practice-did-not-eliminate-observed-complacency)).
   None of these studies tests coding-agent approval classes. The
   [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#open-questions)
-  leaves this question open, noting that six reserved classes do not guarantee
-  careful review of each prompt.
+  leaves this question open and
+  [notes](../syntheses/what-the-harness-evolution-selected-for.md#where-research-challenges-it)
+  that six reserved classes do not guarantee careful review of each prompt.
 - Evidence needed: observed coding-agent decisions under per-action approval,
   policy rules and reserved classes, counting missed and unnecessary
   approvals, review depth and operator time.
@@ -573,8 +574,9 @@ Copy this form into the register; replace prompts with supported details.
   ([no compliant path](../library/rae-2018-safety-clutter.md#rules-can-leave-no-compliant-way-to-complete-a-task)).
   These are cases, not a rate. The
   [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#open-questions)
-  also lists it as open, with measurements of recovery after refusals as a
-  revisit trigger.
+  also lists it as open and
+  [names](../syntheses/what-the-harness-evolution-selected-for.md#scope-and-currency)
+  measurements of recovery after refusals as a revisit trigger.
 - Evidence needed: a count of refusals and failed gates in real runs, and of
   how each was recovered: by the documented route, by manual repair or not
   at all.

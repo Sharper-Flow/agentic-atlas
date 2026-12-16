@@ -86,4 +86,4 @@ do not establish equivalent instruction coverage. The citation gate is a case of
 The [evolution
 synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
 reads the specification-citation gate as a reversed attempt to prove "done", and
-the culled surfaces as machinery that needed tending.
+the dead workflow surfaces as machinery that needed tending.

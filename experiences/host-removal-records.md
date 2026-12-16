@@ -78,5 +78,7 @@ that every affected protection was tested.
 
 The [evolution
 synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
-places these records under the pressure away from machinery that needed tending,
-and notes that Concord's retiring clauses share their shape.
+places these records under the pressure away from machinery that needed tending.
+It [notes](../syntheses/what-the-harness-evolution-selected-for.md#what-the-owner-was-finding-out)
+that they share a shape with Concord's rule that a test deletion cite its
+retiring clause, without establishing causation.
