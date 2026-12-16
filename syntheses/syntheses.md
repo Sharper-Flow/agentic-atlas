@@ -10,6 +10,9 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 
 ## Index
 
+- [What changes for users between omp and OpenCode V2?](omp-vs-opencode-v2.md) —
+  [the landscape](../TOPICS.md#the-landscape) and [cost and models](../TOPICS.md#cost-and-models);
+  design differences, enforcement limits and a matched synthetic first-request proxy.
 - [Which parts of specification workflows are worth keeping?](what-to-keep-from-spec-workflows.md) —
   compare staged exercises, production handoffs, and the cost of review.
 - [When should a coding agent clarify requirements?](when-to-clarify.md) —

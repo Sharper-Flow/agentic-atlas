@@ -8,6 +8,7 @@ Terms: [Harness](../concepts/glossary.md#harness) · [Host](../concepts/glossary
 
 ## Choose and examine tooling
 
+- [What changes for users between omp and OpenCode V2?](../syntheses/omp-vs-opencode-v2.md) compares tool placement, editing, compaction, delegation and trust boundaries without ranking the harnesses.
 - [Audit a SWE-bench submission](../library/swe-bench-2026-mini-gemini-run.md#one-instance-joins-submission-patch-and-recorded-verdict) from one agent trace through the predicted patch to the recorded tests.
 - [Public repository survey](../inbox/2026-12-public-repository-landscape.md): what to borrow or test from [peer indexes](../inbox/2026-12-public-repository-landscape.md#priorities-peer-knowledge-collections), [workflows](../inbox/2026-12-public-repository-landscape.md#adjacent-workflow-repositories-and-experience), and [benchmark artifacts](../inbox/2026-12-public-repository-landscape.md#harnesses-traces-and-measurement). Includes uncurated leads and exclusions.
 - [Which parts of specification workflows are worth keeping?](../syntheses/what-to-keep-from-spec-workflows.md) compares exercise results with what teams used and retired.
@@ -35,6 +36,7 @@ Terms: [Harness](../concepts/glossary.md#harness) · [Host](../concepts/glossary
 
 ## What does a harness add to a request?
 
+- [omp and OpenCode V2](../syntheses/omp-vs-opencode-v2.md#size-cost-and-outcomes): a matched synthetic probe compares first-request proxy tokens; initial size does not establish cost per accepted change.
 - [First-request measurements across harnesses](../library/advance/harness/first-requests.md) combine single stub captures with separately constructed requests. The methods are not a controlled comparison; token conversions are estimates, not measured costs or task outcomes.
 - The [restricted-tool omp baseline](../library/advance/harness/baseline.md) and [first-hand case](../experiences/advance-harness-baseline.md) report fewer constructed request characters with four tools in an empty project, not provider tokens or accepted results. The repeated baseline is not an independent reproduction.
 

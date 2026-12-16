@@ -31,6 +31,7 @@ Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per a
 
 ## Context, tools and task setup
 
+- [omp and OpenCode V2](../syntheses/omp-vs-opencode-v2.md#size-cost-and-outcomes): a matched synthetic first-request proxy and a limited whole-harness benchmark do not establish cost per accepted change.
 - [Freehand](../library/the-landscape/zeng-2026-freehand-paper.md#the-45-percent-cost-claim-is-a-ratio-of-setting-means) reports lower list-price benchmark cost against first-party harnesses. Incomplete baseline telemetry, which the authors say understates baseline cost, and the choice of aggregation leave the exact reduction uncertain.
 - [One SWE-bench submission](../library/swe-bench-2026-mini-gemini-run.md#call-averages-depend-on-the-denominator-and-missing-attempts): 39.03 recorded calls per suite item or 44.25 per listed attempt. Neither is a price.
 - [TokenEconomizer](../library/li-2026-tokeneconomizer.md#early-tasks-could-cost-more-than-the-default): savings over a sequence can hide higher initial costs. [Isolated savings did not add up](../library/li-2026-tokeneconomizer.md#the-combined-saving-was-smaller-than-the-sum-of-isolated-savings) to the measured combined saving.
