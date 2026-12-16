@@ -2,17 +2,25 @@
 
 ## Best-supported answer
 
+omp [bundles a language server and debugger](#tools-and-edits). OpenCode V2
+lets a model script calls to eligible tools through Code Mode while keeping
+others directly callable. In both, [blocking a tool call](#permissions-are-not-isolation)
+is different from isolating the process it starts.
+
 In [Atlas's local test](../examples/first-request/README.md#method-and-results),
 OpenCode advertised 12 tools to omp's 11, yet its system message and tool
-definitions took about half as many tokens with the same tokenizer: 4,328
-versus 8,815. That compares the first main request, not all startup traffic.
+definitions were smaller: 4,328 versus 8,815 `o200k_base` proxy tokens.
+That compares the first main request, not all startup traffic.
 It does not tell us which harness produces accepted changes more cheaply.
 
 ## Scope and currency
 
-Checked 2026-12-16 UTC. The probe compares system text plus compact tool
-definitions, separately encoded with `o200k_base`, as a first-request context
-proxy, not provider billing or task outcomes. It used OpenCode 2.5.1 and omp
+**Outcome measure:** independently accepted changes and total cost per accepted
+change on comparable tasks. None of the linked studies measures that outcome.
+[Request size and benchmark passes](#size-cost-and-outcomes) are proxies;
+the design sources describe capabilities.
+
+Checked 2026-12-16 UTC. Atlas tested OpenCode 2.5.1 and omp
 19.4.11; other claims cover omp 19.5.1, 19.6.1 and an earlier documentation
 commit whose release is unknown, as specified below. Revisit
 after a harness release changes tool placement, editing, compaction, delegation
@@ -110,8 +118,9 @@ the survey did not audit every deployment or OpenCode workspace driver.
 
 Atlas's [2026-12-16 matched probe](../examples/first-request/README.md#method-and-results)
 used two fresh sessions per harness, the same local stub and greeting, blank
-projects and default tools. OpenCode sent an additional request before the one
-carrying the greeting. We excluded it. Within each harness, both trials gave
+projects and default tools. OpenCode sent two POSTs. Atlas counted the second,
+which matched the probe's criteria, and did not identify the first.
+Within each harness, both trials gave
 identical messages and tools. The table sums separately encoded system text
 and compact tool JSON, excluding user messages and other request fields:
 
@@ -122,7 +131,7 @@ and compact tool JSON, excluding user messages and other request fields:
 | Tool definitions, proxy tokens | 2,821 | 5,401 |
 | System + tools, proxy tokens | 4,328 | 8,815 |
 
-Of the 4,487-token gap, tool definitions account for 2,580 and system text
+Of the 4,487 proxy tokens separating the requests, tool definitions account for 2,580 and system text
 1,907. The `tiktoken` 0.14.0 `o200k_base` counts are a common proxy, not
 provider usage or billing. The stub requested no tool calls; two matching
 captures do not establish results across projects, models or configurations.

@@ -58,8 +58,11 @@ configurations, and later versions may produce different requests.
 Pre-stage an absolute `INPUTS` directory outside any checkout with the probe as
 `probe.py`, executable `omp` and `opencode` binaries, `pkg/` containing
 `tiktoken==0.14.0` and its dependencies, and `encoding/` containing the cached
-`o200k_base` data. Preload `python:3.13-slim`; no installer or network access is
-needed during the run. Keep inspection output private.
+`o200k_base` data. Install `pkg/` with `pip install --target` for CPython 3.13
+on Linux x86_64, because `tiktoken` ships a compiled extension. Fill `encoding/`
+by loading `o200k_base` once with `TIKTOKEN_CACHE_DIR` set to it. Preload
+`python:3.13-slim`; no installer or network access is needed during the run.
+Keep inspection output private.
 
 ```sh
 docker run --rm --pull never --network none --read-only --user "$(id -u):$(id -g)" \
@@ -76,7 +79,9 @@ with writable `/lab` and `/tmp` tmpfs mounts. The
 [omp release](https://github.com/can1357/oh-my-pi/releases/tag/v19.4.11)
 Linux x64 binary SHA-256 was
 `677e13a5741fbb7b5485799f90e2c5493d3aec9cc22ccb98bd8fe81cdac344e7`;
-the OpenCode binary SHA-256 was
+the installed OpenCode binary matched the executable in the
+[OpenCode 2.5.1 Linux x64 archive](https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-linux-x64.tar.gz)
+byte for byte. Its executable SHA-256 was
 `68a16c6e3c1ee6d1872bfdc8d5f42aeedfed863cfff3fc4a69e895678d9e025b`.
 The image digest was
 `python@sha256:27b7c9d4f13ca20bb1170148f02095d50a5dfce1f7f2dabf5ca273727e43b7ea`.
