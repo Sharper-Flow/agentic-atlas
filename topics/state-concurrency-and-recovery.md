@@ -17,6 +17,7 @@ Terms: [Effect](../concepts/glossary.md#effect) · [Refusal](../concepts/glossar
 - [OpenSpec's archive incident](../library/openspec-2025-archive-overwrite.md#archiving-concurrent-changes-replaced-earlier-scenarios): the commit author reports scenario loss while archiving concurrent changes and describes manual restoration. Current behavior and incident frequency are unknown.
 - First-hand case: [OpenCode host tuning across a major upgrade](../experiences/opencode-host-tuning-across-a-major-upgrade.md).
 - Lesson: [one writer per fact](../lessons/one-writer-per-fact.md).
+- Lesson: [write each handoff from the record, not from the last handoff](../lessons/write-handoffs-from-the-record.md).
 - Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
 - Anti-pattern: [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md).
 - Vendor rationale: [why OpenCode made the shared service the default](../library/opencode-2-0-announcement.md#make-the-shared-service-the-default) and [why the host replays plugin changes](../library/opencode-reloaded.md#rebuild-registries-by-replaying-registered-changes).

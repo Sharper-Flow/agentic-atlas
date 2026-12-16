@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1162" width="1600" height="1162" role="img" aria-labelledby="t d">
 <title id="t">How the Agentic Atlas collection is organized</title>
-<desc id="d">13 research topics organize 292 source records. 34 intake notes feed source records, which contain 824 claims. 27 syntheses compare claims and raise 23 research questions: 19 open, 4 investigating. 53 experience records lead to 14 lessons and 5 anti-patterns. 7 pattern proposals draw on claims and lessons. Each square is one item. Counts show size, not evidence strength.</desc>
+<desc id="d">13 research topics organize 292 source records. 34 intake notes feed source records, which contain 824 claims. 27 syntheses compare claims and raise 23 research questions: 19 open, 4 investigating. 53 experience records lead to 16 lessons and 5 anti-patterns. 7 pattern proposals draw on claims and lessons. Each square is one item. Counts show size, not evidence strength.</desc>
 <style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:white}.n{font-weight:600;font-variant-numeric:tabular-nums}.l{fill-opacity:.72}.k{fill-opacity:.88}</style>
 <rect width="1600" height="1162" fill="black"/>
 <text x="320" y="72" font-size="52" class="n" text-anchor="start">13</text>
@@ -31,9 +31,9 @@
 <text x="40" y="904" font-size="52" class="n" text-anchor="start">53</text>
 <text x="40" y="936" font-size="26" class="l" text-anchor="start">Experience records</text>
 <path fill="white" fill-opacity="1" d="M40 952h8v8h-8zM52 952h8v8h-8zM64 952h8v8h-8zM76 952h8v8h-8zM88 952h8v8h-8zM100 952h8v8h-8zM112 952h8v8h-8zM124 952h8v8h-8zM136 952h8v8h-8zM148 952h8v8h-8zM160 952h8v8h-8zM172 952h8v8h-8zM184 952h8v8h-8zM40 964h8v8h-8zM52 964h8v8h-8zM64 964h8v8h-8zM76 964h8v8h-8zM88 964h8v8h-8zM100 964h8v8h-8zM112 964h8v8h-8zM124 964h8v8h-8zM136 964h8v8h-8zM148 964h8v8h-8zM160 964h8v8h-8zM172 964h8v8h-8zM184 964h8v8h-8zM40 976h8v8h-8zM52 976h8v8h-8zM64 976h8v8h-8zM76 976h8v8h-8zM88 976h8v8h-8zM100 976h8v8h-8zM112 976h8v8h-8zM124 976h8v8h-8zM136 976h8v8h-8zM148 976h8v8h-8zM160 976h8v8h-8zM172 976h8v8h-8zM184 976h8v8h-8zM40 988h8v8h-8zM52 988h8v8h-8zM64 988h8v8h-8zM76 988h8v8h-8zM88 988h8v8h-8zM100 988h8v8h-8zM112 988h8v8h-8zM124 988h8v8h-8zM136 988h8v8h-8zM148 988h8v8h-8zM160 988h8v8h-8zM172 988h8v8h-8zM184 988h8v8h-8zM40 1000h8v8h-8z"/>
-<text x="440" y="904" font-size="52" class="n" text-anchor="start">14</text>
+<text x="440" y="904" font-size="52" class="n" text-anchor="start">16</text>
 <text x="440" y="936" font-size="26" class="l" text-anchor="start">Lessons</text>
-<path fill="white" fill-opacity="1" d="M440 952h8v8h-8zM452 952h8v8h-8zM464 952h8v8h-8zM476 952h8v8h-8zM488 952h8v8h-8zM500 952h8v8h-8zM440 964h8v8h-8zM452 964h8v8h-8zM464 964h8v8h-8zM476 964h8v8h-8zM488 964h8v8h-8zM500 964h8v8h-8zM440 976h8v8h-8zM452 976h8v8h-8z"/>
+<path fill="white" fill-opacity="1" d="M440 952h8v8h-8zM452 952h8v8h-8zM464 952h8v8h-8zM476 952h8v8h-8zM488 952h8v8h-8zM500 952h8v8h-8zM440 964h8v8h-8zM452 964h8v8h-8zM464 964h8v8h-8zM476 964h8v8h-8zM488 964h8v8h-8zM500 964h8v8h-8zM440 976h8v8h-8zM452 976h8v8h-8zM464 976h8v8h-8zM476 976h8v8h-8z"/>
 <text x="740" y="904" font-size="52" class="n" text-anchor="start">7</text>
 <text x="740" y="936" font-size="26" class="l" text-anchor="start">Pattern proposals</text>
 <path fill="white" fill-opacity="1" d="M740 952h8v8h-8zM752 952h8v8h-8zM764 952h8v8h-8zM740 964h8v8h-8zM752 964h8v8h-8zM764 964h8v8h-8zM740 976h8v8h-8z"/>

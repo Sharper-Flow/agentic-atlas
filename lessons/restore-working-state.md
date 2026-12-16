@@ -59,3 +59,6 @@ retrieval cost across bounded designs before drawing a broader conclusion.
 The [evolution
 synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
 cites this note under the pressure toward state outside the chat.
+
+What the writer of a handoff should read is the subject of
+[write each handoff from the record](write-handoffs-from-the-record.md).

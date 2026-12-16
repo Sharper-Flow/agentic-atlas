@@ -140,3 +140,6 @@ address that tension.
 The [evolution
 synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
 cites this note under the pressure away from machinery that needed tending.
+
+Why controls build up before such a review is the subject of
+[controls accumulate](controls-accumulate.md).
