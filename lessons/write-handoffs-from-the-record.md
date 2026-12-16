@@ -53,9 +53,9 @@ it.
   record. KC and Budathoki's prompts present handoff text as "historical
   evidence rather than ground truth"
   ([evidence to verify](../library/kc-budathoki-2026-handoff-debt.md#handoff-text-was-presented-as-evidence-to-verify)).
-- Exception: when the record is too large for the writer to read, the cost of
-  writing from it is unreported. Liu does not measure it, and KC and Budathoki
-  exclude note-generation cost.
+- Unknown cost: neither source reports what it costs the writer to read the
+  record. Liu does not measure it, and KC and Budathoki exclude
+  note-generation cost. For a large record that cost may outweigh the gain.
 
 ## Evidence and confidence
 
@@ -79,8 +79,9 @@ it.
 
 This extends the [constraints synthesis](../syntheses/do-constraints-survive-compaction-and-handoff.md#best-supported-answer),
 which finds that compaction and handoff summaries can lose rules about how to
-behave; in Liu's setting, writing each summary from the previous one caused
-most of the lost learning for two of three models. The
+behave; in Liu's setting, on each model's ten highest-loss worlds, writing
+each summary from the previous one caused most of the lost learning for two of
+three models. The
 [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#where-research-qualifies-it)
 reads Liu as fitting a start-up packet derived from durable records. A
 software-task replication that measures accepted changes and the writer's

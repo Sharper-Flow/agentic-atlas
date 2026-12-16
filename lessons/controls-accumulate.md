@@ -28,8 +28,9 @@ The first-hand cases show removal in bursts; none measures how controls grew
 beforehand:
 
 - Advance removed workflow and verification surfaces in stages from May to
-  August 2026, including 67 test and documentation-infrastructure files and
-  a gate requiring code citations for every specification requirement
+  August 2026, including 67 test and documentation-infrastructure files,
+  among them a gate requiring code citations for every specification
+  requirement
   ([culls](../experiences/advance-mechanism-culls.md#example-dead-workflow-and-verification-surfaces-were-culled)).
 - Advance's author reports cutting 18 instruction, command and agent files
   from 299,764 to 117,711 bytes in March; the main instruction file was cut
@@ -47,8 +48,9 @@ Concord's change author reports that profile generation now refuses
 over-budget Concord-owned instruction load ([helper load](../experiences/concord-standing-load.md#example-helper-loads-shrink-and-profile-growth-is-bounded)).
 No record yet shows whether either prevents regrowth.
 
-A size budget is a control with its own costs. Advance removed its ratcheting
-instruction line guard at the user's request after repeated compression
+A size budget is itself a control, and these records do not show what it
+costs or protects. Advance removed its ratcheting instruction line guard at
+the user's request after repeated compression
 ([line guard](../experiences/advance-instruction-budget.md#example-repeated-compression-and-a-removed-line-guard)),
 and Concord's change author reports that review of the change that set its
 budgets restored five weakened obligations
