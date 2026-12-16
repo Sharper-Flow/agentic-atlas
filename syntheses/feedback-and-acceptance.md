@@ -30,6 +30,11 @@ not how often it occurs in other projects.
   the passing subset changed. Even [revealed gold tests](../library/ahmed-2026-test-overfitting.md#revealed-gold-tests-still-left-regression-failures)
   left some regression failures. A test can help an agent repair a patch
   without proving the repair meets the whole requirement.
+  In [Böckeler's exploratory TDD comparison](../library/verification/bockeler-2026-tdd-in-the-agent-loop.md#agent-only-tdd-showed-no-clear-advantage-in-this-small-comparison),
+  no clear quality or mutation-score advantage emerged across three small
+  tasks; the small, partly reused samples do not establish equivalence.
+  Agents sometimes [skipped or faked a red step](../library/verification/bockeler-2026-tdd-in-the-agent-loop.md#the-agent-sometimes-skipped-or-faked-the-red-step),
+  and a failing test is a defect signal only when its failure cause is checked.
 - **Enforcement:** In [OpenCode 2.4.1](../library/charcoal/opencode-v2-tool-hook.md#a-veto-stopped-the-action-but-not-the-turn),
   denied calls and successful calls both left the CLI with exit code zero.
   Checking the intended effect distinguished them. That experiment did not
@@ -51,6 +56,17 @@ time of a single-call baseline. GPT-5.4 mini passed fewer complete suites on
 the hard tasks despite gaining partial credit. Neither comparison measures
 savings per accepted engineering result. Count all attempts, review and
 repair effort against independently accepted work.
+
+[Ronacher's unattended CPython run](../library/orchestration/ronacher-2026-astra-software-factory.md#one-unattended-factory-run-produced-no-result-its-author-valued)
+ended with no result its author valued. He reports the same code problems in
+regular use of the GPT-6 Astra model, but also faults the single 35-hour
+prompt. His rough API-spend estimate is not a verified bill or complete cost,
+and cost per accepted result is undefined.
+[Pocock's feature case](../library/orchestration/pocock-2026-21000-line-feature.md#a-specification-and-nine-sub-issues-led-to-a-large-integration-result)
+reports a merged, demonstrated feature after specification and decomposition,
+with further QA planned; total costs and acceptance criteria are unknown. These
+different tasks, models (GPT-6 Astra versus Opus 5.5) and workflows do not
+isolate a cause of their different outcomes.
 
 ## Scope and open question
 

@@ -8,6 +8,10 @@ Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per a
 
 ## Delegation and operator effort
 
+- [Ronacher's unattended run](../library/orchestration/ronacher-2026-astra-software-factory.md) estimates API spend but yielded no result its author valued, so cost per accepted result is undefined.
+- [Karpathy's map](../library/the-landscape/karpathy-2026-civilization-map.md) reports runtime and remaining subscription quota, not spend attributable to the run.
+- [Böckeler's TDD comparison](../library/verification/bockeler-2026-tdd-in-the-agent-loop.md) reports higher counted tokens with TDD; dollar cost and accepted results are unknown.
+- [Horthy](../library/intent/horthy-2026-context-engineering.md) advises starting with the strongest model, but reports no cost-per-accepted-result comparison.
 - First-hand case: [delegation cutoff and coordination cost](../experiences/concord-coordination-scope.md#example-delegation-cutoff-replaced-by-scope). One workflow replaced a line-count rule with a scope test. The report does not say how much time, if any, that saved.
 - Lesson: [count operator work](../lessons/count-operator-work.md).
 - Worked proposals: [delegate or work directly](../patterns/delegation.md#worked-decision-two-independent-documentation-repairs) and [compare cost per accepted result](../patterns/cost-per-accepted-result.md#worked-decision-compare-two-repair-workflows).

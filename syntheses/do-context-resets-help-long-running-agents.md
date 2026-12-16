@@ -62,6 +62,9 @@ engineering work per dollar.
   [Anthropic's 2025 post](../library/rajasekaran-2025-effective-context-engineering.md#anthropic-recommends-compaction-external-notes-and-sub-agents-for-long-horizon-work)
   predates them and recommends compaction and external notes without
   measurements.
+- [Horthy's practitioner account](../library/intent/horthy-2026-context-engineering.md#horthy-uses-intentional-compaction-between-development-phases)
+  describes phase documents carried into fresh sessions, without measuring
+  retained constraints or accepted outcomes.
 
 ## Agreement and conflict
 

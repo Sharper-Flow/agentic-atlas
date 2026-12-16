@@ -8,6 +8,8 @@ Terms: [Human supervision](../concepts/glossary.md#human-supervision) · [Concur
 
 ## How many agents can one person follow?
 
+- [Osmani's loop design](../library/orchestration/osmani-2026-practical-loop-engineering.md) varies supervision by task and stopping conditions; his account does not establish a concurrency limit.
+
 - [ParallelPilot](../library/human-supervision/long-parallelpilot.md) examines bundled supervision support in short coding tasks.
 - [Action approval](../library/human-supervision/wu-action-approval.md) reports survey participants' workload and mental demand.
 - [UNAGI](../library/human-supervision/savelieva-unagi.md) reports tracking ratings and objective-dependent scores in short coding blocks; tasks and order confound session-count comparisons.
@@ -23,11 +25,18 @@ Terms: [Human supervision](../concepts/glossary.md#human-supervision) · [Concur
 
 ## How should attention and interruptions be scheduled?
 
+- [Beck's flow essay](../library/human-supervision/beck-2026-human-need-flow.md) proposes measuring turn lengths and waiting-time variation; it does not test those measures.
+
 - [Operator attention scheduling](../library/human-supervision/chien-operator-attention-scheduling.md) compares queue designs in simulated robot rescue, with different trade-offs for missed victims and false positives.
 - [Interruption timing](../library/human-supervision/bailey-iqbal-interruption-timing.md) reports shorter resumption lag at previously identified low-workload boundaries in prescribed tasks, not automatic detection.
 
 ## What does human judgment add or lose?
 
+- [Lesse](../library/verification/lesse-2026-how-anthropic-builds-software.md) reports inspection in a shadowed migration; [Hashimoto](../library/verification/hashimoto-2026-great-engineer-ai-era.md) varies review with available checks and criticality; [Wu and Shihipar](../library/verification/wu-shihipar-2026-claude-code-fireside.md) describe code-owner approval for critical areas. These accounts do not compare review outcomes.
+- [Horthy](../library/intent/horthy-2026-context-engineering.md) recounts an unattended factory experiment whose operators struggled to diagnose a production failure; the retrospective has no controlled baseline.
+- [Ronacher](../library/orchestration/ronacher-2026-astra-software-factory.md) reports one unattended CPython run that produced no result he valued; the account does not isolate the effect of supervision.
+- [Osmani's keynote](../library/human-supervision/osmani-2026-own-the-outer-loop.md) assigns the decision to ship to a person; [his review essay](../library/verification/osmani-2026-the-code-nobody-reads.md) distinguishes that responsibility from reading every line.
+- [Osmani on skill decay](../library/human-supervision/osmani-2026-agentic-skill-decay.md) distinguishes completing work from getting practice; [Willison](../library/human-supervision/willison-2026-talking-postgres.md) uses explainability as a personal readiness check.
 - [Human–AI combinations](../library/human-supervision/vaccaro-human-ai-combinations.md) reviews mixed experiments: combinations beat humans alone on average, but not the better standalone performer.
 - [AutoAnalysis](../library/human-supervision/vaccaro-autoanalysis.md) reports a similar average pattern in a generative-AI corpus; its AI-alone subset may not represent the full corpus.
 - [Cognitive forcing](../library/human-supervision/bucinca-cognitive-forcing.md) reports less agreement with wrong suggestions across forcing conditions in a simulated decision aid, without restoring unaided accuracy on those items.

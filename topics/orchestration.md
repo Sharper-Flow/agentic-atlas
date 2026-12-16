@@ -14,6 +14,10 @@ Terms: [Orchestration](../concepts/glossary.md#orchestration) · [Delegation](..
 
 ## How should work and checks be ordered?
 
+- [Pocock's feature case](../library/orchestration/pocock-2026-21000-line-feature.md) describes specification, sub-issues and review for one merged feature, without a matched comparison.
+- [Ronacher's unattended run](../library/orchestration/ronacher-2026-astra-software-factory.md) let the model choose its workflow and ended with no result its author valued; one run cannot isolate a cause.
+- [Pocock's interview](../library/intent/pocock-2026-pragmatic-engineer-interview.md), [repository history](../library/intent/pocock-2026-skills-repo-h2.md) and [v1.3 release notes](../library/verification/pocock-2026-skills-v1-3.md) describe the spec-to-ticket workflow and when he prefers deterministic dispatch.
+- [Osmani](../library/orchestration/osmani-2026-practical-loop-engineering.md) matches unattended loops to clear stopping conditions; [Amp's team](../library/verification/slack-ball-2026-orbs-and-jellyware.md) describes staged rollout and production feedback.
 - Proposal: [check the combined change](../patterns/check-the-combined-change.md) on the prospective landing state.
 - [Operator attention scheduling](../library/human-supervision/chien-operator-attention-scheduling.md) compares queue designs in simulated robot rescue; missed victims and false positives differed in opposite directions.
 - [Foundation order](../library/charcoal/04-foundation-order.md)
@@ -46,6 +50,8 @@ The [review placement and independence synthesis](../syntheses/review-placement.
 
 ## Should structure be held in code, written by the model, or evolved?
 
+- [Cherny](../library/the-landscape/cherny-2026-building-claude-code.md) describes staged agent workflows; [Ronacher](../library/security-and-trust/ronacher-2026-codemode.md) describes composing harness tools in Code Mode. Neither measures gains from that design.
+
 The [orchestration structure synthesis](../syntheses/orchestration-structure.md) compares these; the [research question](../questions/questions.md#should-the-structure-of-agent-work-be-held-in-code-written-by-the-model-or-evolved) remains open.
 
 - Left to the model: [Freehand](../library/the-landscape/zeng-2026-freehand-paper.md#ablations-vary-multiple-controls-and-do-not-isolate-each-cause) compares model-directed strategy, execution and context with bundled presets; its ablations cannot isolate every mechanism or justify removing host permissions.
@@ -63,6 +69,8 @@ The [orchestration structure synthesis](../syntheses/orchestration-structure.md)
 - Synthesis: [do constraints survive compaction and handoff?](../syntheses/do-constraints-survive-compaction-and-handoff.md)
 
 ## Do parallel teams and periodic restarts beat a single run?
+
+- [Edwards-Alexander](../library/orchestration/edwards-alexander-2026-accidental-blackboard.md) reports agents coordinating via shared work artifacts in one exercise. Lowering push frequency eased CI load but weakened the progress signal.
 
 - [Scaling Discovery Requires Forgetting](../library/tan-2026-scaling-discovery-requires-forgetting.md) compares a single agent, parallel agents and a communicating team with resets at a matched dollar budget; the team led on all four tasks, but no full-budget matched team without resets was run.
 - [Fork-and-Flush](../library/cai-2026-fork-and-flush.md) forks fresh-context branches and continues the best; forking alone helped slightly more than clearing context alone.

@@ -11,6 +11,8 @@ Terms: [Harness](../concepts/glossary.md#harness) · [Host](../concepts/glossary
 - [Audit a SWE-bench submission](../library/swe-bench-2026-mini-gemini-run.md#one-instance-joins-submission-patch-and-recorded-verdict) from one agent trace through the predicted patch to the recorded tests.
 - [Public repository survey](../inbox/2026-12-public-repository-landscape.md): what to borrow or test from [peer indexes](../inbox/2026-12-public-repository-landscape.md#priorities-peer-knowledge-collections), [workflows](../inbox/2026-12-public-repository-landscape.md#adjacent-workflow-repositories-and-experience), and [benchmark artifacts](../inbox/2026-12-public-repository-landscape.md#harnesses-traces-and-measurement). Includes uncurated leads and exclusions.
 - [Which parts of specification workflows are worth keeping?](../syntheses/what-to-keep-from-spec-workflows.md) compares exercise results with what teams used and retired.
+- [Willison](../library/security-and-trust/willison-2026-stateless-mcp.md) reports building tools against stateless MCP; [Ball and Slack](../library/the-landscape/ball-slack-2026-local-dev-env-is-dead.md) describe remote environments and automatic compaction from the vendor's perspective.
+- Karpathy reports a [visual scene](../library/the-landscape/karpathy-2026-visual-world.md) that the model struggled to audit and a [US map](../library/the-landscape/karpathy-2026-civilization-map.md) that omitted some states and territories.
 - [Agent tooling: selection, feedback and exposure cost](../library/charcoal/10-agent-tooling.md)
 - [Charcoal’s tool surface: server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)
@@ -37,6 +39,8 @@ Terms: [Harness](../concepts/glossary.md#harness) · [Host](../concepts/glossary
 - The [restricted-tool omp baseline](../library/advance/harness/baseline.md) and [first-hand case](../experiences/advance-harness-baseline.md) report fewer constructed request characters with four tools in an empty project, not provider tokens or accepted results. The repeated baseline is not an independent reproduction.
 
 ## What do shipped harnesses share, and does it show what works?
+
+- [Cherny](../library/the-landscape/cherny-2026-building-claude-code.md) describes retesting and removing prompt instructions as models change; the interview does not publish comparison data.
 
 Start with the [landscape synthesis](../syntheses/what-does-harness-convergence-show.md) and its [open question](../questions/questions.md#does-convergence-among-production-harnesses-indicate-which-designs-work).
 

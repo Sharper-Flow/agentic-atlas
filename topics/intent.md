@@ -9,6 +9,8 @@ Terms: [Intent](../concepts/glossary.md#intent) · [Brief](../concepts/glossary.
 ## What should a brief communicate?
 
 - [Which parts of specification workflows are worth keeping?](../syntheses/what-to-keep-from-spec-workflows.md) separates agreeing on an outcome from requiring every planning stage.
+- [Horthy](../library/intent/horthy-2026-context-engineering.md) describes research, design and planning phases linked by documents, with human review at design; retention and outcomes were not measured.
+- [Pocock's feature case](../library/orchestration/pocock-2026-21000-line-feature.md) describes a glossary, prototypes and a specification before delegation; it has no unstructured-prompting baseline.
 - [Outcomes, proof and what agents may not ask](../library/charcoal/02-communicating-with-agents.md)
 - [Greenfield context before the first slice](../library/charcoal/03-greenfield-context.md)
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
@@ -22,6 +24,8 @@ Terms: [Intent](../concepts/glossary.md#intent) · [Brief](../concepts/glossary.
 - Concord report: [Binding goals to outcomes](../library/concord/goal-to-outcome-binding.md) separates an objective, its checks and revisable candidates.
 
 ## Who resolves uncertainty?
+
+- [Pocock's interview](../library/intent/pocock-2026-pragmatic-engineer-interview.md) explains why he interviews the operator before writing a spec. [Dated skill changes](../library/intent/pocock-2026-skills-repo-h2.md) show how the interview and its stopping rules evolved.
 
 - [Planning decisions and unanswered questions](../library/charcoal/07-planning-decisions.md)
 - [Elicitation methods and checkable obligations](../library/charcoal/11-elicitation-methods.md)
