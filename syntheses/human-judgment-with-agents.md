@@ -18,10 +18,15 @@ not agent output. [Kahneman and Klein](../library/human-supervision/kahneman-kle
 argue that skilled intuition requires valid cues and an opportunity to learn;
 they do not measure agent supervision.
 
+In a [controlled code review experiment](../library/code-review/tufano-2024-assisted-review.md#median-detection-was-50-with-or-without-upfront-chatgpt-comments),
+professional developers found a median 50% of injected issues both with
+upfront ChatGPT comments and without them. Equal medians do not establish
+equivalence or show how well people supervise agents on larger changes.
+
 ## Scope and currency
 
 Checked 2026-12-15. Evidence spans mixed human–AI experiments, generative AI,
-novice code comprehension, expert debugging of human-written Pascal, a position
+novice code comprehension, assisted code review, expert debugging of human-written Pascal, a position
 article on intuition, prescribed interruption tasks and simulated robots.
 Models, populations and outcomes vary. Revisit for expert evaluations of agent output,
 independent replication or changed models and interfaces. See
@@ -114,6 +119,8 @@ propose conditions rather than measuring that setting.
 
 ## Revisions
 
+- 2026-12-15: Added [assisted review](../library/code-review/tufano-2024-assisted-review.md)
+  to distinguish developer inspection from general human–AI comparisons.
 - 2026-12-15: Added expert debugging and intuition evidence to clarify what
   transfers only by inference and what remains unknown about agent supervision.
 - 2026-12-15: Initial comparison of judgment, assistance and attention evidence.
