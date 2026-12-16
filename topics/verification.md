@@ -26,14 +26,14 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 - Test provenance and exposure: [Investigating Test Overfitting](../library/ahmed-2026-test-overfitting.md), [NL2Repo-Bench](../library/ding-2026-nl2repo-bench.md) and [ExecCritic](../library/tao-2026-execcritic.md).
 - Feedback timing and repair: [Barber’s submission gate](../library/barber-2026-language-server-feedback.md), [Pyrefly’s vendor report](../library/nilsen-2026-pyrefly-feedback.md), [Type-Error Ablation](../library/krishnamurthi-2026-type-error-ablation.md) and [Generative Compilation](../library/mundler-sasahara-2026-generative-compilation.md).
 - [Jain’s Java experiment](../library/jain-2026-harness-cost.md) defines test acceptance separately from the bundled implementation feedback.
-- Practitioner accounts: [Asana found a mistaken assumption shared by spec, code and tests](../library/li-batra-2026-asana-spec-driven.md#a-shared-spec-can-preserve-a-mistaken-design); [one team retained proportionate proof when retiring its pipeline](../library/ocallaghan-2026-retiring-spec-pipelines.md#retiring-the-pipeline-retained-intent-and-evidence). These accounts do not establish general effectiveness.
 - Anthropic's [check guidance](../library/code-review/claude-code-best-practices-review.md#anthropic-recommends-runnable-checks-and-evidence-of-their-results) recommends runnable checks and their evidence; it does not establish specification coverage.
-- Concord's [instruction-effectiveness report](../library/concord/instruction-effectiveness.md#proposed-edits-require-outcome-and-safety-evaluation) proposes paired outcome and safety experiments; its smoke design cannot validate every rule or skill.
 - [Böckeler's exploratory TDD comparison](../library/verification/bockeler-2026-tdd-in-the-agent-loop.md) reports no clear quality advantage on three small tasks, and describes skipped or faked failing-test steps; the comparison does not establish equivalence.
 - [Pocock's feature case](../library/orchestration/pocock-2026-21000-line-feature.md) describes automated review, human comments and a merged feature, with further QA planned and no comparative baseline.
 
 ### What evidence fits the goal and the risk?
 
+- [One team retained proportionate proof when retiring its pipeline](../library/ocallaghan-2026-retiring-spec-pipelines.md#retiring-the-pipeline-retained-intent-and-evidence). This account does not establish general effectiveness.
+- Concord's [instruction-effectiveness report](../library/concord/instruction-effectiveness.md#proposed-edits-require-outcome-and-safety-evaluation) proposes paired outcome and safety experiments; its smoke design cannot validate every rule or skill.
 - Osmani proposes [gates agents can run](../library/verification/osmani-2026-agentic-verification.md), [checks that scale with risk](../library/verification/osmani-2026-agentic-code-quality.md) and [characterization tests for older systems](../library/context/osmani-2026-brownfield-agentic-engineering.md). [Huntley](../library/verification/huntley-2026-loops-of-agony.md) proposes seeking counterexamples before making fixes.
 - Amp describes [reviewing remotely executed work](../library/the-landscape/ball-slack-2026-local-dev-env-is-dead.md) and [using production feedback on a staged change](../library/verification/slack-ball-2026-orbs-and-jellyware.md). Neither account measures defect yield.
 - An Advance [research summary on verification](../library/advance/execution/verification.md) describes buggy test oracles and the limits of generated suites; its external studies were not checked directly by Atlas.
@@ -46,6 +46,7 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 
 ## Which assumptions and constraints can a successful outcome hide?
 
+- [Asana found a mistaken assumption shared by spec, code and tests](../library/li-batra-2026-asana-spec-driven.md#a-shared-spec-can-preserve-a-mistaken-design).
 - [Specification workflows](../syntheses/what-to-keep-from-spec-workflows.md#agreement-and-conflict): distinguish a mistaken premise shared by tests and code from a valid scenario lost during archiving.
 - [ClarifyGPT](../library/intent/mu-2024-clarifygpt.md) uses disagreement among sampled programs as the trigger for asking.
 - [AI Guardrail Survival under Self-Summarization](../library/intent/kwartler-2026-guardrail-survival-self-summarization.md): a presence check on a summary is not a safety check.
@@ -71,6 +72,8 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 - [OpenCode 2.4.1: what a before-tool hook stopped](../library/charcoal/opencode-v2-tool-hook.md)
 - [Charcoal’s source register and verification limits](../library/charcoal/sources.md)
 - An Advance [reading of Concord](../library/advance/harness/concord-review.md#a-reported-durable-state-failure-motivated-a-repository-check) describes a repository check motivated by reported state growth; it does not establish improved outcomes.
+- Anti-pattern: [proving the document instead of the behaviour](../anti-patterns/proving-the-document-instead-of-the-behaviour.md), with first-hand cases of [Advance's citation gate](../experiences/advance-mechanism-culls.md#example-dead-workflow-and-verification-surfaces-were-culled), [Concord's per-decision coverage records](../experiences/concord-subtraction-wave.md#example-planning-copies-and-per-decision-proof-ledgers-retire) and [host effects that were deployed but not live](../experiences/host-unverified-effects.md).
+- [Safety clutter](../library/rae-2018-safety-clutter.md) describes visible safety activity standing in for operational safety.
 
 ### How do you interpret a tool response or exit code?
 
@@ -80,12 +83,12 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 - Check symptoms: [apparent success](../patterns/agent-pitfalls.md#check-apparent-success-does-not-establish-a-pass) and [real evidence rejected as missing](../patterns/agent-pitfalls.md#handoff-real-evidence-is-rejected-as-missing). The [check-label anti-pattern](../anti-patterns/treating-a-check-label-as-sufficient-proof.md) compares the risks.
 - Proposal: [diagnose repeated agent mistakes](../patterns/agent-pitfalls.md#diagnose-repeated-agent-mistakes), including grader errors.
 - Practitioner guidance: [CLI output streams](../library/cli-interface-guidelines.md#cli-guidelines-recommend-a-parser-and-separated-output-streams), [exit codes](../library/cli-interface-guidelines.md#cli-guidelines-recommend-success-and-failure-exit-codes) and [noninteractive input](../library/cli-interface-guidelines.md#cli-guidelines-recommend-noninteractive-input-behavior). These recommendations are not universal command contracts.
+- Capability-design proposals: [choosing a CLI tool](../patterns/capability-design.md#cli-tool) and [choosing an MCP tool](../patterns/capability-design.md#mcp-tool).
 
 ### When can harness metrics mislead?
 
 - [Continual harness evolution](../library/orchestration/zhao-2026-continual-harness-evolution.md#adding-one-evolved-submission-check-to-the-best-harness-dropped-its-score-from-96-to-0) found that one submission check evolved for test generation dropped a code-repair harness from 96% to 0%.
 - An agent evolving its own harness predicted which tasks an edit would fix far better than which it would break ([AHE](../library/orchestration/lin-2026-agentic-harness-engineering.md#the-evolving-agent-could-predict-what-an-edit-would-fix-far-better-than-what-it-would-break), regression precision 11.8%). A written rule against finishing on an empty diff did not stop early exits, while a code check did ([Shah and Kathrotia](../library/orchestration/shah-2026-harnesses-that-improve-themselves.md#a-prompt-rule-against-empty-exits-did-not-stop-them-a-code-check-did), 20 tasks per set).
-- Capability-design proposals: [choosing a CLI tool](../patterns/capability-design.md#cli-tool) and [choosing an MCP tool](../patterns/capability-design.md#mcp-tool).
 - An Advance [context-file review](../library/advance/briefs/context-files.md) reports underpowered correctness comparisons; no significant difference does not establish equivalence.
 - An Advance [retrieval survey](../library/advance/briefs/retrieval-errors.md) distinguishes retrieval recall from downstream correctness; the reported association is benchmark-specific and correlational.
 - A [source-verification review](../library/advance/briefs/source-verification.md) finds incompatible evidence-grade scales; its common-rubric regrading was not performed.
@@ -93,8 +96,6 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 - A [result-synthesis brief](../library/advance/briefs/result-synthesis.md) summarizes synthetic evidence that similar text does not identify independent sources. Reliable provenance remains open.
 - A [decision-controller survey](../library/advance/briefs/controller-cost.md) reports higher cost without a pass-rate gain in one benchmark; accepted engineering outcomes were not measured.
 - A [budget survey](../library/advance/briefs/budgets-and-stopping.md) describes thresholds that may overshoot and stopping costs that depend on serving conditions; the reported systems were not run by the brief's author.
-- Anti-pattern: [proving the document instead of the behaviour](../anti-patterns/proving-the-document-instead-of-the-behaviour.md), with first-hand cases of [Advance's citation gate](../experiences/advance-mechanism-culls.md#example-dead-workflow-and-verification-surfaces-were-culled), [Concord's per-decision coverage records](../experiences/concord-subtraction-wave.md#example-planning-copies-and-per-decision-proof-ledgers-retire) and [host effects that were deployed but not live](../experiences/host-unverified-effects.md).
-- [Safety clutter](../library/rae-2018-safety-clutter.md) describes visible safety activity standing in for operational safety.
 
 ## What does evidence say about review size and timing?
 
