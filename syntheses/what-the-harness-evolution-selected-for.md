@@ -18,13 +18,15 @@ that an agent searches or edits automatically are compared in the
 
 ## Best-supported answer
 
-Across the generations, changes that survived made the operator's checking
-cheaper and removed machinery that needed tending. Changes that produced
-unverified claims of completion or a second copy of authority were removed.
+Across the generations, surviving changes aimed to make the operator's checking
+cheaper and removed machinery that needed tending; the cases do not measure
+checking cost. Changes that produced unverified claims of completion or a
+second copy of authority were removed.
 
 1. **Proof moved from documents to behaviour.** Checks that a document was
    cited, hashed or registered were removed after they cost upkeep without
-   proving behaviour. Surviving checks bind proof to what ran. One removal
+   proving behaviour. Remaining proof requirements aim to bind evidence to
+   what ran; the records do not establish that every check does so. One removal
    ran the other way: retiring Concord's worker launcher gave up mechanical
    attestation of which subagent produced a result
    ([report identity](../experiences/concord-report-identity.md#uncertainty-and-follow-up)).
@@ -43,7 +45,7 @@ unverified claims of completion or a second copy of authority were removed.
 Research supports parts of this direction and qualifies others. In
 simulated tasks, constantly reliable automation reduced failure detection, and
 repeated dialogs reduced responses to a changed instruction. In one benchmark,
-handing over context cut a successor agent's rediscovery work. In safety
+handing over context cut successor agent events and prompt tokens. In safety
 organizations, controls accumulated; the authors attribute this to adding
 them being easier than removing them. None of these settings is multi-session
 software work. The research does not show that agents can settle their own
@@ -53,6 +55,9 @@ rubber-stamped.
 ## Scope and currency
 
 - Last checked: 2026-12-15 UTC.
+- Outcome measure: accepted results, operator checking time and defects
+  prevented across harness changes. No linked case measures these outcomes;
+  mechanism survival and prompt size are proxies.
 - Evidence: Goost commits; Advance commits, issues and pull requests; Concord
   decisions, instructions, commits and pull requests; cleared summaries of the
   owner's private host records; and six research records added in this pass.
@@ -130,7 +135,7 @@ the time.
 
 ### Where research confirms the direction
 
-- **Proof bound to behaviour.** Rae et al. report that visible safety activity
+- **Proof bound to behaviour.** Rae et al. argue that visible safety activity
   can stand in for operational safety and produce compliance on paper
   ([visible activity](../library/rae-2018-safety-clutter.md#visible-safety-activity-can-displace-evidence-of-operational-safety)).
   That matches the removal of document-proof checks in pressure 1.
@@ -142,10 +147,13 @@ the time.
   That fits Concord's derived boot packet and advisory summaries.
 - **Summaries are not authority.** The
   [constraints synthesis](do-constraints-survive-compaction-and-handoff.md#best-supported-answer)
-  finds that compaction and handoff summaries lose behavioural rules, in
-  three studies more readily than the facts kept beside them. That supports
-  Concord's rule that summaries are advisory, though the realistic studies
-  show the loss more clearly than the resulting violations.
+  finds that compaction and handoff summaries lose behavioural rules. Two
+  studies found rules lost more readily than adjacent requirements or facts;
+  a third found a formatting prohibition followed less often than a
+  requirement, without measuring retention. One compaction comparison found
+  rules outlasted mostly numerical facts. This supports Concord's rule that
+  summaries are advisory, though realistic studies show the loss more clearly
+  than the resulting violations.
 - **Smaller context is not cheaper.** The
   [cost synthesis](what-drives-agent-run-cost-and-which-levers-lower-it.md#best-supported-answer)
   reports billed runs in which prompt-cache traffic was about 80% of the
@@ -177,8 +185,9 @@ the time.
   ([overreach](../library/human-supervision/yan-2026-permission-policies.md#user-authored-policies-blocked-less-simulated-overreach),
   [time](../library/human-supervision/yan-2026-permission-policies.md#fewer-prompts-did-not-reliably-reduce-total-intervention-time)).
 - **Bounded notes are smaller, not more successful.** In KC and Budathoki's
-  main comparison, raw traces solved more tasks than notes, while notes had a
-  much smaller initial prompt; initial prompt size is not full takeover cost
+  main comparison, raw traces passed held-out tests on more tasks than notes,
+  while notes had a much smaller initial prompt; initial prompt size is not
+  full takeover cost
   ([raw traces](../library/kc-budathoki-2026-handoff-debt.md#raw-traces-solved-more-than-notes-in-the-main-aggregate-comparison)).
   In Liu's synthetic text worlds, a chain of short notes learned less than one
   agent with its whole history, mostly because each note was written from the
@@ -233,6 +242,7 @@ the time.
 
 ## Revisions
 
+- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: First version, from the second retrospective pass and six new
   research records.
 - 2026-12-15: review. Compared the pressures with the constraints, cost and

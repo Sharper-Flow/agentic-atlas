@@ -7,7 +7,7 @@ statistically significant after correction for multiple comparisons
 ([Zhang et al., experiment 4a](../library/zhang-2026-agent-rules.md#removing-one-negative-rule-lowered-the-observed-pass-rate)),
 so the evidence does not establish that prohibitions generally outperform
 positive instructions. Always-loaded files did not significantly
-improve success in the main benchmark comparison
+improve benchmark test pass rates in the main comparison
 ([Gloaguen et al.](../library/gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison)).
 An instruction available to a model is not necessarily followed
 ([Camassa and Shiller](../library/camassa-2026-instruction-induction-conflict.md#every-model-tested-shifted-toward-the-contrary-pattern-in-at-least-some-conditions-at-different-points)).
@@ -15,6 +15,9 @@ An instruction available to a model is not necessarily followed
 ## Scope and currency
 
 - Last checked: 2026-12-15, against the linked Atlas records.
+- Outcome measure: independently accepted work per unit cost under agent rules.
+  No linked study measures that outcome; test passes, tool calls and tokens
+  are proxies.
 - Scope: screened Python benchmark tasks, whole context files, synthetic
   clarification and hardcoded chat. These are different evaluation targets.
 - Revisit for other models, tasks, loading policies, longer agent trajectories
@@ -39,11 +42,11 @@ different questions within one study.
 Whole-file comparisons ask a different question. The
 [repository-context synthesis](do-repository-context-files-help-coding-agents.md#agreement-and-conflict)
 reports that Gloaguen et al. found no significant main-experiment
-[success gain](../library/gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison)
+[benchmark test-pass gain](../library/gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison)
 over no file while
 [inference cost per instance rose](../library/gloaguen-2026-evaluating-agents-md.md#context-files-raised-inference-cost-per-instance),
 with Claude Code, Codex and Qwen Code agents. Generated files
-[improved average success](../library/gloaguen-2026-evaluating-agents-md.md#generated-files-improved-success-when-other-documentation-was-removed)
+[improved average benchmark test-pass rate](../library/gloaguen-2026-evaluating-agents-md.md#generated-files-improved-success-when-other-documentation-was-removed)
 in a subset when other documentation was removed. Meta
 [reported fewer tool calls and tokens](../library/ganeriwal-2026-meta-precomputed-context-files.md#meta-reports-about-40-fewer-tool-calls-and-tokens-on-six-tasks)
 on six tasks with an unnamed model but no success counts. The
@@ -82,3 +85,7 @@ presence alone.
 ## Open question
 
 [Which repository rules improve accepted work?](../questions/questions.md#which-repository-agent-rules-improve-accepted-work)
+
+## Revisions
+
+- 2026-12-15: named the outcome measure and qualified proxy results.

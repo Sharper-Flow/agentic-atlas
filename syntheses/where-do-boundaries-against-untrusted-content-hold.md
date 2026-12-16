@@ -25,8 +25,8 @@ own branches, and data passed inside instruction text to another agent is
 read as trusted
 ([branch steering](../library/security-and-trust/foerster-2026-camel-computer-use.md#untrusted-data-steered-execution-among-planned-branches);
 [boundary laundering](../library/security-and-trust/peters-gill-2026-multi-camel.md#individually-secured-agents-were-still-hijacked-at-an-agent-boundary)).
-They also cost task success: CaMeL lost about 3 to 32 points of benign
-AgentDojo utility, depending on the model
+They also cost benchmark task success: CaMeL lost about 3 to 32 points of
+benign AgentDojo utility, depending on the model
 ([CaMeL utility](../library/security-and-trust/debenedetti-2025-camel.md#overall-utility-cost-under-camel-ranged-from-3-to-32-points-by-model)).
 
 A second boundary is the one between an agent and its own checks. Three
@@ -43,6 +43,9 @@ baseline hacking, a reporting tool plus a written policy cut hacking from
 ## Scope and currency
 
 - Last checked: 2026-12-15.
+- Outcome measure: violations prevented while legitimate tasks succeed.
+  AgentDojo's automated attack and task checks measure benchmark outcomes;
+  fixed attack results are proxies for protection against adaptive attacks.
 - Version and scope: tool-calling agents on AgentDojo, MultiAgentDojo and
   AssetOpsBench; computer-use agents on OSWorld; contest-programming agents
   (Codex, Claude Code, Gemini CLI and Inspect-run models) on LiveCodeBench
@@ -117,3 +120,4 @@ baseline hacking, a reporting tool plus a written policy cut hacking from
 
 - 2026-12-15: created from the
   [security and trust batch 1](../inbox/2026-12-security-and-trust-batch-1.md).
+- 2026-12-15: named the outcome measure and qualified proxy results.

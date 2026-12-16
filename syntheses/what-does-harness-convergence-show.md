@@ -29,6 +29,10 @@ tests at the commit read
 ## Scope and currency
 
 - Last checked: 2026-12-15.
+- Outcome measure: Accepted changes and total cost judge whether convergent
+  harness designs work. Cursor reports one merge; Freehand reports benchmark
+  scores and costs, and the code study reports design presence, not comparative
+  accepted engineering outcomes.
 - Version and scope: eleven harnesses at July 2026 pins; Cursor's January
   2026 internal runs and two outside checks of their browser; Gas Town at a
   November 2026 commit; Freehand's December 2026 benchmark paper and preview release.
@@ -83,5 +87,6 @@ tests at the commit read
 
 ## Revisions
 
+- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: created from [the landscape batch 1](../inbox/2026-12-the-landscape-batch-1.md).
 - 2026-12-15: added [Freehand](../inbox/2026-12-freehand.md), a benchmark comparison rather than a source-only audit.

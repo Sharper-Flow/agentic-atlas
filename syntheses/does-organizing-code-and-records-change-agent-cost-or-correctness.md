@@ -7,8 +7,9 @@ tokens or dollars spent.
 ## Best-supported answer
 
 In the three studies that held content or behaviour fixed and measured an
-agent or pipeline end to end, organization changed cost more reliably than
-correctness, but not always in the same direction. Cleaner code left one
+agent or pipeline end to end, organization changed token use or billed cost
+more reliably than measured task scores, but not always in the same direction.
+Cleaner code left one
 agent's pass rate unchanged and cut pooled input tokens by 7.1%, with mixed
 per-task results
 ([Trivedi and Schmitt](../library/trivedi-2026-code-cleanliness-coding-agents.md#cleaner-code-did-not-change-the-pass-rate)).
@@ -17,7 +18,8 @@ across access conditions at non-inferior overall quality, with a small loss
 in correctness and completeness
 ([Cochran](../library/cochran-2026-progressive-disclosure-wiki.md#summaries-and-a-retrieval-tool-cut-answer-cost-in-every-access-condition)).
 Generated per-function documentation went the other way: it raised
-localization tokens and improved resolved issues in a fixed repair pipeline
+localization tokens and increased benchmark-test-passing issues in a fixed
+repair pipeline
 ([Pan et al.](../library/pan-2026-reporepair.md#removing-generated-documentation-lowered-localization-and-repair-most-on-javascript-and-typescript)).
 In single model calls, descriptive names carried much of what models
 reported as the intent of intent-rich classes, though not of competitive code
@@ -34,6 +36,9 @@ No study here measures cost per accepted change.
 ## Scope and currency
 
 - Last checked: 2026-12-15.
+- Outcome measure: total cost per accepted result without losing correctness.
+  Cochran measures billed cost and graded answer quality; Trivedi's tokens
+  and Pan's test-passing issues are proxies, not accepted changes per cost.
 - Version and scope: Claude Code with Claude Sonnet 4.6 on six Java and
   Python repository pairs; claude-opus-4-8 answering questions over one
   709-page wiki; a fixed pipeline with DeepSeek-V3 documentation and Claude 4
@@ -62,8 +67,9 @@ No study here measures cost per accepted change.
   completeness, and not established when the catalog was preloaded. RepoRepair:
   resolved issues 192 against 136 of 517 and 137 against 111 of 300 with and
   without documentation; on Multimodal the no-documentation arm also lost
-  function-level localization. So two studies found little change in correctness
-  and one found a large gain. They differ in what was changed (code structure,
+  function-level localization. So two studies found little change in their
+  measured scores and one found a large gain in benchmark-test-passing issues.
+  They differ in what was changed (code structure,
   access path, added documentation), in who navigates (an agent or a fixed
   pipeline) and in the acceptance test, so this is a difference of scope, not
   a contradiction.
@@ -116,6 +122,7 @@ Related: [repository context files](../questions/questions.md#when-do-repository
 
 ## Revisions
 
+- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: created from the first Information organization batch.
 - 2026-12-15: added Fu et al. as adjacent changed-content evidence, not a fixed-content comparison.
 - 2026-12-15: self-review corrected RepoRepair's documentation cost, which

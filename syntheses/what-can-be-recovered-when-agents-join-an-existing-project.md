@@ -33,6 +33,10 @@ for agents.
 ## Scope and currency
 
 - Last checked: 2026-12-15.
+- Outcome measure: Accurate, complete recovery and accepted changes per owner
+  effort judge adoption. UCRBench measures use-case matches against a reference;
+  extracted rule counts and owner-file presence are proxies, and no source
+  compares accepted changes or owner effort across adoption orders.
 - Version and scope: public GitHub repositories (two samples, Feb 2026 and
   Oct 2024 cutoffs); nine Java projects with GPT-5, GPT-5 mini and DeepSeek-V3.2; one
   anonymized enterprise Java programme; Google's internal static analysis
@@ -58,10 +62,9 @@ for agents.
 
 ## Agreement and conflict
 
-- Recovery: UCRBench and Agrawal et al. agree that recovered behavior is
-  incomplete, in different units (use cases against a hand-built reference;
-  rules corroborated by defect triage) and settings; they are not directly
-  comparable. Agrawal et al. report no omission rate at all.
+- Recovery: UCRBench reports unmatched use cases against a hand-built
+  reference; Agrawal et al. report rules corroborated by defect triage.
+  The settings and units differ, and Agrawal et al. report no omission rate.
 - Ownership: CODEOWNERS presence, coverage and participation point to a
   weak signal of decision rights. The same study qualifies this: after
   adoption, designated owners did more decision work per pull request, a
@@ -89,4 +92,5 @@ for agents.
 
 ## Revisions
 
+- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: created from [adoption batch 1](../inbox/2026-12-adoption-batch-1.md).

@@ -11,6 +11,10 @@ work. The evidence supports neither requiring every stage nor removing them all.
 
 ## Scope and currency
 
+- Outcome measure: accepted changes that meet agreed requirements, including
+  review effort and cost. No linked source measures that trade-off; exercise
+  test passes and workflow uptake are proxies.
+
 Checked 2026-12-15 for [intent](../TOPICS.md#intent),
 [verification](../TOPICS.md#verification), and [the landscape](../TOPICS.md#the-landscape).
 The sources cover Python exercises with Spec Kit-style stages, internal
@@ -67,3 +71,4 @@ to remove them. None of these sources measures that trade-off.
 
 - 2026-12-15: Compared the [public workflow reports](../inbox/2026-12-public-repository-landscape.md#adjacent-workflow-repositories-and-experience)
   with the existing matched exercise study.
+- 2026-12-15: named the outcome measure and qualified proxy results.

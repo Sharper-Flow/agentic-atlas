@@ -9,21 +9,30 @@ Those are three different claims. The studies below use different tasks,
 models and definitions of a pass. They show that each failure can occur,
 not how often it occurs in other projects.
 
+## Scope and currency
+
+- Outcome measure: defects repaired and requirements independently met.
+  The linked studies measure test and diagnostic results under differing
+  criteria; passing a check is a proxy for meeting the full requirement.
+
 ## What changed with feedback
 
 - **Delivery:** In one [practitioner experiment](../library/barber-2026-language-server-feedback.md#a-submission-gate-caught-defects-that-edit-triggered-feedback-missed),
-  11 of 12 bad completions passed without a check or with edit-triggered
-  diagnostics, versus 1 of 12 with a submission gate. The edit trigger rarely
-  fired. A [seeded type-error study](../library/krishnamurthi-2026-type-error-ablation.md#richer-diagnostics-improved-aggregate-repair-in-a-seeded-corpus)
-  found better repair with richer diagnostics, while a [vendor report](../library/nilsen-2026-pyrefly-feedback.md#type-coverage-and-feedback-delivery-affected-the-reported-agent-behavior)
+  11 of 12 seeded bad completions were accepted by the workflow without a check
+  or with edit-triggered diagnostics, versus 1 of 12 with a submission gate.
+  The edit trigger rarely fired. A [seeded type-error study](../library/krishnamurthi-2026-type-error-ablation.md#richer-diagnostics-improved-aggregate-repair-in-a-seeded-corpus)
+  found more test-passing repairs with richer diagnostics, while a
+  [vendor report](../library/nilsen-2026-pyrefly-feedback.md#type-coverage-and-feedback-delivery-affected-the-reported-agent-behavior)
   described distraction in repositories with little type coverage. Earlier
   [compiler feedback](../library/mundler-sasahara-2026-generative-compilation.md#earlier-compiler-feedback-did-not-improve-every-model-task-result)
-  reduced errors on average but did not consistently improve functional scores.
+  reduced compiler errors on average but did not consistently improve
+  functional scores.
 - **Correctness:** [Revealing upstream tests](../library/ding-2026-nl2repo-bench.md#exposing-upstream-tests-improved-the-exposed-suite-score)
   improved one model’s score on the same suite it saw during generation.
   In [ExecCritic](../library/tao-2026-execcritic.md#generated-test-source-changed-the-fixed-repair-agents-result),
-  tests from a stronger model helped a fixed repair agent and tests from the
-  smaller model hurt it, compared with the no-test baseline.
+  tests from a stronger model raised a fixed repair agent's official
+  test-based resolved rate and tests from the smaller model lowered it,
+  compared with the no-test baseline.
   In TDD-bench Verified, [some patches that passed generated tests](../library/ahmed-2026-test-overfitting.md#generated-test-passes-included-hidden-test-failures)
   failed hidden gold or regression tests. Such failures accounted for a
   larger share of generated-test passes after refinement in both models;
@@ -31,8 +40,9 @@ not how often it occurs in other projects.
   left some regression failures. A test can help an agent repair a patch
   without proving the repair meets the whole requirement.
   In [Böckeler's exploratory TDD comparison](../library/verification/bockeler-2026-tdd-in-the-agent-loop.md#agent-only-tdd-showed-no-clear-advantage-in-this-small-comparison),
-  no clear quality or mutation-score advantage emerged across three small
-  tasks; the small, partly reused samples do not establish equivalence.
+  no clear model-judged quality or mutation-score advantage emerged across
+  three small tasks; the small, partly reused samples do not establish
+  equivalence.
   Agents sometimes [skipped or faked a red step](../library/verification/bockeler-2026-tdd-in-the-agent-loop.md#the-agent-sometimes-skipped-or-faked-the-red-step),
   and a failing test is a defect signal only when its failure cause is checked.
 - **Enforcement:** In [OpenCode 2.4.1](../library/charcoal/opencode-v2-tool-hook.md#a-veto-stopped-the-action-but-not-the-turn),
@@ -44,10 +54,10 @@ not how often it occurs in other projects.
 ## Count accepted outcomes, not just passing checks
 
 [Jain’s Java experiment](../library/jain-2026-harness-cost.md#a-bundled-harness-improved-observed-luna-acceptance-but-not-sol-acceptance)
-reports 3/10 to 10/10 accepted runs for a cost-optimized model; a frontier
+reports 3/10 to 10/10 test-accepted runs for a cost-optimized model; a frontier
 model scored 10/10 with or without the [harness](../concepts/glossary.md#harness). Contracts, examples and
 feedback changed together. Acceptance required startup and all 178 external
-tests. Jain’s [estimated API cost per attempt](../library/jain-2026-harness-cost.md#per-attempt-estimates-rose-with-the-harness)
+tests, not human review or merge. Jain’s [estimated API cost per attempt](../library/jain-2026-harness-cost.md#per-attempt-estimates-rose-with-the-harness)
 excludes the work to build, review and maintain the harness.
 
 In [Sacouto et al.’s exercise benchmark](../library/sacouto-2026-spec-driven-coding.md#staged-specifications-improved-average-exercise-scores-at-substantial-resource-cost),
@@ -82,3 +92,7 @@ Charcoal’s own check depth. Reading either account is not reproduction.
 remains open. Revisit with matched tasks, versions and budgets that vary test
 ownership separately from feedback timing, measure hidden defects and include
 human review costs.
+
+## Revisions
+
+- 2026-12-15: named the outcome measure and qualified proxy results.

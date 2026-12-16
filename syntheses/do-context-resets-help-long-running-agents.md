@@ -10,8 +10,8 @@ Strategies that combined fresh contexts with team communication or branching
 improved average scores on most of the graded tasks studied
 ([Tan et al.](../library/tan-2026-scaling-discovery-requires-forgetting.md#a-team-with-forgetting-had-the-best-mean-on-all-four-tasks-the-comparison-bundles-communication-with-resets);
 [Cai et al.](../library/cai-2026-fork-and-flush.md#fork-and-flush-beat-single-runs-and-best-of-4-at-a-matched-budget)).
-More narrowly, clearing context alone improved the average score in Cai's
-11-task comparison
+More narrowly, clearing context alone raised the min–max normalized mean score
+in Cai's 11-task comparison
 ([flush only](../library/cai-2026-fork-and-flush.md#clearing-context-alone-beat-single-runs-on-average-but-not-on-every-task)),
 and restarting from the same plateaued state improved average gains in Tan's
 AHC014 experiment
@@ -22,6 +22,9 @@ engineering work per dollar.
 ## Scope and currency
 
 - Last checked: 2026-12-15.
+- Outcome measure: human-accepted engineering work per dollar. Cai and Tan
+  report automatically graded task scores at stated budgets, not accepted
+  engineering work; no linked evidence measures that outcome.
 - Version and scope: Tan et al. use the Pi harness with DeepSeek V4.1 Flash on
   four tasks with three replicates; Cai et al. use GitHub Copilot CLI v1.0.73
   with GPT-5.6-terra and GPT-5.5 on 13 tasks. Both use automatic graders.
@@ -72,8 +75,9 @@ engineering work per dollar.
   Tan et al. compare means of task scores (for example AHC014, the mean of 30
   test cases) with a dollar budget; Cai et al. compare a min–max normalized
   mean across tasks with a credit budget.
-- Reset-focused tests: Cai et al.'s flush only scored 0.55 against 0.45 for single runs
-  on average, against 0.71 for the full method; forking alone scored 0.57.
+- Reset-focused tests: Cai et al.'s flush only scored a min–max normalized mean
+  of 0.55 against 0.45 for single runs, against 0.71 for the full method;
+  forking alone scored 0.57.
   Tan et al.'s same-state test favoured forgetting in every arm (team +9.2%
   against +1.4%), with forgetting spending less over the same 30 proposals.
   The controls differ: Cai clears chat and matches credits; Tan also discards
@@ -119,6 +123,7 @@ alongside the workspace, notes and best result.
 
 ## Revisions
 
+- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: created from Context batch 2.
 - 2026-12-15: revised after review. Separated combined strategies from
   reset-only tests; corrected Tan et al.'s comparison (the team with

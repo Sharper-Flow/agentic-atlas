@@ -44,6 +44,11 @@ unknown. Revisit with primary-source checks, a new model or harness, or matched
 end-to-end results. The [architecture case](../experiences/advance-architecture-design.md#context-and-evidence)
 documents the pilot boundary and outcome uncertainty.
 
+- Outcome measure: total cost per accepted change and faults caught by
+  independent checking. The seeded-fault study measures detected faults in
+  small services; the construction probe counts request characters, not cost
+  per accepted change, which no linked evidence measures.
+
 ## Sources, dependencies and competing evidence
 
 The [feedback and acceptance synthesis](feedback-and-acceptance.md) separates
@@ -101,11 +106,16 @@ they establish no net cost comparison.
 **Plans and delegation.** The [dynamic orchestration survey](../library/advance/execution/dynamic-orchestration.md#executing-and-choosing-a-plan-are-different-problems)
 reports that a deterministic executor raised success on declared plans in
 benchmark settings, partly by spending more execution budget, while models'
-own choice of planning mode was no better than a task-blind default. Per-query
-generated workflows beat fixed ones at higher cost (about $35 against $15, and
-$271 against $25); with a small model, a fixed workflow won (65.4% against
-51.0%). These results do not contradict each other: executing a route and
-choosing one are different problems.
+own choice of planning mode was no better than a task-blind default. On mixed
+benchmark queries, per-query generated workflows scored higher than ADAS,
+which also searches workflows, at higher reported cost (about $35 against $15,
+and $271 against $25). With a small model, AFlow's fixed workflow scored 65.4%
+against 51.0% for per-query generation. The
+[primary study record](../library/orchestration/cheng-2026-oopmas.md#per-query-generated-workflows-scored-higher-than-fixed-per-benchmark-workflows-on-mixed-queries-at-higher-cost)
+does not describe a held-out split, and its AFlow results are not reconciled
+across the model comparison and main table. These benchmark scores do not
+measure accepted engineering changes. Executing a route and choosing one are
+different problems.
 Two further reports qualify delegation as a default. The
 [budget survey](../library/advance/briefs/budgets-and-stopping.md#equal-budget-comparisons-did-not-favor-adding-agents)
 relays Tran and Kiela's finding that single agents matched or beat
@@ -145,11 +155,15 @@ services. The builder's tests detected 85.1%, a same-model two-phase verifier
 95.4%, and the same verifier on the other provider's model 85.1%. Only 12
 faults were informative. Advance's two accounts place the effect differently:
 the first report in one service, the later note in one third-party service
-plus the authors' own, with none for the Loans service. They also describe the
-harness bug differently: it affected 282 of 323 invalid tests, or invalidated
-282 of 323 tests. On raw evidence the release gate blocked a correct program
+plus the authors' own, with none for the Loans service. A
+[primary-source read](../library/verification/sion-2026-who-verifies-the-builder.md#a-fresh-context-verifier-detected-more-seeded-faults-than-the-builders-own-tests)
+supports the later account. The reports also describe the harness bug
+differently; the primary-source read says it affected 282 of the 323 tests
+counted as invalid, not 282 of all 323 verifier tests. On raw evidence the
+release gate blocked a correct program
 in 14 of 15 two-phase verifier units, against none for builder-only checking,
-so a fresh-context checker can over-reject; false blocks need measuring
+mostly because of the harness defect. A fresh-context checker can over-reject;
+false blocks need measuring
 alongside detection
 ([correction note](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/gap-closure-round8/R8-E-full-text-reads-and-transfer-screen.md#L58-L62)).
 The [model-judge survey](../library/advance/briefs/decision-ready-evidence.md#a-richer-judging-prompt-can-move-false-rejection-in-the-wrong-direction)
@@ -247,6 +261,7 @@ and [verification question](../questions/questions.md#how-are-results-independen
 
 ## Revisions
 
+- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: Compared the repository-context and review-placement syntheses
   with the request-size probe, Xiang's same- and cross-model results, and
   Advance's corrected provider-verifier account; retained their differing

@@ -19,8 +19,8 @@ argue that skilled intuition requires valid cues and an opportunity to learn;
 they do not measure agent supervision.
 
 In a [controlled code review experiment](../library/code-review/tufano-2024-assisted-review.md#median-detection-was-50-with-or-without-upfront-chatgpt-comments),
-professional developers found a median 50% of injected issues both with
-upfront ChatGPT comments and without them. Equal medians do not establish
+professional developers found a median 50% of injected issues per review both
+with upfront ChatGPT comments and without them. Equal medians do not establish
 equivalence or show how well people supervise agents on larger changes.
 
 ## Scope and currency
@@ -32,6 +32,10 @@ Models, populations and outcomes vary. Revisit for expert evaluations of agent o
 independent replication or changed models and interfaces. See
 [Human supervision](../TOPICS.md#human-supervision) and the
 [concurrency synthesis](human-supervision.md).
+
+- Outcome measure: independently assessed quality of human judgment on agent
+  output. Tufano measures detection of injected review issues; self-reported
+  workload and persuasiveness are proxies, not judgment quality.
 
 ## Sources and dependencies
 
@@ -54,8 +58,9 @@ report correct recommendations from 84.5% of consultants without AI and 70.6%
 or 60% with GPT-4 on one preselected difficult task; graders rated assisted
 recommendations more persuasive even when incorrect. On a different
 [preselected innovation task](../library/human-supervision/dellacqua-jagged-frontier.md#gpt-4-assistance-improved-performance-on-preselected-product-innovation-tasks),
-assisted quality improved. Neither task establishes where every model's
-frontier lies.
+human graders rated assisted answers higher on average; this did not measure
+accepted business outcomes. Neither task establishes where every model's frontier
+lies.
 
 The [2024 review](../library/human-supervision/vaccaro-human-ai-combinations.md#explanations-and-predetermined-division-of-labor-were-inconclusive-moderators)
 found explanation an inconclusive moderator; the
@@ -93,8 +98,9 @@ found that queue designs differed on missed victims and false positives in
 different directions; identified victims did not differ significantly. In
 prescribed tasks,
 [Bailey and Iqbal](../library/human-supervision/bailey-iqbal-interruption-timing.md#lower-workload-boundaries-reduced-resumption-lag-in-three-prescribed-tasks)
-found shorter resumption lag at low-workload boundaries identified in advance,
-not proof that boundaries can be detected automatically in agent work.
+found shorter resumption lag to the first goal-directed action at low-workload
+boundaries identified in advance, not verified task completion or proof that
+boundaries can be detected automatically in agent work.
 
 ## Interpretation and limits
 
@@ -119,6 +125,7 @@ propose conditions rather than measuring that setting.
 
 ## Revisions
 
+- 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: Added [assisted review](../library/code-review/tufano-2024-assisted-review.md)
   to distinguish developer inspection from general human–AI comparisons.
 - 2026-12-15: Added expert debugging and intuition evidence to clarify what

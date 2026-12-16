@@ -22,7 +22,7 @@ Copy this form into the register; replace prompts with supported details.
 - Evidence: link specific claim headings or syntheses, with their locators,
   conditions and limitations; distinguish an unresolved question from a
   negative result.
-- Evidence needed: what would resolve the question?
+- Evidence needed: what would resolve the question, and which outcome measure must the answer use?
 - Scoped answer: when resolved, link its evidence and state remaining uncertainty.
 - Reopen if: what evidence or scope change would challenge the answer?
 - Earlier answers: retain prior answers and evidence when reopening.
