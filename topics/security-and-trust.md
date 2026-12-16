@@ -41,6 +41,8 @@ Terms: [Enforcement](../concepts/glossary.md#enforcement) · [Guardrail](../conc
 
 ## Execution and enforcement boundaries
 
+- Willison's [stateless MCP account](../library/security-and-trust/willison-2026-stateless-mcp.md) and [external sandbox prototypes](../library/security-and-trust/willison-2026-external-sandboxes.md) describe different ways to limit tool authority. [Ronacher's Code Mode account](../library/security-and-trust/ronacher-2026-codemode.md) distinguishes the harness from the execution it isolates. None establishes attack resistance.
+
 - Advance's [OpenCode and omp source comparison](../library/advance/harness/comparison.md) found tool hooks do not establish process isolation; it did not run an adversarial test.
 - [Eleven harnesses read at source](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md#os-level-isolation-is-a-choice-and-several-large-harnesses-ship-none): OpenCode and Pi ship no OS-level sandbox at the July 2026 pins; a source reading, not an adversarial test.
 - Anthropic keeps [credentials outside Claude Code's sandbox behind a checking proxy](../library/security-and-trust/anthropic-2025-claude-code-sandboxing.md#credentials-stay-outside-the-sandbox-behind-a-checking-proxy); its later [documentation says the local Bash sandbox is not a security boundary](../library/security-and-trust/claude-code-sandboxing-docs.md). Neither reports a measured security outcome.

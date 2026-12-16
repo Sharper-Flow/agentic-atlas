@@ -8,6 +8,9 @@ Terms: [Greenfield](../concepts/glossary.md#greenfield) · [Foundation order](..
 
 ## Feedback and existing context
 
+- [Ramp's rollout](../library/adoption/orosz-2026-ramp-ai-transformation.md) reports widespread use and rising code volume, but flat release counts.
+- [Karpathy's HackerTube](../library/adoption/karpathy-2026-hackertube.md) describes delegating a personal site build and deployment, not a team productivity comparison.
+
 - [Static checks: when diagnostic feedback helps](../library/charcoal/13-static-checks.md)
 - [Type-Error Ablation](../library/krishnamurthi-2026-type-error-ablation.md) and [Pyrefly’s vendor report](../library/nilsen-2026-pyrefly-feedback.md) differ in task scale, feedback design and comparability.
 - [Meta precomputed context files](../library/ganeriwal-2026-meta-precomputed-context-files.md)

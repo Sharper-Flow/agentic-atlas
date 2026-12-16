@@ -10,6 +10,8 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 
 ## What should reach an agent?
 
+- Osmani proposes [auditing instruction files](../library/context/osmani-2026-audit-your-agent-files.md) as models and repositories change and [documenting constraints absent from brownfield code](../library/context/osmani-2026-brownfield-agentic-engineering.md).
+
 - [Communicate outcomes, proof and boundaries](../library/charcoal/02-communicating-with-agents.md)
 - [Make the repository root a map](../library/charcoal/05-repository-structure.md)
 - [Document where to change and what must remain true](../library/charcoal/06-architecture-documentation.md)
@@ -17,6 +19,7 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 - [Select rules for standing attention](../library/charcoal/09-agent-rules.md)
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) compares rule sets and individual rules in one screened Python benchmark.
 - A stale line in an instruction file was followed when the task led through it, and never otherwise ([stale instruction files](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#a-stale-line-was-followed-when-the-task-led-through-it-and-never-when-it-did-not)). Short rules injected when their trigger fired reached 95% against 55% for naive retrieval, outside coding ([Decision Context](../library/decision-governance/vahdat-2026-decision-context.md#compiled-rules-injected-at-the-decision-point-reached-95-against-55-for-naive-retrieval)). Developers who reviewed and scoped what the agent remembered scored higher than automatic memory in one short study ([MemoSync](../library/decision-governance/zhang-2026-memosync.md#reviewed-scoped-memory-scored-higher-than-automatic-memory-or-a-shared-file)).
+- [Wu and Shihipar](../library/verification/wu-shihipar-2026-claude-code-fireside.md) describe model-specific prompt changes and evaluations, without comparative data for those changes.
 - Synthesis: [Which agent rules help?](../syntheses/which-agent-rules-help.md) Proposal: [design repository agent instructions](../patterns/designing-agents-md.md#worked-example).
 - For an agent improving a harness, raw execution traces of earlier attempts outweighed scores or model-written summaries in [Meta-Harness](../library/orchestration/lee-2026-meta-harness.md#raw-execution-traces-mattered-more-than-scores-or-summaries-for-the-proposer) (median accuracy 50.0 against 34.6 and 34.9, one domain, search-set numbers).
 - Synthesis: [rule text and enforcement](../syntheses/rule-text-and-enforcement.md) compares written guidance with escalation and tool-call prevention; the [comparison remains open](../questions/questions.md#when-does-enforcing-a-rule-prevent-more-violations-than-stating-it).
@@ -99,6 +102,8 @@ The [context resets synthesis](../syntheses/do-context-resets-help-long-running-
 - [Do as I Say, Not as I Do](../library/camassa-2026-instruction-induction-conflict.md) shows contrary examples in chat history overriding an instruction in at least some conditions for every model tested.
 - [Evaluating Goal Drift](../library/arike-2025-goal-drift.md) measures drift through actions and through inaction in a simulated trading agent.
 - Vendor guidance: [Anthropic on compaction, notes and sub-agents](../library/rajasekaran-2025-effective-context-engineering.md), without measurements.
+- [Horthy](../library/intent/horthy-2026-context-engineering.md) describes starting fresh sessions from phase documents; retention and accepted outcomes were not measured.
+- [Ball and Slack](../library/the-landscape/ball-slack-2026-local-dev-env-is-dead.md) report relying on automatic compaction instead of managing context manually; they did not measure retention.
 - Breunig's reset hypothesis has no independent test here: an Advance [review of the hypothesis](../library/advance/retrieval/context-inertia.md) reads the same talk and discussion, not his cited studies, and finds no validated threshold.
 
 

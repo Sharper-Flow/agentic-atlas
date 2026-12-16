@@ -76,6 +76,20 @@ line below is [Atlas inference](../concepts/glossary.md#atlas-inference) from th
     ([McIntosh et al.](../library/code-review/mcintosh-2016-review-practices-software-quality.md#discussion-metrics-contributed-explanatory-power-in-all-studied-systems)),
     whereas [review coverage](../concepts/glossary.md#review-coverage) did so in only two of four releases
     ([coverage](../library/code-review/mcintosh-2016-review-practices-software-quality.md#review-coverage-alone-did-not-consistently-explain-post-release-defects)).
+- **Practitioners describe varying inspection with available oracles and
+  criticality, not a measured replacement for review.**
+  [Lesse](../library/verification/lesse-2026-how-anthropic-builds-software.md#anthropic-shadowed-its-rust-api-against-the-existing-python-api)
+  estimates close inspection of roughly 20% of generated Rust in a migration
+  shadowed against a Python service. That comparison checks observed traffic,
+  not unseen cases or errors shared by both implementations.
+  [Hashimoto](../library/verification/hashimoto-2026-great-engineer-ai-era.md#hashimoto-varies-code-review-by-specification-verification-and-criticality)
+  reports reading little of bindings checkable against a reviewed reference,
+  while reviewing all changes to the critical low-level implementation.
+  [Wu and Shihipar](../library/verification/wu-shihipar-2026-claude-code-fireside.md#anthropic-reports-staged-removal-of-manual-review-for-outer-layer-changes)
+  describe critical-area code owners, automated review of outer layers and
+  incident-derived evaluations. These firsthand accounts suggest bounded
+  outcome checks can inform inspection intensity, but do not compare missed
+  defects or establish equivalence to line-by-line review.
 - **AI review at the pull request has no measured defect advantage in these
   sources.**
   - A randomized Google rollout of a best-practice commenter found no
@@ -96,7 +110,8 @@ line below is [Atlas inference](../concepts/glossary.md#atlas-inference) from th
   - The cross-model preprint uses 2026 frontier models.
   - The pull-request studies cover one Google tool and one commercial
     service.
-  - Agent workflows in real repositories are not directly measured.
+  - Practitioner accounts describe review in real repositories without
+    controlled comparisons or measured missed-defect rates.
 - Revisit triggers: a controlled comparison of [review placements](../concepts/glossary.md#review-placement); a study that
   varies reviewer model, context or tool access on real repository changes and
   measures missed defects; new model generations, which may change
