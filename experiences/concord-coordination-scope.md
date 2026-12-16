@@ -66,5 +66,5 @@ Host routing lost silent substitution detection while retaining a distinctness c
 
 The [evolution
 synthesis](../syntheses/what-the-harness-evolution-selected-for.md#where-research-challenges-it)
-cites the restored dependency scan as a control that looked redundant but
-carried load.
+cites the restored dependency scan under the caution that a control that looks
+redundant may carry load.
