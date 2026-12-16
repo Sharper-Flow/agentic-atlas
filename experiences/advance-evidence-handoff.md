@@ -65,3 +65,8 @@ The mechanism is unconfirmed. The original report asked whether producer and con
 ## Derived lessons
 
 The unresolvable recorded test IDs and the later writer-attributable archive proof support [binding evidence to a subject and producer at the consumer](../lessons/transport-evidence-identity.md#observations-and-explanation), though the handoff failure's mechanism remains unconfirmed. The `recorded` status that the report could not resolve is one case of [overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md#a-recorded-test-run-was-invisible-to-its-consumer).
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+counts persisted, attributable proof as a kept change under the pressure away
+from "done" that was not done.

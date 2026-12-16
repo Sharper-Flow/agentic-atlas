@@ -64,3 +64,7 @@ asks how many human minutes each independently accepted change costs. Include
 cleanup after the run in that count. See the [evaluation rubric](../docs/evidence.md#evaluations).
 Revisit with before-cleanup snapshots, longitudinal
 effort and comparable end-to-end measurements.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+cites this note under parallel sessions moving cost onto shared resources.

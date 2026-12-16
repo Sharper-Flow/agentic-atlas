@@ -63,3 +63,8 @@ The engineering reports describe the changes and reported measurements; independ
 ## Derived lessons
 
 Host routing lost silent substitution detection while retaining a distinctness check, supporting [tracing what each control protects before retiring it](../lessons/retire-duplicate-controls.md#observations-and-explanation). The dependency-scan gap is another boundary on simplification, not a proven consequence of a particular removal.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#where-research-challenges-it)
+cites the restored dependency scan under the caution that a control that looks
+redundant may carry load.

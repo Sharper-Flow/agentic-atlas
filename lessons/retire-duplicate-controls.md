@@ -136,3 +136,7 @@ and warn that redundancy can contribute to safety
 ([redundancy](../library/rae-2018-safety-clutter.md#redundancy-can-contribute-to-safety)):
 both a recorded reason for removal and a check of what the control protects
 address that tension.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+cites this note under the pressure away from machinery that needed tending.

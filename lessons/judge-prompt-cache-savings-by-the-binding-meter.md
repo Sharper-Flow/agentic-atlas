@@ -86,3 +86,7 @@ holdout. That qualifies the exception above: under per-token pricing,
 reducing tool output paid off little or not at all in that study. Revise
 this lesson if Anthropic publishes plan token accounting, or if a harness
 re-anchors cache breakpoints after trimming.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+cites this note under parallel sessions moving cost onto shared resources.

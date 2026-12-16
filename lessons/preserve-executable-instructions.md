@@ -53,3 +53,7 @@ This qualifies the [working hypothesis](../README.md#working-hypotheses) that
 environment-enforced rules hold more reliably than prompt-only rules; these
 cases are not a controlled comparison of the two. Comparable runs with
 measured context and accepted outcomes could change the lesson.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+cites this note under the pressure away from the standing cost of instructions.

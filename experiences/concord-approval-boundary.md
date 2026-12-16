@@ -77,3 +77,9 @@ independent reproduction. Revisit with observed decisions and their context.
 Together with the [Goost confirmation case](goost-loop-guard.md#example-strict-apply-instructions-lost-human-confirmation),
 these examples support [naming the operator's checkpoints and letting agents work between them](../lessons/keep-autonomy-between-checkpoints.md#observations-and-explanation).
 They bound different approval failures but do not measure their trade-off.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+places these boundaries under the pressure away from approving everything,
+without losing the checkpoint: the reserved classes were kept, and per-item
+coordinator approval was reversed.

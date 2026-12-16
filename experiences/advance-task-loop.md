@@ -51,3 +51,8 @@ comparable runs after further instruction, harness or model changes.
 ## Derived lessons
 
 The reported early stops after softened continuation support [preserving executable instructions](../lessons/preserve-executable-instructions.md#observations-and-explanation) and illustrate [compressed-away control flow](../anti-patterns/compressing-away-control-flow.md#cases-and-evidence). The restoration's success was not measured.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+counts the restored loop instructions under the pressure away from loops that
+run away or stop early.

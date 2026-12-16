@@ -69,3 +69,7 @@ and bears on, without testing, the
 [system-owned control hypothesis](../README.md#working-hypotheses).
 Revisit with reproducible failure injection, cutover outcomes or changed write
 and acknowledgement semantics.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+cites this note under the pressure away from duplicate truth.

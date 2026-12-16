@@ -104,3 +104,9 @@ interference mechanism or loop outcomes.
 The reported Bash interference qualifies [guard and recovery design](../lessons/recover-after-refusal.md#observations-and-explanation): a control can obstruct ordinary work. The evidence does not distinguish an unsuitable guard idea from a faulty hook scope.
 
 The confirmation episode, with the later Concord and host approval cases, supports [naming the operator's checkpoints and letting agents work between them](../lessons/keep-autonomy-between-checkpoints.md#observations-and-explanation); on its own it has stated friction but no measured outcome.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+places the repetition guard under the pressure away from loops that run away
+or stop early, and the lost confirmation under the pressure away from approving
+everything, without losing the checkpoint.

@@ -77,3 +77,7 @@ activity standing in for operational safety
 ([visible activity](../library/rae-2018-safety-clutter.md#visible-safety-activity-can-displace-evidence-of-operational-safety)).
 A case where a document check caught a real behavioural defect would narrow
 this assessment.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+cites this note under the pressure away from "done" that was not done.

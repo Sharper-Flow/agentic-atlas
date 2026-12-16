@@ -150,3 +150,8 @@ volume, not plan consumption.
 - [Judge prompt-cache savings by the meter that limits you](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md):
   the pruning example supports it and also qualifies it, because the plan
   meter itself is unknown.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+lists the pruning that multiplied cache writes as a reversed change under
+parallel sessions moving cost onto shared resources.

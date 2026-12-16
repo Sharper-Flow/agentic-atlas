@@ -50,3 +50,7 @@ flow consumes context and can become stale. See
 [preserve executable instructions](../lessons/preserve-executable-instructions.md#applying-the-lesson)
 for behavioral comparisons; controlled runs could disconfirm the proposed
 mechanism or narrow its scope.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+cites this note under the pressure away from loops that run away or stop early.

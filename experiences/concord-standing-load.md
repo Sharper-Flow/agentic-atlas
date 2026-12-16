@@ -77,3 +77,9 @@ The measurements illustrate the limitation described in
 [counting work beyond a single boundary](../lessons/count-operator-work.md#observations-and-explanation):
 prompt load does not measure operator work. The restored obligations also
 support [preserving executable instructions](../lessons/preserve-executable-instructions.md#observations-and-explanation).
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+places the bounded helper loads under the pressure away from the standing cost
+of instructions, and the restated host rules under the pressure away from
+duplicate truth.

@@ -130,3 +130,8 @@ establish how often missing access caused a user-visible failure.
 The step view, explicit over-limit refusal, later documents view and
 core-derived boot packet illustrate [the distinction between bounded next
 steps and accessible working state](../lessons/restore-working-state.md#observations-and-explanation).
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+places the core-derived boot packet under the pressure toward state outside the
+chat.
