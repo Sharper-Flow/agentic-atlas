@@ -85,3 +85,8 @@ The planning mirror supports [one writer per fact](../lessons/one-writer-per-fac
 the worker-launcher trade-off qualifies [retiring duplicate controls](../lessons/retire-duplicate-controls.md#observations-and-explanation).
 The coverage-record retirement is a case of
 [proving the document instead of the behaviour](../anti-patterns/proving-the-document-instead-of-the-behaviour.md#cases-and-evidence).
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+draws on these retirements for three pressures: away from "done" that was not
+done, away from duplicate truth, and away from machinery that needed tending.

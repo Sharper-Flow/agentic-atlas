@@ -91,3 +91,7 @@ The [host tuning case](opencode-host-tuning-across-a-major-upgrade.md#example-a-
 records a related failure after an upgrade: a configured flag that no longer did anything.
 The move from prose to a tool-execution gate is one uncontrolled instance of the
 comparison in [when enforcing a rule prevents more violations than stating it](../syntheses/rule-text-and-enforcement.md#what-would-settle-the-comparison).
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#what-the-owner-was-finding-out)
+reads these cases as trust moving from words to records derived from what ran.

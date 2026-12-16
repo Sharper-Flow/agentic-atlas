@@ -77,3 +77,8 @@ None of these studies tests coding-agent approval classes; see the open
 [approval question](../questions/questions.md#does-narrowing-operator-approval-to-a-few-classes-preserve-oversight-quality-or-does-familiarity-erode-it).
 Observed decisions under the reserved classes, including missed or
 unnecessary approvals, would revise this lesson.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+cites this note under the pressure away from approving everything without losing
+the checkpoint.

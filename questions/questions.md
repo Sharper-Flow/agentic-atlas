@@ -222,6 +222,8 @@ Copy this form into the register; replace prompts with supported details.
   Concord cut its implement helper's measured load from 28,726 to 19,068
   tokens, but measured no task outcome, and review restored five weakened
   obligations ([helper load](../experiences/concord-standing-load.md#example-helper-loads-shrink-and-profile-growth-is-bounded)).
+  The [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+  extends this question to per-role instructions.
   Advance reported byte and line reductions and removed a line guard at the
   owner's request ([instruction budget](../experiences/advance-instruction-budget.md#example-repeated-compression-and-a-removed-line-guard)).
 - Evidence needed: matched tasks comparing no file, always-loaded and opt-in
@@ -549,7 +551,9 @@ Copy this form into the register; replace prompts with supported details.
   ([Yan](../library/human-supervision/yan-2026-permission-policies.md#user-authored-policies-blocked-less-simulated-overreach)).
   Experience did not remove observed complacency
   ([Parasuraman and Manzey](../library/human-supervision/parasuraman-manzey-2010-complacency-and-bias.md#experience-and-ordinary-practice-did-not-eliminate-observed-complacency)).
-  None of these studies tests coding-agent approval classes.
+  None of these studies tests coding-agent approval classes. The
+  [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#where-research-challenges-it)
+  raises this question from the approval-class history.
 - Evidence needed: observed coding-agent decisions under per-action approval,
   policy rules and reserved classes, counting missed and unnecessary
   approvals, review depth and operator time.
@@ -566,7 +570,10 @@ Copy this form into the register; replace prompts with supported details.
   collects cases where a refusal or guard trapped the next operation. Rae et
   al. describe rules that left no compliant way to complete a task
   ([no compliant path](../library/rae-2018-safety-clutter.md#rules-can-leave-no-compliant-way-to-complete-a-task)).
-  These are cases, not a rate.
+  These are cases, not a rate. The
+  [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#open-questions)
+  also lists it as open, with measurements of recovery after refusals as a
+  revisit trigger.
 - Evidence needed: a count of refusals and failed gates in real runs, and of
   how each was recovered: by the documented route, by manual repair or not
   at all.

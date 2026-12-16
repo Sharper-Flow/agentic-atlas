@@ -105,3 +105,7 @@ The recurring maintenance and shifted costs extend
 the reported delays are not a measurement of complete operator effort. The
 pruning measurement belongs to the host tuning case and its lesson,
 [judge prompt-cache savings by the meter that limits you](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md#observations-and-explanation).
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+reads these episodes as parallel sessions moving cost onto shared resources.

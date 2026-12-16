@@ -75,3 +75,8 @@ described here is broader. Direct evidence of influence is unknown.
 The successor criteria qualify [retiring controls by tracing what they protect](../lessons/retire-duplicate-controls.md#observations-and-explanation):
 criteria document a replacement boundary, but these reports do not establish
 that every affected protection was tested.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+places these records under the pressure away from machinery that needed tending,
+and notes that Concord's retiring clauses share their shape.

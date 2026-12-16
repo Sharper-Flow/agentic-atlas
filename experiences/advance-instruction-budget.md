@@ -79,3 +79,8 @@ Compare agent outcomes and missing-skill recovery under matched conditions.
 This case supports [preserving executable instructions](../lessons/preserve-executable-instructions.md#observations-and-explanation)
 and qualifies [compressing away control flow](../anti-patterns/compressing-away-control-flow.md#cases-and-evidence):
 the byte reductions alone do not prove that failure occurred.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+places the removed line guard under the pressure away from the standing cost of
+instructions, where each cut was reported in size, not behaviour.

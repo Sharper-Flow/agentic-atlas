@@ -35,3 +35,8 @@ The July 31 [archive-state report](advance-archive-state.md#example-archive-succ
 ## Derived lessons
 
 The recovery path that queried the poisoned workflow supports [recovery independent of the failed component](../lessons/recover-after-refusal.md#observations-and-explanation). The disk-first read and verified-write change also informs [separating authority from observable effect](../lessons/one-writer-per-fact.md#observations-and-explanation), but its applicability to the archive incident is unestablished.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+places the removed Temporal store under the pressure away from machinery that
+needed tending.

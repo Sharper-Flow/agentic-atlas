@@ -150,3 +150,8 @@ volume, not plan consumption.
 - [Judge prompt-cache savings by the meter that limits you](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md):
   the pruning example supports it and also qualifies it, because the plan
   meter itself is unknown.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+cites the cache-write multiplication as a cost that parallel sessions moved onto
+the token meter.

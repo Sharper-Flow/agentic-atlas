@@ -55,3 +55,7 @@ the step-only view caused a user-visible failure.
 This qualifies the [structured-records hypothesis](../README.md#working-hypotheses):
 structure alone does not guarantee access. Compare accepted handoffs and total
 retrieval cost across bounded designs before drawing a broader conclusion.
+
+The [evolution
+synthesis](../syntheses/what-the-harness-evolution-selected-for.md#pressures-across-the-generations)
+cites this note under the pressure toward state outside the chat.
