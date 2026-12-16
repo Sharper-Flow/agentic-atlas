@@ -97,6 +97,13 @@ counts only tracked files, then run `python3 scripts/collection_stats.py`; use
 graphics are current. CI runs the same `--check` on pull requests and on pushes
 to `main`.
 
+The counts in `README.md` and the two charts the script writes to `assets/`
+are generated, so two branches that each change the counts conflict there even
+when their records do not. Resolve such a conflict by taking `main`'s copies of
+the generated files, rerunning the stats script and committing its output; do
+not edit the counts by hand. Not committing the generated files, or generating
+them after merge, would remove the conflict; that change has not been made.
+
 Install `Markdown==3.10.2` and run `python3 -B scripts/collection_integrity.py`
 to check duplicate IDs and exact source citations, related IDs, and topic slugs.
 The script also reports missing direct links from assigned topic guides as
