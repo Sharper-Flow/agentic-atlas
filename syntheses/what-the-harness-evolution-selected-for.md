@@ -220,7 +220,9 @@ the time.
 
 - Public commits, issues and decisions show that mechanisms changed and what
   their authors reported. They do not measure accepted results, operator time
-  or defects prevented.
+  or defects prevented. Public vendor release histories share the gap: they
+  record what was removed, rarely why
+  ([convergence limits](what-does-harness-convergence-show.md#interpretation-and-limits)).
 - The cases are first-hand and project-authored. The host summaries come from
   one machine and have no public artifacts.
 - The research comes from process control, aviation, security dialogs,
@@ -248,3 +250,4 @@ the time.
   convergence syntheses, added Liu's hand-over study and separated automated
   harness evolution.
 - 2026-12-15: named the outcome measure and qualified proxy results.
+- 2026-12-16: linked the vendor release histories of removals.

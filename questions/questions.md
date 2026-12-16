@@ -349,7 +349,10 @@ Copy this form into the register; replace prompts with supported details.
   outcomes; that is missing evidence, not a negative result. Pi omits MCP
   and subagents by design, and its fork omp added both within three days
   ([Oh My Pi](../library/oh-my-pi.md#omp-began-as-a-fork-that-added-the-features-pi-declined));
-  no curated source compares the two on outcomes.
+  no curated source compares the two on outcomes. Vendor release histories
+  of Claude Code, Codex CLI and OpenCode record removals, but rarely why, and
+  none reports the outcome behind one
+  ([convergence limits](../syntheses/what-does-harness-convergence-show.md#interpretation-and-limits)).
 - Evidence needed: head-to-head runs of harness designs on a shared task
   set, varying one subsystem at a time (retrieval, skill loading, isolation,
   merge strategy), with accepted changes, total cost and attempts counted.
