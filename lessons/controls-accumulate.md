@@ -5,8 +5,9 @@ Topics: [Decision governance](../TOPICS.md#decision-governance), [Context](../TO
 ## Insight and context
 
 Rules, checks, gates and standing instructions are easier to add than to
-remove. In the organizations Rae et al. studied and in our own harnesses,
-controls grew between occasional removal campaigns. When a control is added,
+remove. Rae et al. report this asymmetry, and propose a resulting ratchet, in
+the organizations they studied; our own harnesses removed controls in campaigns, which suggests they had built up
+beforehand. When a control is added,
 decide how it could later be removed: what evidence would justify removal,
 who may remove it, and what check would show that its protection survives.
 This lesson concerns that asymmetry; [retire duplicate controls](retire-duplicate-controls.md)
@@ -23,15 +24,16 @@ for adding one
 ([evidence demand](../library/rae-2018-safety-clutter.md#removal-faced-a-higher-evidence-demand-than-addition)).
 The causal account is the authors' interpretation of qualitative studies.
 
-The first-hand cases show the same pattern of growth followed by removal in
-bursts, though none measures the growth rate:
+The first-hand cases show removal in bursts; none measures how controls grew
+beforehand:
 
 - Advance removed workflow and verification surfaces in stages from May to
   August 2026, including 67 test and documentation-infrastructure files and
   a gate requiring code citations for every specification requirement
   ([culls](../experiences/advance-mechanism-culls.md#example-dead-workflow-and-verification-surfaces-were-culled)).
-- Advance cut 18 instruction, command and agent files from 299,764 to 117,711
-  bytes in March, then cut the main instruction file again in April
+- Advance's author reports cutting 18 instruction, command and agent files
+  from 299,764 to 117,711 bytes in March; the main instruction file was cut
+  again in April
   ([instruction budget](../experiences/advance-instruction-budget.md#example-repeated-compression-and-a-removed-line-guard)).
 - Concord retired coordination, planning and coverage mechanisms from October
   to November 2026
@@ -41,16 +43,15 @@ Two Concord responses address the asymmetry directly. CD-0243 D3 lets
 specified Concord-only deletions proceed through ordinary review and CI
 without per-deletion operator approval, subject to exclusions and retained
 gates ([subtraction wave](../experiences/concord-subtraction-wave.md#example-other-coordination-surfaces-were-retired)).
-Concord's profile generation refuses over-budget Concord-owned instruction
-load ([helper load](../experiences/concord-standing-load.md#example-helper-loads-shrink-and-profile-growth-is-bounded)).
+Concord's change author reports that profile generation now refuses
+over-budget Concord-owned instruction load ([helper load](../experiences/concord-standing-load.md#example-helper-loads-shrink-and-profile-growth-is-bounded)).
 No record yet shows whether either prevents regrowth.
 
-A size budget can itself become a contested control. Advance removed its
-ratcheting instruction line guard at the owner's request after repeated
-compression
+A size budget is a control with its own costs. Advance removed its ratcheting
+instruction line guard at the user's request after repeated compression
 ([line guard](../experiences/advance-instruction-budget.md#example-repeated-compression-and-a-removed-line-guard)),
-and Concord's review of its budget-driven cut restored five weakened
-obligations
+and Concord's change author reports that review of the change that set its
+budgets restored five weakened obligations
 ([helper load](../experiences/concord-standing-load.md#example-helper-loads-shrink-and-profile-growth-is-bounded)).
 
 ## Applying the lesson
@@ -63,7 +64,7 @@ obligations
 - Treat a size budget as a prompt to review, not as proof. It measures bytes,
   lines or tokens, not whether an obligation still holds
   ([preserve executable instructions](preserve-executable-instructions.md#observations-and-explanation)).
-- Expect removal campaigns to remove protections too. Rae et al. warn that
+- Expect removal campaigns to carry their own risks. Rae et al. warn that
   redundancy can contribute to safety
   ([redundancy](../library/rae-2018-safety-clutter.md#redundancy-can-contribute-to-safety)),
   and that simplification can replace case-by-case judgment with broad rules
@@ -71,14 +72,15 @@ obligations
 
 ## Evidence and confidence
 
-- Rae et al.: qualitative, participant-involved studies in safety
-  organizations; independent replication unknown. The transfer to coding-agent
+- Rae et al.: source quality limited; qualitative, participant-involved
+  studies in safety organizations; independent replication unknown. The transfer to coding-agent
   harnesses is an analogy.
 - First-hand cases: project-authored commits and decisions that record
   removals, not the rate of addition, operator time or accepted results.
   That growth preceded each campaign is inferred from what was removed.
-- Confidence that controls accumulate in these harnesses: moderate, from
-  repeated cases. Confidence that a particular response prevents
+- Confidence that controls accumulate in these harnesses: moderate: three
+  removal campaigns across two projects, with growth inferred from them, are
+  consistent with Rae et al. Confidence that a particular response prevents
   accumulation: none yet.
 
 ## Related research and revision
