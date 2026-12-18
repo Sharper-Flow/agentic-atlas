@@ -18,7 +18,8 @@ Topics: [Context](../TOPICS.md#context) and
 [Cost and models](../TOPICS.md#cost-and-models).
 [Advance](advance/briefs/context-files.md#underpowered-correctness-tests-do-not-establish-equivalence)
 and [Charcoal](charcoal/06-architecture-documentation.md#context-file-costs-and-speed-are-different-outcomes)
-describe this same study, not independent evidence.
+describe this same study, not independent evidence; Charcoal's register calls
+it REALM, a name the paper does not use.
 
 ## Evidence
 

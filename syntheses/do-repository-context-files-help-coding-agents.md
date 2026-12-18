@@ -67,7 +67,8 @@ Whether these approaches improve [accepted results](../concepts/glossary.md#acce
   lower spending. The files also differ: Meta's are about 1,000 tokens, opt-in
   and maintained; the benchmark files are always present. Neither establishes
   total [cost per accepted result](../concepts/glossary.md#cost-per-accepted-result), and the two are not a contradiction.
-- On benchmark test success, Khatri reports 53.3%/55.6%/55.6% for Claude
+- On test success, [Khatri](../library/khatri-2026-context-ablation.md#context-strategy-did-not-significantly-change-gold-test-pass-rates-in-a-small-sample)
+  reports gold-test pass rates of 53.3%/55.6%/55.6% for Claude
   and 58.8%/56.9%/52.9% for Codex across no context, always-on and selective,
   respectively. The small, screened Python sample and confounded selective
   corpus limit inference. In Gloaguen et al.'s main
