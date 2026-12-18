@@ -48,24 +48,29 @@ The repository documentation and prompt templates describe product design, not a
   published statement of fork rationale. Topic:
   [the landscape](../TOPICS.md#the-landscape).
 
+### Update and configuration
+
+Atlas inspected the source and release notes for [v19.7.0](https://github.com/can1357/oh-my-pi/releases/tag/v19.7.0)
+(released 2026-12-15, [commit 3f8bb10](https://github.com/can1357/oh-my-pi/commit/3f8bb10314a384db288cd724e52bcb93b590217c))
+on 2026-12-17. Recheck when the update path or settings schema changes.
+
 ## Evidence
 
 ### omp's updater verifies installed version, not behavior, and routes plugin upgrades separately
 
-Atlas inspected the v19.7.0 source (commit
-`3f8bb10314a384db288cd724e52bcb93b590217c`) on 2026-12-17. The standalone
-swap verifies the installed version, not behavior
-([update-cli.ts, lines 1240–1282](https://github.com/can1357/oh-my-pi/blob/v19.7.0/packages/coding-agent/src/cli/update-cli.ts#L1240-L1282));
-`--plugins` routes to plugin upgrade rather than the core
-([update.ts, lines 25–38](https://github.com/can1357/oh-my-pi/blob/v19.7.0/packages/coding-agent/src/commands/update.ts#L25-L38)).
-Settings use separate project and global YAML files
-([settings reference, lines 13–21](https://github.com/can1357/oh-my-pi/blob/v19.7.0/docs/settings.md#L13-L21)).
-Separately, the [v19.7.0 release notes](https://github.com/can1357/oh-my-pi/releases/tag/v19.7.0)
+In v19.7.0 the standalone updater [replaces the binary and verifies the
+installed version](https://github.com/can1357/oh-my-pi/blob/3f8bb10314a384db288cd724e52bcb93b590217c/packages/coding-agent/src/cli/update-cli.ts#L1240-L1282).
+The command [routes `--plugins` to plugin upgrades instead of the core update](https://github.com/can1357/oh-my-pi/blob/3f8bb10314a384db288cd724e52bcb93b590217c/packages/coding-agent/src/commands/update.ts#L25-L38).
+The code establishes which path runs, not whether customizations still work.
+Atlas ran no upgrade; independent reproduction is unknown.
+
+### omp retired a setting when its behavior became the default
+
+The [v19.7.0 release notes](https://github.com/can1357/oh-my-pi/releases/tag/v19.7.0)
 report that `provider.appendOnlyContext` was removed, stable prompts and tool
 definitions are now the default, and obsolete values are discarded on load.
-These are code-path and changelog evidence, not runtime proof: Atlas ran no
-upgrade, no independent reproduction is known, and what survives an upgrade is
-not established. Recheck when the update path or settings schema changes.
+This is the maintainer's account of one setting, not a test of configuration
+migration. Independent reproduction is unknown.
 
 ### omp builds its tools, language server and debugger into one release
 
