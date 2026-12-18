@@ -79,11 +79,12 @@ or unsupported. Applying a result across settings is an inference.
 ## Approval
 
 An explicit go-ahead from the authorized decision maker for a specified action.
-A request to investigate or fix does not itself approve a separate reserved
-consequence, and coordination cannot supply that approval. See [Decision](#decision)
+In the Concord and host cases, a request to investigate or fix does not itself
+approve a separate reserved consequence such as a merge, and Concord's
+coordinating role does not approve for another session. See [Decision](#decision)
 and [Reserved decision](#reserved-decision).
 
-- Grounding: [Investigation and coordination do not substitute for approval](../experiences/concord-approval-boundary.md#example-investigation-and-coordination-do-not-substitute-for-approval); [Name the operator's checkpoints](../lessons/keep-autonomy-between-checkpoints.md#insight-and-context).
+- Grounding: [Investigation and coordination do not substitute for approval](../experiences/concord-approval-boundary.md#example-investigation-and-coordination-do-not-substitute-for-approval); [A host imposed a narrower session-specific boundary](../experiences/concord-approval-boundary.md#example-a-host-imposed-a-narrower-session-specific-boundary); [Name the operator's checkpoints](../lessons/keep-autonomy-between-checkpoints.md#insight-and-context).
 
 ## Artifacts
 
