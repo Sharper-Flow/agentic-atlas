@@ -8,6 +8,13 @@ and the [glossary](concepts/glossary.md) alongside the map.
 
 ## Fast paths
 
+- When to clarify: [intent](topics/intent.md) and the
+  [clarification synthesis](syntheses/when-to-clarify.md).
+- What a recovery handoff carries: [state, concurrency and recovery](topics/state-concurrency-and-recovery.md),
+  [restore working state](lessons/restore-working-state.md), and
+  [constraint survival across compaction and handoff](syntheses/do-constraints-survive-compaction-and-handoff.md).
+- Decisions reserved for the operator: [decision governance](topics/decision-governance.md)
+  and [operator checkpoints](lessons/keep-autonomy-between-checkpoints.md).
 - Delegation cost: [orchestration](topics/orchestration.md),
   [cost and models](topics/cost-and-models.md), and the
   [human supervision comparison](syntheses/human-supervision.md).

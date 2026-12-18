@@ -76,6 +76,15 @@ or unsupported. Applying a result across settings is an inference.
 
 - Grounding: [Claim rubric](../docs/evidence.md#claim-rubric), applicability; [Interpretation and limits](../syntheses/human-supervision.md#interpretation-and-limits), robot-to-agent transfer as inference.
 
+## Approval
+
+An explicit go-ahead from the authorized decision maker for a specified action.
+A request to investigate or fix does not itself approve a separate reserved
+consequence, and coordination cannot supply that approval. See [Decision](#decision)
+and [Reserved decision](#reserved-decision).
+
+- Grounding: [Investigation and coordination do not substitute for approval](../experiences/concord-approval-boundary.md#example-investigation-and-coordination-do-not-substitute-for-approval); [Name the operator's checkpoints](../lessons/keep-autonomy-between-checkpoints.md#insight-and-context).
+
 ## Artifacts
 
 A study's code, data or environment. They are *available* when they can be
@@ -1005,7 +1014,7 @@ for smaller models, without establishing a tool-count ceiling.
 
 ## Topic
 
-One of the twelve subjects in the [subject map](../TOPICS.md#subject-map),
+One of the subjects in the [subject map](../TOPICS.md#subject-map),
 named by a stable slug such as `verification`. Each topic has a reading guide
 in `topics/`; notes link to the map heading, and new notes are listed in the
 reading guide.
@@ -1021,6 +1030,17 @@ A worker's report is not verification. In the Advance workflow-store case,
 *worker* instead means the Temporal process that runs workflows.
 
 - Grounding: [Concord worker report identity](../experiences/concord-report-identity.md#concord-worker-report-identity); [Concord also needed repair and subtraction](../syntheses/why-we-replaced-our-harnesses.md#concord-also-needed-repair-and-subtraction).
+
+## Workflow
+
+A structured process for work. This collection uses the term broadly, including
+processes with model-directed steps; see [Review placement](#review-placement).
+Temporal uses it for a logical execution with its own identity and state; see
+[Worker](#worker). Anthropic uses *workflow* more narrowly for LLMs and tools
+orchestrated by predefined code paths, in contrast to its model-directed
+agents. These uses are not synonyms.
+
+- Grounding: [Successor workflows trade nested recovery for explicit handoff](../library/concord/workflow-composition.md#successor-workflows-trade-nested-recovery-for-explicit-handoff); [Anthropic distinguishes fixed workflows from model-directed agents](../library/anthropic-building-effective-agents.md#anthropic-distinguishes-fixed-workflows-from-model-directed-agents); [Review placement](#review-placement).
 
 ## Working set
 
