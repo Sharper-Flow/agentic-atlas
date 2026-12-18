@@ -5,7 +5,7 @@ source = "Osmani, A. Agentic Skill Decay. Addy Osmani, 2026-08-31. https://addyo
 kind = "practitioner commentary"
 date = "2026-08-31"
 topics = ["human-supervision"]
-related = []
+related = ["anthropic-2026-coding-skill-formation", "shen-tamkin-2026-skill-formation"]
 +++
 
 # Agentic Skill Decay
@@ -25,7 +25,7 @@ In [A completed task is not necessarily a rep](https://addyosmani.com/blog/agent
 
 ### Anthropic measured lower immediate quiz scores with assistance
 
-[Anthropic's randomized study](https://www.anthropic.com/research/AI-assistance-coding-skills#results), cited by Osmani, reports 52 mostly junior engineers learning the Trio Python library. The assisted group's immediate quiz average was 50%, versus 67% for hand coding, a 17-percentage-point difference. This is Anthropic's study, not Osmani's; his article is a secondary account. The study is small, tests one library and immediate comprehension, and does not establish long-term skill decay. Interaction-mode groupings were observational, not causal. Independent replication is unknown.
+Osmani cites [Anthropic's report](anthropic-2026-coding-skill-formation.md#anthropic-reports-a-lower-immediate-quiz-score-but-no-significant-speedup), which rounds the immediate quiz averages to 50% with assistance and 67% without. The [later paper](shen-tamkin-2026-skill-formation.md#ai-assistance-lowered-immediate-quiz-scores-on-one-unfamiliar-library-task) reports a 4.15-point gap on a 27-point quiz, about 15.4 percentage points. Its 52 participants learned one Python library; more than half of each group had seven or more years of coding, which does not establish career level. These are accounts of the same study, not independent replications. The study does not establish long-term skill decay; interaction-mode groupings were observational, not causal.
 
 ### A correction can serve both learning and future checks
 
