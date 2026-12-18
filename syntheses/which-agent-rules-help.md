@@ -14,12 +14,13 @@ An instruction available to a model is not necessarily followed
 
 ## Scope and currency
 
-- Last checked: 2026-12-15, against the linked Atlas records.
+- Last checked: 2026-12-17, against the linked Atlas records.
 - Outcome measure: independently accepted work per unit cost under agent rules.
   No linked study measures that outcome; test passes, tool calls and tokens
   are proxies.
 - Scope: screened Python benchmark tasks, whole context files, synthetic
-  clarification and hardcoded chat. These are different evaluation targets.
+  clarification and hardcoded chat, plus secondary summaries of instruction
+  count and file length. These are different evaluation targets.
 - Revisit for other models, tasks, loading policies, longer agent trajectories
   and independently accepted results.
 - Topics: [Context](../TOPICS.md#context), [Intent](../TOPICS.md#intent),
@@ -38,6 +39,13 @@ In [experiment 1](../library/zhang-2026-agent-rules.md#curated-and-random-rules-
 curated and random rules both passed 63.8% versus 50.0% without rules on 58
 screened tasks; no difference was significant. The experiments answer
 different questions within one study.
+
+Advance's [transfer screen](../library/advance/governance/transfer-screen.md#instruction-count-effects-do-not-establish-a-universal-file-size-effect)
+contrasts secondary summaries of IFScale's synthetic keyword-inclusion
+instructions with a coding study of one easy rule under different file lengths.
+The differing tasks and measures do not establish a universal rule-count or
+file-size threshold. Advance read summaries rather than the raw papers; these
+accounts are not independent replications.
 
 Whole-file comparisons ask a different question. The
 [repository-context synthesis](do-repository-context-files-help-coding-agents.md#agreement-and-conflict)
@@ -89,3 +97,4 @@ presence alone.
 ## Revisions
 
 - 2026-12-15: named the outcome measure and qualified proxy results.
+- 2026-12-17: added the transfer screen's bounded instruction-count comparison.

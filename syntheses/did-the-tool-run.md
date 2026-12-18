@@ -47,6 +47,13 @@ setting `isError: true`. The specification does not say whether a failed
 write had an effect. The contract does not establish that a particular
 server conforms.
 
+The [2026-07-28 revision](../library/mcp-2026-07-28.md#error-channels-and-additional-input-results-have-different-meanings)
+retains those error channels and adds `input_required` results: the client
+retries with the requested input and any supplied request state using a new
+request ID. Use the negotiated protocol version to identify the applicable
+contract. Neither revision proves a write's effect or retry safety, and the
+new contract does not establish deployed conformance.
+
 These sources concern different systems and boundaries, not one stack or a
 comparative trial. The OpenCode observation and SDK timing documentation do
 not contradict each other: a before-execution veto on a tested invocation and
@@ -87,9 +94,9 @@ a proposed test, not evidence that any implementation has those outcomes.
 
 ## Scope and currency
 
-Last checked: 2026-12-15 against the linked Atlas notes. Versions: OpenCode
+Last checked: 2026-12-17 against the linked Atlas notes. Versions: OpenCode
 2.4.1 with the tested OpenAI-compatible adapter; OpenAI Agents Python SDK
-version unknown; MCP specification 2025-11-25. Revisit after changes to the
+version unknown; MCP specifications 2025-11-25 and 2026-07-28. Revisit after changes to the
 tested OpenCode version or adapter, SDK guardrail behavior, MCP specification
 or relevant effect-boundary evidence. The sources describe different systems,
 and none reports a run shared with another.
@@ -104,3 +111,4 @@ Topics: [Verification](../TOPICS.md#verification) and
 ## Revisions
 
 - 2026-12-15: named the outcome measure and qualified proxy results.
+- 2026-12-17: distinguished MCP protocol revisions and additional-input handling.

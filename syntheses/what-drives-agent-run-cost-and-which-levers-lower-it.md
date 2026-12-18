@@ -2,8 +2,8 @@
 
 Scope: the cost of single coding or search agent runs as measured in
 billed or priced dollars, tokens, GPU-hours and time, and three levers
-tested against it: shrinking context, trying a cheaper model first, and
-showing the agent its budget.
+tested against it: harness choice, learned cost control, shrinking context,
+trying a cheaper model first, and showing the agent its budget.
 
 ## Best-supported answer
 
@@ -26,11 +26,14 @@ repositories for one pair
 Showing the agent its remaining tool budget changed how it spent calls and
 raised judged accuracy on search benchmarks at equal budgets
 ([Liu et al.](../library/liu-2025-budget-aware-tool-use.md#showing-the-remaining-budget-matched-a-tenfold-larger-budget-at-31-lower-cost)).
+Stock harness costs varied substantially at similar benchmark scores, and
+learned cost control saved priced cost with a small success-rate decline in
+one setting; the studies use different tasks and cost measures.
 No study measures cost per accepted change in the collection's sense.
 
 ## Scope and currency
 
-- Last checked: 2026-12-15.
+- Last checked: 2026-12-17 against the linked Atlas notes.
 - Outcome measure: billed cost per accepted change, including failed attempts.
   No linked study measures that outcome; tokens, GPU-hours and benchmark
   resolution are proxies, while billed dollars measure run cost only.
@@ -39,16 +42,21 @@ No study measures cost per accepted change in the collection's sense.
   GPT-4o-mini, Llama-3.3-70B and Qwen3-32B on 50 SWE-bench Verified issues;
   GLM-4.7-Flash and GLM-4.7 on MI300X GPUs; gpt-5-mini, deepseek-v3.2 and
   gemini-3-pro-preview in mini-SWE-agent; Gemini-2.5 and Claude Sonnet 4
-  search agents, with one Gemini-3-Flash coding check.
+   search agents, with one Gemini-3-Flash coding check; Vals's pinned stock
+   harnesses on 155 selected tasks; TokenEconomizer on 277 SWE-bench tasks;
+   and one mini-SWE-agent 2.4.2 Gemini 3.5 Flash submission.
 - Revisit triggers: billed cost per accepted change for any lever;
   repeated runs of a cascade or router; a measurement of interactive
   sessions; provider price or cache-rule changes.
 
 ## Sources and dependencies
 
-- Five independent groups; none shares data with another. Two of them
+- The original five studies are from separate groups. Two of them
   (Zhou et al. and Son et al.) both run cheap-then-strong policies over
   recorded single runs.
+- Vals's proprietary harness report, Li et al.'s controller study and the
+  mini-SWE-agent submission use different tasks and measures; they are not
+  replications of one another.
 - Interests: PointFive authors built and configured the compression arms;
   AMD authors measure GPU-hours on AMD hardware; Google authors use Gemini
   as the main backbone; Huawei authors are among the SWE-Effi team. None
@@ -60,6 +68,21 @@ No study measures cost per accepted change in the collection's sense.
 
 ## Agreement and conflict
 
+- **Harness choice and learned control.** [Vals](../library/vals-2026-harness-benchmark.md#stock-harness-scores-and-costs-vary-by-model)
+  reports same-model stock harness scores within 4.97 percentage points,
+  with costs per test up to 2.39 times apart. Error bars are roughly the
+  size of the score ranges, not proof of equivalence. On a different task
+  sequence, [Li et al.](../library/li-2026-tokeneconomizer.md#mean-cost-fell-in-five-settings-but-first-attempt-success-fell-in-one)
+  report 18.4–30.9% lower priced cache-aware mean cost per task than the
+  default across five pairs; first-attempt test success fell from 74% to 73%
+  in the largest-saving pair. [Initial cumulative costs](../library/li-2026-tokeneconomizer.md#early-tasks-could-cost-more-than-the-default)
+  were higher in five of six repositories, and
+  [isolated savings did not add up](../library/li-2026-tokeneconomizer.md#the-combined-saving-was-smaller-than-the-sum-of-isolated-savings)
+  to the combined saving. These prices and tasks are not interchangeable.
+- **A denominator changes the call average.** In one
+  [mini-SWE-agent submission](../library/swe-bench-2026-mini-gemini-run.md#call-averages-depend-on-the-denominator-and-missing-attempts),
+  19,515 recorded calls yield 44.25 per listed attempt or 39.03 per suite
+  item. Calls for the 59 unlisted items are unknown; neither average is a price.
 - **What the meter counts.** Weinberger and Hozez bill real runs and find
   cache traffic dominant; Fan et al. price tokens without cache rates;
   Zhou et al. count GPU-hours; Liu et al. add a flat $0.001 per tool call.
@@ -97,8 +120,8 @@ included, before choosing a lever, because token reductions, model swaps and
 budget prompts each moved cost through changed trajectories that a
 token count would not show. The evidence is thin: high baseline success
 rates, single runs for the cascade and router, cost that was priced,
-modelled or counted in GPU-hours rather than billed in four of five
-studies, and no human review. A
+modelled or counted in GPU-hours rather than billed in most of the original
+five studies, and no human review. A
 billed study in which a token reduction lowered cost per accepted change in
 proportion to the tokens removed would count against this reading.
 
@@ -111,3 +134,4 @@ Related: [When does delegation or reduced peak context reduce cost per accepted 
 
 - 2026-12-15: created from the first Cost and models batch.
 - 2026-12-15: named the outcome measure and qualified proxy results.
+- 2026-12-17: added stock-harness, controller and submission comparisons.
