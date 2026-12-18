@@ -6,7 +6,7 @@
 ## Dispositions
 
 - [Zhao et al., SpecBench, arXiv 2605.21384v2](https://arxiv.org/html/2605.21384v2): curated in [SpecBench](../library/verification/zhao-2026-specbench.md). Qualifies visible test passes with held-out composition outcomes.
-- [Wu et al., Safe to Resume?, arXiv 2608.29381v1](https://arxiv.org/html/2608.29381v1): curated in [Safe to Resume?](../library/verification/wu-2026-safe-to-resume.md). Introduces recovery-boundary hazards distinct from whether an action executed.
+- [Wu et al., Safe to Resume?, arXiv 2608.29381v1](https://arxiv.org/html/2608.29381v1): curated in [Safe to Resume?](../library/verification/wu-2026-safe-to-resume.md). Introduces recovery-boundary hazards distinct from whether an action executed; supports [Concord's report](../library/concord/mechanism-hardening.md#checkpoint-recovery-does-not-restore-every-external-effect) that checkpoints leave external effects outside recovery.
 
 ## Knowledge changes
 
