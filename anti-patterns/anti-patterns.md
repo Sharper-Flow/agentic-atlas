@@ -17,16 +17,15 @@ source-record metadata reserved for `library/`. Use
 [patterns](../patterns/patterns.md) for positive proposals. An anti-pattern is
 not an owner-approved decision.
 
+For evidence on when controls accumulate, see
+[the lesson](../lessons/controls-accumulate.md). The harness cases document
+removals, not why the controls grew.
+
 ## Index
 
 ### Decision governance
 
-- [Adding controls without a removal route](adding-controls-without-a-removal-route.md)
 - [Proving the document instead of the behaviour](proving-the-document-instead-of-the-behaviour.md)
-
-### Context
-
-- [Adding controls without a removal route](adding-controls-without-a-removal-route.md)
 
 ### Orchestration
 

@@ -15,7 +15,10 @@ mechanisms.
 - In historical Concord, a [stale registry pin](../experiences/concord-refusal-replay.md#example-a-stale-registry-blocked-its-own-recovery)
   blocked the contract replacement needed to update that same pin. The repair
   admitted replacement only for the item's own stale pin, but next actions did
-  not advertise it. Its operational outcome is unknown.
+  not advertise it. Its operational outcome is unknown. The same record cites
+  a later retrospective whose authors report about 17 similar dead ends in four
+  days and attribute them to hand-maintained admission rules; it does not
+  establish that this issue was among them.
 - An [Advance recovery change](../experiences/advance-workflow-store.md#example-recovery-queried-the-workflow-it-needed-to-recover)
   described recovery hanging while querying the poisoned workflow being
   recovered. The changed branch read disk first; reports do not establish that
