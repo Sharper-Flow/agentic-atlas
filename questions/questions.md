@@ -37,8 +37,8 @@ Copy this form into the register; replace prompts with supported details.
   compares drafts before answers, clarification before versus during coding,
   and missed versus unnecessary interaction in simulated benchmarks.
   [ClarifyGPT](../library/intent/mu-2024-clarifygpt.md#asking-clarifying-questions-when-sampled-programs-disagreed-raised-pass-rates)
-  asked when sampled programs disagreed; human answers raised GPT-4 Pass@1 on
-  MBPP, but the simulated user in four benchmarks saw ground-truth tests.
+  asked when sampled programs disagreed; answers from ten participants raised
+  GPT-4 Pass@1 on MBPP, but the simulated user in four benchmarks saw ground-truth tests.
   Added cost is unknown.
 - Evidence needed: matched real-client tasks varying draft, timing and
   reconciliation of later answers; count missed and unnecessary questions,
@@ -115,8 +115,8 @@ Copy this form into the register; replace prompts with supported details.
   [Mathews and Nagappan](../library/verification/mathews-2024-test-generators-validate-bugs.md#coverage-driven-generators-that-discard-failing-tests-kept-tests-that-validated-bugs)
   found that filtering tests against buggy current code retained tests validating
   bugs. [Kim et al.](../library/verification/kim-2025-correlated-errors.md#different-models-often-chose-the-same-wrong-answer-more-so-when-accurate-or-related)
-  found shared wrong answers across models on multiple-choice questions, not
-  code; a different provider alone does not establish independent errors.
+  found shared wrong answers across models on multiple-choice questions and
+  ratings, not code; a different provider alone does not establish independent errors.
   [Did the tool run?](../syntheses/did-the-tool-run.md) separates action from turn exit and check timing.
   [Overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md#cases-and-evidence)
   traces tool statuses that promised more than the next reader could check.
@@ -288,7 +288,7 @@ Copy this form into the register; replace prompts with supported details.
   Without compaction, [formatting prohibitions](../library/intent/gamage-2026-omission-constraints-decay.md#in-one-model-a-formatting-prohibition-fell-from-73-to-33-compliance-with-depth-while-a-requirement-held-at-100)
   decayed with conversation depth in some models on a synthetic task.
   In synthetic handoffs, an [authorization check](../library/intent/sun-2026-must-becomes-maybe.md#restoring-the-stop-label-and-fields-restored-the-blocker-an-authorization-check-prevented-the-action-but-left-the-handoff-damaged)
-  prevented forbidden actions while leaving the handoff damaged; outcome-only
+  prevented nearly all forbidden actions while leaving the handoff damaged; outcome-only
   checking would miss the loss.
 - Evidence needed: a realistic coding study with user-given process
   instructions and scope exclusions that compares rules left in history,
@@ -362,8 +362,11 @@ Copy this form into the register; replace prompts with supported details.
   status, and one merged change without stated acceptance criteria
   ([Cursor](../library/the-landscape/lin-2026-cursor-scaling-agents.md#cursor-reports-week-long-runs-producing-large-codebases-only-one-result-is-reported-as-merged)).
   [Vals](../library/vals-2026-harness-benchmark.md#stock-harness-scores-and-costs-vary-by-model)
-  compared whole stock harnesses on 155 shared selected tasks, not isolated
-  designs or cost per human-accepted change. Pi omits MCP
+  compared whole stock harnesses without extensions on 155 selected tasks;
+  per-model score ranges, up to 4.97 points, were about the size of its error
+  bars, and it isolated no design and no cost per human-accepted change.
+  No curated source compares a shared design with alternatives on outcomes;
+  that is missing evidence, not a negative result. Pi omits MCP
   and subagents by design, and its fork omp added both within three days
   ([Oh My Pi](../library/oh-my-pi.md#omp-began-as-a-fork-that-added-the-features-pi-declined));
   no curated source compares the two on outcomes. Vendor release histories
@@ -570,9 +573,9 @@ Copy this form into the register; replace prompts with supported details.
   Experience did not remove observed complacency
   ([Parasuraman and Manzey](../library/human-supervision/parasuraman-manzey-2010-complacency-and-bias.md#experience-and-ordinary-practice-did-not-eliminate-observed-complacency)).
   In a [survey](../library/human-supervision/wu-action-approval.md#reported-workload-reduction-coexisted-with-mental-demand),
-  101 of 203 coding-agent users reported both reduced workload and at least
-  five of ten supervision activities as very or extremely mentally demanding;
-  the survey did not measure approval-class quality.
+  101 of 203 coding-agent users reported reduced workload and rated at least
+  five of ten supervision activities very or extremely mentally demanding;
+  these are self-reports, and the survey did not measure approval-class quality.
   None of these studies tests coding-agent approval classes. The
   [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#open-questions)
   leaves this question open and
