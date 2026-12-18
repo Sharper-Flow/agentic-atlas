@@ -10,6 +10,12 @@ link relevant [topics](../TOPICS.md) and [open questions](../questions/questions
 
 ## Index
 
+- [When should agent capabilities ship together or separately?](choosing-integration-boundaries.md) —
+  [cost and models](../TOPICS.md#cost-and-models) and [orchestration](../TOPICS.md#orchestration);
+  service analogies and unequal whole-harness comparisons do not settle seam cost.
+- [What do execution sandboxes isolate?](what-execution-sandboxes-isolate.md) —
+  [security and trust](../TOPICS.md#security-and-trust); coverage depends on
+  execution paths and host-side capabilities.
 - [What changes for users between omp and OpenCode V2?](omp-vs-opencode-v2.md) —
   [the landscape](../TOPICS.md#the-landscape) and [cost and models](../TOPICS.md#cost-and-models);
   design differences, enforcement limits and a matched synthetic first-request proxy.
