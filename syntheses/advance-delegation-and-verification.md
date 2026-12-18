@@ -137,9 +137,9 @@ the task's predicted dependency boundaries matter, and input and output tokens
 do not establish monetary cost. Four agents and depth one were pilot-selected,
 not a general optimum.
 
-In a separate [eight-task comparison](../library/dillon-2026-context-augmented-code-generation.md#a-higher-merge-readiness-denominator-lowered-reported-api-cost-per-rated-task),
+In a separate [eight-task comparison](../library/dillon-2026-context-augmented-code-generation.md#a-higher-merge-ready-count-lowered-reported-api-cost-per-merge-ready-task),
 one reviewer rated 2 versus 8 patches merge-ready, producing $2.07 versus
-$0.66 reported API cost per rated task despite higher total spend. Retrieval,
+$0.66 reported API cost per merge-ready task despite higher total spend. Retrieval,
 specification, consultations and timeouts differ together; no actual merge,
 human review cost or accepted-change cost is established.
 

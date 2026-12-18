@@ -31,9 +31,9 @@ cost control lowered priced cost with a small first-attempt success decline
 in one setting; the studies use different tasks and cost measures.
 No study measures cost per accepted change in the collection's sense.
 In an eight-task vendor-authored benchmark, a single reviewer's merge-ready
-rating yielded $2.07 versus $0.66 in reported API cost per rated task despite
+rating yielded $2.07 versus $0.66 in reported API cost per merge-ready task despite
 higher total spend; this is not a real merge or an accepted change
-([Dillon and Varanasi](../library/dillon-2026-context-augmented-code-generation.md#a-higher-merge-readiness-denominator-lowered-reported-api-cost-per-rated-task)).
+([Dillon and Varanasi](../library/dillon-2026-context-augmented-code-generation.md#a-higher-merge-ready-count-lowered-reported-api-cost-per-merge-ready-task)).
 
 ## Scope and currency
 
@@ -82,7 +82,7 @@ higher total spend; this is not a real merge or an accepted change
   score percentage points per priced dollar for ACRouter versus Always-Opus.
   Modeled total costs were $13.21 versus $34.02; Always-Kimi cost $2.90
   with a 36.66% score. Costs include applicable router overhead, not bills.
-  The score mixes tests and proxies. [Dillon and Varanasi](../library/dillon-2026-context-augmented-code-generation.md#a-higher-merge-readiness-denominator-lowered-reported-api-cost-per-rated-task)
+  The score mixes tests and proxies. [Dillon and Varanasi](../library/dillon-2026-context-augmented-code-generation.md#a-higher-merge-ready-count-lowered-reported-api-cost-per-merge-ready-task)
   use a human merge-readiness judgment, not a benchmark pass or actual merge,
   and change both workflow and timeout. Neither measure establishes billed
   cost per accepted change, and the studies' denominators are not comparable.
