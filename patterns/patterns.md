@@ -30,6 +30,7 @@ or patterns.
 - [Design AGENTS.md](designing-agents-md.md#worked-example): separate standing rules from guidance for specific tasks.
 - [Choose code or model judgment](capability-design.md#worked-decision-deterministic-code-or-model-judgment).
 - [Decide whether a tool or skill earns its complexity](capability-design.md#worked-decision-does-a-tool-or-skill-earn-its-complexity).
+- [Choose how to customize an agent](capability-design.md#worked-decision-which-customization-surface-earns-its-cost): compare settings, extensions, embedding and forks.
 - [Diagnose repeated agent mistakes](agent-pitfalls.md#diagnose-repeated-agent-mistakes).
 
 For verification symptoms, distinguish [apparent success that is not a pass](agent-pitfalls.md#check-apparent-success-does-not-establish-a-pass)
