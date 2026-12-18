@@ -36,6 +36,10 @@ Copy this form into the register; replace prompts with supported details.
 - Evidence: [clarification synthesis](../syntheses/when-to-clarify.md#sources-agreement-and-differences)
   compares drafts before answers, clarification before versus during coding,
   and missed versus unnecessary interaction in simulated benchmarks.
+  [ClarifyGPT](../library/intent/mu-2024-clarifygpt.md#asking-clarifying-questions-when-sampled-programs-disagreed-raised-pass-rates)
+  asked when sampled programs disagreed; human answers raised GPT-4 Pass@1 on
+  MBPP, but the simulated user in four benchmarks saw ground-truth tests.
+  Added cost is unknown.
 - Evidence needed: matched real-client tasks varying draft, timing and
   reconciliation of later answers; count missed and unnecessary questions,
   accepted outcomes, all attempts, client effort and total cost.
@@ -108,6 +112,11 @@ Copy this form into the register; replace prompts with supported details.
   a fresh-context verifier found more seeded faults than the builder's tests,
   and a [verifier from another provider](../library/verification/sion-2026-who-verifies-the-builder.md#a-verifier-from-another-provider-detected-fewer-faults-than-the-same-model-verifier),
   used as a replacement, found fewer.
+  [Mathews and Nagappan](../library/verification/mathews-2024-test-generators-validate-bugs.md#coverage-driven-generators-that-discard-failing-tests-kept-tests-that-validated-bugs)
+  found that filtering tests against buggy current code retained tests validating
+  bugs. [Kim et al.](../library/verification/kim-2025-correlated-errors.md#different-models-often-chose-the-same-wrong-answer-more-so-when-accurate-or-related)
+  found shared wrong answers across models on multiple-choice questions, not
+  code; a different provider alone does not establish independent errors.
   [Did the tool run?](../syntheses/did-the-tool-run.md) separates action from turn exit and check timing.
   [Overclaiming an acknowledgement](../anti-patterns/overclaiming-an-acknowledgement.md#cases-and-evidence)
   traces tool statuses that promised more than the next reader could check.
@@ -276,6 +285,11 @@ Copy this form into the register; replace prompts with supported details.
   In realistic tasks, the link from a dropped rule to a violation pointed the
   same way but was not significant
   ([Salle et al.](../library/salle-2026-compaction.md#dropped-rules-were-broken-about-twice-as-often-but-violations-were-rare-and-not-significant)).
+  Without compaction, [formatting prohibitions](../library/intent/gamage-2026-omission-constraints-decay.md#in-one-model-a-formatting-prohibition-fell-from-73-to-33-compliance-with-depth-while-a-requirement-held-at-100)
+  decayed with conversation depth in some models on a synthetic task.
+  In synthetic handoffs, an [authorization check](../library/intent/sun-2026-must-becomes-maybe.md#restoring-the-stop-label-and-fields-restored-the-blocker-an-authorization-check-prevented-the-action-but-left-the-handoff-damaged)
+  prevented forbidden actions while leaving the handoff damaged; outcome-only
+  checking would miss the loss.
 - Evidence needed: a realistic coding study with user-given process
   instructions and scope exclusions that compares rules left in history,
   pinned after compaction, and held in a preserved channel; measure
@@ -347,8 +361,9 @@ Copy this form into the register; replace prompts with supported details.
   curated vendor report of large multi-agent runs gives output size and CI
   status, and one merged change without stated acceptance criteria
   ([Cursor](../library/the-landscape/lin-2026-cursor-scaling-agents.md#cursor-reports-week-long-runs-producing-large-codebases-only-one-result-is-reported-as-merged)).
-  No curated source compares the shared designs with alternatives on
-  outcomes; that is missing evidence, not a negative result. Pi omits MCP
+  [Vals](../library/vals-2026-harness-benchmark.md#stock-harness-scores-and-costs-vary-by-model)
+  compared whole stock harnesses on 155 shared selected tasks, not isolated
+  designs or cost per human-accepted change. Pi omits MCP
   and subagents by design, and its fork omp added both within three days
   ([Oh My Pi](../library/oh-my-pi.md#omp-began-as-a-fork-that-added-the-features-pi-declined));
   no curated source compares the two on outcomes. Vendor release histories
@@ -475,6 +490,9 @@ Copy this form into the register; replace prompts with supported details.
   ([Muku](../library/muku-2026-np-bench-coordination-planner.md#given-exact-contract-changes-up-front-live-agents-integrated-a-breaking-change-that-both-baselines-missed)).
   Disjoint authored files did not prevent 47.3% of sampled textual conflicts
   ([Subramanian et al.](../library/subramanian-2026-mergegym-lineage.md#nearly-half-of-textual-conflicts-occurred-between-pull-requests-with-disjoint-authored-files)).
+  An [Advance summary](../library/advance/execution/parallel-merging.md#clean-text-merges-do-not-establish-a-working-integration)
+  reports Brun's human-team baseline: its claim that a third of clean merges
+  broke builds or tests cannot be derived from its breakdown.
   No source measures the rate in parallel agent work before review.
 - Evidence needed: execution records of parallel agents captured before
   review, with the combined result built and tested; messages written by the
@@ -551,6 +569,10 @@ Copy this form into the register; replace prompts with supported details.
   ([Yan](../library/human-supervision/yan-2026-permission-policies.md#user-authored-policies-blocked-less-simulated-overreach)).
   Experience did not remove observed complacency
   ([Parasuraman and Manzey](../library/human-supervision/parasuraman-manzey-2010-complacency-and-bias.md#experience-and-ordinary-practice-did-not-eliminate-observed-complacency)).
+  In a [survey](../library/human-supervision/wu-action-approval.md#reported-workload-reduction-coexisted-with-mental-demand),
+  101 of 203 coding-agent users reported both reduced workload and at least
+  five of ten supervision activities as very or extremely mentally demanding;
+  the survey did not measure approval-class quality.
   None of these studies tests coding-agent approval classes. The
   [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#open-questions)
   leaves this question open and
