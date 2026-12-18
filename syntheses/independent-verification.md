@@ -47,6 +47,8 @@ work with human acceptance, or its cost per accepted result.
   error overlap across models, outside code.
 - [Foster et al., 2025 (ACH)](../library/verification/foster-2025-ach-mutation-guided-test-generation.md):
   mutation-guided tests in production, as regression guards.
+- [Zhao et al., 2026 (SpecBench)](../library/verification/zhao-2026-specbench.md#visible-feature-tests-and-held-out-compositions-can-diverge):
+  held-out feature compositions on 30 from-scratch systems tasks, not a verifier comparison.
 - Secondary accounts: [Charcoal's test-strategy chapter](../library/charcoal/15-test-strategy.md)
   summarizes ImpossibleBench and ACH from their abstracts, and
   [Advance's verification report](../library/advance/execution/verification.md)
@@ -118,6 +120,12 @@ split, the cost in tokens and the four other studies above.
   ([ACH](../library/verification/foster-2025-ach-mutation-guided-test-generation.md#ach-generated-targeted-faults-and-tests-that-kill-them-for-regression-hardening)).
 
 ## Interpretation and limits
+
+In SpecBench, a visible feature-suite pass could accompany failures on held-out
+feature combinations; adding visible composition tests had mixed effects
+([Zhao et al.](../library/verification/zhao-2026-specbench.md#visible-feature-tests-and-held-out-compositions-can-diverge)).
+This complements Sion and April's verifier comparison without identifying why
+a separate context helps. Held-out tests are finite, not correctness certificates.
 
 The [synthetic verification replay](../examples/verification/README.md)
 illustrates escape and false-block scoring on four interval-union candidates.
