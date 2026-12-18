@@ -36,10 +36,10 @@ Topics: [Context](../TOPICS.md#context),
 
 ## Scope and currency
 
-Last checked: 2026-12-15. Advance v2 is a December 2026 theoretical design,
+Last checked: 2026-12-17. Advance v2 is a December 2026 theoretical design,
 not an implemented harness or an accepted engineering outcome. The external
-studies are reported through research summaries, with varying models, tasks,
-budgets and incomplete access to primary methods. Independent reproduction is
+studies include primary records and research summaries, with varying models, tasks
+and budgets. Some summaries have incomplete access to primary methods. Independent reproduction is
 unknown. Revisit with primary-source checks, a new model or harness, or matched
 end-to-end results. The [architecture case](../experiences/advance-architecture-design.md#context-and-evidence)
 documents the pilot boundary and outcome uncertainty.
@@ -47,7 +47,9 @@ documents the pilot boundary and outcome uncertainty.
 - Outcome measure: total cost per accepted change and faults caught by
   independent checking. The seeded-fault study measures detected faults in
   small services; the construction probe counts request characters, not cost
-  per accepted change, which no linked evidence measures.
+  per accepted change, which no linked evidence measures. A single reviewer
+  rated patches merge-ready in one small vendor-authored benchmark; that is
+  not actual acceptance.
 
 ## Sources, dependencies and competing evidence
 
@@ -127,6 +129,19 @@ on two of four benchmarks and trailed on Terminal Bench 2.1 (75.50 against
 of a support-desk agent reports about 55% extra cost from forcing a specialist
 subagent and 89% from reviewing every tool call. Neither measures accepted
 engineering changes, and Anthropic called the planted results illustrative.
+
+The [Yuan primary study](../library/yuan-2026-when-to-use-subagents.md#task-dependency-structure-conditions-the-delegation-comparison)
+and the Advance brief report the same SAIGE experiments, not two studies.
+The primary study's two-model results and ablations qualify the summary:
+the task's predicted dependency boundaries matter, and input and output tokens
+do not establish monetary cost. Four agents and depth one were pilot-selected,
+not a general optimum.
+
+In a separate [eight-task comparison](../library/dillon-2026-context-augmented-code-generation.md#a-higher-merge-readiness-denominator-lowered-reported-api-cost-per-rated-task),
+one reviewer rated 2 versus 8 patches merge-ready, producing $2.07 versus
+$0.66 reported API cost per rated task despite higher total spend. Retrieval,
+specification, consultations and timeouts differ together; no actual merge,
+human review cost or accepted-change cost is established.
 
 **Parallel writers.** The
 [writer-strategy survey](../library/advance/briefs/source-verification.md#a-matched-writer-strategy-comparison-remains-missing)
@@ -261,6 +276,8 @@ and [verification question](../questions/questions.md#how-are-results-independen
 
 ## Revisions
 
+- 2026-12-17: added the Yuan primary study and the separate Brief
+  merge-readiness comparison; distinguished both from accepted changes.
 - 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-15: Compared the repository-context and review-placement syntheses
   with the request-size probe, Xiang's same- and cross-model results, and

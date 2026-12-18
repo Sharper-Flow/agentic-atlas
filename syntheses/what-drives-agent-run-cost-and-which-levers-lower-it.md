@@ -1,9 +1,8 @@
 # What drives the cost of an agent run, and which levers lower it?
 
-Scope: the cost of single coding or search agent runs as measured in
-billed or priced dollars, tokens, GPU-hours and time, and five levers
-tested against it: harness choice, learned cost control, shrinking context,
-trying a cheaper model first, and showing the agent its budget.
+Scope: coding and search agent costs measured in billed or priced dollars,
+tokens, GPU-hours and time, including harness choice, learned cost control,
+context, model routing, product-context workflows and budget signals.
 
 ## Best-supported answer
 
@@ -31,6 +30,10 @@ while score ranges stayed within about the reported error bars, and learned
 cost control lowered priced cost with a small first-attempt success decline
 in one setting; the studies use different tasks and cost measures.
 No study measures cost per accepted change in the collection's sense.
+In an eight-task vendor-authored benchmark, a single reviewer's merge-ready
+rating yielded $2.07 versus $0.66 in reported API cost per rated task despite
+higher total spend; this is not a real merge or an accepted change
+([Dillon and Varanasi](../library/dillon-2026-context-augmented-code-generation.md#a-higher-merge-readiness-denominator-lowered-reported-api-cost-per-rated-task)).
 
 ## Scope and currency
 
@@ -46,7 +49,8 @@ No study measures cost per accepted change in the collection's sense.
   search agents, with one Gemini-3-Flash coding check; Vals's pinned stock
   harnesses on 155 selected tasks; TokenEconomizer with Claude Code, Codex
   and Copilot CLI on 277 SWE-bench tasks; and one mini-SWE-agent 2.4.2
-  Gemini 3.5 Flash submission on SWE-bench Verified.
+  Gemini 3.5 Flash submission on SWE-bench Verified; CodeRouterBench's
+  eight-model routing comparison and Brief's eight-task clean-room benchmark.
 - Revisit triggers: billed cost per accepted change for any lever;
   repeated runs of a cascade or router; a measurement of interactive
   sessions; provider price or cache-rule changes.
@@ -59,6 +63,8 @@ No study measures cost per accepted change in the collection's sense.
 - Vals's proprietary harness report, Li et al.'s controller study and the
   mini-SWE-agent submission use different tasks and measures; they are not
   replications of one another.
+- Zhou et al.'s Agent-as-a-Router study and Dillon and Varanasi's Brief evaluation are
+  separate studies; the latter's authors work for the evaluated vendor.
 - Interests: PointFive authors built and configured the compression arms;
   AMD authors measure GPU-hours on AMD hardware; Google authors use Gemini
   as the main backbone; Huawei authors are among the SWE-Effi team. None
@@ -71,6 +77,15 @@ No study measures cost per accepted change in the collection's sense.
 
 ## Agreement and conflict
 
+- **Routing and acceptance proxies.** [Zhou et al.](../library/zhou-2026-agent-as-a-router.md#adaptive-routing-scored-higher-than-always-choosing-opus-on-the-in-distribution-split)
+  report 49.98% versus 43.83% average benchmark score and 3.79 versus 1.29
+  score percentage points per priced dollar for ACRouter versus Always-Opus.
+  Modeled total costs were $13.21 versus $34.02; Always-Kimi cost $2.90
+  with a 36.66% score. Costs include applicable router overhead, not bills.
+  The score mixes tests and proxies. [Dillon and Varanasi](../library/dillon-2026-context-augmented-code-generation.md#a-higher-merge-readiness-denominator-lowered-reported-api-cost-per-rated-task)
+  use a human merge-readiness judgment, not a benchmark pass or actual merge,
+  and change both workflow and timeout. Neither measure establishes billed
+  cost per accepted change, and the studies' denominators are not comparable.
 - **Harness choice and learned control.** [Vals](../library/vals-2026-harness-benchmark.md#stock-harness-scores-and-costs-vary-by-model)
   reports same-model stock harness scores within 4.97 percentage points,
   with costs per test up to 2.39 times apart. Error bars are roughly the
@@ -89,7 +104,7 @@ No study measures cost per accepted change in the collection's sense.
   item. Calls for the 59 unlisted items are unknown; neither average is a price.
 - **What the meter counts.** Weinberger and Hozez bill real runs and find
   cache traffic dominant; Fan et al. price tokens without cache rates;
-  Zhou et al. count GPU-hours; Liu et al. add a flat $0.001 per tool call.
+  Zhou et al.'s timeout-cascade study counts GPU-hours; Liu et al. add a flat $0.001 per tool call.
   Units differ: billed dollars per run, priced dollars per issue,
   GPU-hours per task, cents per question. The same lever can look cheap
   in one unit and expensive in another: the Headroom proxy raised billed
@@ -100,7 +115,7 @@ No study measures cost per accepted change in the collection's sense.
   and resent its history each time (Fan et al.); plain search agents quit
   early with budget left (Liu et al.). All three point at the number and
   length of steps rather than the size of any one step.
-- **Cheap-then-strong.** Zhou et al. and Son et al. both find that a weak
+- **Cheap-then-strong.** Zhou et al.'s timeout-cascade study and Son et al. both find that a weak
   model can absorb part of the work and that the combination sometimes
   passes benchmark tests on tasks the strong model missed; both rest on
   single runs, and Zhou et al. say the excess may be variance
@@ -125,8 +140,8 @@ budget prompts each moved cost through changed trajectories that a
 token count would not show. The evidence is thin: high baseline success
 rates, single runs for the cascade and router, cost that was priced,
 modelled or counted in GPU-hours rather than billed in four of the original
-five studies, priced, unspecified or absent in the three added sources, and
-no human review. A
+  five studies, and priced, unspecified or absent in the three added sources.
+  The separate Brief study has one human reviewer but no measured review cost. A
 billed study in which a token reduction lowered cost per accepted change in
 proportion to the tokens removed would count against this reading.
 
@@ -140,3 +155,4 @@ Related: [When does delegation or reduced peak context reduce cost per accepted 
 - 2026-12-15: created from the first Cost and models batch.
 - 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-17: added stock-harness, controller and submission comparisons.
+- 2026-12-17: added priced routing and human-rated merge-readiness comparisons.
