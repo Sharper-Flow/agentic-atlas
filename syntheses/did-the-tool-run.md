@@ -48,8 +48,8 @@ write had an effect. The contract does not establish that a particular
 server conforms.
 
 The [2026-07-28 revision](../library/mcp-2026-07-28.md#error-channels-and-additional-input-results-have-different-meanings)
-retains those error channels and adds `input_required` results: the client
-retries with the requested input and any supplied request state using a new
+retains those error channels and adds `input_required` results, a separate
+result type rather than an error: the client retries with the requested input and any supplied request state using a new
 request ID. Use the negotiated protocol version to identify the applicable
 contract. Neither revision proves a write's effect or retry safety, and the
 new contract does not establish deployed conformance.
@@ -96,9 +96,9 @@ a proposed test, not evidence that any implementation has those outcomes.
 
 Last checked: 2026-12-17 against the linked Atlas notes. Versions: OpenCode
 2.4.1 with the tested OpenAI-compatible adapter; OpenAI Agents Python SDK
-version unknown; MCP specifications 2025-11-25 and 2026-07-28. Revisit after changes to the
-tested OpenCode version or adapter, SDK guardrail behavior, MCP specification
-or relevant effect-boundary evidence. The sources describe different systems,
+version unknown; MCP specifications 2025-11-25 and 2026-07-28. Revisit after
+changes to the tested OpenCode version or adapter, SDK guardrail behavior, MCP
+specification or relevant effect-boundary evidence. The sources describe different systems,
 and none reports a run shared with another.
 
 - Outcome measure: whether the denied invocation produced the intended effect.

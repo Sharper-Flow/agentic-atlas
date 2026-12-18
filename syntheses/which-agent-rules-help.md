@@ -41,9 +41,11 @@ screened tasks; no difference was significant. The experiments answer
 different questions within one study.
 
 Advance's [transfer screen](../library/advance/governance/transfer-screen.md#instruction-count-effects-do-not-establish-a-universal-file-size-effect)
-contrasts secondary summaries of IFScale's synthetic keyword-inclusion
-instructions with a coding study of one easy rule under different file lengths.
-The differing tasks and measures do not establish a universal rule-count or
+contrasts secondary summaries of two studies. In IFScale, 20 models received
+up to 500 synthetic keyword-inclusion instructions; at 500, scores ranged from
+68.9 to 6.7 by model. A coding study of one easy rule found no detectable
+effect of rule-file length, position or a conflicting instruction. The
+differing tasks and measures do not establish a universal rule-count or
 file-size threshold. Advance read summaries rather than the raw papers; these
 accounts are not independent replications.
 

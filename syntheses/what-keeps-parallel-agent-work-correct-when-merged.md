@@ -46,8 +46,8 @@ the study does not test this on software work.
   the NP-Bench harness; Claude Sonnet 4.5, GLM 4.7 and MiniMax 2.5 on the
   OpenHands SDK (CAID); agent pull requests from the AIDev data set; Claude
   Opus 4.5 on the Claude Agent SDK for session hand-over; six GPT and
-   DeepSeek models in synthetic text worlds for hand-over notes; and an
-   Advance summary of human-team merge research.
+  DeepSeek models in synthetic text worlds for hand-over notes; and an
+  Advance summary of human-team merge research.
 - Revisit triggers: execution records of parallel agents before review;
   messages generated during work rather than after it; build or test
   checkers in place of text-only merge checks; a measured comparison of
