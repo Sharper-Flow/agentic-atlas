@@ -1,6 +1,6 @@
 # Verification and recovery: primary checks
 
-- Origin: supplied links deferred in [verification batch 1](2026-12-verification-batch-1.md), not a search.
+- Origin: direct follow-up of leads already deferred in [verification batch 1](2026-12-verification-batch-1.md), not an externally supplied batch or a search.
 - Retrieval: direct reads of the linked arXiv HTML and abstract pages on 2026-12-17.
 
 ## Dispositions

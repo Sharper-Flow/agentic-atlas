@@ -1,6 +1,7 @@
 # Context primary checks
 
-- Origin: supplied follow-up to existing secondary accounts, not a search.
+- Origin: direct follow-up of leads already in Atlas, not an externally
+  supplied batch or a search.
   Direct arXiv HTML versions checked 2026-12-17.
 
 ## Dispositions

@@ -5,7 +5,7 @@ source = "Sion, S. I., April, A. Who Verifies the Builder? Toward Independent As
 kind = "preprint"
 date = "2026-10-16"
 topics = ["verification", "decision-governance", "human-supervision"]
-related = ["zhong-2025-impossiblebench", "xiang-2026-cross-model-code-review"]
+related = ["zhong-2025-impossiblebench", "xiang-2026-cross-model-code-review", "zhao-2026-specbench"]
 +++
 
 # Who Verifies the Builder? Toward Independent Assurance for Agent-Produced Software
@@ -98,7 +98,11 @@ Shared by every claim below; each claim links here rather than restating it.
   repository work.
 - Limitations and unknowns: detection was measured only on seeded faults
   because the builder produced no faulty program (§VI-B).
-- Relations: none.
+- Relations: qualifies [SpecBench's visible versus held-out composition gap](zhao-2026-specbench.md#visible-feature-tests-and-held-out-compositions-can-diverge)
+  — §VI-B–C; interaction faults escaped builder tests here too, but these
+  faults were seeded and the builder's programs passed the hidden suite.
+  SpecBench is a different study and compares visible and held-out tests,
+  not fresh-context verification.
 
 ### A verifier from another provider detected fewer faults than the same-model verifier
 

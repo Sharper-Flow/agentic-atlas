@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad
 kind = "research synthesis"
 date = ""
 topics = ["intent", "context"]
-related = ["charcoal-planning-decisions", "vijayvargiya-2026-ambig-swe", "li-2026-swe-clar"]
+related = ["charcoal-planning-decisions", "vijayvargiya-2026-ambig-swe", "li-2026-swe-clar", "jaroslawicz-2025-ifscale"]
 +++
 
 # Communicating with agents: outcomes, proof and what agents may not ask
@@ -14,8 +14,8 @@ related = ["charcoal-planning-decisions", "vijayvargiya-2026-ambig-swe", "li-202
 
 Source: [Charcoal report](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md). Last checked: 2026-12-14.
 
-Atlas checked the Charcoal report and the original Ambig-SWE and SWE-Clar
-results linked below. Other cited results remain at their stated check depth.
+Atlas checked the Charcoal report and the original Ambig-SWE, SWE-Clar and
+IFScale results linked below. Other cited results remain at their stated check depth.
 Atlas did not rerun the studies. Recheck when the models, tasks or methods
 change; budgets, retries and human effort are unknown unless reported.
 
@@ -54,6 +54,8 @@ Charcoal cites a small reasoning study in which specificity helped smaller model
 Charcoal cites reviewer-reported results: IFScale reports declining compliance as requirements accumulate; Zheng et al. found no general factual-accuracy gain from personas; Yin et al. found rudeness often hurt and extra politeness did not reliably help, while Dobariya and Kumar found the reverse on one GPT-4o quiz set; a 2026 coding study found a reasoning prompt helped a small base Qwen model but hurt its instruction-tuned counterpart. Vendor advice on emphasis also changed: Anthropic recommended it in 2025, but its later system-prompt guidance warns that Opus 4.5/4.6 may overuse tools and skills under such instructions. Charcoal favors stated triggers and precedence, roles that define authority, and concrete checks over stale exceptions, prestige personas and generic advice. The ordering is Charcoal’s judgment.
 
 [Charcoal, lines 24–31](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L24-L31); [IFScale](https://arxiv.org/abs/2507.11538); [Zheng et al.](https://aclanthology.org/2024.findings-emnlp.888/); [Yin et al.](https://aclanthology.org/2024.sicon-1.2/); [Dobariya and Kumar](https://arxiv.org/abs/2510.04950); [2026 coding study](https://aclanthology.org/2026.acl-srw.13/); [Anthropic's 2025 advice](https://www.anthropic.com/research/claude-code-best-practices); [Anthropic's system-prompt guidance](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/system-prompts).
+
+The [primary IFScale record](../jaroslawicz-2025-ifscale.md#keyword-inclusion-declined-at-high-instruction-counts-in-report-generation) describes the same study, not independent evidence: sections 3–4 measure individual keyword inclusion in business reports, not compliance with coding-agent rules.
 
 ### Coding performance does not predict asking for clarification
 
