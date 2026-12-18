@@ -19,8 +19,8 @@ An instruction available to a model is not necessarily followed
   No linked study measures that outcome; test passes, tool calls and tokens
   are proxies.
 - Scope: screened Python benchmark tasks, whole context files, synthetic
-  clarification and hardcoded chat, plus secondary summaries of instruction
-  count and file length. These are different evaluation targets.
+  clarification and hardcoded chat, instruction count and a secondary summary
+  of file length. These are different evaluation targets.
 - Revisit for other models, tasks, loading policies, longer agent trajectories
   and independently accepted results.
 - Topics: [Context](../TOPICS.md#context), [Intent](../TOPICS.md#intent),
@@ -40,14 +40,16 @@ curated and random rules both passed 63.8% versus 50.0% without rules on 58
 screened tasks; no difference was significant. The experiments answer
 different questions within one study.
 
+In [IFScale](../library/jaroslawicz-2025-ifscale.md#keyword-inclusion-declined-at-high-instruction-counts-in-report-generation),
+models wrote business reports under up to 500 keyword-inclusion instructions.
+At 500, gemini-2.5-pro-preview included 68.9% of terms and llama-4-scout
+6.7%, averaged over five seeds; these are not perfect-report rates.
 Advance's [transfer screen](../library/advance/governance/transfer-screen.md#instruction-count-effects-do-not-establish-a-universal-file-size-effect)
-contrasts secondary summaries of two studies. In IFScale, 20 models received
-up to 500 synthetic keyword-inclusion instructions; at 500, scores ranged from
-68.9 to 6.7 by model. A coding study of one easy rule found no detectable
+also summarizes a coding study of one easy rule that found no detectable
 effect of rule-file length, position or a conflicting instruction. The
 differing tasks and measures do not establish a universal rule-count or
-file-size threshold. Advance read summaries rather than the raw papers; these
-accounts are not independent replications.
+file-size threshold. Advance's IFScale account describes the same study, not
+an independent replication; the coding study remains a secondary account.
 
 Whole-file comparisons ask a different question. The
 [repository-context synthesis](do-repository-context-files-help-coding-agents.md#agreement-and-conflict)

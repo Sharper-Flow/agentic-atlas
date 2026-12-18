@@ -18,6 +18,9 @@ The report states no date; Concord committed it on 2026-11-10 ([commit](https://
 
 ### Instruction volume and position have task-specific evidence
 
+The [primary IFScale record](../jaroslawicz-2025-ifscale.md#keyword-inclusion-declined-at-high-instruction-counts-in-report-generation)
+describes the same study, not an independent replication.
+
 [Concord's review](https://github.com/Sharper-Flow/concord/blob/e18e7b6be0693652dbc08c572fcf4161bd92e61c/.concord/docs/research/instruction-effectiveness.md#L93-L128) cites instruction-count and placement experiments without claiming they measure Concord. In [IFScale](https://arxiv.org/html/2507.11538v1#S4), 20 models generated business reports subject to 10–500 keyword inclusion constraints; the authors report position effects and a best 68.9% keyword accuracy at 500. Five seeds and retries under stated conditions do not establish a safe count for complex agent rules. The report's review **qualifies** [Zhang's no-decline result up to 50 rules](../zhang-2026-agent-rules.md#no-decline-appeared-across-tested-rule-counts): tasks, models and measurements differ, so the results do not contradict one another. It also relates to [context-file success and cost](../gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison). Independent reproduction of the proposed Concord changes is unknown.
 
 ### Skill discovery and application are separate uncertainties
