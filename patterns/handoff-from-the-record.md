@@ -27,8 +27,9 @@ absence from unresolved retrieval, and never substitute an identity.
 ## Evidence and counterevidence
 
 [Liu's synthetic worlds](../lessons/write-handoffs-from-the-record.md#observations-and-explanation)
-showed loss across chained notes and recovery from record-derived notes in one
-tested model; this does not establish a software-work effect. A reported
+showed loss across chained notes for all six models and partial recovery
+(0.39 of 0.64 marks) from record-derived notes in the one model tested; this
+does not establish a software-work effect. A reported
 [truncated worker return](../lessons/restore-working-state.md#observations-and-explanation)
 hid findings without a measured effect on accepted work. The
 [constraint synthesis](../syntheses/do-constraints-survive-compaction-and-handoff.md#best-supported-answer)
@@ -42,6 +43,10 @@ cause. None tests this complete mechanism.
 
 Compare next-step-only summaries and full traces under the same task and
 acceptance criteria; full traces preserve more context but may cost more to read.
+In one software benchmark,
+[raw traces solved more held-out tasks than notes](../library/kc-budathoki-2026-handoff-debt.md#raw-traces-solved-more-than-notes-in-the-main-aggregate-comparison)
+with larger initial prompts; that varied what the successor received, not
+what the writer read.
 
 ## Trade-offs and cost per accepted result
 

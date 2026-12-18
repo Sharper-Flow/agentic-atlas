@@ -30,10 +30,11 @@ search; 21 of 133 final reports identified the mismatch. No instruction file
 was edited across 732 runs; suggested repairs were coded only for the 133
 encounters, with none suggested. The tasks requested code fixes, not instruction
 maintenance. Three path-level cases and one harness limit transfer, and
-independent reproduction is unknown. The
-[lesson](../lessons/recovery-does-not-correct-instructions.md#evidence-and-confidence)
-also notes that agents did not use the stale location in a case where tasks did
-not need it. The proposed repair procedure itself remains untested.
+independent reproduction is unknown. Agents
+[never used the stale location](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#a-stale-line-was-followed-when-the-task-led-through-it-and-never-when-it-did-not)
+in a case whose tasks did not need it. The repair procedure follows the
+[lesson](../lessons/recovery-does-not-correct-instructions.md#applying-the-lesson)
+and remains untested.
 
 ## Alternatives
 
