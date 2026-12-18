@@ -50,3 +50,16 @@
 - Remaining public gaps: no statement of why omp forked rather than
   extending Pi; no matched context-cost measurement of Pi and omp; no
   independent run of either benchmark.
+
+## Follow-up 2026-12-17: updater and plugin routing at v19.7.0
+
+- Origin: supplied request on 2026-12-17 about customization across upgrades.
+- Method: targeted inspection of the same repository's updater and configuration at
+  [v19.7.0](https://github.com/can1357/oh-my-pi/releases/tag/v19.7.0), not a
+  systematic search.
+- Curated in the [Oh My Pi record](../library/oh-my-pi.md#omps-updater-verifies-installed-version-not-behavior-and-routes-plugin-upgrades-separately).
+  Separate plugin routing and a [retired setting](../library/oh-my-pi.md#omp-retired-a-setting-when-its-behavior-became-the-default)
+  qualify what a successful binary update establishes. No upgrade was run.
+- The [customization example](../patterns/capability-design.md#worked-decision-which-customization-surface-earns-its-cost)
+  uses this distinction to propose upgrade checks. No synthesis, question or
+  glossary change: the evidence compares no outcomes and needs no new term.

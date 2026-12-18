@@ -259,6 +259,58 @@ baseline using the [cost guide](cost-per-accepted-result.md#worked-decision-comp
 Charcoal's [transport analysis](../library/charcoal/charcoal-tool-surface.md#changing-transport-moves-costs-and-checks)
 is a design analysis, not a measurement of this hypothetical case.
 
+### Worked decision: which customization surface earns its cost
+
+**Synthetic scenario, not evidence:** A team wants agents to leave generated
+files alone. Choose by what must happen, not by how many features an option
+offers. These are alternatives as needs change, not a sequence to build.
+
+1. **Defaults.** If the host already refuses overwrites on every relevant path,
+   keep the defaults. There is no plugin to maintain, but the team still needs
+   to test the behavior after upgrades.
+2. **Instructions or settings.** If avoiding edits is a preference, an
+   instruction can explain when to run the generator instead. A model can
+   ignore that advice. For a required refusal, rely on a setting only if the
+   host enforces it on every write route, including the shell. Test it after
+   upgrades: even
+   [accepted settings can become inactive](../library/opencode-v1-migration-guide.md#accepted-but-ignored-settings-warn-instead-of-looking-active).
+3. **Extension or external tool.** When no setting expresses the rule, a plugin
+   with a blocking pre-write hook can reject an edit before the editor writes.
+   When several clients need the same rule, have their hooks call a shared
+   checker rather than duplicating the logic. The checker only covers clients
+   that call it. Test each integration: [OpenCode V1 plugins do not run in
+   V2](../library/opencode-2-0-announcement.md#make-the-product-depend-on-its-own-extension-api).
+   Using the same plugin API internally is a maintenance strategy, not proof
+   of compatibility.
+4. **Embedding.** If an application must control when an editing session starts
+   and which tools it receives, a software development kit (SDK) exposing those
+   choices lets it [reuse the runtime](../library/opencode-2-0-announcement.md#embed-the-same-runtime-behind-different-clients)
+   rather than modify internals. The team owns the integration across upgrades.
+   Return to a ready-made host if it meets those lifecycle needs; sharing a file
+   check alone does not justify embedding.
+5. **Fork, not install patch.** Consider a fork only when a required change
+   cannot be made through supported interfaces or outside the runtime.
+   A fork tracks the change; an update can erase edits to the installed copy.
+   The team must select upstream fixes and retest. One
+   [fork ported selected changes](../library/oh-my-pi.md#omp-merged-early-pi-history-and-later-ported-selected-changes);
+   that history does not measure the cost. Reconsider when upstream adds the
+   missing control or the need no longer justifies maintenance.
+
+**Preventing a write differs from blocking a merge.** A shell command can bypass
+a setting or hook that controls only the editor. If
+agents must never overwrite local files, deny writes where all their routes
+meet, for example through filesystem permissions the agent cannot change. If
+only the merged result must match the generator, require regeneration and a
+clean diff before merge instead. This allows local edits.
+
+**Testing upgrades.** Record host and plugin versions separately. On disposable
+copies, compare the working and candidate versions. Try an allowed source edit
+and a forbidden generated-file edit via the editor and shell. Inspect the actual
+files, not just a refusal message. [One updater checks the installed version
+and upgrades plugins separately](../library/oh-my-pi.md#omps-updater-verifies-installed-version-not-behavior-and-routes-plugin-upgrades-separately).
+Check for [removed settings and changed defaults](../library/oh-my-pi.md#omp-retired-a-setting-when-its-behavior-became-the-default)
+before switching. These are proposed checks, not measured results.
+
 ### Ship together or separate
 
 For an agent stack, decide which parts to build, test and release together
