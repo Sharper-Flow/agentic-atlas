@@ -46,6 +46,7 @@ Terms: [Independent verification](../concepts/glossary.md#independent-verificati
 
 ## Which assumptions and constraints can a successful outcome hide?
 
+- Who repairs a stale instruction after a workaround? [Separate recovery from instruction repair](../patterns/repair-stale-instructions.md) proposes checking the authoritative source and live copy; the procedure is untested.
 - [Asana found a mistaken assumption shared by spec, code and tests](../library/li-batra-2026-asana-spec-driven.md#a-shared-spec-can-preserve-a-mistaken-design).
 - [Specification workflows](../syntheses/what-to-keep-from-spec-workflows.md#agreement-and-conflict): distinguish a mistaken premise shared by tests and code from a valid scenario lost during archiving.
 - [ClarifyGPT](../library/intent/mu-2024-clarifygpt.md) uses disagreement among sampled programs as the trigger for asking.
@@ -149,6 +150,7 @@ The [independent verification synthesis](../syntheses/independent-verification.m
 
 ## Where has verification failed in practice?
 
+- Can a guard refuse its own recovery route? [Letting a guard block its own recovery](../anti-patterns/letting-a-guard-block-its-own-recovery.md) compares reported dead ends; their prevalence is unknown.
 - Cases: [unresolvable test ID](../experiences/advance-evidence-handoff.md), [review baseline digest](../experiences/concord-review-baseline.md), [inferred check results](../experiences/goost-contract-checks.md), [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
 - Lessons: [check the grader](../lessons/check-the-grader.md) and [transport evidence identity](../lessons/transport-evidence-identity.md).
 

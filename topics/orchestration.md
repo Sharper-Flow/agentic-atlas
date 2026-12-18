@@ -4,7 +4,7 @@
 
 Start with [why we replaced our harnesses](../syntheses/why-we-replaced-our-harnesses.md), a synthesis of selected first-hand cases; [what the harness evolution selected for](../syntheses/what-the-harness-evolution-selected-for.md), which reads the same history for recurring pressures; and [multi-agent failures](../library/charcoal/18-multi-agent-failures.md) for handoff loss, stopping and verification.
 
-Terms: [Orchestration](../concepts/glossary.md#orchestration) · [Delegation](../concepts/glossary.md#delegation) · [Handoff](../concepts/glossary.md#handoff) · [Stop condition](../concepts/glossary.md#stop-condition) · [Review placement](../concepts/glossary.md#review-placement) · [Guardrail](../concepts/glossary.md#guardrail) · [Worker](../concepts/glossary.md#worker) · [Piece contract](../concepts/glossary.md#piece-contract) · [Current basis](../concepts/glossary.md#current-basis) · [Model escalation](../concepts/glossary.md#model-escalation)
+Terms: [Orchestration](../concepts/glossary.md#orchestration) · [Workflow](../concepts/glossary.md#workflow) · [Delegation](../concepts/glossary.md#delegation) · [Handoff](../concepts/glossary.md#handoff) · [Stop condition](../concepts/glossary.md#stop-condition) · [Review placement](../concepts/glossary.md#review-placement) · [Guardrail](../concepts/glossary.md#guardrail) · [Worker](../concepts/glossary.md#worker) · [Piece contract](../concepts/glossary.md#piece-contract) · [Current basis](../concepts/glossary.md#current-basis) · [Model escalation](../concepts/glossary.md#model-escalation)
 
 ## When does work need an agent?
 
@@ -83,6 +83,7 @@ The [orchestration structure synthesis](../syntheses/orchestration-structure.md)
 
 ## What happens when guards and control flow interact?
 
+- What runs inside the sandbox? [Execution sandboxes](../syntheses/what-execution-sandboxes-isolate.md) distinguishes command execution from host tools and the harness; security effectiveness remains unmeasured.
 - [Python SDK parallel input checks](../library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
 - [Python SDK per-tool checks](../library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - Proposal: [a rejected request still caused a tool call](../patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call).
@@ -96,6 +97,7 @@ The [orchestration structure synthesis](../syntheses/orchestration-structure.md)
 
 ## Which coordination machinery is worth keeping?
 
+- When does a seam earn its cost? [Choosing integration boundaries](../syntheses/choosing-integration-boundaries.md) compares service cases and a whole-harness benchmark; agent seam cost per accepted result is unknown.
 - First-hand removals: [Advance's mechanism culls](../experiences/advance-mechanism-culls.md) retired a duplicate runtime hint and dead workflow surfaces; [Concord's subtraction wave](../experiences/concord-subtraction-wave.md) retired a planning mirror, a checkpoint barrier and agent-facing planning operations; [host removal records](../experiences/host-removal-records.md) kept successor criteria and do-not-revive entries. None measures a removal's effect on accepted work.
 - Standing instructions per role: [Advance's instruction budgets](../experiences/advance-instruction-budget.md) report byte and line cuts, not behavioural equivalence.
 - Status across parallel sessions: [agent status kept being rebuilt](../experiences/agent-status-visibility.md) through terminal markers, closing lines and harness views.

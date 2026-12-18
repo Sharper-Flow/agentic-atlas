@@ -4,7 +4,7 @@
 
 For an uncertain write, compare the [MCP 2026-07-28 error contract](../library/mcp-2026-07-28.md#error-channels-and-additional-input-results-have-different-meanings) with the [recovery proposal](../patterns/agent-pitfalls.md#mcp-an-error-response-is-mistaken-for-a-safe-retry). The [2025-11-25 contract](../library/mcp-tools-2025-11-25.md#mcp-separates-protocol-errors-from-tool-execution-errors) remains relevant to older deployments. Neither contract's error channels establish whether a failed write took effect. The proposal, not an observed result, distinguishes a retained key for replay from receiver fencing of stale workers; even an accurate absence can precede a late commit.
 
-Terms: [Effect](../concepts/glossary.md#effect) · [Refusal](../concepts/glossary.md#refusal) · [Working state](../concepts/glossary.md#working-state) · [Evidence identity](../concepts/glossary.md#evidence-identity) · [Worker](../concepts/glossary.md#worker) · [Handoff](../concepts/glossary.md#handoff) · [Context reset](../concepts/glossary.md#context-reset) · [Same-state restart](../concepts/glossary.md#same-state-restart) · [Effect receipt](../concepts/glossary.md#effect-receipt) · [Merge interference](../concepts/glossary.md#merge-interference) · [Concurrency](../concepts/glossary.md#concurrency)
+Terms: [Effect](../concepts/glossary.md#effect) · [Refusal](../concepts/glossary.md#refusal) · [Working state](../concepts/glossary.md#working-state) · [Evidence identity](../concepts/glossary.md#evidence-identity) · [Worker](../concepts/glossary.md#worker) · [Workflow](../concepts/glossary.md#workflow) · [Handoff](../concepts/glossary.md#handoff) · [Context reset](../concepts/glossary.md#context-reset) · [Same-state restart](../concepts/glossary.md#same-state-restart) · [Effect receipt](../concepts/glossary.md#effect-receipt) · [Merge interference](../concepts/glossary.md#merge-interference) · [Concurrency](../concepts/glossary.md#concurrency)
 
 ## Preserve and coordinate state
 
@@ -62,6 +62,7 @@ and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
 
 ## Recover after interruption or refusal
 
+- Can a guard refuse its own recovery route? [Letting a guard block its own recovery](../anti-patterns/letting-a-guard-block-its-own-recovery.md) compares reported dead ends; their prevalence is unknown.
 - [Interruption timing](../library/human-supervision/bailey-iqbal-interruption-timing.md) reports shorter resumption lag at previously identified low-workload boundaries in prescribed tasks.
 - [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md) measures what a successor coding agent rediscovers when it takes over an interrupted task.
 - First-hand cases: [overlapping recovery tools](../experiences/advance-recovery-tools.md), [refusals that blocked recovery](../experiences/concord-refusal-replay.md), [post-commit checkpoint](../experiences/concord-durable-acknowledgement.md).
@@ -78,6 +79,7 @@ and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
 
 Read with [Restart with a fresh context](#restart-with-a-fresh-context), which covers when to reset and what is kept.
 
+- What should a handoff carry beyond the next step? [Derive handoffs from the record](../patterns/handoff-from-the-record.md) proposes carrying constraints and evidence identity; its complete mechanism is untested.
 - [Agents Cannot Hand Over What They Have Not Yet Understood](../library/liu-2026-agents-cannot-hand-over.md): in synthetic worlds, for two of three models most of the hand-over loss came from writing each note from the previous note; a writer given the full record regained most of that loss.
 - [Effective harnesses for long-running agents](../library/young-2025-anthropic-long-running-agent-harnesses.md): one lab's practice of resuming from git history, a progress file and a feature list, without measurements.
 

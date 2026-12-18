@@ -47,6 +47,7 @@ Terms: [Intent](../concepts/glossary.md#intent) · [Brief](../concepts/glossary.
 
 The [constraints synthesis](../syntheses/do-constraints-survive-compaction-and-handoff.md) compares five measurements of rule loss; its [research question](../questions/questions.md#how-should-a-harness-keep-prohibitions-and-boundaries-intact-across-compaction-handoff-and-long-sessions) asks how a harness should keep prohibitions and boundaries intact.
 
+- What should a handoff carry beyond the next step? [Derive handoffs from the record](../patterns/handoff-from-the-record.md) proposes carrying constraints and evidence identity; its complete mechanism is untested.
 - [Governance Decay](../library/chen-2026-governance-decay.md): on a synthetic benchmark, dropped operator policies were violated 38% of the time; pinning them outside compaction restored compliance, except against an operator impersonation.
 - [Benchmarks Are Surprisingly Compaction-Friendly](../library/salle-2026-compaction.md): in real sessions, summaries dropped process and scope instructions about six times as often as feature requirements; the link to later violations was not significant.
 - [Facts Without Rules](../library/intent/wang-2026-facts-without-rules.md): handoff summaries kept facts and dropped who may use them; explicit or typed boundaries cut leakage.

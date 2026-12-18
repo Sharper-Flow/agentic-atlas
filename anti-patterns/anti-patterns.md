@@ -17,6 +17,10 @@ source-record metadata reserved for `library/`. Use
 [patterns](../patterns/patterns.md) for positive proposals. An anti-pattern is
 not an owner-approved decision.
 
+For evidence on when controls accumulate, see
+[the lesson](../lessons/controls-accumulate.md). The harness cases document
+removals, not why the controls grew.
+
 ## Index
 
 ### Decision governance
@@ -29,6 +33,7 @@ not an owner-approved decision.
 
 ### Verification
 
+- [Letting a guard block its own recovery](letting-a-guard-block-its-own-recovery.md)
 - [Fitting the tests instead of the requirement](fitting-the-tests-instead-of-the-requirement.md)
 - [Treating a check label as sufficient proof](treating-a-check-label-as-sufficient-proof.md)
 - [Overclaiming an acknowledgement](overclaiming-an-acknowledgement.md)
@@ -40,6 +45,7 @@ not an owner-approved decision.
 
 ### State, concurrency and recovery
 
+- [Letting a guard block its own recovery](letting-a-guard-block-its-own-recovery.md)
 - [Overclaiming an acknowledgement](overclaiming-an-acknowledgement.md)
 
 ## Template

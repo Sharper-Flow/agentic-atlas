@@ -37,7 +37,7 @@ the study does not test this on software work.
 
 ## Scope and currency
 
-- Last checked: 2026-12-15.
+- Last checked: 2026-12-17 against the linked Atlas notes.
 - Outcome measure: correctly integrated, accepted changes after parallel work.
   No linked study measures accepted changes; merge conflicts, test and
   model-judged scores, and synthetic hand-over retention are proxies.
@@ -46,7 +46,8 @@ the study does not test this on software work.
   the NP-Bench harness; Claude Sonnet 4.5, GLM 4.7 and MiniMax 2.5 on the
   OpenHands SDK (CAID); agent pull requests from the AIDev data set; Claude
   Opus 4.5 on the Claude Agent SDK for session hand-over; six GPT and
-  DeepSeek models in synthetic text worlds for hand-over notes.
+  DeepSeek models in synthetic text worlds for hand-over notes; and an
+  Advance summary of human-team merge research.
 - Revisit triggers: execution records of parallel agents before review;
   messages generated during work rather than after it; build or test
   checkers in place of text-only merge checks; a measured comparison of
@@ -60,6 +61,8 @@ the study does not test this on software work.
 - One practitioner report on session hand-over (Young, Anthropic), with no
   measurements, and one controlled study of hand-over notes in synthetic
   worlds (Liu), with no released code.
+- Advance's Brun et al. account is a secondary summary of human-team work,
+  not an independent agent study.
 - The [context resets synthesis](do-context-resets-help-long-running-agents.md)
   covers when to clear an agent's context and what is carried over; Liu
   bears on both.
@@ -74,6 +77,11 @@ the study does not test this on software work.
   real rate. Subramanian et al. measure only textual conflicts and say a
   clean merge "does not imply build success, passing tests, semantic
   compatibility".
+- **Human-team evidence has an unclear denominator.** [Advance](../library/advance/execution/parallel-merging.md#clean-text-merges-do-not-establish-a-working-integration)
+  summarizes Brun et al. as reporting that one third of textually clean
+  merges broke a build or tests. Its breakdown of 5,355 merges across three
+  systems does not establish that denominator. The methods and data were not
+  independently checked, and this human-team report supplies no agent rate.
 - **Disjoint scopes are a conditional guarantee.** Muku's planner removes
   structural conflicts in simulation when declared scopes are accurate and
   ordered, with scopes written by hand. Subramanian et al. show disjoint
@@ -130,3 +138,4 @@ second and third checks.
 
 - 2026-12-15: created from the first State, concurrency and recovery batch.
 - 2026-12-15: named the outcome measure and qualified proxy results.
+- 2026-12-17: added the qualified human-team merge summary.

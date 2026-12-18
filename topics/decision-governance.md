@@ -4,7 +4,7 @@
 
 Start with [planning decisions](../library/charcoal/07-planning-decisions.md) for ownership of unanswered questions and [foundation order](../library/charcoal/04-foundation-order.md) for constraints that can invalidate later work.
 
-Terms: [Decision](../concepts/glossary.md#decision) · [Decision governance](../concepts/glossary.md#decision-governance) · [Enforcement](../concepts/glossary.md#enforcement) · [Promotion gate](../concepts/glossary.md#promotion-gate) · [Reserved decision](../concepts/glossary.md#reserved-decision) · [Invalidation](../concepts/glossary.md#invalidation)
+Terms: [Approval](../concepts/glossary.md#approval) · [Decision](../concepts/glossary.md#decision) · [Decision governance](../concepts/glossary.md#decision-governance) · [Enforcement](../concepts/glossary.md#enforcement) · [Promotion gate](../concepts/glossary.md#promotion-gate) · [Reserved decision](../concepts/glossary.md#reserved-decision) · [Invalidation](../concepts/glossary.md#invalidation)
 
 ## How do decisions become durable guidance?
 
@@ -16,6 +16,7 @@ Terms: [Decision](../concepts/glossary.md#decision) · [Decision governance](../
 - Lessons: [retire duplicate controls](../lessons/retire-duplicate-controls.md) and [controls accumulate unless removal is as easy to justify as addition](../lessons/controls-accumulate.md).
 - [Who Verifies the Builder?](../library/verification/sion-2026-who-verifies-the-builder.md#proposals) proposes a human-approved verification contract fixed before implementation, with release left to a human; its study tests neither.
 - Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).
+- Who repairs a stale instruction after a workaround? [Separate recovery from instruction repair](../patterns/repair-stale-instructions.md) proposes an authorized correction and verification route; the procedure is untested.
 - Keeping standing rules current: the [rule lifecycle synthesis](../syntheses/rule-lifecycle.md) compares how corrections are kept followed, current and retired. [Stale instruction files](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md) cost agent behaviour without changing test outcomes, and agents never repaired them; [lessons outliving failures](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md) followed one personal harness's rule growth, drift and replay against a newer model.
 - Vendor rationale: the [OpenCode V1 migration guide](../library/opencode-v1-migration-guide.md#administered-restrictions-belong-in-policies-because-settings-cannot-stop-users-adding-things) puts administered restrictions in a separate policy layer, because ordinary settings cannot stop users adding providers, servers, agents or plugins.
 - [Schema precedents](../library/advance/governance/schema-precedents.md) compare rule-loading, provenance and verification formats, read as summaries. No source combines the proposed fields, and transfer to a new record store is unvalidated.
@@ -32,6 +33,7 @@ Terms: [Decision](../concepts/glossary.md#decision) · [Decision governance](../
 
 ## Who decides, and how is authority bounded?
 
+- Which transitions reserve operator approval? [Name operator checkpoints](../patterns/operator-checkpoints.md) proposes locally defined boundaries; their decision quality is unmeasured.
 - A [design history of bounded authority and promotion](../experiences/advance-agreements.md#example-bounded-authority-and-promotion) records owner-approved directions and provisional mechanisms, not an operational result.
 - [Who decides when a contract leaves a choice open?](../experiences/advance-intent-ownership-and-silence.md) Advance proposed letting agents decide in areas they owned. The records show no approval for that change and leave disputed ownership unresolved.
 - The [governance design case](../experiences/advance-governance-design.md) examines authority, schema inconsistencies and untested joins. Its examples are design artifacts, not implementation evidence.

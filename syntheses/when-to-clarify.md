@@ -13,16 +13,18 @@ and a tested interleaving protocol had lower task pass rates than clarification 
 ([Li et al., appendix D](../library/li-2026-swe-clar.md#interleaving-questions-with-coding-did-worse-in-the-tested-protocol)).
 Agents can also miss necessary interaction or ask unnecessarily
 ([Vijayvargiya et al.](../library/vijayvargiya-2026-ambig-swe.md#strong-prompting-reduced-missed-clarification-for-some-models-and-worsened-it-for-others)).
-These results come from simulated clients or user proxies, not live delivery.
+Most results come from simulated clients or user proxies; one small study
+used human answers on function benchmarks. None measures live delivery.
 
 ## Scope and currency
 
-- Last checked: 2026-12-15, against the linked Atlas records.
+- Last checked: 2026-12-17, against the linked Atlas records.
 - Outcome measure: client-accepted software meeting the clarified requirements.
   No linked study measures client acceptance; benchmark scores, test passes
   and interaction counts are proxies.
-- Scope: greenfield benchmarks with simulated clients and existing-repository
-  benchmark issues with a user proxy; not live-client delivery.
+- Scope: greenfield benchmarks with simulated clients, a small human-answer
+  function benchmark, and existing-repository issues with a user proxy; not
+  live-client delivery.
 - Revisit for real clients, other models and harnesses, or protocols that
   explicitly reconcile late answers.
 - Topics: [Intent](../TOPICS.md#intent),
@@ -65,7 +67,15 @@ performance when interaction was required. That is a ratio, not a point gain.
 On 100 issues with hidden information it took about 75 steps with interaction
 versus 65 without.
 
-The three papers describe distinct evaluations; the linked Charcoal accounts
+Mu et al.'s [ClarifyGPT](../library/intent/mu-2024-clarifygpt.md#asking-clarifying-questions-when-sampled-programs-disagreed-raised-pass-rates)
+uses a different trigger from these timing protocols: it asks when sampled
+programs disagree on generated tests. With answers from ten human
+participants on MBPP-sanitized, GPT-4 Pass@1 rose from 70.96% to 80.80%; GPT-Engineer, which also asks,
+reached 73.77%. In the separate four-benchmark simulated-user study, the
+user model saw ground-truth tests. The small human study avoids that oracle
+information; asking and sampling costs are unknown.
+
+The four papers describe distinct evaluations; the linked Charcoal accounts
 of Chen, Li and Vijayvargiya reuse their respective studies and are not
 independent replications. Independent reproduction is unknown.
 
@@ -86,3 +96,4 @@ human effort and cost per accepted result are unknown.
 ## Revisions
 
 - 2026-12-15: named the outcome measure and qualified proxy results.
+- 2026-12-17: added disagreement-triggered clarification and human-answer results.

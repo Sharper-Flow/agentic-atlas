@@ -4,7 +4,7 @@
 
 Start with the [human-supervision comparison](../syntheses/human-supervision.md): the threshold for human time per independently accepted change at equal quality is unknown, and simulated robot models do not establish coding-agent capacity. The [human-judgment synthesis](../syntheses/human-judgment-with-agents.md) finds that human involvement alone does not guarantee better results. The [supervision pattern](../patterns/supervising-concurrent-agents.md) proposes, but does not validate, interventions and indicators. The [capacity question](../questions/questions.md#when-does-another-concurrent-coding-agent-stop-saving-human-time-per-independently-accepted-change-at-equal-quality) and [judgment question](../questions/questions.md#which-parts-of-agent-work-most-need-human-judgment-and-how-should-they-be-presented-to-avoid-over-reliance) describe the missing evidence.
 
-Terms: [Human supervision](../concepts/glossary.md#human-supervision) · [Concurrency](../concepts/glossary.md#concurrency) · [Fan-out](../concepts/glossary.md#fan-out) · [Neglect time](../concepts/glossary.md#neglect-time) · [Self-report](../concepts/glossary.md#self-report) · [Augmentation and synergy](../concepts/glossary.md#augmentation-and-synergy) · [Over-reliance](../concepts/glossary.md#over-reliance) · [Cognitive forcing](../concepts/glossary.md#cognitive-forcing) · [Jagged frontier](../concepts/glossary.md#jagged-frontier)
+Terms: [Human supervision](../concepts/glossary.md#human-supervision) · [Approval](../concepts/glossary.md#approval) · [Concurrency](../concepts/glossary.md#concurrency) · [Fan-out](../concepts/glossary.md#fan-out) · [Neglect time](../concepts/glossary.md#neglect-time) · [Self-report](../concepts/glossary.md#self-report) · [Augmentation and synergy](../concepts/glossary.md#augmentation-and-synergy) · [Over-reliance](../concepts/glossary.md#over-reliance) · [Cognitive forcing](../concepts/glossary.md#cognitive-forcing) · [Jagged frontier](../concepts/glossary.md#jagged-frontier)
 
 ## How many agents can one person follow?
 
@@ -53,6 +53,7 @@ Terms: [Human supervision](../concepts/glossary.md#human-supervision) · [Concur
 
 ## Which actions should need approval?
 
+- Which transitions reserve operator approval? [Name operator checkpoints](../patterns/operator-checkpoints.md) proposes locally defined boundaries; their decision quality is unmeasured.
 - [Pop-up fatigue](../library/human-supervision/bravo-lillo-2014-pop-up-fatigue.md): repeated dialogs reduced responses to a changed instruction in an artificial task.
 - [User-authored permission policies](../library/human-supervision/yan-2026-permission-policies.md): in a simulated agent study, policies cut prompts but blocked less overreach and did not reliably cut intervention time.
 - First-hand cases: [Goost confirmation](../experiences/goost-loop-guard.md#example-strict-apply-instructions-lost-human-confirmation) and [Concord's approval boundary](../experiences/concord-approval-boundary.md); lesson: [name the operator's checkpoints and let agents work between them](../lessons/keep-autonomy-between-checkpoints.md). See the [approval-class question](../questions/questions.md#does-narrowing-operator-approval-to-a-few-classes-preserve-oversight-quality-or-does-familiarity-erode-it).

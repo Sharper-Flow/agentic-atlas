@@ -16,6 +16,12 @@ or patterns.
   indicators and proposed ways to protect human judgment.
 - [Check the combined change](check-the-combined-change.md): proposal to check
   interactions on the prospective landing state.
+- [Derive handoffs from the record](handoff-from-the-record.md): preserve
+  constraints and retrieve evidence across handoffs.
+- [Separate recovery from instruction repair](repair-stale-instructions.md):
+  report and verify correction of stale guidance.
+- [Name operator checkpoints](operator-checkpoints.md): preserve reserved
+  decisions while allowing work between them.
 
 ## Worked guides
 
