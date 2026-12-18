@@ -21,7 +21,12 @@ not an owner-approved decision.
 
 ### Decision governance
 
+- [Adding controls without a removal route](adding-controls-without-a-removal-route.md)
 - [Proving the document instead of the behaviour](proving-the-document-instead-of-the-behaviour.md)
+
+### Context
+
+- [Adding controls without a removal route](adding-controls-without-a-removal-route.md)
 
 ### Orchestration
 
@@ -29,6 +34,7 @@ not an owner-approved decision.
 
 ### Verification
 
+- [Letting a guard block its own recovery](letting-a-guard-block-its-own-recovery.md)
 - [Fitting the tests instead of the requirement](fitting-the-tests-instead-of-the-requirement.md)
 - [Treating a check label as sufficient proof](treating-a-check-label-as-sufficient-proof.md)
 - [Overclaiming an acknowledgement](overclaiming-an-acknowledgement.md)
@@ -40,6 +46,7 @@ not an owner-approved decision.
 
 ### State, concurrency and recovery
 
+- [Letting a guard block its own recovery](letting-a-guard-block-its-own-recovery.md)
 - [Overclaiming an acknowledgement](overclaiming-an-acknowledgement.md)
 
 ## Template
