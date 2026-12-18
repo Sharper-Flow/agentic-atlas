@@ -63,3 +63,8 @@ The [seam-cost question](../questions/questions.md#when-does-a-seam-in-an-agent-
 calls for matched runs with and without one seam, the same acceptance criteria,
 all attempts, latency, failures and maintenance through an upgrade. Such a
 comparison, including security effects when relevant, could change this answer.
+
+## Revisions
+
+- 2026-12-17: created from the integration-seam service notes and the Pi and omp
+  benchmark.
