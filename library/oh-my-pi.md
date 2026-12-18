@@ -50,6 +50,23 @@ The repository documentation and prompt templates describe product design, not a
 
 ## Evidence
 
+### omp's updater verifies installed version, not behavior, and routes plugin upgrades separately
+
+Atlas inspected the v19.7.0 source (commit
+`3f8bb10314a384db288cd724e52bcb93b590217c`) on 2026-12-17. The standalone
+swap verifies the installed version, not behavior
+([update-cli.ts, lines 1240–1282](https://github.com/can1357/oh-my-pi/blob/v19.7.0/packages/coding-agent/src/cli/update-cli.ts#L1240-L1282));
+`--plugins` routes to plugin upgrade rather than the core
+([update.ts, lines 25–38](https://github.com/can1357/oh-my-pi/blob/v19.7.0/packages/coding-agent/src/commands/update.ts#L25-L38)).
+Settings use separate project and global YAML files
+([settings reference, lines 13–21](https://github.com/can1357/oh-my-pi/blob/v19.7.0/docs/settings.md#L13-L21)).
+Separately, the [v19.7.0 release notes](https://github.com/can1357/oh-my-pi/releases/tag/v19.7.0)
+report that `provider.appendOnlyContext` was removed, stable prompts and tool
+definitions are now the default, and obsolete values are discarded on load.
+These are code-path and changelog evidence, not runtime proof: Atlas ran no
+upgrade, no independent reproduction is known, and what survives an upgrade is
+not established. Recheck when the update path or settings schema changes.
+
 ### omp builds its tools, language server and debugger into one release
 
 The [README](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L29-L31) describes omp as "complete out of the box, open all the way down" and counts "**60+** providers · **31** built-in tools · **14** lsp ops · **28** dap ops · **~80k** lines of Rust core". The language server is "wired into every write": a rename goes through `workspace/willRenameFiles` so imports update before the file moves ([lines 159–161](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L159-L161)). The README describes the built-in `edit` tool with the author's hashline format: "hashline patches with content-hash anchors and stale-anchor recovery" ([lines 227–229](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L227-L229), [line 287](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L287)); the settings reference at the same commit lists `sloppy`, another anchor-based mode, as the default `edit.mode` ([settings, line 883](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/docs/settings.md#L883)). Some built-in tools are "Setting-gated, off by default" ([line 331](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L331)). The README calls omp "a fork of Pi … rewritten as a coding-first surface" and "extended with a batteries-included coding workflow", whose ideas include "Include practical built-ins (tools, sessions, branching, subagents, extensibility)" ([lines 586–608](https://github.com/can1357/oh-my-pi/blob/5ab17fa19e9128932c8cf8a923704e82870fd913/README.md#L586-L608)).
