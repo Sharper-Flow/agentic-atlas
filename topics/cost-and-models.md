@@ -102,6 +102,7 @@ Start with the [synthesis](../syntheses/what-drives-agent-run-cost-and-which-lev
 
 ## What does a seam cost?
 
+- When does a seam earn its cost? [Choosing integration boundaries](../syntheses/choosing-integration-boundaries.md) compares service cases and a whole-harness benchmark; agent seam cost per accepted result is unknown.
 - Proposal: [ship together or separate](../patterns/capability-design.md#ship-together-or-separate), with its [open question](../questions/questions.md#when-does-a-seam-in-an-agent-system-cost-more-than-it-returns).
 - Service seams: [Fowler's trade-offs](../library/integration-seams/fowler-2015-microservice-trade-offs.md) are practitioner advice; [Segment](../library/integration-seams/noonan-2018-goodbye-microservices.md) and [Prime Video](../library/integration-seams/kolny-2023-prime-video-monitoring.md) are single-team consolidation reports without controls.
 - Harness seams: [Bölük](../library/boluk-2026-harness-problem.md) and [Foxabbott](../library/the-landscape/foxabbott-2026-ast-edits.md) report large edit-format effects and each favored a different format; [Pi against omp](../library/the-landscape/composio-2026-pi-vs-omp.md) compares cost per success on one model.

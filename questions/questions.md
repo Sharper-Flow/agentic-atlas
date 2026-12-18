@@ -434,6 +434,9 @@ Copy this form into the register; replace prompts with supported details.
   [Orchestration](../TOPICS.md#orchestration)
 - Status: open.
 - Evidence: the [boundaries synthesis](../syntheses/where-do-boundaries-against-untrusted-content-hold.md).
+  The [execution sandbox synthesis](../syntheses/what-execution-sandboxes-isolate.md)
+  offers partial evidence about coverage across execution paths, not independent
+  adversarial or utility measurements.
   Recognition-based defenses
   [failed under adaptive attack](../library/security-and-trust/nasr-2025-attacker-moves-second.md#twelve-defenses-were-bypassed-by-adaptive-attacks-most-above-90).
   Plan-first designs stopped fixed attacks
@@ -615,7 +618,9 @@ Copy this form into the register; replace prompts with supported details.
   [Orchestration](../TOPICS.md#orchestration).
 - Status: open.
 - Evidence: the [ship together or separate](../patterns/capability-design.md#ship-together-or-separate)
-  proposal. Vendors say models do best with
+  proposal. The [integration boundaries synthesis](../syntheses/choosing-integration-boundaries.md)
+  offers partial evidence from service cases and an unequal whole-harness comparison,
+  not a controlled agent-seam comparison. Vendors say models do best with
   [the tools they were trained on](../library/the-landscape/openai-2026-codex-prompting-guide.md#openai-says-the-model-performs-best-with-the-tools-it-was-trained-on),
   but publish no comparison. Edit-format benchmarks
   [disagree on the best format](../library/the-landscape/foxabbott-2026-ast-edits.md#hashline-variants-gave-no-consistent-improvement-over-their-plain-formats).

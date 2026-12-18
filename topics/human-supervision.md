@@ -53,6 +53,7 @@ Terms: [Human supervision](../concepts/glossary.md#human-supervision) · [Approv
 
 ## Which actions should need approval?
 
+- Which transitions reserve operator approval? [Name operator checkpoints](../patterns/operator-checkpoints.md) proposes locally defined boundaries; their decision quality is unmeasured.
 - [Pop-up fatigue](../library/human-supervision/bravo-lillo-2014-pop-up-fatigue.md): repeated dialogs reduced responses to a changed instruction in an artificial task.
 - [User-authored permission policies](../library/human-supervision/yan-2026-permission-policies.md): in a simulated agent study, policies cut prompts but blocked less overreach and did not reliably cut intervention time.
 - First-hand cases: [Goost confirmation](../experiences/goost-loop-guard.md#example-strict-apply-instructions-lost-human-confirmation) and [Concord's approval boundary](../experiences/concord-approval-boundary.md); lesson: [name the operator's checkpoints and let agents work between them](../lessons/keep-autonomy-between-checkpoints.md). See the [approval-class question](../questions/questions.md#does-narrowing-operator-approval-to-a-few-classes-preserve-oversight-quality-or-does-familiarity-erode-it).

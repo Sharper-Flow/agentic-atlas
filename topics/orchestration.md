@@ -83,6 +83,7 @@ The [orchestration structure synthesis](../syntheses/orchestration-structure.md)
 
 ## What happens when guards and control flow interact?
 
+- What runs inside the sandbox? [Execution sandboxes](../syntheses/what-execution-sandboxes-isolate.md) distinguishes command execution from host tools and the harness; security effectiveness remains unmeasured.
 - [Python SDK parallel input checks](../library/openai-agents-python-guardrails.md#python-sdk-parallel-input-checks-can-finish-after-tool-calls)
 - [Python SDK per-tool checks](../library/openai-agents-python-guardrails.md#python-sdk-tool-checks-run-per-guarded-function-invocation)
 - Proposal: [a rejected request still caused a tool call](../patterns/agent-pitfalls.md#agent-a-rejected-request-still-caused-a-tool-call).
@@ -96,6 +97,7 @@ The [orchestration structure synthesis](../syntheses/orchestration-structure.md)
 
 ## Which coordination machinery is worth keeping?
 
+- When does a seam earn its cost? [Choosing integration boundaries](../syntheses/choosing-integration-boundaries.md) compares service cases and a whole-harness benchmark; agent seam cost per accepted result is unknown.
 - First-hand removals: [Advance's mechanism culls](../experiences/advance-mechanism-culls.md) retired a duplicate runtime hint and dead workflow surfaces; [Concord's subtraction wave](../experiences/concord-subtraction-wave.md) retired a planning mirror, a checkpoint barrier and agent-facing planning operations; [host removal records](../experiences/host-removal-records.md) kept successor criteria and do-not-revive entries. None measures a removal's effect on accepted work.
 - Standing instructions per role: [Advance's instruction budgets](../experiences/advance-instruction-budget.md) report byte and line cuts, not behavioural equivalence.
 - Status across parallel sessions: [agent status kept being rebuilt](../experiences/agent-status-visibility.md) through terminal markers, closing lines and harness views.

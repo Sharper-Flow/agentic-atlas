@@ -20,6 +20,7 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 - [Select rules for standing attention](../library/charcoal/09-agent-rules.md)
 - [Guardrails Beat Guidance](../library/zhang-2026-agent-rules.md) compares rule sets and individual rules in one screened Python benchmark.
 - A stale line in an instruction file was followed when the task led through it, and never otherwise ([stale instruction files](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#a-stale-line-was-followed-when-the-task-led-through-it-and-never-when-it-did-not)). Short rules injected when their trigger fired reached 95% against 55% for naive retrieval, outside coding ([Decision Context](../library/decision-governance/vahdat-2026-decision-context.md#compiled-rules-injected-at-the-decision-point-reached-95-against-55-for-naive-retrieval)). Developers who reviewed and scoped what the agent remembered scored higher than automatic memory in one short study ([MemoSync](../library/decision-governance/zhang-2026-memosync.md#reviewed-scoped-memory-scored-higher-than-automatic-memory-or-a-shared-file)).
+- Who repairs a stale instruction after a workaround? [Separate recovery from instruction repair](../patterns/repair-stale-instructions.md) proposes an authorized correction and verification route; the procedure is untested.
 - [Wu and Shihipar](../library/verification/wu-shihipar-2026-claude-code-fireside.md) describe model-specific prompt changes and evaluations, without comparative data for those changes.
 - Synthesis: [Which agent rules help?](../syntheses/which-agent-rules-help.md) Proposal: [design repository agent instructions](../patterns/designing-agents-md.md#worked-example).
 - For an agent improving a harness, raw execution traces of earlier attempts outweighed scores or model-written summaries in [Meta-Harness](../library/orchestration/lee-2026-meta-harness.md#raw-execution-traces-mattered-more-than-scores-or-summaries-for-the-proposer) (median accuracy 50.0 against 34.6 and 34.9, one domain, search-set numbers).
@@ -72,6 +73,7 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 
 ## What survives a handoff or compaction?
 
+- What should a handoff carry beyond the next step? [Derive handoffs from the record](../patterns/handoff-from-the-record.md) proposes carrying constraints and evidence identity; its complete mechanism is untested.
 - [Freehand's context ablation](../library/the-landscape/zeng-2026-freehand-paper.md#ablations-vary-multiple-controls-and-do-not-isolate-each-cause) compares model-managed transcript editing with threshold compaction; score equivalence was established on one of two benchmarks at the specified margin.
 - [Session compaction](../library/charcoal/16-session-compaction.md)
 - Practitioner position: Cognition's [Don't Build Multi-Agents](../library/orchestration/cognition-2025-dont-build-multi-agents.md) argues for sharing full agent traces, not just individual messages, without measurements.

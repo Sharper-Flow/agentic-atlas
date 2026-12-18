@@ -62,6 +62,7 @@ Start with the [landscape synthesis](../syntheses/what-does-harness-convergence-
 
 Start with the proposal [ship together or separate](../patterns/capability-design.md#ship-together-or-separate) and its [open question](../questions/questions.md#when-does-a-seam-in-an-agent-system-cost-more-than-it-returns).
 
+- When does a seam earn its cost? [Choosing integration boundaries](../syntheses/choosing-integration-boundaries.md) compares service cases and a whole-harness benchmark; agent seam cost per accepted result is unknown.
 - Models and their tools: OpenAI's [Codex prompting guide](../library/the-landscape/openai-2026-codex-prompting-guide.md) and Anthropic's [bash tool](../library/the-landscape/anthropic-bash-tool.md) describe models trained on specific tool interfaces; vendor statements, not measurements.
 - Edit formats: [Bölük's harness benchmark](../library/boluk-2026-harness-problem.md) reports large gains from one format; [Foxabbott's benchmark](../library/the-landscape/foxabbott-2026-ast-edits.md) found no consistent gain and a different best format per model.
 - Integrated or minimal: [omp's built-ins](../library/oh-my-pi.md#omp-builds-its-tools-language-server-and-debugger-into-one-release) against [Pi's minimal core](../library/oh-my-pi.md#omp-began-as-a-fork-that-added-the-features-pi-declined), and one [whole-harness comparison](../library/the-landscape/composio-2026-pi-vs-omp.md) on one model under unequal settings.

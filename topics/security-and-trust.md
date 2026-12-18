@@ -41,6 +41,7 @@ Terms: [Enforcement](../concepts/glossary.md#enforcement) · [Guardrail](../conc
 
 ## Execution and enforcement boundaries
 
+- What runs inside the sandbox? [Execution sandboxes](../syntheses/what-execution-sandboxes-isolate.md) distinguishes command execution from host tools and the harness; security effectiveness remains unmeasured.
 - Willison's [stateless MCP account](../library/security-and-trust/willison-2026-stateless-mcp.md) and [external sandbox prototypes](../library/security-and-trust/willison-2026-external-sandboxes.md) describe different ways to limit tool authority. [Ronacher's Code Mode account](../library/security-and-trust/ronacher-2026-codemode.md) distinguishes the harness from the execution it isolates. None establishes attack resistance.
 
 - Advance's [OpenCode and omp source comparison](../library/advance/harness/comparison.md) found tool hooks do not establish process isolation; it did not run an adversarial test.
