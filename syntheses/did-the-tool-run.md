@@ -78,6 +78,16 @@ By contrast, in the [OpenCode 2.4.1 test](../library/charcoal/opencode-v2-tool-h
 the deliberate veto was itself a thrown hook error that reached the model as
 a tool error. The SDK's distinction cannot be assumed in another system.
 
+## Recovery and retained effects
+
+Safe resumption asks a different question from whether a tool invocation ran.
+[Wu et al.](../library/verification/wu-2026-safe-to-resume.md#a-restored-checkpoint-can-preserve-a-result-while-its-dependencies-differ)
+report that restored state can omit a persistent external effect or retain a
+validation for a different artifact. Their benchmark recovery findings are not
+field incidence. Safe resumption and held-out validation answer different
+questions; neither substitutes for the other
+([SpecBench](../library/verification/zhao-2026-specbench.md#visible-feature-tests-and-held-out-compositions-can-diverge)).
+
 ## Open question and discriminating test
 
 [How are results independently checked and escalated?](../questions/questions.md#how-are-results-independently-checked-and-escalated)
