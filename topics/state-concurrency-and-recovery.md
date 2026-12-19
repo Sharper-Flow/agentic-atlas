@@ -62,6 +62,8 @@ and the [batch intake](../inbox/2026-12-state-concurrency-recovery-batch-1.md).
 
 ## Recover after interruption or refusal
 
+- [Wu et al.](../library/verification/wu-2026-safe-to-resume.md#a-restored-checkpoint-can-preserve-a-result-while-its-dependencies-differ) examine rollback where external effects persist or dependencies change despite restored results; selected benchmark hazards do not measure incident prevalence.
+- The [tool-result and effect question](../questions/questions.md#how-often-do-tool-results-disagree-with-effects-in-real-runs) asks for real-run evidence, including delayed effects.
 - Can a guard refuse its own recovery route? [Letting a guard block its own recovery](../anti-patterns/letting-a-guard-block-its-own-recovery.md) compares reported dead ends; their prevalence is unknown.
 - [Interruption timing](../library/human-supervision/bailey-iqbal-interruption-timing.md) reports shorter resumption lag at previously identified low-workload boundaries in prescribed tasks.
 - [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md) measures what a successor coding agent rediscovers when it takes over an interrupted task.

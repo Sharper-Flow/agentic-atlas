@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd3
 kind = "research overview"
 date = "2026-12-09"
 topics = ["cost-and-models", "orchestration", "verification"]
-related = ["anchan-2026-attention-tax-handoff-tax"]
+related = ["anchan-2026-attention-tax-handoff-tax", "yuan-2026-when-to-use-subagents"]
 +++
 
 # Advance research on budgets and stopping
@@ -29,6 +29,8 @@ The brief reports, from documentation, that the Claude Agent SDK checks its doll
 The brief reports Tran and Kiela's finding (arXiv 2604.02460) that single-agent systems matched or beat multi-agent systems at equal thinking-token budgets on two multi-hop reasoning benchmarks. It also reports SAIGE (arXiv 2609.19759), which spawns a subagent only at a single-step dependency boundary. SAIGE used about the same tokens as a single agent, beat it on two of four benchmarks and trailed on Terminal Bench 2.1 (75.50 versus 76.71). The brief grades this evidence moderate. Unread were the first paper's appendix, including budget-accounting artifacts its authors noted for Gemini, and SAIGE's ablations. These results measure benchmark scores, not accepted engineering changes; attempts, human effort and independent reproduction are unknown. The brief infers that delegation pays only when a bounded summary can carry the dependency; the results do not establish a general cost ranking. [Brief, lesson](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/briefs/topics/12-budgets-and-stopping.md#L28); [equal-budget result](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/briefs/topics/12-budgets-and-stopping.md#L59); [SAIGE](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/briefs/topics/12-budgets-and-stopping.md#L79); [unverified items](https://github.com/Sharper-Flow/Advance/blob/1b9ad6b937ebe029b6e14bfd380ba45185abfd21/backstock/research/briefs/topics/12-budgets-and-stopping.md#L163-L164).
 
 [Attention Tax, Handoff Tax](../../orchestration/anchan-2026-attention-tax-handoff-tax.md#a-chain-of-fresh-agents-beat-one-long-context-agent-on-a-20--to-100-step-ledger-task) **qualifies** this account: on a long ledger task whose per-step accuracy fell as context grew, a chain of fresh agents beat one long-context agent. Its budgets were matched per step, not in total, so it does not contradict an equal-total-budget result.
+
+The [Yuan primary record](../../yuan-2026-when-to-use-subagents.md#task-dependency-structure-conditions-the-delegation-comparison) checks the same SAIGE study, including its ablations; it is not independent confirmation. The brief's two-of-four count matches the GPT-5.6 Luna table, while its 75.50 versus 76.71 Terminal Bench scores come from the DeepSeek table, where SAIGE beat the single agent on three of four benchmarks. Input and output token counts move differently, so similar total tokens alone do not establish equal monetary cost.
 
 ### Phase allocation has a measurable setup cost
 

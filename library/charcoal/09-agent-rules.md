@@ -5,7 +5,7 @@ source = "https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad
 kind = "research synthesis"
 date = ""
 topics = ["context", "security-and-trust", "verification"]
-related = ["charcoal-task-briefs", "zhang-2026-agent-rules"]
+related = ["charcoal-task-briefs", "zhang-2026-agent-rules", "jaroslawicz-2025-ifscale"]
 +++
 
 # Agent rules: what deserves standing attention
@@ -14,7 +14,7 @@ related = ["charcoal-task-briefs", "zhang-2026-agent-rules"]
 
 Source: [Charcoal report](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md). Last checked: 2026-12-14.
 
-The evidence below comes from the published Charcoal report. Atlas checked the report and Zhang et al.'s primary text, not the other underlying studies or runs. Independent reproduction is unknown. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
+The evidence below comes from the published Charcoal report. Atlas checked the report and the primary texts of Zhang et al. and IFScale, not the other underlying studies or runs. Independent reproduction is unknown. Recheck after changes to the cited tasks, models, tools or methods. Where not reported, budgets, retries, human effort and cost per accepted result are unknown.
 
 Topics: [Context](../../TOPICS.md#context), [Security and trust](../../TOPICS.md#security-and-trust), [Verification](../../TOPICS.md#verification).
 
@@ -57,6 +57,8 @@ Zhang et al. saw no degradation up to 50 rules in their Opus configuration. Revi
 For local 7–35B coding models, Charcoal proposes fewer, higher-priority rules, a short checklist, one canonical example and scripts or hooks for mechanical work. It would load subsystem procedures on demand through scoped instruction mechanisms that Anthropic and Codex document, with client-dependent behavior. IFScale reports faster instruction-count degradation for Llama 4 Scout but did not test coding agents. Mistral's report that 24B Devstral beat much larger models under one scaffold does not isolate instruction volume. Treat this as a starting point, not a measured recipe for local coding models.
 
 [Charcoal, lines 28–34](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/09-agent-rules.md#L28-L34); [IFScale](https://arxiv.org/abs/2507.11538); [Mistral](https://mistral.ai/news/devstral); [Anthropic](https://code.claude.com/docs/en/memory); [Codex](https://developers.openai.com/codex/agent-configuration/agents-md).
+
+The [primary IFScale record](../jaroslawicz-2025-ifscale.md#keyword-inclusion-declined-at-high-instruction-counts-in-report-generation) describes the same study, not an independent result: Appendix A reports mean keyword inclusion in synthetic business reports, not coding-rule adherence.
 
 ### Enforcement and wording have not been compared directly
 

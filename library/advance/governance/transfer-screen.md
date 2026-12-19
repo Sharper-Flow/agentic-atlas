@@ -98,7 +98,9 @@ give per-model scores and decay shapes, while
 reports faster degradation for Llama 4 Scout without figures. Both are
 secondary accounts of IFScale, not independent evidence: Advance read a tool
 summary of the whole paper, and Charcoal's register marks IFScale
-reviewer-reported. [Charcoal's tone and reasoning account](../../charcoal/02-communicating-with-agents.md#tone-and-reasoning-rituals-do-not-reliably-transfer)
+reviewer-reported. The [primary IFScale record](../../jaroslawicz-2025-ifscale.md#keyword-inclusion-declined-at-high-instruction-counts-in-report-generation)
+identifies these scores as mean shares of terms included, not perfect reports.
+[Charcoal's tone and reasoning account](../../charcoal/02-communicating-with-agents.md#tone-and-reasoning-rituals-do-not-reliably-transfer)
 also cites IFScale's declining compliance
 ([Charcoal, lines 24–31](https://github.com/Sharper-Flow/charcoal/blob/1a17b17e48da8c4f422e56ad4eac9e4a67fc4905/.concord/docs/research/agentic-coding-context/02-communicating-with-agents.md#L24-L31)).
 
