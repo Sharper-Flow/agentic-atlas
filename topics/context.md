@@ -40,6 +40,7 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 - [Attention Tax, Handoff Tax](../library/orchestration/anchan-2026-attention-tax-handoff-tax.md) measured per-step failure rising steeply with context on one synthetic ledger task, and a flat arithmetic curve in a padded pilot.
 - [LLMs Get Lost In Multi-Turn Conversation](../library/intent/laban-2025-lost-in-multi-turn-conversation.md): requirements spread over turns degraded results more than the same text in one turn.
 - Instruction-count effects in synthetic tests do not establish a universal file-size limit. A [transfer screen](../library/advance/governance/transfer-screen.md) contrasts them with a coding study of file length, read through summaries.
+- [IFScale](../library/jaroslawicz-2025-ifscale.md#keyword-inclusion-declined-at-high-instruction-counts-in-report-generation) measured exact-word inclusion in synthetic business reports, not repository performance or coding-rule adherence.
 
 ## How should context be judged and loaded?
 
@@ -47,6 +48,9 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 - [AX session scoring](../library/fu-2026-agent-experience-context-health.md#naturalistic-ratings-depended-on-the-scoring-configuration-and-incomplete-transcripts) operationalizes four CAFE dimensions, but ratings depend on configuration and partial transcripts; security is excluded.
 - [Meta's precomputed context files](../library/ganeriwal-2026-meta-precomputed-context-files.md)
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
+- [Khatri's small ablation](../library/khatri-2026-context-ablation.md#context-strategy-did-not-significantly-change-gold-test-pass-rates-in-a-small-sample) found no significant pass-rate difference among three context strategies; the study was underpowered to establish equivalence.
+- [Dillon and Varanasi](../library/dillon-2026-context-augmented-code-generation.md#a-higher-merge-ready-count-lowered-reported-api-cost-per-merge-ready-task) report API cost per reviewer-rated merge-ready task on eight tasks; the workflows differ in several respects and no actual merges were measured.
+- For maintenance beyond a frozen corpus, see the [agent-maintained wiki question](../questions/questions.md#how-is-an-agent-maintained-wiki-kept-accurate-as-code-changes).
 - Measurable context-file instructions were mostly followed always or never in real commits ([context-file adherence](../library/decision-governance/voria-2026-context-file-adherence.md#instructions-were-mostly-followed-always-or-never)). In one personal harness, total rule text kept growing after the always-loaded file was capped ([lessons outliving failures](../library/decision-governance/aliabadi-2026-lessons-outlive-failures.md#total-rule-text-kept-growing-after-the-always-loaded-file-was-capped)).
 - [Tool server payload versus loaded context](../library/charcoal/charcoal-tool-surface.md)
 - Vendor guidance: Anthropic's [code execution with MCP](../library/orchestration/anthropic-2025-code-execution-with-mcp.md) proposes loading tool definitions on demand and keeping intermediate data out of context, with an illustrative, unmeasured example.
@@ -85,6 +89,7 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 - An instruction mirror can keep a permission after its source is superseded. An Advance case of a [stale permission in the instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror) documents the conflicting guidance and a proposed correction, not proof of correction.
 - Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).
 - [Oh My Pi](../library/oh-my-pi.md) documents project memory and subagent prompt construction; effectiveness is untested.
+- [Yuan et al.](../library/yuan-2026-when-to-use-subagents.md#task-dependency-structure-conditions-the-delegation-comparison) compare conditional delegation against one agent across four benchmarks; outcomes vary by model and task, and accepted changes were not measured.
 - [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md): in one benchmark, handoffs carrying context cut a successor's rediscovery work, while raw traces solved more tasks than notes.
 - [Snapcompact](../library/boluk-2026-snapcompact.md): in the omp maintainer's extractive QA test, summaries written from a compaction prompt scored far lower answer F1 than history rendered as text images for three of four models; for GPT-5.5, OpenAI's remote compaction scored 0.896 against 0.822 for the image. Unreproduced, and passage questions are not rules or task outcomes.
 
