@@ -12,7 +12,7 @@ related = ["anthropic-2026-coding-skill-formation", "shen-tamkin-2026-skill-form
 
 ## Scope and currency
 
-- Source date: 2026-08-31. Last checked: 2026-12-15.
+- Source date: 2026-08-31. Last checked: 2026-12-18.
 - [Osmani's biography](https://addyosmani.com/bio) says he left Google for Anthropic in 2026 to work on Claude Code, but does not date the transition. His employer on this article's date is unconfirmed. He has vendor and book interests.
 - The learning advice is general; model, harness and study revisions may change its applicability.
 - Topics: [Human supervision](../../TOPICS.md#human-supervision).
@@ -25,7 +25,7 @@ In [A completed task is not necessarily a rep](https://addyosmani.com/blog/agent
 
 ### Anthropic measured lower immediate quiz scores with assistance
 
-Osmani cites [Anthropic's report](anthropic-2026-coding-skill-formation.md#anthropic-reports-a-lower-immediate-quiz-score-but-no-significant-speedup), which rounds the immediate quiz averages to 50% with assistance and 67% without. The [later paper](shen-tamkin-2026-skill-formation.md#ai-assistance-lowered-immediate-quiz-scores-on-one-unfamiliar-library-task) reports a 4.15-point gap on a 27-point quiz, about 15.4 percentage points. Its 52 participants learned one Python library; more than half of each group had seven or more years of coding, which does not establish career level. These are accounts of the same study, not independent replications. The study does not establish long-term skill decay; interaction-mode groupings were observational, not causal.
+In [A completed task is not necessarily a rep](https://addyosmani.com/blog/agentic-skill-decay/#a-completed-task-is-not-necessarily-a-rep), Osmani describes an Anthropic study of junior engineers learning Trio: assisted participants scored 50% on a follow-up quiz against 67% for hand coding, which he calls a "17% difference". He says stronger assisted results came from participants who asked conceptual questions and requested explanations, and calls the study short-term and not conclusive. [Anthropic's report](anthropic-2026-coding-skill-formation.md#anthropic-reports-a-lower-immediate-quiz-score-but-no-significant-speedup) gives the same rounded averages. The [later paper](shen-tamkin-2026-skill-formation.md#ai-assistance-lowered-immediate-quiz-scores-on-one-unfamiliar-library-task) reports a 4.15-point gap on a 27-point quiz, about 15.4 percentage points. Its 52 participants learned one Python library; more than half of each group had seven or more years of coding, which does not establish career level. These are accounts of the same study, not independent replications. The study does not establish long-term skill decay; interaction-mode groupings were observational, not causal.
 
 ### A correction can serve both learning and future checks
 

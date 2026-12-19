@@ -20,7 +20,7 @@ Shen and Tamkin's [version 3 preprint](https://arxiv.org/html/2601.20245v3) is d
 
 In a randomized experiment, 52 crowd workers with Python experience learned Trio through two tasks; 26 had access to a GPT-4o coding assistant, and 26 did not. All took an unaided 27-point quiz immediately afterward. The [paper §5.2.2](https://arxiv.org/html/2601.20245v3#S5.SS2.SSS2) reports a 4.15-point mean gap, about 15.4 percentage points, lower with assistance (Cohen's d=0.738, p=0.01). [Table 1](https://arxiv.org/html/2601.20245v3#S4.T1) reports at least seven years of coding for 14 of 26 assisted and 15 of 26 control participants; coding years do not establish career level.
 
-Random assignment supports the group comparison, but the sample, single library and brief task limit generalization. The quiz measures immediate performance, not delayed retention or transfer. Independent replication is unknown. This **qualifies** [Osmani's account](osmani-2026-agentic-skill-decay.md#anthropic-measured-lower-immediate-quiz-scores-with-assistance): his 17-point figure follows the article's rounded figures, while the paper reports the more precise gap.
+Random assignment supports the group comparison, but the sample, single library and brief task limit generalization. The quiz measures immediate performance, not delayed retention or transfer. Independent replication is unknown. This **qualifies** [Osmani's account](osmani-2026-agentic-skill-decay.md#anthropic-measured-lower-immediate-quiz-scores-with-assistance): his "17% difference" follows the article's rounded averages, while the paper reports the more precise gap.
 
 ### Completion time did not differ significantly in the main study
 
