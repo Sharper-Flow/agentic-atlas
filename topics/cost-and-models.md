@@ -8,6 +8,7 @@ Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per a
 
 ## Delegation and operator effort
 
+- [Yuan et al.](../library/yuan-2026-when-to-use-subagents.md#task-dependency-structure-conditions-the-delegation-comparison) report mixed conditional-delegation results across models and benchmarks; input and output token counts do not establish billed savings.
 - [Ronacher's unattended run](../library/orchestration/ronacher-2026-astra-software-factory.md) estimates API spend but yielded no result its author valued, so cost per accepted result is undefined.
 - [Karpathy's map](../library/the-landscape/karpathy-2026-civilization-map.md) reports runtime and remaining subscription quota, not spend attributable to the run.
 - [Böckeler's TDD comparison](../library/verification/bockeler-2026-tdd-in-the-agent-loop.md) reports higher counted tokens with TDD; dollar cost and accepted results are unknown.
@@ -47,6 +48,8 @@ Terms: [Accepted result](../concepts/glossary.md#accepted-result) · [Cost per a
 - [Context Rot](../library/hong-2025-context-rot.md)
 - Synthesis: [length, position and surrounding material](../syntheses/long-input-position-and-length.md) proposes comparing interventions through accepted outcomes and total cost.
 - [Evaluating AGENTS.md](../library/gloaguen-2026-evaluating-agents-md.md)
+- [Khatri's small context ablation](../library/khatri-2026-context-ablation.md#context-strategy-did-not-significantly-change-gold-test-pass-rates-in-a-small-sample) did not establish equivalent correctness or cost per accepted result.
+- [Dillon and Varanasi](../library/dillon-2026-context-augmented-code-generation.md#a-higher-merge-ready-count-lowered-reported-api-cost-per-merge-ready-task) report API cost per reviewer-rated merge-ready task, not actual merges or full acceptance cost, in a confounded eight-task comparison.
 - [AX scenario](../library/fu-2026-agent-experience-context-health.md#every-intended-defect-run-processed-more-tokens-than-the-single-clean-run): on one data-analysis task with one run per condition, eleven intended defect runs processed more tokens than the clean run, but processed tokens include cache reads and are not bills or time.
 - [Decision Context](../library/decision-governance/vahdat-2026-decision-context.md#the-compiled-rules-used-about-a-tenth-of-the-injected-tokens): compiled rules used about a tenth of the injected tokens of naive retrieval, and capture cost was repaid after about four queries, on the authors' non-coding benchmark.
 - Vendor guidance: [Anthropic on feedback, agent cost and stopping](../library/anthropic-building-effective-agents.md#anthropic-describes-feedback-and-stopping-conditions-for-open-ended-agents).
@@ -98,6 +101,7 @@ Start with the [synthesis](../syntheses/what-drives-agent-run-cost-and-which-lev
 - [SWE-Effi](../library/fan-2025-swe-effi.md): a scaffold's efficiency changed severalfold with the model; failures usually, not always, cost more.
 - [Timeout cascades](../library/zhou-2026-timeout-cascades.md): small model first cut GPU-hours 16.4% in simulation, at about double the time.
 - [SWE-Router](../library/son-2026-swe-router.md), a [model-escalation](../concepts/glossary.md#model-escalation) router: escalating after a few cheap turns beat issue-only routing, but not on unseen repositories for one pair.
+- [Agent-as-a-Router](../library/zhou-2026-agent-as-a-router.md#adaptive-routing-scored-higher-than-always-choosing-opus-on-the-in-distribution-split) reports modeled routing spend, including overhead, not billed end-to-end costs; the routing policy combines several components.
 - [Budget Tracker and BATS](../library/liu-2025-budget-aware-tool-use.md): a [budget signal](../concepts/glossary.md#budget-signal) fixed early stopping in search agents; one coding check.
 
 ## What does a seam cost?

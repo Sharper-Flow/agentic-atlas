@@ -41,6 +41,7 @@ Terms: [Enforcement](../concepts/glossary.md#enforcement) · [Guardrail](../conc
 
 ## Execution and enforcement boundaries
 
+- [Wu et al.](../library/verification/wu-2026-safe-to-resume.md#a-restored-checkpoint-can-preserve-a-result-while-its-dependencies-differ) study rollback hazards where dependencies change or external effects persist beyond restored state; constructed cases and benchmark traces are not deployment incident rates.
 - What runs inside the sandbox? [Execution sandboxes](../syntheses/what-execution-sandboxes-isolate.md) distinguishes command execution from host tools and the harness; security effectiveness remains unmeasured.
 - Willison's [stateless MCP account](../library/security-and-trust/willison-2026-stateless-mcp.md) and [external sandbox prototypes](../library/security-and-trust/willison-2026-external-sandboxes.md) describe different ways to limit tool authority. [Ronacher's Code Mode account](../library/security-and-trust/ronacher-2026-codemode.md) distinguishes the harness from the execution it isolates. None establishes attack resistance.
 

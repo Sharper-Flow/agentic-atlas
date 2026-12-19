@@ -5,7 +5,7 @@ source = "Jaroslawicz et al., How Many Instructions Can LLMs Follow at Once? arX
 kind = "preprint"
 date = "2025-07-15"
 topics = ["context"]
-related = ["advance-governance-transfer-screen", "concord-instruction-effectiveness", "zhang-2026-agent-rules"]
+related = ["advance-governance-transfer-screen", "concord-instruction-effectiveness", "zhang-2026-agent-rules", "charcoal-communicating-with-agents", "charcoal-agent-rules"]
 +++
 
 # How Many Instructions Can LLMs Follow at Once?
@@ -16,8 +16,10 @@ The [v1 paper](https://arxiv.org/html/2507.11538v1) was checked 2026-12-17.
 Revisit for later versions, models, tasks and independent replication.
 Topic: [Context](../TOPICS.md#context).
 [Advance](advance/governance/transfer-screen.md#instruction-count-effects-do-not-establish-a-universal-file-size-effect)
-and [Concord](concord/instruction-effectiveness.md#instruction-volume-and-position-have-task-specific-evidence)
-describe this same study, not separate replications.
+and [Concord](concord/instruction-effectiveness.md#instruction-volume-and-position-have-task-specific-evidence),
+as well as Charcoal's [communication](charcoal/02-communicating-with-agents.md#tone-and-reasoning-rituals-do-not-reliably-transfer)
+and [agent rules](charcoal/09-agent-rules.md#keep-weaker-models-focused-on-local-constraints)
+reports, describe this same study, not separate replications.
 
 ## Evidence
 

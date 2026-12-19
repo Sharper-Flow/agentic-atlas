@@ -9,6 +9,7 @@ Terms: [Greenfield](../concepts/glossary.md#greenfield) · [Foundation order](..
 ## Feedback and existing context
 
 - [Ramp's rollout](../library/adoption/orosz-2026-ramp-ai-transformation.md) reports widespread use and rising code volume, but flat release counts.
+- The [adoption metrics question](../questions/questions.md#do-agent-adoption-metrics-track-independently-accepted-releases) asks whether such measures track independently audited releases and quality.
 - [Karpathy's HackerTube](../library/adoption/karpathy-2026-hackertube.md) describes delegating a personal site build and deployment, not a team productivity comparison.
 
 - [Static checks: when diagnostic feedback helps](../library/charcoal/13-static-checks.md)

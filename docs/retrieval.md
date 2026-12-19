@@ -59,10 +59,12 @@ Check a reader's claims against their cited notes, not just their links.
    inference nor the subset proves files help *only* under that condition.
 2. **Delegation:** The most direct evidence is
    [equal-budget reasoning benchmarks](../library/advance/briefs/budgets-and-stopping.md#equal-budget-comparisons-did-not-favor-adding-agents)
-   where single agents matched or beat multi-agent systems. Qualifying it, a
-   system that spawns a subagent only at a narrow dependency boundary used
-   about the same tokens, beat a single agent on two of four benchmarks and
-   trailed on one. The
+   where single agents matched or beat multi-agent systems. Qualifying it,
+   [SAIGE](../library/yuan-2026-when-to-use-subagents.md#task-dependency-structure-conditions-the-delegation-comparison)
+   conditionally delegates at predicted dependency boundaries. It beat a
+   single agent on two of four benchmarks with GPT-5.6 Luna and three with
+   DeepSeek; the Advance brief conflates the two model tables. Input and
+   output token counts differ and do not establish equal monetary cost. The
    [dynamic-orchestration report](../library/advance/execution/dynamic-orchestration.md#executing-and-choosing-a-plan-are-different-problems)
    compares per-query generated workflows with fixed ones: generated
    workflows won at higher cost, and a fixed workflow won with a small model.
@@ -147,7 +149,7 @@ assumptions about unreported claims:
    gains. The controller made bounded decisions; that cost comparison did
    not test handing a task to another coding agent. The reader distinguished
    all-attempt cost per independently accepted
-   change from a demonstrated saving. The answer omitted SAIGE's two wins and
+   change from a demonstrated saving. The answer omitted SAIGE's wins and
    the dynamic-orchestration comparison: navigation or answer omissions, not
    evidence that those results do not exist. The latter compares workflow
    generation, not delegation directly. Accepted engineering outcomes and
