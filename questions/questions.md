@@ -637,3 +637,35 @@ Copy this form into the register; replace prompts with supported details.
   least one harness or model upgrade.
 - Reopen if: a scoped answer is recorded and a new model family, harness
   release or protocol changes the cost of crossing the seam.
+
+## Does agent-assisted learning persist beyond an immediate quiz?
+
+- Topic: [Human supervision](../TOPICS.md#human-supervision).
+- Status: open.
+- Evidence: [Shen and Tamkin](../library/human-supervision/shen-tamkin-2026-skill-formation.md#ai-assistance-lowered-immediate-quiz-scores-on-one-unfamiliar-library-task) found a lower immediate quiz score after assisted work on one unfamiliar library; they did not measure delayed retention.
+- Evidence needed: delayed unaided retention and transfer tests across tasks and coding experience, with matched assistance conditions.
+- Reopen if: models, tasks or experience levels change a scoped result.
+
+## Do agent adoption metrics track independently accepted releases?
+
+- Topic: [Adoption](../TOPICS.md#adoption), [Verification](../TOPICS.md#verification).
+- Status: open.
+- Evidence: [Ramp](../library/adoption/orosz-2026-ramp-ai-transformation.md#ramp-reports-wide-agent-adoption-while-product-releases-stayed-flat) reports rising code volume but flat releases; [Wu and Shihipar](../library/verification/wu-shihipar-2026-claude-code-fireside.md#anthropic-reports-claude-tag-lands-65-of-its-claude-code-product-teams-prs) report one team's PR share without independent audit. [Galster et al.](../library/adoption/galster-2026-harness-engineering-configuration.md#study-setup) measure configuration presence, not use.
+- Evidence needed: longitudinal, independently audited releases, quality and all-attempt cost alongside comparable adoption and PR measures.
+- Reopen if: teams, release practices or acceptance standards change.
+
+## How is an agent-maintained wiki kept accurate as code changes?
+
+- Topic: [Information organization](../TOPICS.md#information-organization), [Context](../TOPICS.md#context).
+- Status: open.
+- Evidence: [Cochran](../library/cochran-2026-progressive-disclosure-wiki.md#evaluation-setup) tested answers against a frozen wiki, not its maintenance. In a different setting, [Mehtiyev et al.](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#agents-worked-around-stale-lines-but-none-repaired-the-file) observed agents working around stale instructions without repairing them. Wiki accuracy differs from the [standing-rule lifecycle](#once-a-correction-becomes-a-standing-rule-how-is-it-kept-followed-current-and-retired).
+- Evidence needed: longitudinal code and wiki changes, independently assessed drift and corrections, and maintenance cost per accepted answer.
+- Reopen if: the update mechanism, codebase or acceptance criteria change.
+
+## How often do tool results disagree with effects in real runs?
+
+- Topic: [Verification](../TOPICS.md#verification), [State, concurrency and recovery](../TOPICS.md#state-concurrency-and-recovery).
+- Status: open.
+- Evidence: [MCP's error contract](../library/mcp-2026-07-28.md#error-channels-and-additional-input-results-have-different-meanings) does not establish write effects. In [Charcoal's mock-provider hook test](../library/charcoal/opencode-v2-tool-hook.md#a-veto-stopped-the-action-but-not-the-turn), a veto prevented actions while the process still exited zero. This controlled test is not a field rate.
+- Evidence needed: real-run observations comparing each reported result with independently checked effects, by channel and timing, including delayed effects and unknowns.
+- Reopen if: implementations, channels or effect timing change.
