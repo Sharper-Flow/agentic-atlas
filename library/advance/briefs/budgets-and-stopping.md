@@ -30,7 +30,7 @@ The brief reports Tran and Kiela's finding (arXiv 2604.02460) that single-agent 
 
 [Attention Tax, Handoff Tax](../../orchestration/anchan-2026-attention-tax-handoff-tax.md#a-chain-of-fresh-agents-beat-one-long-context-agent-on-a-20--to-100-step-ledger-task) **qualifies** this account: on a long ledger task whose per-step accuracy fell as context grew, a chain of fresh agents beat one long-context agent. Its budgets were matched per step, not in total, so it does not contradict an equal-total-budget result.
 
-The [Yuan primary record](../../yuan-2026-when-to-use-subagents.md#task-dependency-structure-conditions-the-delegation-comparison) checks the same SAIGE study, including its ablations; it is not independent confirmation. Input and output token counts move differently, so similar total tokens alone do not establish equal monetary cost.
+The [Yuan primary record](../../yuan-2026-when-to-use-subagents.md#task-dependency-structure-conditions-the-delegation-comparison) checks the same SAIGE study, including its ablations; it is not independent confirmation. The brief's two-of-four count matches the GPT-5.6 Luna table, while its 75.50 versus 76.71 Terminal Bench scores come from the DeepSeek table, where SAIGE beat the single agent on three of four benchmarks. Input and output token counts move differently, so similar total tokens alone do not establish equal monetary cost.
 
 ### Phase allocation has a measurable setup cost
 

@@ -133,12 +133,14 @@ engineering changes, and Anthropic called the planted results illustrative.
 The [Yuan primary study](../library/yuan-2026-when-to-use-subagents.md#task-dependency-structure-conditions-the-delegation-comparison)
 and the Advance brief report the same SAIGE experiments, not two studies.
 The primary study's two-model results and ablations qualify the summary:
-the task's predicted dependency boundaries matter, and input and output tokens
-do not establish monetary cost. Four agents and depth one were pilot-selected,
+the summary's two-of-four count matches GPT-5.6 Luna, but its Terminal Bench
+scores come from DeepSeek, where SAIGE beat the single agent on three of four
+benchmarks. The task's predicted dependency boundaries matter, and input and
+output tokens do not establish monetary cost. Four agents and depth one were pilot-selected,
 not a general optimum.
 
 In a separate [eight-task comparison](../library/dillon-2026-context-augmented-code-generation.md#a-higher-merge-ready-count-lowered-reported-api-cost-per-merge-ready-task),
-one reviewer rated 2 versus 8 patches merge-ready, producing $2.07 versus
+one reviewer rated 2 versus 8 tasks merge-ready, producing $2.07 versus
 $0.66 reported API cost per merge-ready task despite higher total spend. Retrieval,
 specification, consultations and timeouts differ together; no actual merge,
 human review cost or accepted-change cost is established.

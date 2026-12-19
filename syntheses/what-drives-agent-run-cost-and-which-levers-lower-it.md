@@ -58,7 +58,7 @@ higher total spend; this is not a real merge or an accepted change
 ## Sources and dependencies
 
 - The original five studies are from separate groups. Two of them
-  (Zhou et al. and Son et al.) both run cheap-then-strong policies over
+  (Zhou et al.'s timeout-cascade study and Son et al.) both run cheap-then-strong policies over
   recorded single runs.
 - Vals's proprietary harness report, Li et al.'s controller study and the
   mini-SWE-agent submission use different tasks and measures; they are not
@@ -69,7 +69,8 @@ higher total spend; this is not a real merge or an accepted change
   AMD authors measure GPU-hours on AMD hardware; Google authors use Gemini
   as the main backbone; Huawei authors are among the SWE-Effi team. None
   states a product interest in the result. Li et al. evaluate their own
-  controller, and Vals publishes a proprietary benchmark.
+  controller, Zhou et al. evaluate their own router on their own
+  benchmark, and Vals publishes a proprietary benchmark.
 - Related existing evidence: the
   [lesson on judging prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md)
   and [Anthropic's rate-limit meters](../library/anthropic-api-rate-limits.md#default-api-input-limits-count-cache-writes-but-not-cache-reads),
@@ -140,9 +141,9 @@ budget prompts each moved cost through changed trajectories that a
 token count would not show. The evidence is thin: high baseline success
 rates, single runs for the cascade and router, cost that was priced,
 modelled or counted in GPU-hours rather than billed in four of the original
-  five studies, and priced, unspecified or absent in the three added sources.
-  The separate Brief study has one human reviewer but no measured review cost. A
-billed study in which a token reduction lowered cost per accepted change in
+five studies, and priced, unspecified or absent in the five added sources.
+Only the Brief study has a human reviewer, one, and it measures no review
+cost. A billed study in which a token reduction lowered cost per accepted change in
 proportion to the tokens removed would count against this reading.
 
 ## Open questions
