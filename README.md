@@ -139,6 +139,10 @@ reads the same history for recurring pressures and compares them with research.
   to record [experiences](experiences/experiences.md). Browse the resulting
   [lessons](lessons/lessons.md) and [anti-patterns](anti-patterns/anti-patterns.md).
   [Patterns](patterns/patterns.md) propose approaches to try.
+- **How should project knowledge move through a build?** The
+  [agentic development lifecycle](agentic-development-lifecycle/README.md)
+  proposes a small model for separating planning from durable spec, with
+  hypotheses for testing it. It is a proposal, not a settled framework.
 - **What can I run?** Calculate [cost per accepted repair](patterns/cost-per-accepted-result.md#reuse-the-calculation)
   or replay [a blind review](examples/verification/README.md) and
   [a tool veto](examples/enforcement/README.md) on synthetic tasks.
