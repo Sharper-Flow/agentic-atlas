@@ -25,6 +25,7 @@ and the [glossary](concepts/glossary.md) alongside the map.
   [security and trust](topics/security-and-trust.md), and the
   [feedback and acceptance synthesis](syntheses/feedback-and-acceptance.md).
 - Choosing where and how to review: [code review](topics/code-review.md) and [review placement and reviewer independence](syntheses/review-placement.md).
+- Interface direction and visual checks: [interface design](topics/interface-design.md).
 - Combining parallel changes: [merge evidence](syntheses/what-keeps-parallel-agent-work-correct-when-merged.md)
   and [how to check the result](patterns/check-the-combined-change.md).
 - Retrying a write or resuming: [state, concurrency and recovery](topics/state-concurrency-and-recovery.md),
@@ -50,6 +51,11 @@ Related: [context](#context) and [decision governance](#decision-governance).
 Related: [context](#context) and [the landscape](#the-landscape).
 
 ## Directing the work
+
+### Interface design
+
+`interface-design` — [How can agents develop a fitting interface direction and check what they render?](topics/interface-design.md)
+Related: [human supervision](#human-supervision) and [verification](#verification).
 
 ### Decision governance
 
