@@ -56,7 +56,7 @@ rejected options and evidence without making the entire plan authoritative.
 | --- | --- |
 | Capture | An agent or person records options, evidence or a question in a non-authoritative draft home. |
 | Decide | The domain owner approves a choice and evidence; an accessible durable record captures the approval and the draft links it. |
-| Promote | A reviewer checks an approved draft into the spec in one reviewed change and applies the [exit rule](#exit-rule-for-planning) to its planning source. The reviewer may be the owner; review does not substitute for owner approval. |
+| Promote | Merge the approved draft into the spec in one reviewed change and apply the [exit rule](#exit-rule-for-planning) to its planning source. The reviewer may be the domain owner; review does not substitute for owner approval. |
 | Supersede | The owner approves a new rule or decision; the change links old and new records in both directions and marks only the new one current. |
 | Discard | Remove or close completed planning after the [exit rule](#exit-rule-for-planning), subject to retention obligations. |
 | Check | Code accepts or rejects a record's structural properties; it never alters, promotes or discards it. |
@@ -111,7 +111,7 @@ approval and supersession route.
 
 In every mode, check the following before removing or closing a planning source:
 
-1. The owner has answered every question that blocks the cut, merge or planned
+1. The domain owner has answered every question that blocks the cut, merge or planned
    implementation. A blocking question cannot be transferred.
 2. Each open nonblocking item has a named owner and durable destination. Verify
    that the destination states the item's substance, owner and impact, and
@@ -201,10 +201,11 @@ evidence that this checker works.
 ### Synthetic example: retention policy
 
 A team drafts a feature decision to delete account data immediately. An agent
-copies the decision into the spec citing a reviewer's approval, edits the
-existing retention rule in place without an approval reference, and leaves open
-whether an audit entry must remain. The checker rejects the rule's missing
-approval reference. Review finds that the decision's cited approval is not the
+copies the decision into the spec citing a reviewer's approval, rewrites the
+existing retention rule in place and removes its `approval` field. The agent
+leaves open whether an audit entry must remain. The checker rejects the
+missing field. Keeping the old reference would pass that structural check.
+Review finds that the decision's cited approval is not the
 owner's, that the rule's meaning changed, and that the open question blocks the
 feature. The example's synthetic obligation is to keep an audit entry for each
 deletion for 90 days. The owner approves a scoped decision and a replacement
