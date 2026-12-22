@@ -12,7 +12,7 @@ related = ["aufmann-heckel-2026-linear-refresh"]
 
 ## Scope and currency
 
-- Last checked: 2026-12-22. Source date: 2026-12-18. 
+- Last checked: 2026-12-22. Source date: 2026-12-18.
 - Access: article text was read; product images and live interface were not inspected.
 - Task, model, harness and environment: not specified for a controlled evaluation.
 - Stale triggers: source revision, changes to models, design practices or standards, as applicable.
@@ -26,4 +26,4 @@ In [More on screen, without the clutter and Two styles](https://squaredup.com/bl
 
 ### SquaredUp describes rebuilding a shared design foundation
 
-In Consistent by design, Richey reports shared component sizes, a spacing scale and a single typeface. He says the team explored directions in Figma and Claude over weeks. This is a company account, not a controlled comparison of design systems or agent workflows. Source quality is limited by self-report and commercial interest. Independent reproduction is unknown; applicability depends on the product and users.
+In "Consistent by design", Richey reports shared component sizes, a spacing scale and a single typeface. In "Two styles", he says the team spent weeks exploring visual directions in Figma and Claude. This is a company account, not a controlled comparison of design systems or agent workflows. Source quality is limited by self-report and commercial interest. Independent reproduction is unknown; applicability depends on the product and users.

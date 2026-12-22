@@ -12,7 +12,7 @@ related = ["richey-2026-squaredup-refresh"]
 
 ## Scope and currency
 
-- Last checked: 2026-12-22. Source date: 2026-03-12. 
+- Last checked: 2026-12-22. Source date: 2026-03-12.
 - Access: article text was read; embedded video and visual comparisons were not inspected.
 - Task, model, harness and environment: not specified for a controlled evaluation.
 - Stale triggers: source revision, changes to models, design practices or standards, as applicable.
@@ -26,6 +26,6 @@ In [What changed in the interface](https://linear.app/now/behind-the-latest-desi
 
 ### Linear used rendered experimentation and shared tokens
 
-In How we approached the refresh, the designers report an in-app color tool, preference recipes and import of token values into Figma. They say agents helped prototype competing directions, after which the team invested in the selected direction. This is a self-report from a company with an interest in its product. The account does not compare outcomes against another workflow or establish which step caused any benefit.
+In "How we approached the refresh", the designers report an in-app color tool, preference recipes and import of token values into Figma. They say agents helped prototype competing directions, after which the team invested in the selected direction. This is a self-report from a company with an interest in its product. The account does not compare outcomes against another workflow or establish which step caused any benefit.
 
 For both claims source quality is limited to the company's account; independent reproduction is unknown. Applicability is partial to other established products and depends on their users, design system and tools.

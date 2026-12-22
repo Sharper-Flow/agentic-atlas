@@ -2,14 +2,14 @@
 
 [Subject map](../TOPICS.md#interface-design) — How can agents develop a fitting interface direction and check what they render?
 
-The sources offer practical cases and opinions, not a representative study of late-2026 design trends. The supplied company posts describe their own products; the essay and forum discussion report personal judgments. They do not establish that any design workflow improves outcomes.
+The sources offer practical cases and opinions, not a representative study of late-2026 design trends. The company posts describe their own products; the checklist, essay and forum discussion report personal judgments. They do not establish that any design workflow improves outcomes.
 
 ## How should a design direction start?
 
 A **proposal**, not a tested finding: specify the audience, their tasks, the subject and the intended tone before choosing visual treatment. Ask for distinct rendered options when the direction is uncertain, and have a person choose or redirect them. A checklist can expose recurring problems, but should not determine a universal style.
 
 - [Kappa](../library/the-landscape/kappa-2026-claudisation-of-design.md#a-polished-default-can-conceal-unmade-design-choices) argues that polished defaults can conceal choices no one deliberately made.
-- [Finley's guide](../library/the-landscape/finley-2026-llm-ui-smells.md#avoiding-one-default-can-yield-another) warns that an alternative to a familiar default can itself become predictable.
+- [Finley's guide](../library/the-landscape/finley-2026-llm-ui-smells.md#avoiding-one-default-can-yield-another), a largely AI-generated checklist written for agents, warns that an alternative to a familiar default can itself become predictable.
 - [Forum participants](../library/the-landscape/hacker-news-2026-llm-ui-smells.md#commenters-disagree-about-checklists-and-decoration) warn that checklists can date and argue decoration may contribute to a product's feel. [Other participants](../library/the-landscape/hacker-news-2026-llm-ui-smells.md#audience-and-experience-affect-the-design-task) advocate audience and tone first and attention to experienced users. These are opinions, not comparative tests.
 
 ## How can a design system evolve without drift?
@@ -30,7 +30,7 @@ A **proposal**: an agent that changes a visual interface should view its rendere
 
 ## Which accessibility guidance is current?
 
-[W3C's introduction](../library/the-landscape/w3c-2026-wcag-3-introduction.md#w3c-recommends-meeting-wcag-22-while-wcag-3-remains-a-draft) identifies WCAG 2 as the current standard and recommends meeting WCAG 2.2 success criteria now. WCAG 3 is an incomplete draft. The guidance does not determine a product's legal obligations.
+[W3C's introduction](../library/the-landscape/w3c-2026-wcag-3-introduction.md#w3c-recommends-meeting-wcag-22-while-wcag-3-remains-a-draft) identifies WCAG 2 as the current standard and advises meeting WCAG 2.2 success criteria now to prepare for WCAG 3. WCAG 3 is an incomplete draft. The guidance does not determine a product's legal obligations.
 
 ## Adjacent guides
 
