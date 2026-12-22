@@ -10,6 +10,7 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 
 ## What should reach an agent?
 
+- The [agentic development lifecycle](../patterns/agentic-development-lifecycle.md) proposes separating active planning from current product knowledge; its effect on stale-context errors is untested.
 - For reviewers, compare [prompt context](../library/code-review/kumar-2026-swe-prbench.md), [repository exploration](../library/code-review/zhang-2026-aacr-bench.md) and [implementation history](../library/code-review/luo-2026-trajectory-informed-review.md). The [review synthesis](../syntheses/review-placement.md#what-information-helps-a-reviewer) separates coverage from precision.
 - Osmani proposes [auditing instruction files](../library/context/osmani-2026-audit-your-agent-files.md) as models and repositories change and [documenting constraints absent from brownfield code](../library/context/osmani-2026-brownfield-agentic-engineering.md).
 

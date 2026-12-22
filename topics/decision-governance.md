@@ -8,6 +8,7 @@ Terms: [Approval](../concepts/glossary.md#approval) · [Decision](../concepts/gl
 
 ## How do decisions become durable guidance?
 
+- The [agentic development lifecycle](../patterns/agentic-development-lifecycle.md#verbs-and-transitions) proposes owner approval, reviewed promotion and explicit supersession.
 - [Constraints by role](../library/charcoal/12-constraints-by-role.md)
 - [Plans versus durable documentation](../library/charcoal/14-plans-versus-durable-docs.md)
 - [When a cited finding misses the decision](../library/charcoal/concern-and-evidence-linkage.md)
