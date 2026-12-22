@@ -25,6 +25,7 @@ Terms: [Intent](../concepts/glossary.md#intent) · [Brief](../concepts/glossary.
 
 ## Who resolves uncertainty?
 
+- The [agentic development lifecycle](../patterns/agentic-development-lifecycle.md#modes-and-the-planning-cut) proposes resolving blocking questions before a planning cut or feature merge.
 - [Pocock's interview](../library/intent/pocock-2026-pragmatic-engineer-interview.md) explains why he interviews the operator before writing a spec. [Dated skill changes](../library/intent/pocock-2026-skills-repo-h2.md) show how the interview and its stopping rules evolved.
 
 - [Planning decisions and unanswered questions](../library/charcoal/07-planning-decisions.md)

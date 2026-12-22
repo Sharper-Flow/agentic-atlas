@@ -22,6 +22,8 @@ or patterns.
   report and verify correction of stale guidance.
 - [Name operator checkpoints](operator-checkpoints.md): preserve reserved
   decisions while allowing work between them.
+- [Agentic development lifecycle](agentic-development-lifecycle.md): separate
+  planning from durable product knowledge through proposed modes and promotion.
 
 ## Worked guides
 
