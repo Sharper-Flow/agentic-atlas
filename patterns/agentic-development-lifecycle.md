@@ -26,6 +26,7 @@ The model proposes the following principles:
 6. A control names the protection it provides and can be retired when that
    protection is no longer needed or has a verified successor.
 7. Keep the model small; tools may change without changing its nouns and verbs.
+   Changing the model is a decision, recorded like any other.
 
 Like Git's object model, the nouns and verbs are intended to stay stable while
 tools change. This is a design analogy, not evidence that the model works.
@@ -54,10 +55,10 @@ rejected options and evidence without making the entire plan authoritative.
 | Verb | Proposed action |
 | --- | --- |
 | Capture | An agent or person records options, evidence or a question in a non-authoritative draft home. |
-| Decide | The domain owner approves a choice and evidence; the draft records that approval. |
-| Promote | A reviewer checks an approved draft into the spec in one reviewed change that removes its active planning source. The reviewer may be the owner; review does not substitute for owner approval. |
+| Decide | The domain owner approves a choice and evidence; an accessible durable record captures the approval and the draft links it. |
+| Promote | A reviewer checks an approved draft into the spec in one reviewed change and applies the [exit rule](#exit-rule-for-planning) to its planning source. The reviewer may be the owner; review does not substitute for owner approval. |
 | Supersede | The owner approves a new rule or decision; the change links old and new records in both directions and marks only the new one current. |
-| Discard | Remove completed planning from the active working area after the exit checks below, subject to retention obligations. |
+| Discard | Remove or close completed planning after the [exit rule](#exit-rule-for-planning), subject to retention obligations. |
 | Check | Code accepts or rejects a record's structural properties; it never alters, promotes or discards it. |
 | Retire | Remove a control after its owner accepts the protection is unnecessary or verifies its successor. |
 
@@ -72,6 +73,9 @@ verify that work automatically.
 
 ### Modes and the planning cut
 
+Choose a mode by the cost of a wrong guess, not by project size alone. Every
+mode ends its planning through the [exit rule](#exit-rule-for-planning).
+
 **Foundation** suits a new product or major rewrite when mistakes in early
 contracts or data constraints would be expensive. Use a fenced `planning/`
 alongside `spec/`. Draft binding requirements and test uncertain assumptions
@@ -81,33 +85,48 @@ the product; discard it and promote any lasting findings. Code intended to
 survive must satisfy the same review, protection and verification requirements
 as other product code. Defer speculation that does not bind the first work.
 
-Before the **planning cut**, the owner resolves every question blocking the cut
-or planned implementation. Transfer only nonblocking work, naming its owner and
-durable destination and recording evidence that the recipient received it.
-Verify any required archive before removing planning. Then promote approved
-durable content and remove its active planning source in the same reviewed
-change. Build is implementation after the cut, not another mode:
-each subsequent change uses Feature or Maintenance as appropriate.
+The **planning cut** applies the exit rule to the whole planning zone. Build is
+implementation after the cut, not another mode: each subsequent change uses
+Feature or Maintenance as appropriate.
 
 **Feature** suits a large or uncertain change to a working product. Use a
 short-lived, non-authoritative feature folder or an external planning space.
-Before merge, resolve every question blocking that feature, promote the approved
-rules and decisions with the implementation, and remove their planning source
-in that reviewed change. First transfer nonblocking work with owner, durable
-destination and receipt, and verify any required archive.
+Before merge, promote the approved rules and decisions with the implementation
+and apply the exit rule to that feature's planning.
 
 **Maintenance** suits a small change whose binding questions are already
 answered. Draft externally in an issue or scratch space, not as an authoritative
-spec record. Before promotion, record owner approval and evidence in an
-accessible durable record, never only in scratch. When a rule or decision's
-meaning changes, promote its successor in the same reviewed change as the
-code; never edit the old record into a different meaning. Unchanged behavior
-does not require rewriting the spec. If a binding question emerges, resolve it
-or use Feature; do not guess inside the implementation.
+spec record; owner approval never lives only in scratch. When a rule or
+decision's meaning changes, promote its successor in the same reviewed change
+as the code; never edit the old record into a different meaning. Unchanged
+behavior does not require rewriting the spec. When unsure between Feature and
+Maintenance, start in Maintenance; open a Feature planning space when an open
+question would otherwise be decided inside code.
 
 A late ambiguity is not ignored because a cut has passed: pause the affected
 work, clarify with the owner, and update the current record through the same
 approval and supersession route.
+
+### Exit rule for planning
+
+In every mode, check the following before removing or closing a planning source:
+
+1. The owner has answered every question that blocks the cut, merge or planned
+   implementation. A blocking question cannot be transferred.
+2. Each open nonblocking item has a named owner and durable destination. Verify
+   that the destination states the item's substance, owner and impact, and
+   record the recipient's acknowledgement as its receipt.
+3. Any archive that audit, legal or retention obligations require exists and
+   has been verified.
+4. A reviewed change promotes the approved durable content and removes any
+   in-repository planning source. Close an external draft home or mark it
+   non-authoritative, and link it to the promoted record. The repository change
+   and the external update are not atomic: confirm both after merge and repair
+   whichever is missing. Scratch may vanish, so record its disposition in a
+   durable place such as the change description.
+
+A receipt shows that a transfer arrived, not that the recipient applied it.
+Review later use separately, for example when the destination item closes.
 
 ### Typed record shapes
 
@@ -150,20 +169,20 @@ planning_note:
     blocks: [cut | merge | implementation | none, and affected ids]
     status: open | answered | deferred
     answer: required when answered
-    target: spec id when promoted, durable destination when deferred
-    receipt: durable evidence of receipt required when deferred
+    target: spec id when the answer is promoted, durable destination when deferred
+    receipt: required when deferred; evidence of destination content and acknowledgement
 ```
 
-Only nonblocking questions may be deferred; a deferred question needs an owner,
-durable destination and receipt before its source is removed. Keep rule statements
-to one sentence, decision choices to about three sentences and rationales to
-about five; these are authoring guidance, not evidence of completeness.
+Only nonblocking questions may be deferred, under the
+[exit rule](#exit-rule-for-planning). Keep rule statements to one sentence,
+decision choices to about three sentences and rationales to about five; these
+are authoring guidance, not evidence of completeness.
 
 Deterministic checks can validate required fields, unique IDs, allowed status,
 reference resolution against a defined registry, and reciprocal same-kind
 supersession links. They can reject cycles, invalid status transitions or links,
-dangling links, duplicate current successors, or references from current
-authority into planning. References to
+dangling links, duplicate current successors, deferred questions marked as
+blocking, or references from current authority into planning. References to
 reviewer roles and external approval evidence need an agreed resolvable registry;
 a syntactically valid reference alone proves neither actual approval nor
 effective enforcement. Structural rejection has no waiver in this proposal:
@@ -171,8 +190,8 @@ repair the record or change the approved schema through its normal review.
 
 People must judge whether a rule is necessary, its scope and enforcer sufficient,
 the evidence relevant, an approval genuine, an answer complete, and a successor
-actually changes meaning. The reviewer also checks that no blocking question
-remains open at promotion. No schema check proves these semantic claims. An
+actually changes meaning. The reviewer also checks that no unrecorded blocking
+question remains at promotion. No schema check proves these semantic claims. An
 enforcer may be an accountable reviewer when automation is unsuitable; that
 choice needs an explicit review responsibility rather than an implied test.
 The [capability-design worked example](capability-design.md#worked-decision-deterministic-code-or-model-judgment)
@@ -182,16 +201,20 @@ evidence that this checker works.
 ### Synthetic example: retention policy
 
 A team drafts a feature decision to delete account data immediately. An agent
-copies the decision into the spec with reviewer approval only, changes the
-existing retention rule in place, and leaves open whether an audit record must
-remain. The checker rejects the missing owner-approval reference; review catches
-the changed meaning and the blocking question. The team checks the obligation,
-and the owner approves a scoped decision and replacement rule retaining the
-required audit record for a specified period. The new and superseded rules link
-both ways. The reviewer checks the approval, answered question and retention
-test. A separate nonblocking question moves to an owned issue, and the recipient
-acknowledges it. The same reviewed change promotes the approved records and
-removes active planning. This illustration is not evidence of an outcome.
+copies the decision into the spec citing a reviewer's approval, edits the
+existing retention rule in place without an approval reference, and leaves open
+whether an audit entry must remain. The checker rejects the rule's missing
+approval reference. Review finds that the decision's cited approval is not the
+owner's, that the rule's meaning changed, and that the open question blocks the
+feature. The example's synthetic obligation is to keep an audit entry for each
+deletion for 90 days. The owner approves a scoped decision and a replacement
+rule that keeps those entries for 90 days. The new and superseded rules link
+both ways; the reviewer confirms the owner's approval, the answer and the
+retention test. A nonblocking question about export formats moves to an owned
+issue: the reviewer confirms that the issue states the question, owner and
+impact, and the recipient acknowledges it. No archive is required. The same
+reviewed change promotes the approved records and removes the feature folder.
+This illustration is not evidence of an outcome.
 
 ## Evidence and counterevidence
 
@@ -253,9 +276,10 @@ that blocked one team](../library/li-batra-2026-asana-spec-driven.md#review-and-
 ### Preventing an action does not repair the handoff
 
 The [constraint-survival synthesis](../syntheses/do-constraints-survive-compaction-and-handoff.md)
-compares losses across several settings. A named destination and receipt help
-make transfers inspectable, but do not prove that a recipient will apply every
-constraint. Check the received substance and its later use, not receipt alone.
+compares losses across several settings. The [exit rule](#exit-rule-for-planning)'s
+destination check and receipt make a transfer inspectable but do not prove
+that the recipient will apply every constraint; that is why later use needs
+separate review.
 
 In [replays of 64 synthetic handoffs](../library/intent/sun-2026-must-becomes-maybe.md#restoring-the-stop-label-and-fields-restored-the-blocker-an-authorization-check-prevented-the-action-but-left-the-handoff-damaged),
 restoring the stop label and fields restored blocker recognition, while an
@@ -336,7 +360,7 @@ mechanism under study where feasible.
 | Hypothesis | Prospective comparison and disconfirmer |
 | --- | --- |
 | H1. A fenced, non-authoritative planning zone reduces stale-context errors. | Compare independently adjudicated defects traced to superseded plans per accepted change with and without the fence; disconfirm if reduction misses the threshold or missing context materially increases defects. |
-| H2. Shape checks keep records shorter without losing facts. | Compare spec size and independently reviewed missing-fact findings with and without checks; disconfirm if size reduction misses its threshold or missing facts exceed the non-inferiority limit. |
+| H2. Typed record shapes with length guidance keep records shorter without losing facts. | Compare spec size and independently reviewed missing-fact findings with and without the shapes and guidance; disconfirm if size reduction misses its threshold or missing facts exceed the non-inferiority limit. |
 | H3. Explicit promotion keeps the spec accurate. | Audit comparable spec statements after the same interval against unmanaged documentation; disconfirm if the false-statement rate misses the improvement threshold. |
 | H4. Maintenance mode adds little cost to small changes. | Compare total cost per independently accepted small change and later defects against a matched lighter process; disconfirm if cost exceeds the overhead limit without the required quality gain. |
 | H5. The model remains stable as tools change. | Track meaning-changing noun, verb and invariant changes over the chosen interval against a matched alternative facing similar tool changes; disconfirm if changes exceed the stability limit or the alternative is more stable by the chosen margin. |
