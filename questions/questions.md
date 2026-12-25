@@ -202,6 +202,29 @@ Copy this form into the register; replace prompts with supported details.
 - Reopen if: a different model, serving regime, task mix or acceptance standard
   challenges a scoped answer.
 
+## When does experience stored from earlier tasks improve a coding agent's accepted results?
+
+- Topic: [Context](../TOPICS.md#context).
+- Status: open.
+- Evidence: on 111 repository tasks chosen because a useful earlier experience
+  existed, four memory systems showed no reliable gain in passing tests over no
+  memory; one of twelve comparisons showed a loss
+  ([Fan et al.](../library/fan-2026-vibemembench.md#four-memory-systems-did-not-show-a-gain-over-no-memory-in-twelve-comparisons)).
+  A short preselected record, written with the target task in view, gave gains
+  of up to 4.5 points that were
+  [not separable from zero](../library/fan-2026-vibemembench.md#selected-experience-gave-small-gains-whose-intervals-all-include-zero).
+  In another setting, reused user feedback raised first-delivery scores by
+  under two points, with no significance test
+  ([TellOnce](../library/decision-governance/zhou-2026-tellonce.md#reusing-earlier-feedback-raised-first-delivery-quality-slightly-on-new-coding-tasks)).
+  Resuming the same interrupted task is a different question, covered by
+  [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md#context-bearing-handoffs-reduced-measured-rediscovery-in-the-reported-benchmark).
+- Evidence needed: tasks not selected for memory benefit, comparing no memory,
+  existing repository documentation and stored experience, with retrieval
+  available during the task; count accepted changes and total cost, including
+  what the memory system spends to extract and retrieve.
+- Reopen if: a scoped answer is recorded and a new memory system, retrieval
+  policy or model changes it.
+
 ## When do repository context files improve accepted results per unit cost?
 
 - Topic: [Context](../TOPICS.md#context),
@@ -235,6 +258,10 @@ Copy this form into the register; replace prompts with supported details.
   owner's request ([instruction budget](../experiences/advance-instruction-budget.md#example-repeated-compression-and-a-removed-line-guard)).
   The [evolution synthesis](../syntheses/what-the-harness-evolution-selected-for.md#open-questions)
   extends this question to per-role standing instructions.
+  In one small test, a 7 KB file instead of a 67 KB one cut a short task's
+  modelled cost by a third, but the files' contents also differed and longer
+  tasks showed no clear effect
+  ([Zandl](../library/zandl-2026-claude-code-add-ons.md#a-shorter-instruction-file-cut-the-cost-of-a-short-task-and-the-article-omits-a-failed-counterpart)).
 - Evidence needed: matched tasks comparing no file, always-loaded and opt-in
   files while varying how much other documentation is available; count all
   attempts and their cost, and state what qualifies as an accepted result
