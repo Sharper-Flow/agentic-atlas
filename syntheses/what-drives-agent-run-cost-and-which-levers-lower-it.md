@@ -11,6 +11,14 @@ Code runs, prompt-cache writes and reads were about 80% of the bill, and the
 most aggressive tool-output compression removed an estimated 38% of delivered
 tool-output tokens while raising billed cost by 6.8%
 ([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-most-aggressive-compression-cut-tool-output-38-and-raised-billed-cost-68)).
+Across that study and two smaller sets of tests, no add-on that shortened
+replies or tool output showed a clear saving on Claude Code; RTK's 2.7% saving
+in the first study was not confirmed on held-out tasks. One that made the agent
+write less code cost less in both tests of it: about 10% at the median in one,
+with an interval that touches zero, and a modelled 20% on average in the other,
+with three runs per task
+([JetBrains](../library/shiryaev-2026-ponytail-claude-code.md#ponytail-lowered-the-typical-task-cost-by-about-10);
+[Zandl](../library/zandl-2026-claude-code-add-ons.md#ponytail-cost-less-on-three-of-four-tasks)).
 Unresolved attempts often used more resources than resolved ones, so costs per
 run hide costs per benchmark resolution
 ([Fan et al.](../library/fan-2025-swe-effi.md#unresolved-attempts-usually-cost-more-than-resolved-ones-with-exceptions)).
@@ -37,7 +45,8 @@ higher total spend; this is not a real merge or an accepted change
 
 ## Scope and currency
 
-- Last checked: 2026-12-17 against the linked Atlas notes.
+- Last checked: 2026-12-24 for the add-on tests and 2026-12-17 for the rest,
+  against the linked Atlas notes.
 - Outcome measure: billed cost per accepted change, including failed attempts.
   No linked study measures that outcome; tokens, GPU-hours and benchmark
   resolution are proxies, while billed dollars measure run cost only.
@@ -50,7 +59,9 @@ higher total spend; this is not a real merge or an accepted change
   harnesses on 155 selected tasks; TokenEconomizer with Claude Code, Codex
   and Copilot CLI on 277 SWE-bench tasks; and one mini-SWE-agent 2.4.2
   Gemini 3.5 Flash submission on SWE-bench Verified; CodeRouterBench's
-  eight-model routing comparison and Brief's eight-task clean-room benchmark.
+  eight-model routing comparison and Brief's eight-task clean-room benchmark;
+  JetBrains's add-on tests with Claude Sonnet 5 on up to 86 SkillsBench tasks,
+  and Zandl's with Sonnet 5.5 on four tasks from one repository.
 - Revisit triggers: billed cost per accepted change for any lever;
   repeated runs of a cascade or router; a measurement of interactive
   sessions; provider price or cache-rule changes.
@@ -65,7 +76,11 @@ higher total spend; this is not a real merge or an accepted change
   replications of one another.
 - Zhou et al.'s Agent-as-a-Router study and Dillon and Varanasi's Brief evaluation are
   separate studies; the latter's authors work for the evaluated vendor.
-- Interests: PointFive authors built and configured the compression arms;
+- The three JetBrains add-on tests share an author and benchmark but use
+  separate runs. Zandl's test is separate and cites two of them.
+- Interests: JetBrains sells coding-agent products and Zandl trains teams in
+  Claude Code; neither states an interest in a tested add-on. PointFive
+  authors built and configured the compression arms;
   AMD authors measure GPU-hours on AMD hardware; Google authors use Gemini
   as the main backbone; Huawei authors are among the SWE-Effi team. None
   states a product interest in the result. Li et al. evaluate their own
@@ -111,6 +126,24 @@ higher total spend; this is not a real merge or an accepted change
   in one unit and expensive in another: the Headroom proxy raised billed
   cost 48% on Claude Code and lowered reconstructed cost about 12% on Codex
   ([Weinberger and Hozez](../library/weinberger-2026-token-reduction-not-cost-reduction.md#the-same-proxy-raised-cost-on-claude-code-and-lowered-it-on-codex)).
+- **Shortening output versus writing less.** Results for the same add-on differ
+  between teams, whose versions, models, tasks and cost measures also differ:
+
+  | Add-on | Weinberger and Hozez, billed, paired | JetBrains, recorded run cost | Zandl, modelled, average of four per-task medians |
+  |---|---|---|---|
+  | RTK (shell output) | −2.7%, not confirmed on held-out tasks | median task +7.6% at low effort, +0.1% at high | −4% |
+  | Headroom (proxy) | +48.4% | not tested | −2% |
+  | Caveman (replies) | not tested | sum of all tasks +11.6%; about −10% without one outlier | +5% |
+  | Ponytail (less code) | not tested | median task −10.3% | −20% |
+
+  Zandl's test has three runs per cell and
+  [cannot separate changes of a few percent from noise](../library/zandl-2026-claude-code-add-ons.md#four-of-five-add-ons-left-average-cost-about-where-it-was).
+  Headroom's two results are not a direct contradiction: the versions differ,
+  and Zandl's runs allowed only lossless compression. Two teams found that
+  [RTK's own savings counter](../library/shiryaev-2026-rtk-claude-code.md#rtks-counter-reported-large-savings-while-measured-cost-rose)
+  reported savings that measured cost did not show. None showed that quality
+  was equal, and Zandl did not test output that an agent cannot filter for
+  itself, such as browser snapshots.
 - **Trajectories, not single calls, set cost.** Compression added turns,
   the authors report (Weinberger and Hozez); SWE-Effi's costliest configuration made 181 calls
   and resent its history each time (Fan et al.); plain search agents quit
@@ -141,7 +174,9 @@ budget prompts each moved cost through changed trajectories that a
 token count would not show. The evidence is thin: high baseline success
 rates, single runs for the cascade and router, cost that was priced,
 modelled or counted in GPU-hours rather than billed in four of the original
-five studies, and priced, unspecified or absent in the five added sources.
+five studies, and priced, unspecified or absent in the five sources added on
+2026-12-17. JetBrains's add-on tests report recorded cost per run and Zandl's
+a modelled one; neither is a cost per accepted change.
 Only the Brief study has a human reviewer, one, and it measures no review
 cost. A billed study in which a token reduction lowered cost per accepted change in
 proportion to the tokens removed would count against this reading.
@@ -157,3 +192,4 @@ Related: [When does delegation or reduced peak context reduce cost per accepted 
 - 2026-12-15: named the outcome measure and qualified proxy results.
 - 2026-12-17: added stock-harness, controller and submission comparisons.
 - 2026-12-17: added priced routing and human-rated merge-readiness comparisons.
+- 2026-12-24: added four tests of Claude Code add-ons from two teams.

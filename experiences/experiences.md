@@ -34,6 +34,7 @@ research finding nor an owner-approved decision.
 - [Foundational questions](advance-questions.md#foundational-questions-crosswalk)
 - [Instruction cuts reported size, not behaviour](advance-instruction-budget.md)
 - [Helper standing context shrank without an outcome measure](concord-standing-load.md)
+- [Reviewers read the same lines again after compaction](repeat-reads-after-compaction.md)
 
 ### Intent
 
@@ -107,6 +108,7 @@ research finding nor an owner-approved decision.
 - [Independent-validation questions](advance-questions.md#foundational-questions-crosswalk)
 - [Architecture joins exposed by composition](advance-architecture-design.md#joins-exposed-by-composition)
 - [Deployed was not the same as in effect](host-unverified-effects.md)
+- [Tests ran a changed line without checking its result (synthetic)](tests-that-ran-a-changed-line-without-checking-it.md)
 
 ### Security and trust
 

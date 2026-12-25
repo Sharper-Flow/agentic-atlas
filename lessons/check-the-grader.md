@@ -89,6 +89,17 @@ scope. A parser edit with no tests collected lacks verification. A passing
 test under a different name from the example can still satisfy the rule.
 Check which cases actually ran before counting a pass or rejecting a result.
 
+### Reaching a changed line is not checking its result
+
+In a [synthetic rounding change](../experiences/tests-that-ran-a-changed-line-without-checking-it.md#example-three-tests-executed-the-changed-line-and-one-failed),
+three tests executed the changed line and one failed. The others checked
+nothing, or checked only that a total was not negative. The example was built to
+show the distinction and says nothing about how often it occurs.
+
+For a changed calculation, ask two questions of each relevant test: did it run
+the changed line, and would it fail if the result were different? A failure may
+still be an intended change, so someone must decide which expectation is right.
+
 ## Evidence and confidence
 
 Primary code, project reports and preprints support these failure modes,

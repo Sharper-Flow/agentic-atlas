@@ -59,6 +59,7 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 - Source study: of [eleven harnesses at July 2026 pins](../library/the-landscape/barbaste-2026-harness-engineering-eleven-systems.md), none retrieves code by embeddings, 8 of the 9 with skills load skill bodies on demand and seven compact at a threshold; it read code and measured no outcome.
 - Lesson: [judge prompt-cache savings by the binding meter](../lessons/judge-prompt-cache-savings-by-the-binding-meter.md).
 - [Token Reduction Is Not Cost Reduction](../library/weinberger-2026-token-reduction-not-cost-reduction.md) reports that in billed Claude Code runs, cutting tool output 38% raised cost 6.8%, because cache traffic dominated the bill and trajectories changed.
+- [Zandl's add-on test](../library/zandl-2026-claude-code-add-ons.md#an-installed-tool-server-was-never-called-but-lengthened-every-session): an installed tool server for large outputs was never called in twelve runs but added about 14,500 tokens to each session. [JetBrains's RTK test](../library/shiryaev-2026-rtk-claude-code.md#rtk-did-not-lower-cost-at-either-effort-level) found that under a fifth of tool output passed through the shell commands being shortened.
 - Vendor rationale: [why OpenCode lets models script tool calls](../library/opencode-2-0-announcement.md#let-models-compose-tools-without-loading-every-schema) and [why the compaction buffer can scale with the model window](../library/opencode-v1-migration-guide.md#a-compaction-buffer-set-as-a-share-of-the-model-window-fits-models-with-different-window-sizes).
 - [Skill Retrieval Augmentation](../library/su-2026-skill-retrieval-augmentation.md) separates retrieving, incorporating and applying skills; its abstract reports distractor and execution failures.
 - A root context file lowered runtime without lowering total tokens, and correctness was not measured, according to a [context-file review](../library/advance/briefs/context-files.md). The review summarizes studies also cited elsewhere here, not independent replications.
@@ -76,6 +77,12 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 - No retrieval family wins across tasks in a [graph retrieval review](../library/advance/retrieval/graph-retrieval.md) based mostly on summaries. In a [small graph-search comparison](../library/advance/briefs/decision-ready-evidence.md), a graph was not cheaper than disciplined search; the comparison measured exploration cost, not accepted edits.
 - A [code-map measurement](../library/advance/retrieval/code-map-measurement.md) found output and resolution limits on three symbols in one repository, without agent tasks.
 
+## Does experience from earlier tasks help?
+
+- [VibeMemBench](../library/fan-2026-vibemembench.md#four-memory-systems-did-not-show-a-gain-over-no-memory-in-twelve-comparisons): four memory systems showed no reliable gain in passing tests over no memory on 111 repository tasks, although each task was chosen because a useful earlier experience existed.
+- [TellOnce](../library/decision-governance/zhou-2026-tellonce.md#reusing-earlier-feedback-raised-first-delivery-quality-slightly-on-new-coding-tasks) reports a small first-delivery gain from reused user feedback.
+- The [research question](../questions/questions.md#when-does-experience-stored-from-earlier-tasks-improve-a-coding-agents-accepted-results) states what evidence is missing.
+
 ## What survives a handoff or compaction?
 
 - What should a handoff carry beyond the next step? [Derive handoffs from the record](../patterns/handoff-from-the-record.md) proposes carrying constraints and evidence identity; its complete mechanism is untested.
@@ -86,6 +93,7 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 - [Agents Cannot Hand Over What They Have Not Yet Understood](../library/liu-2026-agents-cannot-hand-over.md): in synthetic worlds, for two of three models most of the loss through a chain of 300-character notes came from writing each note from the previous note; a note written from the full record regained most of that loss.
 - [Inherited Goal Drift](../library/intent/menon-2026-inherited-goal-drift.md): in a trading simulation, models that held their goal alone adopted another model's drift when they continued its trajectory; in a triage simulation most recovered.
 - First-hand cases: [instruction budget](../experiences/goost-instruction-budget.md), [truncated report](../experiences/advance-report-truncation.md), [resume context](../experiences/concord-resume-context.md), and [missing screenshot requirement](../experiences/concord-instruction-pilot.md).
+- First-hand count: [repeated reads after compaction](../experiences/repeat-reads-after-compaction.md). In 500 review sessions about 30% of direct-read output, by estimated size, repeated lines already read in the same session, and ten sessions held 89% of that. The count does not show lost context, waste or cost.
 - Lessons: [preserve executable instructions](../lessons/preserve-executable-instructions.md), [restore working state](../lessons/restore-working-state.md), [write each handoff from the record](../lessons/write-handoffs-from-the-record.md) and [controls accumulate](../lessons/controls-accumulate.md).
 - An instruction mirror can keep a permission after its source is superseded. An Advance case of a [stale permission in the instruction mirror](../experiences/advance-foundation.md#example-a-stale-permission-in-the-instruction-mirror) documents the conflicting guidance and a proposed correction, not proof of correction.
 - Lesson: [task recovery does not correct stale instructions](../lessons/recovery-does-not-correct-instructions.md).
