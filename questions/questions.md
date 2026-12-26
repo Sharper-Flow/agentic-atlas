@@ -218,10 +218,14 @@ Copy this form into the register; replace prompts with supported details.
   ([TellOnce](../library/decision-governance/zhou-2026-tellonce.md#reusing-earlier-feedback-raised-first-delivery-quality-slightly-on-new-coding-tasks)).
   Resuming the same interrupted task is a different question, covered by
   [Handoff Debt](../library/kc-budathoki-2026-handoff-debt.md#context-bearing-handoffs-reduced-measured-rediscovery-in-the-reported-benchmark).
+  Liao argues that documents the agent maintains should replace recalled
+  snippets, but his plugin has
+  [no published outcome evaluation](../library/context/liao-2026-agents-need-documentation.md#operator-has-no-published-outcome-evaluation).
 - Evidence needed: tasks not selected for memory benefit, comparing no memory,
-  existing repository documentation and stored experience, with retrieval
-  available during the task; count accepted changes and total cost, including
-  what the memory system spends to extract and retrieve.
+  existing repository documentation, documents the agent maintained during
+  earlier tasks, and stored experience, with retrieval available during the
+  task; count accepted changes and total cost, including what each method
+  spends on extraction, upkeep, retrieval and human steering.
 - Reopen if: a scoped answer is recorded and a new memory system, retrieval
   policy or model changes it.
 
@@ -685,8 +689,8 @@ Copy this form into the register; replace prompts with supported details.
 
 - Topic: [Information organization](../TOPICS.md#information-organization), [Context](../TOPICS.md#context).
 - Status: open.
-- Evidence: [Cochran](../library/cochran-2026-progressive-disclosure-wiki.md#evaluation-setup) tested answers against a frozen wiki, not its maintenance. In a different setting, [Mehtiyev et al.](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#agents-worked-around-stale-lines-but-none-repaired-the-file) observed agents working around stale instructions without repairing them. Wiki accuracy differs from the [standing-rule lifecycle](#once-a-correction-becomes-a-standing-rule-how-is-it-kept-followed-current-and-retired).
-- Evidence needed: longitudinal code and wiki changes, independently assessed drift and corrections, and maintenance cost per accepted answer.
+- Evidence: [Cochran](../library/cochran-2026-progressive-disclosure-wiki.md#evaluation-setup) tested answers against a frozen wiki, not its maintenance. In a different setting, [Mehtiyev et al.](../library/decision-governance/mehtiyev-2026-stale-instruction-files.md#agents-worked-around-stale-lines-but-none-repaired-the-file) observed agents working around stale instructions without repairing them. [Operator Memory](../library/context/liao-2026-agents-need-documentation.md#operator-asks-the-agent-to-consult-and-update-documents-but-does-not-check-that-it-did) instructs the working agent to rewrite changed facts but, in the four adapters we checked, does not check that it did; its author [reports steering agents by hand](../library/context/liao-2026-agents-need-documentation.md#liao-claims-agents-keep-documents-fresh-but-reports-steering-them-by-hand) and gives no drift rate. Wiki accuracy differs from the [standing-rule lifecycle](#once-a-correction-becomes-a-standing-rule-how-is-it-kept-followed-current-and-retired).
+- Evidence needed: longitudinal code and wiki changes, with and without an instruction to maintain the wiki; independently assessed drift and corrections, and maintenance cost per accepted answer.
 - Reopen if: the update mechanism, codebase or acceptance criteria change.
 
 ## How often do tool results disagree with effects in real runs?
