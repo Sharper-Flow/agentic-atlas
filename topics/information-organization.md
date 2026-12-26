@@ -17,6 +17,7 @@ Terms: [Context file](../concepts/glossary.md#context-file) · [Skill](../concep
 - Separating agreements from proposals, hypotheses and open questions was a record-keeping choice in [Advance's foundation design](../experiences/advance-foundation.md#context); the labels document design history, not implementation or effectiveness.
 - Logical stores can be named before their physical arrangement is chosen: a proposed [architecture](../experiences/advance-architecture-design.md#components-stores-and-boundaries) distinguishes seven stores and boundaries but leaves their layout open.
 - Concord report: [Architecture reference and architectural plans](../library/concord/architecture-docs-model.md) proposes routing lasting outputs without making plans permanent reference.
+- Practitioner advice: [Liao](../library/context/liao-2026-agents-need-documentation.md#liao-limits-documents-to-what-the-code-cannot-say) keeps requirements, decisions and constraints in agent-maintained Markdown, and [loads maps first](../library/context/liao-2026-agents-need-documentation.md#operator-loads-maps-at-session-start-and-leaves-document-bodies-on-disk). Neither choice was measured.
 - First-hand case: Concord kept Linear and repaired plan readback, structure and review sequencing in its [planning store choice](../experiences/concord-planning-store-choice.md).
 
 ## How does a reader find and assess the right material?

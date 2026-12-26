@@ -81,6 +81,7 @@ Terms: [Context](../concepts/glossary.md#context) · [Context quality](../concep
 
 - [VibeMemBench](../library/fan-2026-vibemembench.md#four-memory-systems-did-not-show-a-gain-over-no-memory-in-twelve-comparisons): four memory systems showed no reliable gain in passing tests over no memory on 111 repository tasks, although each task was chosen because a useful earlier experience existed.
 - [TellOnce](../library/decision-governance/zhou-2026-tellonce.md#reusing-earlier-feedback-raised-first-delivery-quality-slightly-on-new-coding-tasks) reports a small first-delivery gain from reused user feedback.
+- Practitioner position: [Liao](../library/context/liao-2026-agents-need-documentation.md#liao-argues-that-maintained-documents-should-replace-recalled-snippets) argues that agents should maintain documents instead of recalling snippets. His plugin has [no published outcome evaluation](../library/context/liao-2026-agents-need-documentation.md#operator-has-no-published-outcome-evaluation).
 - The [research question](../questions/questions.md#when-does-experience-stored-from-earlier-tasks-improve-a-coding-agents-accepted-results) states what evidence is missing.
 
 ## What survives a handoff or compaction?
