@@ -11,7 +11,8 @@
 - [Operator Memory repository](https://github.com/aerovato/operator-memory/tree/6724b78a6960ca17692f073237298a2910d15504):
   read only to check the article's claims about the product; not curated
   separately. It qualifies the claim that document upkeep is built into every
-  task: the four adapters read supply instructions and do not check for updates.
+  task: the four adapters we checked supply instructions and do not check for
+  updates.
 
 ## Knowledge changes
 

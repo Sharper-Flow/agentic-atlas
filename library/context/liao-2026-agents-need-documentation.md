@@ -36,7 +36,10 @@ related = ["fan-2026-vibemembench", "zhang-2026-memosync", "mehtiyev-2026-stale-
   their context, the past is treated as truth, an agent cannot search for what
   it does not know is missing, and the store cannot be audited ("The Problem
   with Recall"). He proposes Markdown documents that the agent reads before
-  work and maintains afterwards ("Documentation Over Recall").
+  work and maintains afterwards ("Documentation Over Recall"). He adds that
+  such documents can be reviewed and reverted like code, shared through Git,
+  used from any harness with a basic plugin system, and kept without a
+  database or background process ("More Than Database Entries").
 - Evidence and conditions: argument and the author's own use since August
   2025. The article gives no measurement, comparison or failure example.
 - Source quality and rationale: limited; an unsupported assertion by the maker
@@ -59,13 +62,18 @@ related = ["fan-2026-vibemembench", "zhang-2026-memosync", "mehtiyev-2026-stale-
     but below memory that developers reviewed and scoped (59.8%). Its automatic
     memory injected every entry rather than retrieving by similarity, so not
     all agent memory fits Liao's description.
+  - Liao says a single `AGENTS.md` file "works" but is no longer enough beyond
+    a prototype. [Gloaguen et al.](../gloaguen-2026-evaluating-agents-md.md#context-files-did-not-significantly-improve-task-success-in-the-main-comparison)
+    found no significant gain in task success from such files. They did not
+    test a larger set of documents that the agent maintains.
 
 ### Operator has no published outcome evaluation
 
 - Author's claim, source and locator: in
   [issue 48](https://github.com/aerovato/operator-memory/issues/48#issuecomment-5979061413)
-  (2026-10-04), the maintainer says existing memory benchmarks test recall from
-  a fixed conversation, so they cannot test Operator. He names a long-running
+  (2026-10-04), the maintainer of Operator Memory (Operator), the documentation
+  plugin Liao's article recommends, says existing memory benchmarks test recall
+  from a fixed conversation, so they cannot test Operator. He names a long-running
   agent-task benchmark as the best evaluation and says he lacks the resources
   to run one.
 - Evidence and conditions: the project README links this comment as its answer
@@ -73,8 +81,9 @@ related = ["fan-2026-vibemembench", "zhang-2026-memosync", "mehtiyev-2026-stale-
 - Source quality and rationale: strong for the maintainer's own statement that
   the evaluation has not been run; limited for his account of the benchmarks.
 - Independent reproduction: not applicable.
-- Applicability: the article's effectiveness claims, including that recall
-  plugins do not "reliably work", remain untested against Operator.
+- Applicability: the article's effectiveness claims. The maintainer cites no
+  test comparing Operator with the recall plugins that the article says do not
+  "reliably work".
 - Limitations and unknowns: "every" memory benchmark is too broad.
   [VibeMemBench](../fan-2026-vibemembench.md#evaluation-setup), posted two weeks
   earlier, scores repository tasks by their tests. It supplies ready-made task
@@ -84,20 +93,22 @@ related = ["fan-2026-vibemembench", "zhang-2026-memosync", "mehtiyev-2026-stale-
 
 ### Operator asks the agent to consult and update documents but does not check that it did
 
-- Author's claim, source and locator: Operator makes consulting and maintaining
-  documents "structural phases of every task", and the agent updates knowledge
-  "without prompt or reminders" ("Documentation Over Recall").
+- Author's claim, source and locator: Liao says his plugin, Operator Memory
+  (Operator), makes consulting and maintaining documents "structural phases of
+  every task", and the agent updates knowledge "without prompt or reminders"
+  ("Documentation Over Recall").
 - Evidence and conditions: observation from source at the pinned commit. The
   adapters for
   [Claude Code](https://github.com/aerovato/operator-memory/blob/6724b78a6960ca17692f073237298a2910d15504/packages/claude-code/src/register.ts),
-  [Codex](https://github.com/aerovato/operator-memory/blob/6724b78a6960ca17692f073237298a2910d15504/packages/codex/hooks/hooks.json),
+  [Codex](https://github.com/aerovato/operator-memory/blob/6724b78a6960ca17692f073237298a2910d15504/packages/codex/hooks/hooks.json)
+  (which runs [`hook.ts`](https://github.com/aerovato/operator-memory/blob/6724b78a6960ca17692f073237298a2910d15504/packages/codex/src/hook.ts)),
   [OpenCode V2](https://github.com/aerovato/operator-memory/blob/6724b78a6960ca17692f073237298a2910d15504/packages/opencode-v2/src/index.ts)
   and [Kiro](https://github.com/aerovato/operator-memory/blob/6724b78a6960ca17692f073237298a2910d15504/packages/helper/src/templates/kiro.ts)
   add instructions and maps to the agent's context. None of these files
   contains a step that checks for a read or an update. The
   [README roadmap](https://github.com/aerovato/operator-memory/blob/6724b78a6960ca17692f073237298a2910d15504/README.md#roadmap)
-  lists "Reliable Brain Updates" as future work, "instead of relying only on
-  the agent to remember".
+  lists "Reliable Brain Updates" as future work: keeping documents current
+  "during long conversations, instead of relying only on the agent to remember".
 - Source quality and rationale: strong for what the files contain; the code was
   not run.
 - Independent reproduction: unknown.
@@ -110,7 +121,8 @@ related = ["fan-2026-vibemembench", "zhang-2026-memosync", "mehtiyev-2026-stale-
 
 ### Operator loads maps at session start and leaves document bodies on disk
 
-- Author's claim, source and locator: Operator injects only a "lean catalog"
+- Author's claim, source and locator: Liao says his plugin, Operator Memory
+  (Operator), injects only a "lean catalog" at session start,
   describing each document and when to open it, plus paths to code indexes;
   the agent opens the rest when relevant ("Discovery").
 - Evidence and conditions: the
@@ -118,12 +130,21 @@ related = ["fan-2026-vibemembench", "zhang-2026-memosync", "mehtiyev-2026-stale-
   lists more than a catalog: fixed guidance, standing instructions, catalogs,
   the main code index and warnings. By our count the
   [fixed guidance](https://github.com/aerovato/operator-memory/blob/6724b78a6960ca17692f073237298a2910d15504/packages/core/src/prompts/preamble-v2.ts)
-  is about 13,300 characters before its templates are filled in. Operator's own
-  shared instructions, catalog and main index add about 18,100.
+  (version 2.0, the default) is about 13,200 characters before its templates are
+  filled in. In Operator's own repository, the shared
+  [instructions](https://github.com/aerovato/operator-memory/blob/6724b78a6960ca17692f073237298a2910d15504/.operator-shared/operator.md),
+  [catalog](https://github.com/aerovato/operator-memory/blob/6724b78a6960ca17692f073237298a2910d15504/.operator-shared/catalog.md)
+  and [main index](https://github.com/aerovato/operator-memory/blob/6724b78a6960ca17692f073237298a2910d15504/.operator-shared/index/index.md)
+  add about 18,100. A
+  [trial version 2.1](https://github.com/aerovato/operator-memory/blob/6724b78a6960ca17692f073237298a2910d15504/packages/core/src/preamble-rollout.ts)
+  of the guidance goes to 20% of machines; its source file is about the same
+  length.
 - Source quality and rationale: strong for file contents and sizes; no source
   reports the effect on cost or results.
 - Independent reproduction: unknown.
-- Applicability: sizes are characters in one repository, not billed tokens.
+- Applicability: sizes are characters, not billed tokens. The guidance is the
+  same in every project; the other files vary, and 18,100 describes one
+  repository.
 - Limitations and unknowns: whether agents open the right document from the
   catalog.
 - Relations: none.
@@ -157,7 +178,9 @@ related = ["fan-2026-vibemembench", "zhang-2026-memosync", "mehtiyev-2026-stale-
 ### Liao limits documents to what the code cannot say
 
 - Author's claim, source and locator: record requirements, decisions,
-  constraints and reusable research, not summaries of code ("Contents"). Liao
+  constraints, standards and reusable research, not summaries of code
+  ("Contents"). He also keeps "mappings", including code indexes that help an
+  agent find files ("Contents", "Discovery"). Liao
   calls bloat the biggest failure of agent-written documentation and relies on
   instructions and human review of the Markdown diff to control it
   ("Discipline").
